@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0024",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0024",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "8772f4131580b1d86ec88519fed5dd2922d5c0f8cfc0230835f070f343acaa37",
+  "page_title": "大亨",
+  "candidate_title": "大亨",
+  "candidate_singer": "",
+  "query": "大亨",
+  "text": "他也在找　我也在找　找到名利幾多\n他拚命追　我拚命追　追到又如何\n\n追到什麼　找到什麼　收到又幾多\n得了什麼　失了什麼　可有認真算過\n\n何必呢　何必呢　可知一切他朝都會身外過\n得的多　還失的多　升得高的終於都會低墮\n\n何必呢　何必呢　拋開一切束縛身心韁鎖\n且向心內　仔細追尋　找那安然嘅我\n\n找那安然嘅我　找那安然嘅我",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (大亨 ~ 大亨)"
+  ]
+}

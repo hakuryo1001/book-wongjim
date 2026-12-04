@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0105",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0105",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "19c355102847a83f119cc2057c2b01a96a8ee58c9f353710ae0b3a9224a9e66c",
+  "page_title": "桃花開",
+  "candidate_title": "桃花開",
+  "candidate_singer": "",
+  "query": "桃花開",
+  "text": "女):桃花開，開得春花也笑，\n笑影飄，飄送幸福樂謠。\n\n*(女):謠歌輕 (男):輕輕響心曲\n(女):曲曲花徑悄 (男):悄聲相對笑\n(女):笑春風 (男):風\n(合):風暖像我情，痴癡醉了。\n(男):鳥語歡欣 (女):人兒似鳥\n(男):人兒似那雙飛鳥 (女):遙遙樂樂\n(男):遙遙樂樂心相照\n(合):照見心坎中，重重美與妙，湧出心竅。\n(合):桃花開，開的心花也笑，\n(男):笑春風\n(女):風暖像我情\n(合):痴癡醉了\n(重唱*)\n\n(合):風暖像我情，痴癡醉了。",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (桃花開 ~ 桃花開)"
+  ]
+}

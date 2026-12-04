@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0049",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=2xrQ8t-uZ_g",
+  "retrieved_at": "2026-12-04T08:58:30+00:00",
+  "sha256": "8fbb4f81c51f3f1cb930a15e915d76c5562200fc1ea0e1e26c9c1c9e6f7026ad",
+  "page_title": "鄭少秋【輪流傳 1980】(歌詞MV)(1080p)(作曲：顧嘉煇)(填詞：黃霑)電視劇《輪流傳》主題曲",
+  "candidate_title": "鄭少秋【輪流傳 1980】(歌詞MV)(1080p)(作曲：顧嘉煇)(填詞：黃霑)電視劇《輪流傳》主題曲",
+  "candidate_singer": "",
+  "query": "輪流傳 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: 沿途有你 2. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (鄭少秋【輪流傳 1980】(歌詞MV)(1080p)(作曲：顧嘉煇)(填詞：黃霑)電視劇《輪流傳》主題曲 ~ 輪流傳)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "沿途有你 2"
+}

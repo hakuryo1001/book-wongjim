@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0047",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=fRr3hadMR1s",
+  "retrieved_at": "2026-12-04T08:58:21+00:00",
+  "sha256": "303b3a2bac65da945d525c98d71935b5dc7be116f5b0d0d056a5991c6535f6a1",
+  "page_title": "發現灣 (無線電視劇[發現灣]主題曲)",
+  "candidate_title": "發現灣 (無線電視劇[發現灣]主題曲)",
+  "candidate_singer": "",
+  "query": "發現灣 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: Roman Tam - Topic. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (發現灣 ~ 發現灣)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Roman Tam - Topic"
+}

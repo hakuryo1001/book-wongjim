@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0008",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=IXX3EolDqgE",
+  "retrieved_at": "2026-12-04T09:07:08+00:00",
+  "sha256": "06829581213658cac2cb4fb5a712fe5acb5399447b25baa944bb7b0497253f09",
+  "page_title": "Fist of Fury: Soul | Wuxia Action | Chinese Movie 2022 | iQIYI MOVIE THEATER",
+  "candidate_title": "Fist of Fury: Soul | Wuxia Action | Chinese Movie 2022 | iQIYI MOVIE THEATER",
+  "candidate_singer": "",
+  "query": "Fist of Fury 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 爱奇艺大电影 iQIYI MOVIE THEATER - Get the iQIYI APP. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (Fist of Fury: Soul | Wuxia Action | Chinese Movie 2022 | iQIYI MOVIE THEATER ~ Fist of Fury)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "爱奇艺大电影 iQIYI MOVIE THEATER - Get the iQIYI APP"
+}

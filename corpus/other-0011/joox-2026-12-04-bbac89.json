@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0011",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/rR6whV969Y5jiQTP1rk32g==",
+  "retrieved_at": "2026-12-04T09:41:38+00:00",
+  "sha256": "bbac89ca73753c38633cb4c7ecac88edaed711828b18fffce44788dc2eb02bb8",
+  "page_title": "愛你變成害你 (國)",
+  "candidate_title": "愛你變成害你 (國)",
+  "candidate_singer": "黃凱芹",
+  "query": "愛你變成害你 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (愛你變成害你 ~ 愛你變成害你)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0134",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=NbDcy9A_CGo",
+  "retrieved_at": "2026-12-04T09:03:48+00:00",
+  "sha256": "fd6150ca6af015640c839371154700eaab2a7e20cf355c4fbd00e390c4d54ee4",
+  "page_title": "關正傑 人類的錯 1987 大明羣英 詞黃霑 曲顧嘉煇 (關正傑 退出樂壇 最後一首 收錄在唱片的 電視劇主題曲)",
+  "candidate_title": "關正傑 人類的錯 1987 大明羣英 詞黃霑 曲顧嘉煇 (關正傑 退出樂壇 最後一首 收錄在唱片的 電視劇主題曲)",
+  "candidate_singer": "",
+  "query": "人類的錯 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 忘了!忘不了. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (關正傑 人類的錯 1987 大明羣英 詞黃霑 曲顧嘉煇 (關正傑 退出樂壇 最後一首 收錄在唱片的 電視劇主題曲) ~ 人類的錯)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "忘了!忘不了"
+}

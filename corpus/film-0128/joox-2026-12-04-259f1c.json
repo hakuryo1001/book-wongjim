@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0128",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/K6JzTJ3TifbkpdxGfnLtsQ==",
+  "retrieved_at": "2026-12-04T09:40:07+00:00",
+  "sha256": "259f1c00e12914760ad6a917638a4174c639d4a85372b32755b0e99d5cedbd3a",
+  "page_title": "放輕鬆",
+  "candidate_title": "放輕鬆",
+  "candidate_singer": "D",
+  "query": "放輕鬆 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (放輕鬆 ~ 放輕鬆)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

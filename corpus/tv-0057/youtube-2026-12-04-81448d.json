@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0057",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=ZIa0wAdMaWY",
+  "retrieved_at": "2026-12-04T08:58:55+00:00",
+  "sha256": "172f7f3d5632eb44b2f2c999ba1d78030a32b65f7040dff329e0f1db83934266",
+  "page_title": "龍仇鳳血 1980 唱鄭少秋 詞黄霑 曲徐嘉良   黃元申  黃杏秀 關聰  夏雨 演",
+  "candidate_title": "龍仇鳳血 1980 唱鄭少秋 詞黄霑 曲徐嘉良   黃元申  黃杏秀 關聰  夏雨 演",
+  "candidate_singer": "",
+  "query": "龍仇鳳血 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (龍仇鳳血 1980 唱鄭少秋 詞黄霑 曲徐嘉良 黃元申 黃杏秀 關聰 夏雨 演 ~ 龍仇鳳血)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

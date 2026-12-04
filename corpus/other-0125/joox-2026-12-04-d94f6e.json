@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0125",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/_BT5TwPyKu3zyyMztAZn2A==",
+  "retrieved_at": "2026-12-04T09:44:56+00:00",
+  "sha256": "d94f6e7dd745604205ec9a74acf1f1370a9ff1402ad3851496dd3d7826d80363",
+  "page_title": "過路人",
+  "candidate_title": "過路人",
+  "candidate_singer": "連詩雅",
+  "query": "過路人 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (過路人 ~ 過路人)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0023",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0023",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "5798dcab17606e74074e0de1b431a9099d20a8dbeb07b62999a9b78d4027e985",
+  "page_title": "無名英雄",
+  "candidate_title": "無名英雄",
+  "candidate_singer": "",
+  "query": "無名英雄",
+  "text": "你記得 我也記得\n世間的英雄義士\n唯是那無名俠客\n誰個知當年逸事\n\n赴湯蹈烈火\n為這人間添上忠義\n永不求聞逹\n成人捨已 行俠仗義\n\n這許多無名人士\n留下事蹟光耀百世\n為後世留仁與義\n萬世千秋見浩氣",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (無名英雄 ~ 無名英雄)"
+  ]
+}

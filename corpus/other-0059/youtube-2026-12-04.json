@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0059",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=uvVAW9GGH5Q",
+  "retrieved_at": "2026-12-04T09:23:01+00:00",
+  "sha256": "9a4272c7bea92f2390e3ec0bd3b1162646e086a89d53684693604d9d5e0ef2ab",
+  "page_title": "得失寸心知 - 蔡楓華",
+  "candidate_title": "得失寸心知 - 蔡楓華",
+  "candidate_singer": "",
+  "query": "得失寸心知 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: LIKESONGS. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (得失寸心知 ~ 得失寸心知)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "LIKESONGS"
+}

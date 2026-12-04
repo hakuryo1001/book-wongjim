@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0112",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/1+hQA+AX0nyZnikmmYva2g==",
+  "retrieved_at": "2026-12-04T09:33:44+00:00",
+  "sha256": "825bba9903cd0757ee84d8a9c14e88bdc3f3dd6b704a689ac2670c450fd203b3",
+  "page_title": "同途萬里人",
+  "candidate_title": "同途萬里人",
+  "candidate_singer": "羅文",
+  "query": "同途萬里人 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (同途萬里人 ~ 同途萬里人)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

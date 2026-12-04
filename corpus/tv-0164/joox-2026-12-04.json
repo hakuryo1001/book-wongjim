@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0164",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/urIfXI5p1o+MKApVAcwu9A==",
+  "retrieved_at": "2026-12-04T09:35:22+00:00",
+  "sha256": "cce8bdfacfe73e039e98a38b02ed424942bbb91bd1e7e10c5d6adf5fab1c1519",
+  "page_title": "留香曲 (專注內心古箏曲)",
+  "candidate_title": "留香曲 (專注內心古箏曲)",
+  "candidate_singer": "禅修音乐盒",
+  "query": "留香曲 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (留香曲 ~ 留香曲)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

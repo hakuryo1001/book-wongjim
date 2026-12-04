@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0177",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/WfvNfk36XplK4rFpJGXeKA==",
+  "retrieved_at": "2026-12-04T09:35:46+00:00",
+  "sha256": "acab53b2e739e1f5f2996ff6b3bb1e331efe1aa736f6a557bccdb2ca435cf20e",
+  "page_title": "清風不染",
+  "candidate_title": "清風不染",
+  "candidate_singer": "鄭少秋",
+  "query": "清風不染 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (清風不染 ~ 清風不染)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

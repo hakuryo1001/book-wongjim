@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0029",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=bRq9q-GyO5w",
+  "retrieved_at": "2026-12-04T08:57:16+00:00",
+  "sha256": "85bfe64f6d0fd949f83cb4a7fa4739630edf6cb5c885a9defe6cbe10f5c027f8",
+  "page_title": "誓要入刀山",
+  "candidate_title": "誓要入刀山",
+  "candidate_singer": "",
+  "query": "誓要入刀山 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: Frances Yip - Topic. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (誓要入刀山 ~ 誓要入刀山)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Frances Yip - Topic"
+}

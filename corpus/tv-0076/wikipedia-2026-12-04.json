@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0076",
+  "source": "wikipedia",
+  "kind": "locator",
+  "url": "https://zh.wikipedia.org/wiki/%E5%8D%83%E7%8E%8B%E7%BE%A4%E8%8B%B1%E6%9C%83",
+  "retrieved_at": "2026-12-04T08:29:52+00:00",
+  "sha256": "49b8b0be7893417b091343b01ea668ce98ac0f2839d4d2ad64383c1706d26da0",
+  "page_title": "千王群英會",
+  "candidate_title": "千王群英會",
+  "candidate_singer": "",
+  "query": "千王群英會",
+  "text": null,
+  "status_code": 200,
+  "note": "Locator only. The article body was not stored. Wikipedia's Action API is disallowed by robots.txt, so this is an article-title lookup.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (千王群英會 ~ 千王群英會)"
+  ]
+}

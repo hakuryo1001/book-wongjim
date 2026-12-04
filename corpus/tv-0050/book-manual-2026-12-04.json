@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0050",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0050",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "c53eee276bd1821664598d6fa15b4764317d72448f4ce5d4a903186be9021140",
+  "page_title": "萬般情",
+  "candidate_title": "萬般情",
+  "candidate_singer": "",
+  "query": "萬般情",
+  "text": "萬般情萬般恨 像那春江河波瀾隱隱\n什麼緣什麼份 隨逝水東流再不要問\n前塵舊事偏偏多記憶 心中種種嘆息都烙下印\n潮濤永遠衝不去 心裡面往日痕\n越多情越多恨 何日江水會停\n平息愛恨 前塵舊事偏偏多記憶\n心中種種嘆息都烙下印 潮濤永遠衝不去\n心裡面往日痕 越多情越多恨\n何日江水會停 平息愛恨\n何日江水會停 平息愛恨",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (萬般情 ~ 萬般情)"
+  ]
+}

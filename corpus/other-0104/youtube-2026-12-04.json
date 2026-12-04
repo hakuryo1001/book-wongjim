@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0104",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=8KTPcVQrEZU",
+  "retrieved_at": "2026-12-04T09:25:21+00:00",
+  "sha256": "9f22f874f3dac38840c0eac68bdba03d3afbd8869a7a8c645e9aeca518bafa2d",
+  "page_title": "葉德嫻 彷彿就是昨天 1982 曲+詞黃霑.佳作 編曲鲍比達",
+  "candidate_title": "葉德嫻 彷彿就是昨天 1982 曲+詞黃霑.佳作 編曲鲍比達",
+  "candidate_singer": "",
+  "query": "彷彿就是昨天 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 忘了!忘不了. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (葉德嫻 彷彿就是昨天 1982 曲+詞黃霑.佳作 編曲鲍比達 ~ 彷彿就是昨天)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "忘了!忘不了"
+}

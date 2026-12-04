@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0143",
+  "source": "wikipedia",
+  "kind": "locator",
+  "url": "https://zh.wikipedia.org/wiki/%E9%82%84%E6%9C%89%E6%98%8E%E5%A4%A9",
+  "retrieved_at": "2026-12-04T08:34:38+00:00",
+  "sha256": "d2d2ad14a80187c289512691c219d45413cd19bac498626554abe29e48f141fe",
+  "page_title": "還有明天",
+  "candidate_title": "還有明天",
+  "candidate_singer": "",
+  "query": "還有明天",
+  "text": null,
+  "status_code": 200,
+  "note": "Locator only. The article body was not stored. Wikipedia's Action API is disallowed by robots.txt, so this is an article-title lookup.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (還有明天 ~ 還有明天)"
+  ]
+}

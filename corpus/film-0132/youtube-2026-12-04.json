@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0132",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=wUCydM424dc",
+  "retrieved_at": "2026-12-04T09:18:18+00:00",
+  "sha256": "8fb3fc1111bc6a3429df146f8ecadf90f3391292f8d87b6a744ef52a4b92414d",
+  "page_title": "譚詠麟 - 愛的Bicycle (電影『黃飛鴻笑傳』歌曲)  [1992]",
+  "candidate_title": "譚詠麟 - 愛的Bicycle (電影『黃飛鴻笑傳』歌曲)  [1992]",
+  "candidate_singer": "",
+  "query": "愛的Bicycle 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 樂天樂天. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (譚詠麟 - 愛的Bicycle (電影『黃飛鴻笑傳』歌曲) [1992] ~ 愛的Bicycle)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "樂天樂天"
+}

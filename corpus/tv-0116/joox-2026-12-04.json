@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0116",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/0Cvxv65bG5mslh6BDzDvhQ==",
+  "retrieved_at": "2026-12-04T09:33:51+00:00",
+  "sha256": "30a25c4e27b1c3fbc13f0965f0d11c82ff1809eb9734b77d7d2b9d3c94b9c7bb",
+  "page_title": "始終會行運",
+  "candidate_title": "始終會行運",
+  "candidate_singer": "徐小明",
+  "query": "始終會行運 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (始終會行運 ~ 始終會行運)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

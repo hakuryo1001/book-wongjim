@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0019",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/YNnORrwPa7DU86hoSbpDxA==",
+  "retrieved_at": "2026-12-04T09:41:52+00:00",
+  "sha256": "fc2c06d9e8d4d103e32a0823809af148f17414d4b89120a7db8931b64e456ccf",
+  "page_title": "世界真細小",
+  "candidate_title": "世界真細小",
+  "candidate_singer": "熊爸爸",
+  "query": "世界真細小 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (世界真細小 ~ 世界真細小)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

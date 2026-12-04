@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0152",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/iwFWLplVjsaUqRr9D1Whpw==",
+  "retrieved_at": "2026-12-04T09:34:58+00:00",
+  "sha256": "c8c104021bceb8da31cb6f38674899b92ed8c89efe95799d398c3243f777cf70",
+  "page_title": "絕世絕招 (DJ子平 remix) (Remix)",
+  "candidate_title": "絕世絕招 (DJ子平 remix) (Remix)",
+  "candidate_singer": "DJ子平",
+  "query": "絕世絕招 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (絕世絕招 ~ 絕世絕招)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0009",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=1365036120",
+  "retrieved_at": "2026-12-04T09:53:19+00:00",
+  "sha256": "7a340fce1555b173b2002d30f365afbd6e9d8f888efc546424533bf1b6276b91",
+  "page_title": "The Way Of The Dragon",
+  "candidate_title": "The Way Of The Dragon",
+  "candidate_singer": "Audinity",
+  "query": "The Way of the Dragon 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (The Way Of The Dragon ~ The Way of the Dragon)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

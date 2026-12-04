@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0140",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/aevgZU+BR0VyEkeZKigQwg==",
+  "retrieved_at": "2026-12-04T09:34:34+00:00",
+  "sha256": "1acf7b57e948a39670c8707454edfb45b50202fb855e167e4bd4ff3a0485f262",
+  "page_title": "珍惜這一刻",
+  "candidate_title": "珍惜這一刻",
+  "candidate_singer": "鄭秀文",
+  "query": "珍惜這一刻 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (珍惜這一刻 ~ 珍惜這一刻)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

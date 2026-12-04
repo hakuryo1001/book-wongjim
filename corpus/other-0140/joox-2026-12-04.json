@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0140",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/_CD0mwZPLWjsJsmh5EbtnQ==",
+  "retrieved_at": "2026-12-04T09:45:23+00:00",
+  "sha256": "196bd7f708609e80fb3b78558bcff5895d05d1c7671268cce701e6f1014eff42",
+  "page_title": "浪子嬌娃(無電視劇\"勇者福星\"主題曲)",
+  "candidate_title": "浪子嬌娃(無電視劇\"勇者福星\"主題曲)",
+  "candidate_singer": "李龍基",
+  "query": "浪子嬌娃 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (浪子嬌娃 ~ 浪子嬌娃)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

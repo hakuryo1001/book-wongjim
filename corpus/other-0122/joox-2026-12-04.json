@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0122",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/5EoqE8M1cf72YMZkF3+UcA==",
+  "retrieved_at": "2026-12-04T09:44:51+00:00",
+  "sha256": "8501b00d9f04840f4438f4357298458b99c16c04c2204a9cd55f4ec4aa54b6ff",
+  "page_title": "子夜歌",
+  "candidate_title": "子夜歌",
+  "candidate_singer": "盧冠廷",
+  "query": "子夜歌 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (子夜歌 ~ 子夜歌)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0198",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/1piT2I8QvpzinO0sigW60w==",
+  "retrieved_at": "2026-12-04T09:47:08+00:00",
+  "sha256": "968b54c53927500f0543e841c76f2bf4b35a929a1363a2443663e6cb2a4597e2",
+  "page_title": "願意不願意",
+  "candidate_title": "願意不願意",
+  "candidate_singer": "鄭秀文",
+  "query": "願意不願意 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (願意不願意 ~ 願意不願意)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

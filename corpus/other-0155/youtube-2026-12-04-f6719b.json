@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0155",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=u9RHrRkHh-A",
+  "retrieved_at": "2026-12-04T09:27:57+00:00",
+  "sha256": "6cc9fa19cb5ee4e1407902dda718c3b9175698e30006c9fda436f75c015f2827",
+  "page_title": "陳百強/ 神奇係我同你@痴心眼內藏(SHM-SACD)",
+  "candidate_title": "陳百強/ 神奇係我同你@痴心眼內藏(SHM-SACD)",
+  "candidate_singer": "",
+  "query": "神奇係我同你 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: Nothing At All. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (陳百強/ 神奇係我同你@痴心眼內藏(SHM-SACD) ~ 神奇係我同你)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Nothing At All"
+}

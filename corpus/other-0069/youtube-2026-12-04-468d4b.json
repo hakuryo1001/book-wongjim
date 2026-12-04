@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0069",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=twgfmqAp8pw",
+  "retrieved_at": "2026-12-04T09:23:35+00:00",
+  "sha256": "0edd2392e49ebf10b4ccabcc33802dc890f8e268345ece1648450f557428d124",
+  "page_title": "合唱《Freude schöner göter funken   愛的音訊》 【希望之聲少兒合唱團  維也納兒童合唱團學院合唱團】",
+  "candidate_title": "合唱《Freude schöner göter funken   愛的音訊》 【希望之聲少兒合唱團  維也納兒童合唱團學院合唱團】",
+  "candidate_singer": "",
+  "query": "愛的音訊 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 香港希望之聲少兒慈善基金會. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (合唱《Freude schöner göter funken 愛的音訊》 【希望之聲少兒合唱團 維也納兒童合唱團學院合唱團】 ~ 愛的音訊)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "香港希望之聲少兒慈善基金會"
+}

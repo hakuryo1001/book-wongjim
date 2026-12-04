@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0096",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/_UGoOyd3N7fmttN0xF+yPQ==",
+  "retrieved_at": "2026-12-04T09:33:15+00:00",
+  "sha256": "59624bb1de634a5afbd62d19ebc0bf4f556f0f7c8992a61981c63ce2aa68db33",
+  "page_title": "找到愛情方向 (cover: 汪明荃) (完整版)",
+  "candidate_title": "找到愛情方向 (cover: 汪明荃) (完整版)",
+  "candidate_singer": "靖筱",
+  "query": "找到愛情方向 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (找到愛情方向 ~ 找到愛情方向)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

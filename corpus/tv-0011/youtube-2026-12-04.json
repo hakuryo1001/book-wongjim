@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0011",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=WOLATdWyDwg",
+  "retrieved_at": "2026-12-04T08:56:15+00:00",
+  "sha256": "1aba0dd13bd9d192cebff3bb2c623f90236b43639a70bd3ee1952255222bc45c",
+  "page_title": "關正傑【相愛不相聚(劉亦菲篇)1976】(歌詞MV)(1080p)(作曲：黃霑)(填詞：周聰)佳視《神鵰俠侶》插曲(Michael Kwan)",
+  "candidate_title": "關正傑【相愛不相聚(劉亦菲篇)1976】(歌詞MV)(1080p)(作曲：黃霑)(填詞：周聰)佳視《神鵰俠侶》插曲(Michael Kwan)",
+  "candidate_singer": "",
+  "query": "相愛不相聚 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 沿途有你 2. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (關正傑【相愛不相聚(劉亦菲篇)1976】(歌詞MV)(1080p)(作曲：黃霑)(填詞：周聰)佳視《神鵰俠侶》插曲(Michael Kwan) ~ 相愛不相聚)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "沿途有你 2"
+}

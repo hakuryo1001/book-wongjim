@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0159",
+  "source": "wikipedia",
+  "kind": "locator",
+  "url": "https://zh.wikipedia.org/wiki/%E6%B1%9F%E5%B1%B1%E5%A6%82%E6%AD%A4%E5%A4%9AFUN",
+  "retrieved_at": "2026-12-04T08:35:47+00:00",
+  "sha256": "d924df56e5bd77bc6706bd97d7e63b9d418b1bfdb2587a5493aa5322f6286da5",
+  "page_title": "江山如此多FUN",
+  "candidate_title": "江山如此多FUN",
+  "candidate_singer": "",
+  "query": "江山如此多FUN",
+  "text": null,
+  "status_code": 200,
+  "note": "Locator only. The article body was not stored. Wikipedia's Action API is disallowed by robots.txt, so this is an article-title lookup.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (江山如此多FUN ~ 江山如此多FUN)"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0076",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/onVtzwot2Sf8hmWr8M_7Sg==",
+  "retrieved_at": "2026-12-04T09:43:32+00:00",
+  "sha256": "7e119d59a4afb65db709fa39abb56109b00ca256ad20da3572279fcf139e4cf1",
+  "page_title": "從前的我 (《榮耀乒乓》電視劇插曲)",
+  "candidate_title": "從前的我 (《榮耀乒乓》電視劇插曲)",
+  "candidate_singer": "万国鹏",
+  "query": "從前的我 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (從前的我 ~ 從前的我)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

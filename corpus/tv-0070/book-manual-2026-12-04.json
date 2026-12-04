@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0070",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0070",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "bbd5517614220605a5ce0684146bde779b0ec4a3846663ec4f911d470ab70dec",
+  "page_title": "凱旋歌",
+  "candidate_title": "凱旋歌",
+  "candidate_singer": "",
+  "query": "凱旋歌",
+  "text": "勝利勝利凱歌唱，快樂已來心上，狂雨暴風逝，看青天照出光亮。\n勝利勝利花開放，燦爛在我們心上，迎著美好今日，建築前途路向。\n經考驗人更堅強，豪情百千丈，歷盡劫難與萬苦，人人練成又強又壯。\n勝利勝利凱歌唱，快樂在我們心上，為著你邁開闊步，向光輝前途踏上。\n勝利勝利凱歌唱，快樂已來心上，狂雨暴風逝，看青天照出光亮。\n勝利勝利花開放，燦爛在我們心上，迎著美好今日，建築前途路向。\n經考驗人更堅強，豪情百千丈，歷盡劫難與萬苦，人人練成又強又壯。\n勝利勝利凱歌唱，快樂在我們心上，為著你邁開闊步，向光輝前途踏上。",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (凱旋歌 ~ 凱旋歌)"
+  ]
+}

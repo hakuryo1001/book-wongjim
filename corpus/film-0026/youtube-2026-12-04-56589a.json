@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0026",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=_j1pe1hSFqE",
+  "retrieved_at": "2026-12-04T09:12:29+00:00",
+  "sha256": "7ef452a4a150182385590c7618fe78343e4fc2a328c2451c3f11fcabe599e179",
+  "page_title": "劉兆銘 陳秋霞《點解手牽手》曲+詞.黃霑 唱.陳秋霞 1975 黃霑投資電影 大家樂 插曲 片.群星譜1975 合演.李月清 鄭大偉",
+  "candidate_title": "劉兆銘 陳秋霞《點解手牽手》曲+詞.黃霑 唱.陳秋霞 1975 黃霑投資電影 大家樂 插曲 片.群星譜1975 合演.李月清 鄭大偉",
+  "candidate_singer": "",
+  "query": "點解手牽手 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 忘了!忘不了. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (劉兆銘 陳秋霞《點解手牽手》曲+詞.黃霑 唱.陳秋霞 1975 黃霑投資電影 大家樂 插曲 片.群星譜1975 合演.李月清 鄭大偉 ~ 點解手牽手)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "忘了!忘不了"
+}

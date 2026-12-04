@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0093",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0093",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "856aa42d473859188efd6009b3b2e1e3bfbf18d02f7396b66945e449e27664e8",
+  "page_title": "伴你過一世",
+  "candidate_title": "伴你過一世",
+  "candidate_singer": "",
+  "query": "伴你過一世",
+  "text": "伴你過一世甘願獻盡我一切\n做對天天知暖兼問寒夫妻\n讓你愛一世心願接受你一切\n讓你天天呵護憐愛撫慰\n衣衫甘心親為你洗\n永遠肯守你家規\n深閏中相依共對歡\n開心開心成世\n為你愛一世甘願接受那一切\n就算苦心裡亦甜美欣慰\n伴你過一世甘願獻盡我一切　*\n做對天天知暖兼問寒夫妻\n讓你愛一世心願接受你一切\n讓你天天呵護憐愛撫慰\n衣衫甘心親為你洗\n永遠肯守你家規\n深閏中相依共對歡\n開心開心成世\n為你愛一世甘願接受那一切\n就算苦心裡亦甜美欣慰\n願一生相約共盟誓這一生一世\n就算苦心裡亦甜美欣慰",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (伴你過一世 ~ 伴你過一世)"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0009",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/PQAi4IjBA572Qnmd6WUg8A==",
+  "retrieved_at": "2026-12-04T09:36:30+00:00",
+  "sha256": "722184bf5d860d38885056d44fa860f54b1338d10167302fa20820399f97b66c",
+  "page_title": "The Way of the Dragon",
+  "candidate_title": "The Way of the Dragon",
+  "candidate_singer": "Studio2800",
+  "query": "The Way of the Dragon 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (The Way of the Dragon ~ The Way of the Dragon)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0105",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=DPxc3tr0-fs",
+  "retrieved_at": "2026-12-04T09:01:56+00:00",
+  "sha256": "ddd874e91ac344c60b3908e70385e8b5ec36ff6696b52e1da90c4b1549b76875",
+  "page_title": "桃花開 羅文 甄妮 The Legend of the Condor Heroes",
+  "candidate_title": "桃花開 羅文 甄妮 The Legend of the Condor Heroes",
+  "candidate_singer": "",
+  "query": "桃花開 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: tomoyo262. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (桃花開 羅文 甄妮 The Legend of the Condor Heroes ~ 桃花開)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "tomoyo262"
+}

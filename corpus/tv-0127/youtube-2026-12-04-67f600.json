@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0127",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=2zzdRb2f5dU",
+  "retrieved_at": "2026-12-04T09:03:19+00:00",
+  "sha256": "44619d84ab3c3ac9e4c71ad93c2ab8cce1af95f7619fb11d69d4960f613b32c6",
+  "page_title": "《雲上創前路》1986 TVB 陸小鳳之鳳舞九天 插曲 詞黃霑 曲顧嘉煇 唱甄妮",
+  "candidate_title": "《雲上創前路》1986 TVB 陸小鳳之鳳舞九天 插曲 詞黃霑 曲顧嘉煇 唱甄妮",
+  "candidate_singer": "",
+  "query": "雲上創前路 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 忘了!忘不了. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (《雲上創前路》1986 TVB 陸小鳳之鳳舞九天 插曲 詞黃霑 曲顧嘉煇 唱甄妮 ~ 雲上創前路)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "忘了!忘不了"
+}

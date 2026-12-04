@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0152",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/B93r5LSl2UisN9MQpljehQ==",
+  "retrieved_at": "2026-12-04T09:45:44+00:00",
+  "sha256": "fbaee324afb3aede25a8c217fd490bd215fbb475f89a78771960fdc2aa7c8484",
+  "page_title": "這是我家",
+  "candidate_title": "這是我家",
+  "candidate_singer": "香港電臺合唱團",
+  "query": "這是我家 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (這是我家 ~ 這是我家)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

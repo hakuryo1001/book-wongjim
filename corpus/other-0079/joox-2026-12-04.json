@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0079",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/i5REl6tsJ6KBX_t3pTnQbw==",
+  "retrieved_at": "2026-12-04T09:43:37+00:00",
+  "sha256": "9edaae3252e5171db365548a437eddab70a61efc14b6b311ef9f9281039594ec",
+  "page_title": "什麼是永恆",
+  "candidate_title": "什麼是永恆",
+  "candidate_singer": "葉麗儀",
+  "query": "什麼是永恆 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (什麼是永恆 ~ 什麼是永恆)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

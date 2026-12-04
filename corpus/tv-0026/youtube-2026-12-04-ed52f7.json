@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0026",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=I14DqjJvwCQ",
+  "retrieved_at": "2026-12-04T08:57:04+00:00",
+  "sha256": "ccc4479f716af73c09f09996ee462e2c3bf0b9015b2a1ae0ba2b205d5722b2ed",
+  "page_title": "黃耀明(鱷魚淚)",
+  "candidate_title": "黃耀明(鱷魚淚)",
+  "candidate_singer": "",
+  "query": "鱷魚淚 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: Tiger Keung 制作樂園. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (黃耀明(鱷魚淚) ~ 鱷魚淚)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Tiger Keung 制作樂園"
+}

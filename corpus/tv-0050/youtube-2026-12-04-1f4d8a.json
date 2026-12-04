@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0050",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=KNScPLHgKi0",
+  "retrieved_at": "2026-12-04T08:58:34+00:00",
+  "sha256": "660fe8c27ff4ad9b5eb37565936398b6083aa53ec2a89a99f533ce8cd90a8d7f",
+  "page_title": "萬般情 1980上海灘續集 詞黃霑 曲顧嘉煇 唱葉麗儀 (無線救亡劇 力撼千帆並舉 詳情看以下文章)",
+  "candidate_title": "萬般情 1980上海灘續集 詞黃霑 曲顧嘉煇 唱葉麗儀 (無線救亡劇 力撼千帆並舉 詳情看以下文章)",
+  "candidate_singer": "",
+  "query": "萬般情 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 忘了!忘不了. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (萬般情 1980上海灘續集 詞黃霑 曲顧嘉煇 唱葉麗儀 (無線救亡劇 力撼千帆並舉 詳情看以下文章) ~ 萬般情)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "忘了!忘不了"
+}

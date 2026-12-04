@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0147",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=0OMO4JWRPxU",
+  "retrieved_at": "2026-12-04T09:27:30+00:00",
+  "sha256": "49044120d565ba3e68a77206a51b304f9ceb139162136b353fb3ffb69d93c0af",
+  "page_title": "張國榮 留住昨天.wmv",
+  "candidate_title": "張國榮 留住昨天.wmv",
+  "candidate_singer": "",
+  "query": "留住昨天 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: 曾佳伶. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (張國榮 留住昨天.wmv ~ 留住昨天)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "曾佳伶"
+}

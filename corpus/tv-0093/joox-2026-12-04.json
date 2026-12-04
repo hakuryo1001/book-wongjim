@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0093",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/LXW7yl92ZdTyMMxuF7xkDQ==",
+  "retrieved_at": "2026-12-04T09:33:10+00:00",
+  "sha256": "45d2432d69dbe5ba8f561e58595d253dbf1d9813de06360e8b2975e45b2a2305",
+  "page_title": "伴你過一世",
+  "candidate_title": "伴你過一世",
+  "candidate_singer": "汪明荃",
+  "query": "伴你過一世 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (伴你過一世 ~ 伴你過一世)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

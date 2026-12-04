@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0073",
+  "source": "wikipedia",
+  "kind": "locator",
+  "url": "https://zh.wikipedia.org/wiki/%E6%A5%8A%E9%96%80%E5%A5%B3%E5%B0%87",
+  "retrieved_at": "2026-12-04T08:29:39+00:00",
+  "sha256": "48a3fc33863208e0cad916ebf011788fd4959754298308a2fec91dd2df0fb5c0",
+  "page_title": "楊門女將",
+  "candidate_title": "楊門女將",
+  "candidate_singer": "",
+  "query": "楊門女將",
+  "text": null,
+  "status_code": 200,
+  "note": "Locator only. The article body was not stored. Wikipedia's Action API is disallowed by robots.txt, so this is an article-title lookup.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (楊門女將 ~ 楊門女將)"
+  ]
+}

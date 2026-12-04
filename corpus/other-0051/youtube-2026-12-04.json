@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0051",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=8lb7A3rixCc",
+  "retrieved_at": "2026-12-04T09:22:32+00:00",
+  "sha256": "25fd49f5f19948a228482d4fda058e68139dd964e050551175064e15eef99894",
+  "page_title": "美麗的小姑娘",
+  "candidate_title": "美麗的小姑娘",
+  "candidate_singer": "",
+  "query": "美麗的小姑娘 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: George Lam - Topic. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (美麗的小姑娘 ~ 美麗的小姑娘)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "George Lam - Topic"
+}

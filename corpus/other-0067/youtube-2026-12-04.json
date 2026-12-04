@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0067",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=OQn3eSlOV88",
+  "retrieved_at": "2026-12-04T09:23:25+00:00",
+  "sha256": "4fde87f0ea4ace8fca6a57812b8da787fe139d8146a4dd95d7a20a02b5f5fdf5",
+  "page_title": "羅文 - 歡笑全為你",
+  "candidate_title": "羅文 - 歡笑全為你",
+  "candidate_singer": "",
+  "query": "歡笑全為你 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: koalaed1650. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (羅文 - 歡笑全為你 ~ 歡笑全為你)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "koalaed1650"
+}

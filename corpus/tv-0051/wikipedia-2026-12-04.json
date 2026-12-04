@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0051",
+  "source": "wikipedia",
+  "kind": "locator",
+  "url": "https://zh.wikipedia.org/wiki/%E5%8B%87%E5%BE%80%E7%9B%B4%E5%89%8D",
+  "retrieved_at": "2026-12-04T08:28:05+00:00",
+  "sha256": "7169fa8faffac74a7809a167bc67f50836d7fb1887b3cd4056fd7bb9506322e2",
+  "page_title": "勇往直前",
+  "candidate_title": "勇往直前",
+  "candidate_singer": "",
+  "query": "勇往直前",
+  "text": null,
+  "status_code": 200,
+  "note": "Locator only. The article body was not stored. Wikipedia's Action API is disallowed by robots.txt, so this is an article-title lookup.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (勇往直前 ~ 勇往直前)"
+  ]
+}

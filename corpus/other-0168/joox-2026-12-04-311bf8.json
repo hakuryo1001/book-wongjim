@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0168",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/7A+CpUOQU_PsQTLVGxLL3g==",
+  "retrieved_at": "2026-12-04T09:46:13+00:00",
+  "sha256": "311bf8d7ca74e6e619c1de6db055a20141b69d47e6d252f426bc9634eea7c32f",
+  "page_title": "祝你聖誕快樂",
+  "candidate_title": "祝你聖誕快樂",
+  "candidate_singer": "宝宝床边音乐盒",
+  "query": "祝你聖誕快樂 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (祝你聖誕快樂 ~ 祝你聖誕快樂)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

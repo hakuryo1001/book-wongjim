@@ -1,0 +1,23 @@
+{
+  "song_id": "tv-0013",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/grteaZDWKIxZUEfaY8J1Lg==",
+  "retrieved_at": "2026-12-04T09:30:50+00:00",
+  "sha256": "62095f79ccef6de1c7722b907a8b344a72052c9d645ade3cdd70cca860874a05",
+  "page_title": "狂潮",
+  "candidate_title": "狂潮",
+  "candidate_singer": "方大同",
+  "query": "狂潮 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (狂潮 ~ 狂潮)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

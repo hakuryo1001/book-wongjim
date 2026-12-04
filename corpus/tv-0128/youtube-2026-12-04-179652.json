@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0128",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=zWMNgmKnfWs",
+  "retrieved_at": "2026-12-04T09:03:23+00:00",
+  "sha256": "59c4b69378945515b5bcabee37653b7f9e20953258c93576bba71a50a1ac7337",
+  "page_title": "梁朝偉, 梅艷芳- 劍 伴誰在",
+  "candidate_title": "梁朝偉, 梅艷芳- 劍 伴誰在",
+  "candidate_singer": "",
+  "query": "劍伴誰在 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: 吳冠華. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (梁朝偉, 梅艷芳- 劍 伴誰在 ~ 劍伴誰在)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "吳冠華"
+}

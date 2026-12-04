@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0040",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=ukRdYtJme0E",
+  "retrieved_at": "2026-12-04T09:22:04+00:00",
+  "sha256": "b854ce91830f311b2de6554fdfbfc855f213d9303792e81584b5aae2e5b3a0e8",
+  "page_title": "獻盡我深深愛",
+  "candidate_title": "獻盡我深深愛",
+  "candidate_singer": "",
+  "query": "獻盡我深深愛 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: 關菊英 - Topic. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (獻盡我深深愛 ~ 獻盡我深深愛)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "關菊英 - Topic"
+}

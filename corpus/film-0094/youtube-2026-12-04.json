@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0094",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=lwc1eMCV6Kc",
+  "retrieved_at": "2026-12-04T09:16:16+00:00",
+  "sha256": "98b385e632607c4540f75721b789e02a4e41ccd81667830da5a852ffa4c2c1ad",
+  "page_title": "沖一沖",
+  "candidate_title": "沖一沖",
+  "candidate_singer": "",
+  "query": "沖一沖 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: James Wong - Topic. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (沖一沖 ~ 沖一沖)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "James Wong - Topic"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0129",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/13Sl_8sAWHqCcDlWBJbvJg==",
+  "retrieved_at": "2026-12-04T09:45:03+00:00",
+  "sha256": "37eb8e7c4df6f8d1ddc9bd73f1feb5f6d26eb39c253746fbdf404e06818cfe2d",
+  "page_title": "你問我 （黃傑版伴奏） (完整版)",
+  "candidate_title": "你問我 （黃傑版伴奏） (完整版)",
+  "candidate_singer": "美美執麥",
+  "query": "你問我 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (你問我 ~ 你問我)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

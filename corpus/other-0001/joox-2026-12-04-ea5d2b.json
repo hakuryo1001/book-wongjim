@@ -1,0 +1,23 @@
+{
+  "song_id": "other-0001",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/R970iMkmenYTKXGkglvBqw==",
+  "retrieved_at": "2026-12-04T09:41:21+00:00",
+  "sha256": "ea5d2b7d15cc7d6f53e2030be88df02b95159a5bfed19d8dda2ac8fc734e633d",
+  "page_title": "友誼萬歲 (我們聊愛若不對)",
+  "candidate_title": "友誼萬歲 (我們聊愛若不對)",
+  "candidate_singer": "馬師傅",
+  "query": "友誼萬歲 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (友誼萬歲 ~ 友誼萬歲)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

@@ -1,0 +1,20 @@
+{
+  "song_id": "film-0068",
+  "source": "wikipedia",
+  "kind": "locator",
+  "url": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E9%9B%84%E6%95%85%E4%BA%8B",
+  "retrieved_at": "2026-12-04T08:47:33+00:00",
+  "sha256": "c0794275a9384a8077f06fe797bc193b0f2f07b66d7093478a535bbb6b20bb95",
+  "page_title": "英雄故事 (1986年電視連續劇)",
+  "candidate_title": "英雄故事 (1986年電視連續劇)",
+  "candidate_singer": "",
+  "query": "英雄故事",
+  "text": null,
+  "status_code": 200,
+  "note": "Locator only. The article body was not stored. Wikipedia's Action API is disallowed by robots.txt, so this is an article-title lookup.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (英雄故事 ~ 英雄故事)"
+  ]
+}

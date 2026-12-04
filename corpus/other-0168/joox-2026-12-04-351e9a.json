@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0168",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/K1Nc8XlZahjE3yk+BSnn8A==",
+  "retrieved_at": "2026-12-04T09:46:13+00:00",
+  "sha256": "351e9a4ca0f7e4f8ae4b9649e7fcca6bdb9d32647dfe2f96cb0587f6c4a481d9",
+  "page_title": "祝你聖誕快樂 (柴火)",
+  "candidate_title": "祝你聖誕快樂 (柴火)",
+  "candidate_singer": "Noble Music Project",
+  "query": "祝你聖誕快樂 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (祝你聖誕快樂 ~ 祝你聖誕快樂)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

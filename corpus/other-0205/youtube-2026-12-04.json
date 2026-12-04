@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0205",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=4k-DYwzMuv8",
+  "retrieved_at": "2026-12-04T09:29:52+00:00",
+  "sha256": "f2ae8ef23faf24872e1c8cbce5b3996372489682447afabf75f5d21e6f7cd52f",
+  "page_title": "十分鍾意",
+  "candidate_title": "十分鍾意",
+  "candidate_singer": "",
+  "query": "十分鍾意 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: George Lam - Topic. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (十分鍾意 ~ 十分鍾意)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "George Lam - Topic"
+}

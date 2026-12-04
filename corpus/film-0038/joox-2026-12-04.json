@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0038",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/_oj0CT9CykCKyZw4_B34gA==",
+  "retrieved_at": "2026-12-04T09:37:22+00:00",
+  "sha256": "4b31f3e47d7420ec151b1e4f1928edbc5498a697d3dec87171db09a5297544d2",
+  "page_title": "油脂曱甴 (電影《油脂曱甴》主題曲)",
+  "candidate_title": "油脂曱甴 (電影《油脂曱甴》主題曲)",
+  "candidate_singer": "葉麗儀",
+  "query": "油脂曱甴 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (油脂曱甴 ~ 油脂曱甴)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

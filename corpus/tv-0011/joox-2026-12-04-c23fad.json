@@ -1,0 +1,23 @@
+{
+  "song_id": "tv-0011",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/Du05BcewScBQmUgKAJulYA==",
+  "retrieved_at": "2026-12-04T09:30:46+00:00",
+  "sha256": "c23fad9cf3005a13fa27325b816aa6eeee46d754b0fe1e45ef76a4a7af1911f2",
+  "page_title": "相愛不相聚 (完整版)",
+  "candidate_title": "相愛不相聚 (完整版)",
+  "candidate_singer": "奮鬥者",
+  "query": "相愛不相聚 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (相愛不相聚 ~ 相愛不相聚)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

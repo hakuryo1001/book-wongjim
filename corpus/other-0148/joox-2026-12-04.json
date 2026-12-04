@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0148",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/DaCrm0NS7kMfXfd3zvTOLg==",
+  "retrieved_at": "2026-12-04T09:45:37+00:00",
+  "sha256": "8750a7d3a101e751d354c2b58df1c42e76ca6529a980a64004196bc40cad9e8d",
+  "page_title": "共享歡樂年",
+  "candidate_title": "共享歡樂年",
+  "candidate_singer": "羅文",
+  "query": "共享歡樂年 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (共享歡樂年 ~ 共享歡樂年)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

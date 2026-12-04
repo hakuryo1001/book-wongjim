@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0169",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/oAS7gxi82rHuoH1ncWYffg==",
+  "retrieved_at": "2026-12-04T09:35:31+00:00",
+  "sha256": "75e994087aa08046e89e113a6879ca361cc660a4d0f8b3e684023a45f5019c13",
+  "page_title": "精彩故事 (完整版)",
+  "candidate_title": "精彩故事 (完整版)",
+  "candidate_singer": "第181秒",
+  "query": "精彩故事 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (精彩故事 ~ 精彩故事)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

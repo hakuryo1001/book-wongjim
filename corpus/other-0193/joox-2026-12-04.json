@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0193",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/xKRfsdCDZLfWscU1biytBg==",
+  "retrieved_at": "2026-12-04T09:46:58+00:00",
+  "sha256": "c5fb2f2f2bf2e41465026169f9b701ccde8e3b9a63c59c42c4167b7026f947fe",
+  "page_title": "開心小懶豬",
+  "candidate_title": "開心小懶豬",
+  "candidate_singer": "黃霑",
+  "query": "開心小懶豬 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (開心小懶豬 ~ 開心小懶豬)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

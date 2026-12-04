@@ -1,0 +1,23 @@
+{
+  "song_id": "film-0106",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/UB_jP8blB3o2kcxqh1vswA==",
+  "retrieved_at": "2026-12-04T09:39:26+00:00",
+  "sha256": "8e79413fa82fab92efc45979244835138bd950daf86140d4dda7ac4a6caa616f",
+  "page_title": "英雄出少年 (無線電視劇「英雄出少年」主題曲)",
+  "candidate_title": "英雄出少年 (無線電視劇「英雄出少年」主題曲)",
+  "candidate_singer": "關正傑",
+  "query": "英雄出少年 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (英雄出少年 ~ 英雄出少年)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

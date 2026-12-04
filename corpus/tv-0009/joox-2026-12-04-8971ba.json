@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0009",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/GqQZ65+o_nba7coqr_5EOA==",
+  "retrieved_at": "2026-12-04T09:30:43+00:00",
+  "sha256": "8971ba17cd79e33c61961364ba48329b7bf8016144a24e6b007b4a195a8bc731",
+  "page_title": "射鵰英雄傳 (完整版)",
+  "candidate_title": "射鵰英雄傳 (完整版)",
+  "candidate_singer": "祝讚",
+  "query": "射鵰英雄傳 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (射鵰英雄傳 ~ 射鵰英雄傳)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

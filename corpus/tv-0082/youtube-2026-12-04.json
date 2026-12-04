@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0082",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=A1w3xXwAITY",
+  "retrieved_at": "2026-12-04T09:00:30+00:00",
+  "sha256": "73a5771851f32914118f63fa6f32c95b8d305b7cbcca65fc25e02c53cb8aeda0",
+  "page_title": "關菊英【付上千萬倍 1982】(歌詞MV)(HD)(作曲：顧嘉煇)(填詞：黃霑)《天龍八部之六脈神劍》插曲",
+  "candidate_title": "關菊英【付上千萬倍 1982】(歌詞MV)(HD)(作曲：顧嘉煇)(填詞：黃霑)《天龍八部之六脈神劍》插曲",
+  "candidate_singer": "",
+  "query": "付上千萬倍 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: 沿途有你 2. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (關菊英【付上千萬倍 1982】(歌詞MV)(HD)(作曲：顧嘉煇)(填詞：黃霑)《天龍八部之六脈神劍》插曲 ~ 付上千萬倍)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "沿途有你 2"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0160",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/viTEyXi9kbNozVb0fYyebg==",
+  "retrieved_at": "2026-12-04T09:45:59+00:00",
+  "sha256": "969f5c689e277b5f7ace0db4df5b29e69fceb57a00c38526989ff5fdd04efe2a",
+  "page_title": "風中",
+  "candidate_title": "風中",
+  "candidate_singer": "王錚亮",
+  "query": "風中 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (風中 ~ 風中)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

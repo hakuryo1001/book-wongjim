@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0130",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=3468925830",
+  "retrieved_at": "2026-12-04T09:57:06+00:00",
+  "sha256": "61428612b698115682a49e5fd56c070f456fcf5be6de003a296f3e1cfcf1178f",
+  "page_title": "天地醉（王者荣耀世界bgm）",
+  "candidate_title": "天地醉（王者荣耀世界bgm）",
+  "candidate_singer": "Vapor Space",
+  "query": "天地醉 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (天地醉 ~ 天地醉)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

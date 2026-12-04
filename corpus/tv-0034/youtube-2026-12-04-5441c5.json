@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0034",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=J5UuqTRjoBc",
+  "retrieved_at": "2026-12-04T08:57:33+00:00",
+  "sha256": "86ed9214122cfd52ecdd2e2f2e6b5adc34e2695808b847fa09a7500091e5998f",
+  "page_title": "中年好聲音2｜致敬黃霑金曲作品集｜譚輝智演唱林子祥原唱嘅《抉擇》｜音樂｜歌唱比賽｜音樂節目｜TVB_Variety",
+  "candidate_title": "中年好聲音2｜致敬黃霑金曲作品集｜譚輝智演唱林子祥原唱嘅《抉擇》｜音樂｜歌唱比賽｜音樂節目｜TVB_Variety",
+  "candidate_singer": "",
+  "query": "抉擇 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: TVB  綜藝 . Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (中年好聲音2｜致敬黃霑金曲作品集｜譚輝智演唱林子祥原唱嘅《抉擇》｜音樂｜歌唱比賽｜音樂節目｜TVB_Variety ~ 抉擇)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "TVB  綜藝 "
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0029",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=XywKclgJh38",
+  "retrieved_at": "2026-12-04T08:57:16+00:00",
+  "sha256": "a99a960d1ab1198fe7a129dc73fa02998bac388ae6f283bc7015e91b1cbada14",
+  "page_title": "鄭少秋【誓要入刀山 1978】(歌詞MV)(HD)(作曲：顧嘉煇)(填詞：黃霑)電視劇《陸小鳳之武當之戰》主題曲(Adam Cheng)",
+  "candidate_title": "鄭少秋【誓要入刀山 1978】(歌詞MV)(HD)(作曲：顧嘉煇)(填詞：黃霑)電視劇《陸小鳳之武當之戰》主題曲(Adam Cheng)",
+  "candidate_singer": "",
+  "query": "誓要入刀山 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 沿途有你 2. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (鄭少秋【誓要入刀山 1978】(歌詞MV)(HD)(作曲：顧嘉煇)(填詞：黃霑)電視劇《陸小鳳之武當之戰》主題曲(Adam Cheng) ~ 誓要入刀山)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "沿途有你 2"
+}

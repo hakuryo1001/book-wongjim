@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0056",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/483aTCSW7PWejY5DoVCbqg==",
+  "retrieved_at": "2026-12-04T09:37:54+00:00",
+  "sha256": "1eca6aae00a1aa0d58c5e687b66961a1f2dab06418f4bb7e2815df13b56cc3c9",
+  "page_title": "晚風",
+  "candidate_title": "晚風",
+  "candidate_singer": "陳思安",
+  "query": "晚風 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (晚風 ~ 晚風)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

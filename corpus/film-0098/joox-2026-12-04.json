@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0098",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/U7PYca47UlEOjtjyC5_d8Q==",
+  "retrieved_at": "2026-12-04T09:39:12+00:00",
+  "sha256": "f25ca10bddfc33a8fcbcf5acf70efc7f7c1d2c2ec4367aaeeff168fbbb33e5d3",
+  "page_title": "至尊無上(電影\"至尊無上\"歌曲)",
+  "candidate_title": "至尊無上(電影\"至尊無上\"歌曲)",
+  "candidate_singer": "譚詠麟",
+  "query": "至尊無上 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (至尊無上 ~ 至尊無上)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

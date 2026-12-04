@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0071",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/04lVyYNuYctFnLzUr3yqyg==",
+  "retrieved_at": "2026-12-04T09:32:31+00:00",
+  "sha256": "2dcbce84dbd95e40e3e3e13d1574f9cf7d16ad4a8e84d30e7f8f41c96788d99d",
+  "page_title": "未了情",
+  "candidate_title": "未了情",
+  "candidate_singer": "莫文蔚",
+  "query": "未了情 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (未了情 ~ 未了情)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

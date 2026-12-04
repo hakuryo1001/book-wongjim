@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0025",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=H8ikRBZzMJs",
+  "retrieved_at": "2026-12-04T09:21:19+00:00",
+  "sha256": "6b0cea8de7de59188a743be8907554dc24bf88960520724c9246b8465f239b3e",
+  "page_title": "不要回頭看",
+  "candidate_title": "不要回頭看",
+  "candidate_singer": "",
+  "query": "不要回頭看 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: 鳳飛飛 Feng Fei Fei | 東尼機構官方頻道. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (不要回頭看 ~ 不要回頭看)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "鳳飛飛 Feng Fei Fei | 東尼機構官方頻道"
+}

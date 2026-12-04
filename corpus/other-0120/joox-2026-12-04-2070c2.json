@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0120",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/WH5uMpDjKSz+Iq9ywtydUA==",
+  "retrieved_at": "2026-12-04T09:44:47+00:00",
+  "sha256": "2070c205f9f6e448b6b73521ff408985d70812c699444158a64fd0280aa8e5eb",
+  "page_title": "我的中國心 (煙嗓版)",
+  "candidate_title": "我的中國心 (煙嗓版)",
+  "candidate_singer": "湫的歌",
+  "query": "我的中國心 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (我的中國心 ~ 我的中國心)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

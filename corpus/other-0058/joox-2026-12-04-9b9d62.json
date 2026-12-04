@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0058",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/7a3Rywt2lVjuexHVy0H9Ng==",
+  "retrieved_at": "2026-12-04T09:42:59+00:00",
+  "sha256": "9b9d62e50c2f3ece188e57f957bdeb50705f459609358c4ad5155a34b4db0820",
+  "page_title": "祝福你 (Live)",
+  "candidate_title": "祝福你 (Live)",
+  "candidate_singer": "陳小春",
+  "query": "祝福你 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (祝福你 ~ 祝福你)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

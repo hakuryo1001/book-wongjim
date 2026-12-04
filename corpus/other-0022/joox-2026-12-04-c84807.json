@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0022",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/iy6Eo7Tg6UIZzvS9yXRccg==",
+  "retrieved_at": "2026-12-04T09:41:57+00:00",
+  "sha256": "c848070054e314ad93d5e2a7f2791169518a8249d6054da396899d196e37c94c",
+  "page_title": "請你別再找我",
+  "candidate_title": "請你別再找我",
+  "candidate_singer": "蘇家玉",
+  "query": "請你別再找我 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (請你別再找我 ~ 請你別再找我)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

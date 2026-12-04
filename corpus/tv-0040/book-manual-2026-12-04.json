@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0040",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0040",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "ba930b8a12630e5fdda296dae40f156410f35126b6e4f1a92e940a6e2fd56963",
+  "page_title": "親情",
+  "candidate_title": "親情",
+  "candidate_singer": "",
+  "query": "親情",
+  "text": "問世上有幾多愛\n流露無限美善\n像世間舐犢情深　永不改變\n\n令我面對一切\n回復無盡信念\n人類親情中　係有真愛見\n\n日日夜夜獻種種關懷\n親情無處不現\n就像春風吹遍身心\n去我滿懷倦\n\n俗世幸有這種愛\n流露人類至善\n能在這哀樂人生\n令我心內暖",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (親情 ~ 親情)"
+  ]
+}

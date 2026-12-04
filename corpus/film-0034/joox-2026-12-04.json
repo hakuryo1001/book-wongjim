@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0034",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/KIOSKxoMYWfmmGyS8Wwd4Q==",
+  "retrieved_at": "2026-12-04T09:37:15+00:00",
+  "sha256": "1c36f2e1f5f8211de773d5a76c15b03b347784f29dc93bb4dd2ca23dc43d0f17",
+  "page_title": "死亡遊戲",
+  "candidate_title": "死亡遊戲",
+  "candidate_singer": "羅文",
+  "query": "死亡遊戲 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (死亡遊戲 ~ 死亡遊戲)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0049",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=EaZgaMe-XdQ",
+  "retrieved_at": "2026-12-04T09:13:53+00:00",
+  "sha256": "19ed510ed3a89ba651cc295ca02a20d2d2fa6200dffc63552daa8959604801bb",
+  "page_title": "金曲重溫: 鄭少秋 皇帝子孫 1983 4K Remastered",
+  "candidate_title": "金曲重溫: 鄭少秋 皇帝子孫 1983 4K Remastered",
+  "candidate_singer": "",
+  "query": "皇帝子孫 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: 金曲重溫 Golden songs. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (金曲重溫: 鄭少秋 皇帝子孫 1983 4K Remastered ~ 皇帝子孫)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "金曲重溫 Golden songs"
+}

@@ -1,0 +1,23 @@
+{
+  "song_id": "other-0221",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/xxmsxQpDp79hT0+4+1Z_tg==",
+  "retrieved_at": "2026-12-04T09:47:46+00:00",
+  "sha256": "9a2257584d66e3155c158e55e7c47cb4c1c7153c83f5e7a10159f5a8a7702ad8",
+  "page_title": "情常在",
+  "candidate_title": "情常在",
+  "candidate_singer": "陸路佳美",
+  "query": "情常在 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (情常在 ~ 情常在)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

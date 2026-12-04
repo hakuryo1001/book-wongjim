@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0006",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/2O3QbcWoJIRbY8dK2_ymXw==",
+  "retrieved_at": "2026-12-04T09:30:38+00:00",
+  "sha256": "d4af83fe86509ec350dadcd3eca5183812779eb77f04b9029eeefd0d0aff37d7",
+  "page_title": "當你見到天上星星 (Live)",
+  "candidate_title": "當你見到天上星星 (Live)",
+  "candidate_singer": "劉惜君",
+  "query": "當你見到天上星星 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (當你見到天上星星 ~ 當你見到天上星星)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

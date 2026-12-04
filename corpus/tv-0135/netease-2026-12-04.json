@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0135",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=28458335",
+  "retrieved_at": "2026-12-04T09:51:27+00:00",
+  "sha256": "b213aefd930c66c3430ca451a4ffc2c0aefd6a16ec212af47d04a49704e7a980",
+  "page_title": "少年心",
+  "candidate_title": "少年心",
+  "candidate_singer": "黄怡",
+  "query": "少年心 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (少年心 ~ 少年心)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

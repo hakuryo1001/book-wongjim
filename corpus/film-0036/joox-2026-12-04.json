@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0036",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/+bMUetmpqSowC1lzU7qAWA==",
+  "retrieved_at": "2026-12-04T09:37:19+00:00",
+  "sha256": "020f88ff199900206e5c35bc4859e34e3db4c095d65cc661bd6b21ba4c4b4bf1",
+  "page_title": "林亞珍(電影\"林亞珍\"主題曲)",
+  "candidate_title": "林亞珍(電影\"林亞珍\"主題曲)",
+  "candidate_singer": "蕭芳芳",
+  "query": "林亞珍 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (林亞珍 ~ 林亞珍)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0168",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=988H2N7OYb8",
+  "retrieved_at": "2026-12-04T09:05:37+00:00",
+  "sha256": "024b64aa2187ea3d15bb85d346da95b07e60d7acb6121af522120c5fdbbf9e86",
+  "page_title": "【無出碟(BMG)】羅文 - TVB電視劇《十三密殺令》主題曲 (1997/1999)",
+  "candidate_title": "【無出碟(BMG)】羅文 - TVB電視劇《十三密殺令》主題曲 (1997/1999)",
+  "candidate_singer": "",
+  "query": "十三密殺令 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: cantonpopmusic. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (【無出碟(BMG)】羅文 - TVB電視劇《十三密殺令》主題曲 (1997/1999) ~ 十三密殺令)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "cantonpopmusic"
+}

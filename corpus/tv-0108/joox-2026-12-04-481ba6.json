@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0108",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/SIimp3XrLEUmLDvuaWbpUg==",
+  "retrieved_at": "2026-12-04T09:33:37+00:00",
+  "sha256": "481ba62eca115f5994b4305bf66dd368c33e6faffd81d7c9efebe6024edad75f",
+  "page_title": "千愁記舊情",
+  "candidate_title": "千愁記舊情",
+  "candidate_singer": "李羿慧",
+  "query": "千愁記舊情 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (千愁記舊情 ~ 千愁記舊情)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

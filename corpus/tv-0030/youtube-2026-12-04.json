@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0030",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=GiJ9id0t4zg",
+  "retrieved_at": "2026-12-04T08:57:20+00:00",
+  "sha256": "2b2f90fdc969bd238c59b1ec572a5e0edd5ddc21640b247329bb46792f042bea",
+  "page_title": "鄭少秋【情未了 1978】(歌詞MV)(1080p)(作曲：顧嘉煇)(填詞：黃霑)電視劇《陸小鳳之武當之戰》插曲",
+  "candidate_title": "鄭少秋【情未了 1978】(歌詞MV)(1080p)(作曲：顧嘉煇)(填詞：黃霑)電視劇《陸小鳳之武當之戰》插曲",
+  "candidate_singer": "",
+  "query": "情未了 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 沿途有你 2. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (鄭少秋【情未了 1978】(歌詞MV)(1080p)(作曲：顧嘉煇)(填詞：黃霑)電視劇《陸小鳳之武當之戰》插曲 ~ 情未了)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "沿途有你 2"
+}

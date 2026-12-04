@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0097",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/o61FzWqlJUdg27XytkN+9A==",
+  "retrieved_at": "2026-12-04T09:33:17+00:00",
+  "sha256": "57cfcf9eeffc4eb3661c499d66c3572b3808d6bcabccc03d32462c4360b8a233",
+  "page_title": "心債",
+  "candidate_title": "心債",
+  "candidate_singer": "陳潔麗",
+  "query": "心債 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (心債 ~ 心債)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

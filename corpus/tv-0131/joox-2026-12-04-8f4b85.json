@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0131",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/_kLJYyjDILKGpFB3h40Z5g==",
+  "retrieved_at": "2026-12-04T09:34:18+00:00",
+  "sha256": "8f4b85ecafccd60f502ae1c4cc33c9536079006809cd411f219e5d85202b8c5d",
+  "page_title": "大地情濃",
+  "candidate_title": "大地情濃",
+  "candidate_singer": "方伊琪",
+  "query": "大地情 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (大地情濃 ~ 大地情)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

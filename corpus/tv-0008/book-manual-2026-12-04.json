@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0008",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0008",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "dee42a9426a210b0e0f31895a795e0051906283bf8e981f1ec3e0e799db267fc",
+  "page_title": "隋唐風雲",
+  "candidate_title": "隋唐風雲",
+  "candidate_singer": "",
+  "query": "隋唐風雲",
+  "text": "隋煬昏暴, 更遇天災, 美好山河竟變苦海, 庶民逢禍害,\n齊心協力, 抗暴驅災, 拚抛鮮紅血與骸, 英雄豪氣在,\n楊花落, 李花開, 引出風塵三俠來, 美談留光彩,\n文傳佳藝, 武服海外, 展開中華德與才, 光芒傳萬代!",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (隋唐風雲 ~ 隋唐風雲)"
+  ]
+}

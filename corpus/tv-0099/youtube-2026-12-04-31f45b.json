@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0099",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=zG7gDQWoluY",
+  "retrieved_at": "2026-12-04T09:01:33+00:00",
+  "sha256": "5f3716c7b3bc1d31075a8b334f315ea18d4a973af6918eeca4cf5c16430fd762",
+  "page_title": "金曲重溫: 甄 妮 愛定你一個 1982 4K Remastered",
+  "candidate_title": "金曲重溫: 甄 妮 愛定你一個 1982 4K Remastered",
+  "candidate_singer": "",
+  "query": "愛定你一個 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: 金曲重溫 Golden songs. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (金曲重溫: 甄 妮 愛定你一個 1982 4K Remastered ~ 愛定你一個)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "金曲重溫 Golden songs"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0137",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/rWcFecd6VDdNB8b8K0wgXQ==",
+  "retrieved_at": "2026-12-04T09:40:22+00:00",
+  "sha256": "30c8524a4d51eca0656bd2f6c932a9b8eed3ff3166001dab13acb5699d720e5c",
+  "page_title": "摘星",
+  "candidate_title": "摘星",
+  "candidate_singer": "童麗",
+  "query": "摘星 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (摘星 ~ 摘星)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

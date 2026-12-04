@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0013",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0013",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "406538febf2fe2df553867637b542bd2a2800fd9a3776068002b0f41cc87e692",
+  "page_title": "狂潮",
+  "candidate_title": "狂潮",
+  "candidate_singer": "",
+  "query": "狂潮",
+  "text": "是他也是你和我　同相親相愛也相爭\n大家偶遇在人海　你我各留痕\n幾許歡與笑　多少愛和恨\n那狂潮捲起　燦爛又繽紛\n\n是苦也是甜美　人生的喜惡怎麼分\n大家各自尋找　你我心中印\n幾許哭與嘆　多少假與真\n讓狂潮起跌　混合愛和恨\n\n是他也是你和我　同悲歡喜惡過一生",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (狂潮 ~ 狂潮)"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0025",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/mGQ8ns6KhwCe+PSJHB2E3g==",
+  "retrieved_at": "2026-12-04T09:42:05+00:00",
+  "sha256": "41fa8cee7b64efad6b699167391266065861880543154c61f5e481ab59747cb9",
+  "page_title": "不要回頭看",
+  "candidate_title": "不要回頭看",
+  "candidate_singer": "鳳飛飛",
+  "query": "不要回頭看 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (不要回頭看 ~ 不要回頭看)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

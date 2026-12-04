@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0038",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=WnL2vUeEs3M",
+  "retrieved_at": "2026-12-04T09:13:11+00:00",
+  "sha256": "8cf2cf8863308628a79f87bece2450b9d3b77df4048ff7dec5e68a2797c2bdf9",
+  "page_title": "油脂 曱甴 葉麗儀 黃霑",
+  "candidate_title": "油脂 曱甴 葉麗儀 黃霑",
+  "candidate_singer": "",
+  "query": "油脂曱甴 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: Mo Lo. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (油脂 曱甴 葉麗儀 黃霑 ~ 油脂曱甴)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Mo Lo"
+}

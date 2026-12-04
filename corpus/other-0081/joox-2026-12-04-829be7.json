@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0081",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/gbYovYNItIu1qGfbWSOotw==",
+  "retrieved_at": "2026-12-04T09:43:41+00:00",
+  "sha256": "829be7cfc4812e5a26d651a5cb72629ce6eafa62e91ed20077ebd10b43820a07",
+  "page_title": "明明是你先招惹我",
+  "candidate_title": "明明是你先招惹我",
+  "candidate_singer": "向思思",
+  "query": "明明是 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (明明是你先招惹我 ~ 明明是)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

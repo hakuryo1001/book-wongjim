@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0108",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/cphWfjrYFMKvxJy9OWybmQ==",
+  "retrieved_at": "2026-12-04T09:33:37+00:00",
+  "sha256": "9eef7e4912173b35b19f99fe9bf978d163b0e1d8a1d790990f2016f16ae416c6",
+  "page_title": "千愁記舊情",
+  "candidate_title": "千愁記舊情",
+  "candidate_singer": "羅文",
+  "query": "千愁記舊情 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (千愁記舊情 ~ 千愁記舊情)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0126",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/ZXcCLD57KESTFm1212wIPQ==",
+  "retrieved_at": "2026-12-04T09:44:58+00:00",
+  "sha256": "4a6ff3dbded0155a7d3389dbcf80606364004c981bc7f0316187e27efa201113",
+  "page_title": "逝水如斯 (完整版)",
+  "candidate_title": "逝水如斯 (完整版)",
+  "candidate_singer": "per se",
+  "query": "逝水 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (逝水如斯 (完整版) ~ 逝水)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

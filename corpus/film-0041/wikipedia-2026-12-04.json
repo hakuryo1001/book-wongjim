@@ -1,0 +1,20 @@
+{
+  "song_id": "film-0041",
+  "source": "wikipedia",
+  "kind": "locator",
+  "url": "https://zh.wikipedia.org/wiki/%E5%90%8D%E5%8A%8D",
+  "retrieved_at": "2026-12-04T08:46:40+00:00",
+  "sha256": "2d2d1441c29d33514c33ee9e48000bef06eb5b865c199fdf7b74d5912b099518",
+  "page_title": "名劍",
+  "candidate_title": "名劍",
+  "candidate_singer": "",
+  "query": "名劍",
+  "text": null,
+  "status_code": 200,
+  "note": "Locator only. The article body was not stored. Wikipedia's Action API is disallowed by robots.txt, so this is an article-title lookup.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (名劍 ~ 名劍)"
+  ]
+}

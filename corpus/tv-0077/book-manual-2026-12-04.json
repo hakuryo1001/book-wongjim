@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0077",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0077",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "f98e0bf539ccc6f5ffad9e61f2f9a2217f67c8c0ec77c7769274b8a267b35c6e",
+  "page_title": "想到我就做",
+  "candidate_title": "想到我就做",
+  "candidate_singer": "",
+  "query": "想到我就做",
+  "text": "全意去猛那老虎鬚﹐立志要剃佢眼鼻毛﹐\n年少卻也常懷大志﹐挑戰權威霸道﹐\n前進我決意上山高﹐豪放我決意鬥浪濤﹐\n憑潛能何妨全力去﹐顯我雄姿英武。\n\n眼光高﹐身手好﹐自信有一套﹐\n我想到﹐馬上做﹐係要老虎甩鬚﹐\n人要志向更勝山高﹐人要志氣闊過浪濤﹐\n憑潛能時時全力往﹐始終成功得到",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (想到我就做 ~ 想到我就做)"
+  ]
+}

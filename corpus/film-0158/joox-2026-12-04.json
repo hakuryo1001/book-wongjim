@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0158",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/CcKwaivIBPT35z+mmgLMVQ==",
+  "retrieved_at": "2026-12-04T09:41:00+00:00",
+  "sha256": "edb44ea140a637f3180ce1dfc596bf3f7e7937c968a24f6fd64b4c48e0f1384d",
+  "page_title": "開心去面對",
+  "candidate_title": "開心去面對",
+  "candidate_singer": "陳慧琳",
+  "query": "開心去面對 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (開心去面對 ~ 開心去面對)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0195",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/6yZLYAOtGfJuRWiL4C3EkA==",
+  "retrieved_at": "2026-12-04T09:47:02+00:00",
+  "sha256": "7e13573d934a190540c4cdc2af2ccba5644a8b55c142aca7fca170687f86d959",
+  "page_title": "回家",
+  "candidate_title": "回家",
+  "candidate_singer": "順子",
+  "query": "回家 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (回家 ~ 回家)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

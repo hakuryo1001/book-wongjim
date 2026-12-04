@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0105",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=C1eyHjueg2M",
+  "retrieved_at": "2026-12-04T09:25:26+00:00",
+  "sha256": "b16e7ea4cdf328ac2a49bba33aa07c4ebd9d33833cb61b8b3695d3f1ff051c0c",
+  "page_title": "《珍珠淚》1982 詞+曲.黃霑 唱.陳美齡 片.遙遠的路 1967",
+  "candidate_title": "《珍珠淚》1982 詞+曲.黃霑 唱.陳美齡 片.遙遠的路 1967",
+  "candidate_singer": "",
+  "query": "珍珠淚 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 忘了!忘不了. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (《珍珠淚》1982 詞+曲.黃霑 唱.陳美齡 片.遙遠的路 1967 ~ 珍珠淚)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "忘了!忘不了"
+}

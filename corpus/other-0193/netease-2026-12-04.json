@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0193",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=2629295257",
+  "retrieved_at": "2026-12-04T10:03:50+00:00",
+  "sha256": "a509e62fe7c88937e1e64ad6df06ab46aec9515966eae620c5fccac6dba6182d",
+  "page_title": "開心小懶豬",
+  "candidate_title": "開心小懶豬",
+  "candidate_singer": "黃霑、黄霑",
+  "query": "開心小懶豬 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (開心小懶豬 ~ 開心小懶豬)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0073",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=grvcCoyDrUc",
+  "retrieved_at": "2026-12-04T08:59:56+00:00",
+  "sha256": "c3a615fe5f2841eda047ed1c281c56e9dd5d0f600e7844bf211d56f1b471c8a6",
+  "page_title": "汪明荃 ~ 楊門女將【電視劇《楊門女將》主題曲】",
+  "candidate_title": "汪明荃 ~ 楊門女將【電視劇《楊門女將》主題曲】",
+  "candidate_singer": "",
+  "query": "楊門女將 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: 637 TWS. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (汪明荃 ~ 楊門女將【電視劇《楊門女將》主題曲】 ~ 楊門女將)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "637 TWS"
+}

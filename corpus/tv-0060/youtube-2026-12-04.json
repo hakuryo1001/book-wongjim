@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0060",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=-DHGjF9iupQ",
+  "retrieved_at": "2026-12-04T08:59:06+00:00",
+  "sha256": "f349cf36f57fc36b4162c5aa609943310d2a21be4953b90356e05f7ff2fc5de5",
+  "page_title": "上海灘 三部曲 1980 （歌詞字幕）01 上海灘《上海灘》主題曲；02 萬般情《上海灘續集》主題曲；03 上海灘龍虎鬥《上海灘龍虎鬥》主題曲；演唱：葉麗儀；作詞：黃霑；作曲：顧嘉輝；編曲：顧嘉輝",
+  "candidate_title": "上海灘 三部曲 1980 （歌詞字幕）01 上海灘《上海灘》主題曲；02 萬般情《上海灘續集》主題曲；03 上海灘龍虎鬥《上海灘龍虎鬥》主題曲；演唱：葉麗儀；作詞：黃霑；作曲：顧嘉輝；編曲：顧嘉輝",
+  "candidate_singer": "",
+  "query": "上海灘龍虎鬥 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 真愛音樂Music-Love-Peace-Joy. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (上海灘 三部曲 1980 （歌詞字幕）01 上海灘《上海灘》主題曲；02 萬般情《上海灘續集》主題曲；03 上海灘龍虎鬥《上海灘龍虎鬥》主題曲；演唱：葉麗儀；作詞：黃霑；作曲：顧嘉輝；編曲：顧嘉輝 ~ 上海灘龍虎鬥)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "真愛音樂Music-Love-Peace-Joy"
+}

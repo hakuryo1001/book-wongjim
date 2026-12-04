@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0155",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=9PFhF4wmp4o",
+  "retrieved_at": "2026-12-04T09:04:53+00:00",
+  "sha256": "e408491dd48089a9223f8646c38ad77371a0002d724f1c65e3ba4af0ca3f2fae",
+  "page_title": "鄭少秋 - 浪蕩江山",
+  "candidate_title": "鄭少秋 - 浪蕩江山",
+  "candidate_singer": "",
+  "query": "浪蕩江山 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: gg711hk. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (鄭少秋 - 浪蕩江山 ~ 浪蕩江山)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "gg711hk"
+}

@@ -1,0 +1,23 @@
+{
+  "song_id": "tv-0038",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/rJ6b0ibMhrYc8GngeJy9yQ==",
+  "retrieved_at": "2026-12-04T09:31:33+00:00",
+  "sha256": "f3cb713810f4ea10f22f2e04824c68a90077b737431680517b084da23fa49783",
+  "page_title": "風雲 (Live)",
+  "candidate_title": "風雲 (Live)",
+  "candidate_singer": "仙杜拉",
+  "query": "風雲 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 93.0,
+  "reasons": [
+    "title 100 (風雲 ~ 風雲)",
+    "singer match"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

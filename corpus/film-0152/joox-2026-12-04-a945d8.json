@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0152",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/spISaGl64V41E_uM7sd7PQ==",
+  "retrieved_at": "2026-12-04T09:40:50+00:00",
+  "sha256": "a945d80f00751ce8ab53b59cc97a73fd856c8ba9d22d02f1f75c115cc0bc4c06",
+  "page_title": "恨今生 (完整版)",
+  "candidate_title": "恨今生 (完整版)",
+  "candidate_singer": "鶯歌",
+  "query": "恨今生 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (恨今生 ~ 恨今生)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

@@ -1,0 +1,23 @@
+{
+  "song_id": "film-0048",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/fnA9GxwWqQb15X7f7t55EQ==",
+  "retrieved_at": "2026-12-04T09:37:40+00:00",
+  "sha256": "3367b3be18ff6dff0ade1f936ac45595d9d86b06f48cd05203900fc750b94a8a",
+  "page_title": "福星高照",
+  "candidate_title": "福星高照",
+  "candidate_singer": "劉珺兒",
+  "query": "福星高照 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (福星高照 ~ 福星高照)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

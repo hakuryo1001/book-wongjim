@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0106",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/dofp8U8PQmKhBtRdJEGVHA==",
+  "retrieved_at": "2026-12-04T09:44:22+00:00",
+  "sha256": "a5129f0adc08529deb8a36042b3835100a64b4b54a996720aa9d92b07967c09d",
+  "page_title": "可知道",
+  "candidate_title": "可知道",
+  "candidate_singer": "張德蘭",
+  "query": "可知道 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (可知道 ~ 可知道)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

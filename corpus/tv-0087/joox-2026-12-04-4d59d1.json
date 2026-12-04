@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0087",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/3AoK07BqJPHCbbSldLCW8Q==",
+  "retrieved_at": "2026-12-04T09:32:59+00:00",
+  "sha256": "4d59d1a8e1d84b86e2441e8ff994ec32d056d8ca388e4d99eb1eb121d1250568",
+  "page_title": "忘盡心中情 電視劇：蘇乞兒 主題曲",
+  "candidate_title": "忘盡心中情 電視劇：蘇乞兒 主題曲",
+  "candidate_singer": "葉振棠",
+  "query": "忘盡心中情 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (忘盡心中情 電視劇：蘇乞兒 主題曲 ~ 忘盡心中情)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

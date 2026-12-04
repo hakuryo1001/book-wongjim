@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0149",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/0W8LIFXJh+QP0pSLbikeOQ==",
+  "retrieved_at": "2026-12-04T09:34:51+00:00",
+  "sha256": "86d46833e5b487c00d32574dad15c0311496f47470836a0df72d82e6012fa587",
+  "page_title": "我不應該愛上的人",
+  "candidate_title": "我不應該愛上的人",
+  "candidate_singer": "堂娜",
+  "query": "我不應該愛上的人 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (我不應該愛上的人 ~ 我不應該愛上的人)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

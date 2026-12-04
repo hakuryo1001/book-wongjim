@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0064",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=RLoxwgQ3IyU",
+  "retrieved_at": "2026-12-04T08:59:22+00:00",
+  "sha256": "80289b983338f7137a3975057f9fd8f8a9fed1f9ece07573c6919ff08a2d83ed",
+  "page_title": "鄭少秋 朱錦春 男兒志在四方.字幕版 1981 流垊皇帝 插曲 詞黃霑 曲顧嘉煇",
+  "candidate_title": "鄭少秋 朱錦春 男兒志在四方.字幕版 1981 流垊皇帝 插曲 詞黃霑 曲顧嘉煇",
+  "candidate_singer": "",
+  "query": "男兒志在四方 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 忘了!忘不了. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (鄭少秋 朱錦春 男兒志在四方.字幕版 1981 流垊皇帝 插曲 詞黃霑 曲顧嘉煇 ~ 男兒志在四方)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "忘了!忘不了"
+}

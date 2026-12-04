@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0109",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=wqrPe_HjgcQ",
+  "retrieved_at": "2026-12-04T09:25:39+00:00",
+  "sha256": "703632d671059a9ccedb16e8981aad4bb132112f7ad6a8bb1cdc6c5a1a60440f",
+  "page_title": "[無廣告] 13. 遇見舊情人 （ 原唱：鄧麗君） |  胡琳 Bianca Wu 《Nice & Easy》Concert ＋歌詞",
+  "candidate_title": "[無廣告] 13. 遇見舊情人 （ 原唱：鄧麗君） |  胡琳 Bianca Wu 《Nice & Easy》Concert ＋歌詞",
+  "candidate_singer": "",
+  "query": "遇見舊情人 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: Gelan Wandering. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 ([無廣告] 13. 遇見舊情人 （ 原唱：鄧麗君） | 胡琳 Bianca Wu 《Nice & Easy》Concert ＋歌詞 ~ 遇見舊情人)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Gelan Wandering"
+}

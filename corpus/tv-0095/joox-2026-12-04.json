@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0095",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/Y6vIEnXzqkJEaZMwBzLXxg==",
+  "retrieved_at": "2026-12-04T09:33:13+00:00",
+  "sha256": "e2f1631ff032e7d60bf3c753698ec625fce157b170d466ecc085c4b07a996c95",
+  "page_title": "百樣愛千重憂 (cover: 汪明荃) (完整版)",
+  "candidate_title": "百樣愛千重憂 (cover: 汪明荃) (完整版)",
+  "candidate_singer": "靖筱",
+  "query": "百樣愛千重憂 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (百樣愛千重憂 ~ 百樣愛千重憂)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

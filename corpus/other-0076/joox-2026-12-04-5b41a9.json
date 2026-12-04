@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0076",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/brr1TsjR8uVrTXPnQqoWZA==",
+  "retrieved_at": "2026-12-04T09:43:32+00:00",
+  "sha256": "5b41a953cade34d03737817fdcb69dea9fe14061cb157897e32786da4a596156",
+  "page_title": "從前的我",
+  "candidate_title": "從前的我",
+  "candidate_singer": "ThengTheng Studio",
+  "query": "從前的我 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (從前的我 ~ 從前的我)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

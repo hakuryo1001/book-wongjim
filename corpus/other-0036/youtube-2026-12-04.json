@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0036",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=bb0vPUtxL1M",
+  "retrieved_at": "2026-12-04T09:21:49+00:00",
+  "sha256": "f22cd2606336c2615fb47e46b8d38652e8f65529f096604128c7cd617ccff859",
+  "page_title": "我愛的人在那方 | 鄭少秋 | 粵語 | 作曲-黃霑 | 填詞-黃霑 [古尼翻唱 Clooney Cover]影片源取自網上[Tiger Keung制作樂園]特此致謝",
+  "candidate_title": "我愛的人在那方 | 鄭少秋 | 粵語 | 作曲-黃霑 | 填詞-黃霑 [古尼翻唱 Clooney Cover]影片源取自網上[Tiger Keung制作樂園]特此致謝",
+  "candidate_singer": "",
+  "query": "我愛的人在那方 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 尼古. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (我愛的人在那方 ~ 我愛的人在那方)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "尼古"
+}

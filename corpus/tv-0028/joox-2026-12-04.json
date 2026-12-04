@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0028",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/CthJeIaf8XVh32wGUVcp6w==",
+  "retrieved_at": "2026-12-04T09:31:16+00:00",
+  "sha256": "775f9788fa3426fad0a7b23e95d5f2f98c29de3e846cfbdd50394d37efb3790c",
+  "page_title": "你就是天下 (電視劇《倚天屠龍記》片尾曲)",
+  "candidate_title": "你就是天下 (電視劇《倚天屠龍記》片尾曲)",
+  "candidate_singer": "HANA 菊梓喬",
+  "query": "倚天屠龍記 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (你就是天下 (電視劇《倚天屠龍記》片尾曲) ~ 倚天屠龍記)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

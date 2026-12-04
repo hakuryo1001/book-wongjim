@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0032",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=1bHppORHAmg",
+  "retrieved_at": "2026-12-04T08:57:26+00:00",
+  "sha256": "c5ae85451a322a86560f0e9fca4a47829ba36e8321a56c00b235fa6fae6117af",
+  "page_title": "汪明荃【天虹 1979】(歌詞MV)(1080p)(作曲：顧嘉煇)(填詞：黃霑)(Liza Wang)電視劇《天虹》主題曲",
+  "candidate_title": "汪明荃【天虹 1979】(歌詞MV)(1080p)(作曲：顧嘉煇)(填詞：黃霑)(Liza Wang)電視劇《天虹》主題曲",
+  "candidate_singer": "",
+  "query": "天虹 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 沿途有你 2. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (汪明荃【天虹 1979】(歌詞MV)(1080p)(作曲：顧嘉煇)(填詞：黃霑)(Liza Wang)電視劇《天虹》主題曲 ~ 天虹)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "沿途有你 2"
+}

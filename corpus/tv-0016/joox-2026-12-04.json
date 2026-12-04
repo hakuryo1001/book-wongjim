@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0016",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/lvjKwFMOHVNchxxqKfnTcA==",
+  "retrieved_at": "2026-12-04T09:30:55+00:00",
+  "sha256": "7f18c7685d9c7ce2a003b514df34288123d16a4d213d514df7f089c70c2f149d",
+  "page_title": "黛玉葬花",
+  "candidate_title": "黛玉葬花",
+  "candidate_singer": "汪明荃",
+  "query": "黛玉葬花 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (黛玉葬花 ~ 黛玉葬花)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

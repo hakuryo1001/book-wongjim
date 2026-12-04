@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0083",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=niTo7C1T6HM",
+  "retrieved_at": "2026-12-04T09:15:40+00:00",
+  "sha256": "41499c2da06cb0642b61ea7344b3713bf6a2e245268b00abeeec21958d767fca",
+  "page_title": "海市蜃樓 (電影《我愛夜來香》主題曲)",
+  "candidate_title": "海市蜃樓 (電影《我愛夜來香》主題曲)",
+  "candidate_singer": "",
+  "query": "海市蜃樓 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: George Lam - Topic. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (海市蜃樓 ~ 海市蜃樓)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "George Lam - Topic"
+}

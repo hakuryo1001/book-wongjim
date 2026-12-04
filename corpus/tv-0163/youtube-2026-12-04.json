@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0163",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=pXYJQNDcTfM",
+  "retrieved_at": "2026-12-04T09:05:23+00:00",
+  "sha256": "630061fc63e4b8d58e0a91df7b84ab40126f7c6a05777562c287a4cdfd03c59f",
+  "page_title": "一生拖你手 1995 男人四十一頭家 插曲 黃霑詞 徐嘉良曲 鄭少秋唱",
+  "candidate_title": "一生拖你手 1995 男人四十一頭家 插曲 黃霑詞 徐嘉良曲 鄭少秋唱",
+  "candidate_singer": "",
+  "query": "一生拖你手 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 忘了!忘不了. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (一生拖你手 1995 男人四十一頭家 插曲 黃霑詞 徐嘉良曲 鄭少秋唱 ~ 一生拖你手)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "忘了!忘不了"
+}

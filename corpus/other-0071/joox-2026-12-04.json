@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0071",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/8OcUGschwXzyR3G6a_3CqA==",
+  "retrieved_at": "2026-12-04T09:43:23+00:00",
+  "sha256": "dd31a68dc9bbd734545650d9d7a5f6798dae60533b1b8a42d89b60788f56c18d",
+  "page_title": "星塵",
+  "candidate_title": "星塵",
+  "candidate_singer": "張偉文",
+  "query": "星塵 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (星塵 ~ 星塵)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

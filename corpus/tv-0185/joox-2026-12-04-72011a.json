@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0185",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/DY9u8H7CesndI5noFSRNuQ==",
+  "retrieved_at": "2026-12-04T09:36:01+00:00",
+  "sha256": "72011a3353662618cb8b9a6cbd040c6278e9b0c69a98be7a5e6c95f5dca7edc2",
+  "page_title": "霓裳羽衣 (完整版)",
+  "candidate_title": "霓裳羽衣 (完整版)",
+  "candidate_singer": "李洪輝",
+  "query": "霓裳羽衣 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (霓裳羽衣 ~ 霓裳羽衣)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

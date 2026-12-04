@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0058",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/i57xvUFIKUYM9eQZhDAZMg==",
+  "retrieved_at": "2026-12-04T09:32:07+00:00",
+  "sha256": "4a7a0e5ecb047e72837a25dcedf951e572d200d5fdca5ff4b6bc6871ab2efcca",
+  "page_title": "赤的衝擊",
+  "candidate_title": "赤的衝擊",
+  "candidate_singer": "梅艷芳",
+  "query": "衝擊 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (赤的衝擊 ~ 衝擊)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

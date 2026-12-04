@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0022",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0022",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "916173199ed399adc944795da023887706855bea78b160fe6214fbd8a446eb3d",
+  "page_title": "家變",
+  "candidate_title": "家變",
+  "candidate_singer": "",
+  "query": "家變",
+  "text": "知否世事常變　變幻原是永恆\n此中波浪起跌　當然有幸有不幸\n不必怨世事變　變幻才是永恆\n經得風浪起跌　必將惡運變好運\n月缺後月重圓　缺後月重圓　始終都會相對襯\n人間的波折　經得起挫折　始終都會不枉此生\n迎接那變幻　今生與你擁抱著永恆",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (家變 ~ 家變)"
+  ]
+}

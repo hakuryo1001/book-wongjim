@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0050",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/IcQUQq5Ks83SLI0yQqMWUA==",
+  "retrieved_at": "2026-12-04T09:42:46+00:00",
+  "sha256": "496bae1213fc69c8093f074eb194169e3bc6061ed585d341c889d554d9261dd3",
+  "page_title": "舊侶難忘 (沉勝衣主題曲)",
+  "candidate_title": "舊侶難忘 (沉勝衣主題曲)",
+  "candidate_singer": "羅文",
+  "query": "舊侶難忘 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (舊侶難忘 ~ 舊侶難忘)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0086",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=6aSkx7Au0QI",
+  "retrieved_at": "2026-12-04T09:24:28+00:00",
+  "sha256": "d58c9346aafa68b08681e9b00a044833847e3b347aed624b1b8802f3b569bcb8",
+  "page_title": "牡丹",
+  "candidate_title": "牡丹",
+  "candidate_singer": "",
+  "query": "牡丹 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: Roman Tam - Topic. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (牡丹 ~ 牡丹)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Roman Tam - Topic"
+}

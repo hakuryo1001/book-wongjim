@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0128",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/H4NW3ktC4RcwNxT9ZgUxsg==",
+  "retrieved_at": "2026-12-04T09:34:13+00:00",
+  "sha256": "5748e868743e9762891ffac91141b8c4325dcd83d58012995d6f6d5fe4e695d3",
+  "page_title": "劍伴誰在 - 電視劇: 倚天屠龍記 主題曲",
+  "candidate_title": "劍伴誰在 - 電視劇: 倚天屠龍記 主題曲",
+  "candidate_singer": "梁朝偉",
+  "query": "劍伴誰在 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (劍伴誰在 ~ 劍伴誰在)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

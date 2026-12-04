@@ -1,0 +1,23 @@
+{
+  "song_id": "other-0159",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/zffbgb0qekzXX+O37bkYBg==",
+  "retrieved_at": "2026-12-04T09:45:58+00:00",
+  "sha256": "82a9fd24759c60dc7137b2dd245a00bcf8343e321ae32b96b4432512ac486493",
+  "page_title": "青青河畔草",
+  "candidate_title": "青青河畔草",
+  "candidate_singer": "李碧華",
+  "query": "青青河畔草 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 93.0,
+  "reasons": [
+    "title 100 (青青河畔草 ~ 青青河畔草)",
+    "singer match"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

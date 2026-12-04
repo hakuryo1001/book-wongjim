@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0062",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=DwvLDvbPIas",
+  "retrieved_at": "2026-12-04T08:59:14+00:00",
+  "sha256": "bcb25ab11576ff82c5c8f04c336d1a412ae5995f4da1373f999d5861654ce0e8",
+  "page_title": "鄭少秋【做人愛自由 1981】(歌詞MV)(1080p)(作曲：顧嘉煇)(填詞：黃霑)(Adam Cheng)",
+  "candidate_title": "鄭少秋【做人愛自由 1981】(歌詞MV)(1080p)(作曲：顧嘉煇)(填詞：黃霑)(Adam Cheng)",
+  "candidate_singer": "",
+  "query": "做人愛自由 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 沿途有你 2. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (鄭少秋【做人愛自由 1981】(歌詞MV)(1080p)(作曲：顧嘉煇)(填詞：黃霑)(Adam Cheng) ~ 做人愛自由)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "沿途有你 2"
+}

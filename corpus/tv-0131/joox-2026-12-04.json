@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0131",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/28gU3KJ6lM23QB2gGblTsA==",
+  "retrieved_at": "2026-12-04T09:34:18+00:00",
+  "sha256": "7299e102a684ce71e1e76540aacd1fba771cb3405c679de8bda1d7bfcc9d3c6a",
+  "page_title": "大地情",
+  "candidate_title": "大地情",
+  "candidate_singer": "哈達",
+  "query": "大地情 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (大地情 ~ 大地情)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

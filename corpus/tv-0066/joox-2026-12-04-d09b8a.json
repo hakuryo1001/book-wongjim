@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0066",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/aPM2z3t63DTBM1_GKfl6ig==",
+  "retrieved_at": "2026-12-04T09:32:23+00:00",
+  "sha256": "d09b8a5b44c3a0f11b0af8556fd71f6b0a9b247771e024f6222e14b7a9094755",
+  "page_title": "四季情（男聲版） (完整版)",
+  "candidate_title": "四季情（男聲版） (完整版)",
+  "candidate_singer": "陈天仁",
+  "query": "四季情 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (四季情 ~ 四季情)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

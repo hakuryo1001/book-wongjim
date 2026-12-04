@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0105",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=Bb4Yj0HfpDc",
+  "retrieved_at": "2026-12-04T09:01:56+00:00",
+  "sha256": "9f3365d328aad601cc7b52f38905cbcb8b9f212366de0d4c25f65f45f34514a4",
+  "page_title": "桃花開   羅文 ‧ 甄妮〈歌手演唱版〉",
+  "candidate_title": "桃花開   羅文 ‧ 甄妮〈歌手演唱版〉",
+  "candidate_singer": "",
+  "query": "桃花開 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: KaraOK4Ever. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (桃花開 羅文 ‧ 甄妮〈歌手演唱版〉 ~ 桃花開)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "KaraOK4Ever"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0090",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=28445629",
+  "retrieved_at": "2026-12-04T09:50:19+00:00",
+  "sha256": "086602fe503d45af14bafe50476a500d342f12c6e4fd8f7f667ad377ef5f4014",
+  "page_title": "少女心",
+  "candidate_title": "少女心",
+  "candidate_singer": "ESti",
+  "query": "少女心 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (少女心 ~ 少女心)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

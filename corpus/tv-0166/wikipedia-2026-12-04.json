@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0166",
+  "source": "wikipedia",
+  "kind": "locator",
+  "url": "https://zh.wikipedia.org/wiki/%E7%9C%9F%E6%83%85%E7%B4%B0%E8%AA%AA",
+  "retrieved_at": "2026-12-04T08:36:17+00:00",
+  "sha256": "a95ce9a4656f5e60682e8936fb0eacfed8dcb5891fe8e0b5d2a8d5db29d290e9",
+  "page_title": "真情細說",
+  "candidate_title": "真情細說",
+  "candidate_singer": "",
+  "query": "真情細說",
+  "text": null,
+  "status_code": 200,
+  "note": "Locator only. The article body was not stored. Wikipedia's Action API is disallowed by robots.txt, so this is an article-title lookup.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (真情細說 ~ 真情細說)"
+  ]
+}

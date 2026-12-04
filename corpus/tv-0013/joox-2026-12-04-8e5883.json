@@ -1,0 +1,23 @@
+{
+  "song_id": "tv-0013",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/SnFGjoJuhqIlPb+rpmS4bw==",
+  "retrieved_at": "2026-12-04T09:30:50+00:00",
+  "sha256": "8e5883a4f3ea547d92312112d062daf2e8a7ce7cccd1948aa0480792e0c8d4d6",
+  "page_title": "狂潮",
+  "candidate_title": "狂潮",
+  "candidate_singer": "吳業坤",
+  "query": "狂潮 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (狂潮 ~ 狂潮)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

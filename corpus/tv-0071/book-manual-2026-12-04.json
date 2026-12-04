@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0071",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0071",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "258f7b5e64c1a9b041473094fccd7b860088ea44a25411d29c7d3372a41104b1",
+  "page_title": "未了情",
+  "candidate_title": "未了情",
+  "candidate_singer": "",
+  "query": "未了情",
+  "text": "無限愛盡成輕煙　一朝消散似場夢\n情未了緣份已盡　再不見你影蹤\n\n緣盡了就如輕煙　幾多恩愛化為夢\n留下我獨來追憶　淚向心中湧\n\n匆匆　太匆匆　再回頭一切成夢\n枉我痴　枉我愛　萬縷相思有何用\n\n難望你共諧今生　千番追悔也無用\n唯望你我在他生　共對再會重逢",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (未了情 ~ 未了情)"
+  ]
+}

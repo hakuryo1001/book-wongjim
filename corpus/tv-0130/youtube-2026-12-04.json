@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0130",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=R39FMo-TzC0",
+  "retrieved_at": "2026-12-04T09:03:32+00:00",
+  "sha256": "919fa98530e5a6608190125e0e36dbe9af970f3453e56a8cc9f030854d322e2b",
+  "page_title": "黄霑作品 曲+詞 完整版《心隨流水遠》唱.梅艷芳+梁朝偉 1986 倚天屠龍記 插曲 The New Heaven Sword and the Dragon Sabre",
+  "candidate_title": "黄霑作品 曲+詞 完整版《心隨流水遠》唱.梅艷芳+梁朝偉 1986 倚天屠龍記 插曲 The New Heaven Sword and the Dragon Sabre",
+  "candidate_singer": "",
+  "query": "心隨流水遠 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 忘了!忘不了. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (黄霑作品 曲+詞 完整版《心隨流水遠》唱.梅艷芳+梁朝偉 1986 倚天屠龍記 插曲 The New Heaven Sword and the Dragon Sabre ~ 心隨流水遠)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "忘了!忘不了"
+}

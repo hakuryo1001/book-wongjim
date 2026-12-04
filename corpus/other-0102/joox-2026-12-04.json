@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0102",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/5A4lAhJEpQ38Ff0a+KKBdQ==",
+  "retrieved_at": "2026-12-04T09:44:15+00:00",
+  "sha256": "16aec1c765055f265e48ee4d57ba7becc3135a49f72fd7ba6f01330605f842cd",
+  "page_title": "臨別依依",
+  "candidate_title": "臨別依依",
+  "candidate_singer": "盧業瑂",
+  "query": "臨別依依 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (臨別依依 ~ 臨別依依)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

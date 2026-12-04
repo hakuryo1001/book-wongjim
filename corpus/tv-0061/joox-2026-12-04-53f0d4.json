@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0061",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/IjcYOjKNsPVCHPsEX3BsJQ==",
+  "retrieved_at": "2026-12-04T09:32:13+00:00",
+  "sha256": "53f0d4de995b7a716fb475bcf4a0b19260dca7c80fc6be43acd014aee421e2d2",
+  "page_title": "難忍別離淚 (cover: 鄭少秋) (完整版)",
+  "candidate_title": "難忍別離淚 (cover: 鄭少秋) (完整版)",
+  "candidate_singer": "日明",
+  "query": "難忍別離淚 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (難忍別離淚 ~ 難忍別離淚)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

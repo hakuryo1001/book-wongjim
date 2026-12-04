@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0179",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/S5cn+lRzfYV15k9rP3yE0w==",
+  "retrieved_at": "2026-12-04T09:35:50+00:00",
+  "sha256": "16e13dd22432c9e5ab02870f5fce1105a08937d192802865b5363502959cc2f4",
+  "page_title": "愛你不是渾閒事 (cover: 陳松伶) (完整版)",
+  "candidate_title": "愛你不是渾閒事 (cover: 陳松伶) (完整版)",
+  "candidate_singer": "LADY ZERO薄荷",
+  "query": "愛你不是渾閒事 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (愛你不是渾閒事 ~ 愛你不是渾閒事)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0113",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/EPZR3pCCkOHT2Ckdo_6QGA==",
+  "retrieved_at": "2026-12-04T09:39:40+00:00",
+  "sha256": "4c276b10c185e5dccec48ab55585fd95f8cacd0a91b3752d3821ed6099436510",
+  "page_title": "心焰",
+  "candidate_title": "心焰",
+  "candidate_singer": "甄楚倩",
+  "query": "心焰 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (心焰 ~ 心焰)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

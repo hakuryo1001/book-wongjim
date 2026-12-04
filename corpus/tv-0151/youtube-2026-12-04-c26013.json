@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0151",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=QTmBxrtrLcM",
+  "retrieved_at": "2026-12-04T09:04:39+00:00",
+  "sha256": "8765a039c149d682197dbbc8cd007887effb3419c92e45feea76ee64ed264cc7",
+  "page_title": "黑妹丨願世間有青天丨至尊金曲聲雅廊Encore演唱會",
+  "candidate_title": "黑妹丨願世間有青天丨至尊金曲聲雅廊Encore演唱會",
+  "candidate_singer": "",
+  "query": "願世間有青天 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 環星音樂 / 環星娛樂 WSM Music HK. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (黑妹丨願世間有青天丨至尊金曲聲雅廊Encore演唱會 ~ 願世間有青天)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "環星音樂 / 環星娛樂 WSM Music HK"
+}

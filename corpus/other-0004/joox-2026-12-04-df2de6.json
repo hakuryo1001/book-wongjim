@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0004",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/7hrAySkNmQITERWN7juA+w==",
+  "retrieved_at": "2026-12-04T09:41:26+00:00",
+  "sha256": "df2de678115a8a1b24e890b86b49f2c968f8d2d2a39ae470ae6bb1ad8e6c92b3",
+  "page_title": "Tears of Love",
+  "candidate_title": "Tears of Love",
+  "candidate_singer": "Surya",
+  "query": "Tears Of Love 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (Tears of Love ~ Tears Of Love)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

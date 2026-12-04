@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0067",
+  "source": "wikipedia",
+  "kind": "locator",
+  "url": "https://zh.wikipedia.org/wiki/%E7%83%BD%E7%81%AB%E9%A3%9B%E8%8A%B1",
+  "retrieved_at": "2026-12-04T08:29:13+00:00",
+  "sha256": "450336d1f0ad4d184dca30111bcc029454b549d7e7684f5e01523adf8f2f1376",
+  "page_title": "烽火飛花",
+  "candidate_title": "烽火飛花",
+  "candidate_singer": "",
+  "query": "烽火飛花",
+  "text": null,
+  "status_code": 200,
+  "note": "Locator only. The article body was not stored. Wikipedia's Action API is disallowed by robots.txt, so this is an article-title lookup.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (烽火飛花 ~ 烽火飛花)"
+  ]
+}

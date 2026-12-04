@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0014",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=386389",
+  "retrieved_at": "2026-12-04T09:53:29+00:00",
+  "sha256": "ef5feebed638eda2a19c6a87f20c482ff918b2d0021523feec4a662cfe597176",
+  "page_title": "玩吓啦",
+  "candidate_title": "玩吓啦",
+  "candidate_singer": "温拿乐队",
+  "query": "玩吓啦 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (玩吓啦 ~ 玩吓啦)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

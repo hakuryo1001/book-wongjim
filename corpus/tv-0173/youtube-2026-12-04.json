@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0173",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=r7G7D_P_2Xw",
+  "retrieved_at": "2026-12-04T09:05:55+00:00",
+  "sha256": "fac9d73ebc29f075218e1e62d16ce945741e644c80077ffce08a348f48829b23",
+  "page_title": "Roman Tam 羅文 - 難得有你 (皇家反千組 插曲)",
+  "candidate_title": "Roman Tam 羅文 - 難得有你 (皇家反千組 插曲)",
+  "candidate_singer": "",
+  "query": "難得有你 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: BHT X Wmb. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (Roman Tam 羅文 - 難得有你 (皇家反千組 插曲) ~ 難得有你)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "BHT X Wmb"
+}

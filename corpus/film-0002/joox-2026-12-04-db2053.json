@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0002",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/pqZ8CjqiHMxxcVzjQTb5Nw==",
+  "retrieved_at": "2026-12-04T09:36:18+00:00",
+  "sha256": "db205349d582098aeaadb4e994fefe08dc97cddc1c6d25f6a7146e8bfd53f6d8",
+  "page_title": "有你，永遠都是春天",
+  "candidate_title": "有你，永遠都是春天",
+  "candidate_singer": "宛城石",
+  "query": "永遠都是春天 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (有你，永遠都是春天 ~ 永遠都是春天)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

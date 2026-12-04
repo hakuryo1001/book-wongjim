@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0081",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=9l0q7DTD32E",
+  "retrieved_at": "2026-12-04T09:15:31+00:00",
+  "sha256": "1890b7540fb6eff1f04b3af2fe9ad669f0895aa65c090c8d52811ad58995ce9a",
+  "page_title": "第7屆香港電影金像獎 最佳電影歌曲 倩女幽魂插曲《黎明不要來》葉蒨文主唱 (珍貴片段)  (The 7th Hong Kong Film Awards 10/4/1988)",
+  "candidate_title": "第7屆香港電影金像獎 最佳電影歌曲 倩女幽魂插曲《黎明不要來》葉蒨文主唱 (珍貴片段)  (The 7th Hong Kong Film Awards 10/4/1988)",
+  "candidate_singer": "",
+  "query": "黎明不要來 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: A C. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (第7屆香港電影金像獎 最佳電影歌曲 倩女幽魂插曲《黎明不要來》葉蒨文主唱 (珍貴片段) (The 7th Hong Kong Film Awards 10/4/1988) ~ 黎明不要來)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "A C"
+}

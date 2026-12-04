@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0048",
+  "source": "wikipedia",
+  "kind": "locator",
+  "url": "https://zh.wikipedia.org/wiki/%E4%BB%81%E8%80%85%E7%84%A1%E6%95%B5",
+  "retrieved_at": "2026-12-04T08:27:52+00:00",
+  "sha256": "1ad0bcd0ffcfcdf65a10e7c88f74c5b632445eba483dc693682f0bf75aae0971",
+  "page_title": "仁者無敵",
+  "candidate_title": "仁者無敵",
+  "candidate_singer": "",
+  "query": "仁者無敵",
+  "text": null,
+  "status_code": 200,
+  "note": "Locator only. The article body was not stored. Wikipedia's Action API is disallowed by robots.txt, so this is an article-title lookup.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (仁者無敵 ~ 仁者無敵)"
+  ]
+}

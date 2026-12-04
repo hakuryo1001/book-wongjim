@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0129",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/rdioF3RnAJUqXFtkE271sw==",
+  "retrieved_at": "2026-12-04T09:45:03+00:00",
+  "sha256": "599c29e623822afae1bc362f456fa8a341b0e974d1446d30379b1800f1cfbb10",
+  "page_title": "你問我 (完整版)",
+  "candidate_title": "你問我 (完整版)",
+  "candidate_singer": "雙子的憂傷",
+  "query": "你問我 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (你問我 ~ 你問我)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

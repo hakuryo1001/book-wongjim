@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0051",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/Vlyet8B9DjJzDv70DARGUA==",
+  "retrieved_at": "2026-12-04T09:31:55+00:00",
+  "sha256": "8559ff17eb6ce7b82cb2de80b350bdcce6431ef72f3dc70cc3fc0faecc1715e8",
+  "page_title": "勇往直前",
+  "candidate_title": "勇往直前",
+  "candidate_singer": "林子祥",
+  "query": "勇往直前 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (勇往直前 ~ 勇往直前)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

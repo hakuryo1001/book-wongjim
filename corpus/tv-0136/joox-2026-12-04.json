@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0136",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/0evjNVKz3RuRW+xpRHmerA==",
+  "retrieved_at": "2026-12-04T09:34:27+00:00",
+  "sha256": "e5a1e366f50165c2359e067af328d998d4169a468603ad26cdd929b70f11bed0",
+  "page_title": "思念的傻夢 (完整版)",
+  "candidate_title": "思念的傻夢 (完整版)",
+  "candidate_singer": "斷念",
+  "query": "傻夢 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (思念的傻夢 (完整版) ~ 傻夢)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

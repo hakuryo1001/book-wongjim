@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0083",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0083",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "17896df041da691db3358c3c44b74928789e89ac2f229c2aafe328f7353559f5",
+  "page_title": "萬水千山縱橫",
+  "candidate_title": "萬水千山縱橫",
+  "candidate_singer": "",
+  "query": "萬水千山縱橫",
+  "text": "萬水千山縱橫 豈懼風急雨翻\n豪氣吞吐風雷 飲下霜杯雪盞\n獨闖高峰遠灘 人生幾多個關\n卻笑他世人妄要將漢胡路來限\n\n曾想痴愛相伴 一路相依往返\n誰知心醉朱顏 消逝煙雨間\n憑誰憶 憶無限 別萬山 不再返\n\n萬水千山縱橫 豈懼風急雨翻\n豪氣吞吐風雷 飲下霜杯雪盞\n獨闖高峰遠灘 人生幾多個關\n卻笑他世人妄要將漢胡路來限\n\n曾想痴愛相伴 一路相依往返\n誰知心醉朱顏 消逝煙雨間\n憑誰憶 憶無限 別萬山 不再返",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (萬水千山縱橫 ~ 萬水千山縱橫)"
+  ]
+}

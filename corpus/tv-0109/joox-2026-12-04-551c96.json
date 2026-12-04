@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0109",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/HVg2HGZQ_e06iUNM5YC9FA==",
+  "retrieved_at": "2026-12-04T09:33:39+00:00",
+  "sha256": "551c96e3eda53d595df4f868528d39393f4c8150fc59728aaac73c35a101dc20",
+  "page_title": "交出我的心",
+  "candidate_title": "交出我的心",
+  "candidate_singer": "羅文",
+  "query": "交出我的心 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (交出我的心 ~ 交出我的心)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

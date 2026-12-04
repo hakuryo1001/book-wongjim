@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0058",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=dgZwwMzBzHA",
+  "retrieved_at": "2026-12-04T09:22:56+00:00",
+  "sha256": "385313219ef534971efa2e7707bad7d50a47de5d0d66e372f11bb8df2b058a5d",
+  "page_title": "甄妮【祝福你 1980】(歌詞MV)(1080p)(作曲：顧嘉煇)(填詞：黃霑)(Jenny Tseng)",
+  "candidate_title": "甄妮【祝福你 1980】(歌詞MV)(1080p)(作曲：顧嘉煇)(填詞：黃霑)(Jenny Tseng)",
+  "candidate_singer": "",
+  "query": "祝福你 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 沿途有你 2. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (甄妮【祝福你 1980】(歌詞MV)(1080p)(作曲：顧嘉煇)(填詞：黃霑)(Jenny Tseng) ~ 祝福你)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "沿途有你 2"
+}

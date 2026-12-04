@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0061",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/qOUniKFCuYgncqgSR2_wxw==",
+  "retrieved_at": "2026-12-04T09:32:13+00:00",
+  "sha256": "1947394041f5531a0381f5d7093a3a9fb92606049d745584618b82b2abc862f9",
+  "page_title": "難忍別離淚",
+  "candidate_title": "難忍別離淚",
+  "candidate_singer": "鄭少秋",
+  "query": "難忍別離淚 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (難忍別離淚 ~ 難忍別離淚)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

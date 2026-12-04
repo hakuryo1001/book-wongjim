@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0040",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=g1aUsudMbG0",
+  "retrieved_at": "2026-12-04T08:57:58+00:00",
+  "sha256": "bbd35911a959bc89945cef64f0baa9f9f8670dd9ddaa28fb1202001f7082707b",
+  "page_title": "羅文【親情 1980】(歌詞MV)(1080p)(作曲：顧嘉煇)(填詞：黃霑)電視劇《親情》主題曲(Roman Tam)",
+  "candidate_title": "羅文【親情 1980】(歌詞MV)(1080p)(作曲：顧嘉煇)(填詞：黃霑)電視劇《親情》主題曲(Roman Tam)",
+  "candidate_singer": "",
+  "query": "親情 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 沿途有你 2. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (羅文【親情 1980】(歌詞MV)(1080p)(作曲：顧嘉煇)(填詞：黃霑)電視劇《親情》主題曲(Roman Tam) ~ 親情)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "沿途有你 2"
+}

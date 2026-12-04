@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0031",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=Bf9ZBUZGGto",
+  "retrieved_at": "2026-12-04T08:57:22+00:00",
+  "sha256": "0b663b4f3ffe2ec420bcf22ec96194d275dbfec6b28f64b96e7feb8988ad5915",
+  "page_title": "翡翠劇場1978 奮鬥 音樂 曲顧嘉煇 詞黃霑",
+  "candidate_title": "翡翠劇場1978 奮鬥 音樂 曲顧嘉煇 詞黃霑",
+  "candidate_singer": "",
+  "query": "奮鬥 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 忘了!忘不了. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (翡翠劇場1978 奮鬥 音樂 曲顧嘉煇 詞黃霑 ~ 奮鬥)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "忘了!忘不了"
+}

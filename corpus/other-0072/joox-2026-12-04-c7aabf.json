@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0072",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/jAe43iXo9ERcczr9CehLxA==",
+  "retrieved_at": "2026-12-04T09:43:25+00:00",
+  "sha256": "c7aabfe3ff10960db4c22c4caf407b97a4e7ab0f0815ef0b577fce0c000237ee",
+  "page_title": "愛情味道 (完整版)",
+  "candidate_title": "愛情味道 (完整版)",
+  "candidate_singer": "何曉蓉",
+  "query": "愛情味道 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (愛情味道 ~ 愛情味道)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

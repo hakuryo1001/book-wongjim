@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0122",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/SUcM87EYSr1jn3t+m50D0Q==",
+  "retrieved_at": "2026-12-04T09:39:56+00:00",
+  "sha256": "33a75be12f21c6db368821a80a1b3f07824dec3da75a965ab0e2629fc32dbdc0",
+  "page_title": "開心做齣戲",
+  "candidate_title": "開心做齣戲",
+  "candidate_singer": "黃霑",
+  "query": "開心做齣戲 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (開心做齣戲 ~ 開心做齣戲)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

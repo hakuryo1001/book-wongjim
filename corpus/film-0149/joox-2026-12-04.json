@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0149",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/J6+HOhXHOhGcGZFWQv3MoQ==",
+  "retrieved_at": "2026-12-04T09:40:43+00:00",
+  "sha256": "d3673642deac09c94d72daa51e3fe047e96a0c448affc8f67902ccdd3877b2a2",
+  "page_title": "原來是您",
+  "candidate_title": "原來是您",
+  "candidate_singer": "楊采妮",
+  "query": "原來是您 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (原來是您 ~ 原來是您)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

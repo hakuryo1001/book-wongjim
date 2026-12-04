@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0118",
+  "source": "wikipedia",
+  "kind": "locator",
+  "url": "https://zh.wikipedia.org/wiki/%E9%9B%AA%E5%B1%B1%E9%A3%9B%E7%8B%90",
+  "retrieved_at": "2026-12-04T08:32:51+00:00",
+  "sha256": "8b5b9e321330aa2df2cffa0ccee0f5649fde04ad023eec964e0d6e552c6de11f",
+  "page_title": "雪山飛狐",
+  "candidate_title": "雪山飛狐",
+  "candidate_singer": "",
+  "query": "雪山飛狐",
+  "text": null,
+  "status_code": 200,
+  "note": "Locator only. The article body was not stored. Wikipedia's Action API is disallowed by robots.txt, so this is an article-title lookup.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (雪山飛狐 ~ 雪山飛狐)"
+  ]
+}

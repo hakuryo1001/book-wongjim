@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0055",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=i7klX2Dplv8",
+  "retrieved_at": "2026-12-04T09:22:46+00:00",
+  "sha256": "c8dbb178279f94c05207b7eb4c95e836ef3fb39b6df4d62b45a45e8614e4b232",
+  "page_title": "都市戀歌 /愛意怎擋 /我愛Disco Queen /亮了 紅燈 /離別酒 /愛到你發狂 (Live)",
+  "candidate_title": "都市戀歌 /愛意怎擋 /我愛Disco Queen /亮了 紅燈 /離別酒 /愛到你發狂 (Live)",
+  "candidate_singer": "",
+  "query": "我愛 Disco Queen 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: 譚詠麟 Alan Tam. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (都市戀歌 /愛意怎擋 /我愛Disco Queen /亮了 紅燈 /離別酒 /愛到你發狂 (Live) ~ 我愛 Disco Queen)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "譚詠麟 Alan Tam"
+}

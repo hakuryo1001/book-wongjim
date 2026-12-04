@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0074",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=S4EAJvaFT9M",
+  "retrieved_at": "2026-12-04T09:23:55+00:00",
+  "sha256": "3fda04b0226c27933af24cb44ff09cb6e3ab2ce560ddadd5ffc0b1d7d3ccf632",
+  "page_title": "葉德嫻 - 人生究竟乜事 (Official Lyric Video 官方歌詞版)",
+  "candidate_title": "葉德嫻 - 人生究竟乜事 (Official Lyric Video 官方歌詞版)",
+  "candidate_singer": "",
+  "query": "人生究竟乜事 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 永恒唱片 Wing Hang Record. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (葉德嫻 - 人生究竟乜事 (Official Lyric Video 官方歌詞版) ~ 人生究竟乜事)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "永恒唱片 Wing Hang Record"
+}

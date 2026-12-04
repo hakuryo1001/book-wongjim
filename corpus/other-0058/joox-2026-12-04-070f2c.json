@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0058",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/9+6g91cFnqqucHzSMgR7BA==",
+  "retrieved_at": "2026-12-04T09:42:59+00:00",
+  "sha256": "070f2c56efe42d101f0afd7c15e8517769e0663d92040f098a955561b108365c",
+  "page_title": "祝福你",
+  "candidate_title": "祝福你",
+  "candidate_singer": "甄妮",
+  "query": "祝福你 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (祝福你 ~ 祝福你)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

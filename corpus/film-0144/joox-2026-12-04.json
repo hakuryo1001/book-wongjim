@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0144",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/0z1vqwA3qjtxtkEUvKfvBg==",
+  "retrieved_at": "2026-12-04T09:40:34+00:00",
+  "sha256": "c35782e0c1e0aea30e580dbaa3915811e0e89acf18cdebd6c83fec1fcb1e9c1e",
+  "page_title": "城市獵人",
+  "candidate_title": "城市獵人",
+  "candidate_singer": "MP4",
+  "query": "城市獵人 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (城市獵人 ~ 城市獵人)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

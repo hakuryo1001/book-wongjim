@@ -1,0 +1,20 @@
+{
+  "song_id": "film-0065",
+  "source": "wikipedia",
+  "kind": "locator",
+  "url": "https://zh.wikipedia.org/wiki/%E7%82%BA%E4%BD%A0%E9%8D%BE%E6%83%85",
+  "retrieved_at": "2026-12-04T08:47:23+00:00",
+  "sha256": "2643f4b20345353b19d15e36323e77f39088b1f1ddfb2befa11843f1cfb3dee7",
+  "page_title": "為你鍾情",
+  "candidate_title": "為你鍾情",
+  "candidate_singer": "",
+  "query": "為你鍾情",
+  "text": null,
+  "status_code": 200,
+  "note": "Locator only. The article body was not stored. Wikipedia's Action API is disallowed by robots.txt, so this is an article-title lookup.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (為你鍾情 ~ 為你鍾情)"
+  ]
+}

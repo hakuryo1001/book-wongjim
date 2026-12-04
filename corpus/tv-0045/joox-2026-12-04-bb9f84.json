@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0045",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/YGc4+5_kegtYBStO5c6VEA==",
+  "retrieved_at": "2026-12-04T09:31:45+00:00",
+  "sha256": "bb9f84a62abfe08c60b97bfe8d83078e56c9d210ae3e959a2a7d9f5e6135fd6d",
+  "page_title": "愛你一世一生 (純音樂)",
+  "candidate_title": "愛你一世一生 (純音樂)",
+  "candidate_singer": "付娜",
+  "query": "愛你一世一生 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (愛你一世一生 ~ 愛你一世一生)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

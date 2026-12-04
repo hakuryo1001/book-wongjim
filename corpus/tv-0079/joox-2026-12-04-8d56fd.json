@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0079",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/5vzzuidsf9voRPhOiJhRvQ==",
+  "retrieved_at": "2026-12-04T09:32:44+00:00",
+  "sha256": "8d56fdb32c43397a2cc4f7d9a8837f93b08f0789c9147bf362f0aa4a10bb7421",
+  "page_title": "富貴榮華 (完整版)",
+  "candidate_title": "富貴榮華 (完整版)",
+  "candidate_singer": "偏愛予你一人",
+  "query": "富貴榮華 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (富貴榮華 ~ 富貴榮華)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0037",
+  "source": "wikipedia",
+  "kind": "locator",
+  "url": "https://zh.wikipedia.org/wiki/%E5%A5%B3%E4%BA%BA%E4%B8%89%E5%8D%81",
+  "retrieved_at": "2026-12-04T08:27:06+00:00",
+  "sha256": "0a9202eff03bd682f2759cab20b0733e0b66f58cfb69cab42b203807a0a542c7",
+  "page_title": "女人三十",
+  "candidate_title": "女人三十",
+  "candidate_singer": "",
+  "query": "女人三十",
+  "text": null,
+  "status_code": 200,
+  "note": "Locator only. The article body was not stored. Wikipedia's Action API is disallowed by robots.txt, so this is an article-title lookup.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (女人三十 ~ 女人三十)"
+  ]
+}

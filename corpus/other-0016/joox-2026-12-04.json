@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0016",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/qVFcbZYxwAIJt_3cz4KgtQ==",
+  "retrieved_at": "2026-12-04T09:41:47+00:00",
+  "sha256": "7e168b5774956af661d7b7fb055472bd559a845756d4cbb16c326872d05d2795",
+  "page_title": "金曲迴響(行快的啦／哥仔靚／唐山大兄／女殺手／夜總會之歌／一水隔天涯／情花開／幾度夕陽紅／哥你會不會／勁草嬌花／舊歡如夢／賭仔自歎／禪院鐘聲／好彩又到SUNDAY／醉眼看世界／ (完整版)",
+  "candidate_title": "金曲迴響(行快的啦／哥仔靚／唐山大兄／女殺手／夜總會之歌／一水隔天涯／情花開／幾度夕陽紅／哥你會不會／勁草嬌花／舊歡如夢／賭仔自歎／禪院鐘聲／好彩又到SUNDAY／醉眼看世界／ (完整版)",
+  "candidate_singer": "李麗霞",
+  "query": "好彩又到Sunday 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (金曲迴響(行快的啦／哥仔靚／唐山大兄／女殺手／夜總會之歌／一水隔天涯／情花開／幾度夕陽紅／哥你會不會／勁草嬌花／舊歡如夢／賭仔自歎／禪院鐘聲／好彩又到SUNDAY／醉眼看世界／ (完整版) ~ 好彩又到Sunday)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

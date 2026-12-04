@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0064",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/o3WUVuqU2St6JBjT+bOX0g==",
+  "retrieved_at": "2026-12-04T09:38:09+00:00",
+  "sha256": "b448a8cc38462948f20ac45f7586633d694e78153766633b226bf5919f94b384",
+  "page_title": "東方的威風 (cover: 小虎隊) (完整版)",
+  "candidate_title": "東方的威風 (cover: 小虎隊) (完整版)",
+  "candidate_singer": "阿臣洛新",
+  "query": "東方的威風 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (東方的威風 ~ 東方的威風)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

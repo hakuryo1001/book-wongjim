@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0074",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0074",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "90306ca99dd432358426bf44ad9eb2510de98b293e8fc883160099a224ad7f71",
+  "page_title": "遊山樂",
+  "candidate_title": "遊山樂",
+  "candidate_singer": "",
+  "query": "遊山樂",
+  "text": "群山翠綠\n伴我吞吐萬里風\n流水淙淙\n在我心中快樂融\n松波柳浪\n又似今朝最青蔥\n群蜂眾蝶\n今天春意為人送\n山山水水已舊識\n今天情醉心中\n青幽此刻滲入心\n都因你伴從\n游山樂\n是你傾聽我心哀\n流水美\n只因得你在旁送\n山山水水已舊識\n今天情醉心中\n青幽此刻滲入心\n都因你伴從\n游山樂\n是你傾聽我心哀\n流水美\n只因得你在旁送",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (遊山樂 ~ 遊山樂)"
+  ]
+}

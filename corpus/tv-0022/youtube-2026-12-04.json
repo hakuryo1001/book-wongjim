@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0022",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=7oJlaVEreUU",
+  "retrieved_at": "2026-12-04T08:56:49+00:00",
+  "sha256": "b6d83de0440f33f7846fc7c37a6f0c291b23b2029386f0b4cb38c7d8dad361c8",
+  "page_title": "翡翠劇場 1977 家變 詞黃霑 曲顧嘉煇 唱羅文",
+  "candidate_title": "翡翠劇場 1977 家變 詞黃霑 曲顧嘉煇 唱羅文",
+  "candidate_singer": "",
+  "query": "家變 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 忘了!忘不了. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (翡翠劇場 1977 家變 詞黃霑 曲顧嘉煇 唱羅文 ~ 家變)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "忘了!忘不了"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0161",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=8GpOL3gc5qM",
+  "retrieved_at": "2026-12-04T09:05:14+00:00",
+  "sha256": "c0c351ed1791c4a10359a6400e531d893e1627ee7ad59fe0f0c2cf6657c5fa71",
+  "page_title": "李樂詩 Joyce Lee《無悔愛你一生》Official 官方完整版 [首播] [MV]",
+  "candidate_title": "李樂詩 Joyce Lee《無悔愛你一生》Official 官方完整版 [首播] [MV]",
+  "candidate_singer": "",
+  "query": "無悔愛你一生 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 英皇娛樂 eeg music. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (李樂詩 Joyce Lee《無悔愛你一生》Official 官方完整版 [首播] [MV] ~ 無悔愛你一生)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "英皇娛樂 eeg music"
+}

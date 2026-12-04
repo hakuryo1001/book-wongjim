@@ -1,0 +1,23 @@
+{
+  "song_id": "film-0007",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/83OgPI9hnim4mgfWG8ssNw==",
+  "retrieved_at": "2026-12-04T09:36:27+00:00",
+  "sha256": "6b701dc62f49eb3aa3deb1dcb4257df7d9ed30ecdc158de80c1b9a9e6ef7d4a5",
+  "page_title": "To Be A Man",
+  "candidate_title": "To Be A Man",
+  "candidate_singer": "Dax",
+  "query": "To Be a Man 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (To Be A Man ~ To Be a Man)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

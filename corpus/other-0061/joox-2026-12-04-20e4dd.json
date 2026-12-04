@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0061",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/8VhluIu9eVCouA4NqrlHiQ==",
+  "retrieved_at": "2026-12-04T09:43:05+00:00",
+  "sha256": "20e4dd06634b5b2ce3f8f4e08a21e520680e2ef9df28cc365ca71d7cb2cddd01",
+  "page_title": "同你在一起",
+  "candidate_title": "同你在一起",
+  "candidate_singer": "大AL",
+  "query": "同你在一起 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (同你在一起 ~ 同你在一起)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

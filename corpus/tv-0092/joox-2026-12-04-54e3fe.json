@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0092",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/KpXDZFUzQgqo6bJdPPayHw==",
+  "retrieved_at": "2026-12-04T09:33:08+00:00",
+  "sha256": "54e3fe88c8bb7f64ca9c38325a90503bf2188bebf956cec415e3630339653d1c",
+  "page_title": "勇敢的中國人",
+  "candidate_title": "勇敢的中國人",
+  "candidate_singer": "夢之旅合唱組合",
+  "query": "勇敢的中國人 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (勇敢的中國人 ~ 勇敢的中國人)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

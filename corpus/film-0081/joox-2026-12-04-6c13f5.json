@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0081",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/smLP_i1OqVjSlTQ3+P22cQ==",
+  "retrieved_at": "2026-12-04T09:38:42+00:00",
+  "sha256": "6c13f56539cd714dcdd1d102050ca59021348fc2dcf2c21ccc8584aa4f1c8911",
+  "page_title": "黎明不要來",
+  "candidate_title": "黎明不要來",
+  "candidate_singer": "呂珊",
+  "query": "黎明不要來 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (黎明不要來 ~ 黎明不要來)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

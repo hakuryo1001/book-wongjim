@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0051",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=LXkXp81MUh0",
+  "retrieved_at": "2026-12-04T08:58:37+00:00",
+  "sha256": "8e4712b3debe0c76593de7e79e12fd97d07cb7912c501774d774442051d11abe",
+  "page_title": "無綫電視金曲精選 1980 (上)（内附歌詞）01 上海灘 – 葉麗儀；02 親情 – 羅文；03 風霜伴我行 – 鄧麗君；04 勇往直前 – 林子祥",
+  "candidate_title": "無綫電視金曲精選 1980 (上)（内附歌詞）01 上海灘 – 葉麗儀；02 親情 – 羅文；03 風霜伴我行 – 鄧麗君；04 勇往直前 – 林子祥",
+  "candidate_singer": "",
+  "query": "勇往直前 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 真愛音樂Music-Love-Peace-Joy. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (無綫電視金曲精選 1980 (上)（内附歌詞）01 上海灘 – 葉麗儀；02 親情 – 羅文；03 風霜伴我行 – 鄧麗君；04 勇往直前 – 林子祥 ~ 勇往直前)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "真愛音樂Music-Love-Peace-Joy"
+}

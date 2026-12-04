@@ -1,0 +1,23 @@
+{
+  "song_id": "tv-0032",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/5_Sn91vTPRz2f3ETh3jrwg==",
+  "retrieved_at": "2026-12-04T09:31:22+00:00",
+  "sha256": "c4b99177a530a2762ff56fb4441f525793928245afdd7289c6e9f99b20e1d7a8",
+  "page_title": "天虹",
+  "candidate_title": "天虹",
+  "candidate_singer": "顧嘉煇",
+  "query": "天虹 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (天虹 ~ 天虹)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0093",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/gogtN2iR+zR5QKDjCmVNew==",
+  "retrieved_at": "2026-12-04T09:33:10+00:00",
+  "sha256": "fa3153c219ef625b9551ccf4de5da1b9d7db0823a11a3cf4365e6dee8b69ffcc",
+  "page_title": "伴你過一世 (cover: 汪明荃) (完整版)",
+  "candidate_title": "伴你過一世 (cover: 汪明荃) (完整版)",
+  "candidate_singer": "何斌",
+  "query": "伴你過一世 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (伴你過一世 ~ 伴你過一世)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

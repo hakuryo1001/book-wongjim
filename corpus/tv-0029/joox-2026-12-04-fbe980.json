@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0029",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/EYe06xpEuMU0__6ypGLadQ==",
+  "retrieved_at": "2026-12-04T09:31:17+00:00",
+  "sha256": "fbe9802d3a4b4fad802f65185dd25c3d4b1c49e8ef61f4c1fd07baf8171bf809",
+  "page_title": "誓要入刀山",
+  "candidate_title": "誓要入刀山",
+  "candidate_singer": "徐小鳳",
+  "query": "誓要入刀山 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (誓要入刀山 ~ 誓要入刀山)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

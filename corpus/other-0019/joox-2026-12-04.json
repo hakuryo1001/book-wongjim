@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0019",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/L9rvz_2rCFY7Auw0LmJ8Ow==",
+  "retrieved_at": "2026-12-04T09:41:52+00:00",
+  "sha256": "55a2ac8925b14fe7b14414facedf18bc143e622643e517bb533f53102060f755",
+  "page_title": "世界真細小",
+  "candidate_title": "世界真細小",
+  "candidate_singer": "四朵金花",
+  "query": "世界真細小 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (世界真細小 ~ 世界真細小)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

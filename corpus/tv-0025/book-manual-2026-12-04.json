@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0025",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0025",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "ddae73ecdd873232bdbf32c83d6149882a864f4d9adb30979f0d8f71641f1c90",
+  "page_title": "人海奇譚",
+  "candidate_title": "人海奇譚",
+  "candidate_singer": "",
+  "query": "人海奇譚",
+  "text": "生仔與生女有精或笨\n皆因父母大眾不同人\n千般姿態幾多古怪\n人海各浮沈\n\n好的與醜的兩相會聚\n因此人世就最多奇聞\n此長彼退 好醜相對\n人生路自尋\n\n一樣米養百樣人\n人人都有份\n千條去路點行法\n人人問吓心\n\n雖則美醜好似天預定\n好壞善惡實在皆由人\n千般恩怨 一果一報\n前因咪羨人\n\n千般恩怨 一果一報\n前因咪羨人",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (人海奇譚 ~ 人海奇譚)"
+  ]
+}

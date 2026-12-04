@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0183",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/21qHU537phIFnOiUJxMiUA==",
+  "retrieved_at": "2026-12-04T09:46:41+00:00",
+  "sha256": "79d2a933e6963fc01ca0c99f0a7c0d394a19c74bcaba934e60f6abbfc096e417",
+  "page_title": "我的命運 (Live)",
+  "candidate_title": "我的命運 (Live)",
+  "candidate_singer": "梁漢文",
+  "query": "我的命運 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (我的命運 ~ 我的命運)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0138",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=8WIe5c2CS38",
+  "retrieved_at": "2026-12-04T09:18:44+00:00",
+  "sha256": "8b5cf98caf98cebcfea3c00ab48d267f78f5283c64e71265178982a965c644a7",
+  "page_title": "周慧敏 - 留戀",
+  "candidate_title": "周慧敏 - 留戀",
+  "candidate_singer": "",
+  "query": "留戀 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: 周慧敏 Vivian Chow. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (周慧敏 - 留戀 ~ 留戀)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "周慧敏 Vivian Chow"
+}

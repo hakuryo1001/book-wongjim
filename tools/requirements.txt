@@ -1,0 +1,7 @@
+requests>=2.32
+beautifulsoup4>=4.12
+opencc-python-reimplemented>=0.1.7
+pyyaml>=6.0
+rapidfuzz>=3.9
+diff-match-patch>=20230430
+yt-dlp>=2024.12.23

@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0097",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0097",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "c870b31bb39958cb521b6421f6ff45a07d9ac680932e706e63fff7f41e8e8154",
+  "page_title": "心債",
+  "candidate_title": "心債",
+  "candidate_singer": "",
+  "query": "心債",
+  "text": "重重心中癡債\n原是欠下你一世\n無限無盡愛在我心底\n悠悠心中癡意\n源源不絕撫慰\n只望可補償一切\n明明用盡了努力\n明明事事都不計\n為什麼萬般癡心\n都等如枉費\n原來今生心債\n償還不是一世\n千代千生難估計",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (心債 ~ 心債)"
+  ]
+}

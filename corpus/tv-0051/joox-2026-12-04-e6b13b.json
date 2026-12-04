@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0051",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/xM+AD0pFokK02Dh2INRZqw==",
+  "retrieved_at": "2026-12-04T09:31:55+00:00",
+  "sha256": "e6b13befb46971ef6b046e2b8be64a92e6a62c75693a5da813cd3a7b883e6b69",
+  "page_title": "勇往直前 (完整版)",
+  "candidate_title": "勇往直前 (完整版)",
+  "candidate_singer": "大笨",
+  "query": "勇往直前 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (勇往直前 ~ 勇往直前)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

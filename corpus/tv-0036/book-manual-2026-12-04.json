@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0036",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0036",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "ded2c589a8f0e2f92050ccf34375c850a1876472be90ea140e9b371709a8fa7e",
+  "page_title": "楚留香",
+  "candidate_title": "楚留香",
+  "candidate_singer": "",
+  "query": "楚留香",
+  "text": "湖海洗我胸襟　河山飄我影蹤　雲彩揮去卻不去\n贏得一身清風\n\n塵沾不上心間　情牽不到此心中\n來得安去也寫意　人生休說苦痛\n聚散匆匆莫牽掛　未記風波中英雄勇\n就讓浮名　輕拋劍外\n千山我獨行不必相送\n啊...獨行不必相送",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (楚留香 ~ 楚留香)"
+  ]
+}

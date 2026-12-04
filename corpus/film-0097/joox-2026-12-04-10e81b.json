@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0097",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/PKW+Zm5D2aB+5P+onCFFDQ==",
+  "retrieved_at": "2026-12-04T09:39:10+00:00",
+  "sha256": "10e81b98aa23d9183c4afdeaf6801437aefd42893b1cddec3a8cb07f7fe4449f",
+  "page_title": "隨緣 (港風女版)",
+  "candidate_title": "隨緣 (港風女版)",
+  "candidate_singer": "嘉欣",
+  "query": "隨緣 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (隨緣 ~ 隨緣)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

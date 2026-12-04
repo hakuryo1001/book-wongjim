@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0162",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/9pu56KQSDj+AYXtOIZFduA==",
+  "retrieved_at": "2026-12-04T09:35:19+00:00",
+  "sha256": "d6fb53fa7b5d451b8c7ce61d3e97e6e38535dd0157d7a88292125661b2d43e30",
+  "page_title": "爸爸媽媽陪我放暑假",
+  "candidate_title": "爸爸媽媽陪我放暑假",
+  "candidate_singer": "寶寶兒歌故事哄睡大全",
+  "query": "爸爸媽媽陪我放暑假 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (爸爸媽媽陪我放暑假 ~ 爸爸媽媽陪我放暑假)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

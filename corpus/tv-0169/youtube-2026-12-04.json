@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0169",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=vRZ2fdgv7RE",
+  "retrieved_at": "2026-12-04T09:05:40+00:00",
+  "sha256": "45632ffe69ec1fe66fdb7525e0b18113dd88410f0a07de45df372297abf88895",
+  "page_title": "Roman Tam 羅文 - 精彩故事 (皇家反千組 主題曲)",
+  "candidate_title": "Roman Tam 羅文 - 精彩故事 (皇家反千組 主題曲)",
+  "candidate_singer": "",
+  "query": "精彩故事 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: BHT X Wmb. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (Roman Tam 羅文 - 精彩故事 (皇家反千組 主題曲) ~ 精彩故事)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "BHT X Wmb"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0109",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/KYNF0pmWh8ttqEOKx9x7KA==",
+  "retrieved_at": "2026-12-04T09:33:39+00:00",
+  "sha256": "192f4595977a2afb9e67c8126a19192e9c2c2ed2b41d1dce2a3c377a01ba13d2",
+  "page_title": "交出我的心",
+  "candidate_title": "交出我的心",
+  "candidate_singer": "梅艷芳",
+  "query": "交出我的心 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (交出我的心 ~ 交出我的心)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

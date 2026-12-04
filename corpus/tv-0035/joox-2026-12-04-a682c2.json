@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0035",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/lqhCPqZ4mEtiL1RAGj5aJQ==",
+  "retrieved_at": "2026-12-04T09:31:28+00:00",
+  "sha256": "a682c2d00a0b6652e72982a2b18edcf4720ca1f1faad837dbd6b91911e2b9616",
+  "page_title": "獅子山下 (Live)",
+  "candidate_title": "獅子山下 (Live)",
+  "candidate_singer": "羅文",
+  "query": "獅子山下 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (獅子山下 ~ 獅子山下)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

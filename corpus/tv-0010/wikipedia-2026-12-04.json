@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0010",
+  "source": "wikipedia",
+  "kind": "locator",
+  "url": "https://zh.wikipedia.org/wiki/%E7%A5%9E%E9%B5%B0%E4%BF%A0%E4%BE%B6",
+  "retrieved_at": "2026-12-04T08:24:10+00:00",
+  "sha256": "37eb2bd8a304ac3ffef8d05f52c8130ee17e8ff637828099b791f61b6b6d06f4",
+  "page_title": "神鵰俠侶",
+  "candidate_title": "神鵰俠侶",
+  "candidate_singer": "",
+  "query": "神鵰俠侶",
+  "text": null,
+  "status_code": 200,
+  "note": "Locator only. The article body was not stored. Wikipedia's Action API is disallowed by robots.txt, so this is an article-title lookup.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (神鵰俠侶 ~ 神鵰俠侶)"
+  ]
+}

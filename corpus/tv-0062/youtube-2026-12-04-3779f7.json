@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0062",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=eqrKsAkua6w",
+  "retrieved_at": "2026-12-04T08:59:14+00:00",
+  "sha256": "f2e75e30fb9ec9be27f8db9099483d93573e10f9197e254b5b4091e3ab54f971",
+  "page_title": "鄭少秋 做人愛自由(字幕版) 1981 流氓皇帝主題曲 詞黄霑 曲顧嘉煇",
+  "candidate_title": "鄭少秋 做人愛自由(字幕版) 1981 流氓皇帝主題曲 詞黄霑 曲顧嘉煇",
+  "candidate_singer": "",
+  "query": "做人愛自由 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 忘了!忘不了. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (鄭少秋 做人愛自由(字幕版) 1981 流氓皇帝主題曲 詞黄霑 曲顧嘉煇 ~ 做人愛自由)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "忘了!忘不了"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0039",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/pGSPLTdyJRkqsH_vgRO67A==",
+  "retrieved_at": "2026-12-04T09:31:35+00:00",
+  "sha256": "3d1f1de5be1d5c2537f460cd75f1736f1d659d45da65ca59e980d32aedf7307c",
+  "page_title": "上海灘 (煙嗓版)",
+  "candidate_title": "上海灘 (煙嗓版)",
+  "candidate_singer": "炸毛登叔",
+  "query": "上海灘 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (上海灘 ~ 上海灘)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

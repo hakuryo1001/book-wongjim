@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0170",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=xf2Ag02HcLw",
+  "retrieved_at": "2026-12-04T09:05:45+00:00",
+  "sha256": "0c6612d41a0f1511d89a1a4cef1966fae4e320d3b5679fac5d179093d288c3c5",
+  "page_title": "鄭少秋〈問江山〉MV｜娛樂唱片",
+  "candidate_title": "鄭少秋〈問江山〉MV｜娛樂唱片",
+  "candidate_singer": "",
+  "query": "問江山 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: CROWN 娛樂音樂. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (鄭少秋〈問江山〉MV｜娛樂唱片 ~ 問江山)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "CROWN 娛樂音樂"
+}

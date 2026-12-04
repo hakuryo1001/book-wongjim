@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0162",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=Cu5OVYdzgn0",
+  "retrieved_at": "2026-12-04T09:05:19+00:00",
+  "sha256": "bc3c2cbefd57e975cf3526e5d2fe2e2694c2a0ac793866d617b5336e5e8b73a8",
+  "page_title": "爸爸媽媽陪我放暑假 (「TVB 兒童節1995」主題曲) (1995) - 唱：寶麗金群星",
+  "candidate_title": "爸爸媽媽陪我放暑假 (「TVB 兒童節1995」主題曲) (1995) - 唱：寶麗金群星",
+  "candidate_singer": "",
+  "query": "爸爸媽媽陪我放暑假 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 老孩子兒歌網 - 歌曲. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (爸爸媽媽陪我放暑假 ~ 爸爸媽媽陪我放暑假)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "老孩子兒歌網 - 歌曲"
+}

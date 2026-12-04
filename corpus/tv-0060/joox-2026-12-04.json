@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0060",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/7mjH9RFrUQFwrTU7QKzyiQ==",
+  "retrieved_at": "2026-12-04T09:32:11+00:00",
+  "sha256": "eef1e4657cac93b11fa401979dc73c97ed8e294eb0231dfc7c9d48b257f1ba0c",
+  "page_title": "上海灘龍虎鬥",
+  "candidate_title": "上海灘龍虎鬥",
+  "candidate_singer": "葉麗儀",
+  "query": "上海灘龍虎鬥 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (上海灘龍虎鬥 ~ 上海灘龍虎鬥)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

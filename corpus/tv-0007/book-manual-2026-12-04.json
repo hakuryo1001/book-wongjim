@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0007",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0007",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "142c8fd46f3b610d790c88b8053a7e551355e798a196943c5064961a6da060d3",
+  "page_title": "好想忘記你",
+  "candidate_title": "好想忘記你",
+  "candidate_singer": "",
+  "query": "好想忘記你",
+  "text": "本應好想忘記你\n 一於由你生死\n 偏偏懷念不忘\n 天天仍是想你\n 不知點樣忘記你\n 點解成日想起\n 天天懷念不忘\n 心中回味不已\n 記住你為我\n 為我心癡\n 記住你令我\n 天天好歡喜\n 如果心中忘記你\n 等於忘記歡喜\n 只好無限關懷\n一生成日想你",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (好想忘記你 ~ 好想忘記你)"
+  ]
+}

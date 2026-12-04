@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0068",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/afp24CTYavJgDBT81bPDZA==",
+  "retrieved_at": "2026-12-04T09:38:19+00:00",
+  "sha256": "1b96dae7779c65c8496e64e241af5de3bc3d2a9688cc091675181778078d0cca",
+  "page_title": "英雄故事 (cover: 成龍) (Live)",
+  "candidate_title": "英雄故事 (cover: 成龍) (Live)",
+  "candidate_singer": "江浪清",
+  "query": "英雄故事 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (英雄故事 ~ 英雄故事)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

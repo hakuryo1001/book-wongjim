@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0102",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=kZbPHS0oLtU",
+  "retrieved_at": "2026-12-04T09:25:16+00:00",
+  "sha256": "821fcbc3a81e76b9da07d974c7912082f0b02999953f130cedfa4cb34db83d1d",
+  "page_title": "臨別依依",
+  "candidate_title": "臨別依依",
+  "candidate_singer": "",
+  "query": "臨別依依 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: Brenda Lo - Topic. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (臨別依依 ~ 臨別依依)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Brenda Lo - Topic"
+}

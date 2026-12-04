@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0037",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=UUOldo65Iy4",
+  "retrieved_at": "2026-12-04T09:21:53+00:00",
+  "sha256": "f764205484a89056136faa40037668328d70027c03ad62a46d19870c69771c2a",
+  "page_title": "大AL ｜發你個財財｜至尊金曲聲雅廊Encore演唱會",
+  "candidate_title": "大AL ｜發你個財財｜至尊金曲聲雅廊Encore演唱會",
+  "candidate_singer": "",
+  "query": "發你個財財 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 環星音樂 / 環星娛樂 WSM Music HK. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (大AL ｜發你個財財｜至尊金曲聲雅廊Encore演唱會 ~ 發你個財財)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "環星音樂 / 環星娛樂 WSM Music HK"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0069",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/wdTpyGY_kTKTDqjOdIcaQQ==",
+  "retrieved_at": "2026-12-04T09:38:21+00:00",
+  "sha256": "1cf6c7663b45037581ac5cfdb18972d175a0a2439f0446e58481ffc03beb36e4",
+  "page_title": "邁向新一天",
+  "candidate_title": "邁向新一天",
+  "candidate_singer": "趙明明",
+  "query": "邁向新一天 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (邁向新一天 ~ 邁向新一天)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

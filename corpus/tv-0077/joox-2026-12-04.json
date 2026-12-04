@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0077",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/fS+g62D0CHk5+eqWK+Y_pg==",
+  "retrieved_at": "2026-12-04T09:32:41+00:00",
+  "sha256": "6b8b44b8717a41dc2c3a1bd43d93a24c9cb8be0b6550f545b2a36d0d85c5ad77",
+  "page_title": "想到我就做",
+  "candidate_title": "想到我就做",
+  "candidate_singer": "鍾鎮濤",
+  "query": "想到我就做 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (想到我就做 ~ 想到我就做)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

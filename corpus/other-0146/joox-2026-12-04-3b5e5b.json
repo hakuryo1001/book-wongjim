@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0146",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/BwiBKdXf5SxT8bArjTI+Eg==",
+  "retrieved_at": "2026-12-04T09:45:34+00:00",
+  "sha256": "3b5e5bc276b2919c6100e5aefa476da9eabd0bab04a1f82aad0ae19967e34e7c",
+  "page_title": "問一問你 (完整版)",
+  "candidate_title": "問一問你 (完整版)",
+  "candidate_singer": "大姚",
+  "query": "問一問你 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (問一問你 ~ 問一問你)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

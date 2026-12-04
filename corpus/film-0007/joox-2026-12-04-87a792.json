@@ -1,0 +1,23 @@
+{
+  "song_id": "film-0007",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/avGLNc6BY_gtUi3V5PjJWw==",
+  "retrieved_at": "2026-12-04T09:36:27+00:00",
+  "sha256": "87a792fa51495b934825e2ff487652bda4628c3788c9738524058d8e250f1a69",
+  "page_title": "To Be A Man",
+  "candidate_title": "To Be A Man",
+  "candidate_singer": "Kizz Daniel",
+  "query": "To Be a Man 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (To Be A Man ~ To Be a Man)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

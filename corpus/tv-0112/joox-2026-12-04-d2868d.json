@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0112",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/xUiozFRGIf4mwTaC_2fg_Q==",
+  "retrieved_at": "2026-12-04T09:33:44+00:00",
+  "sha256": "d2868d4751350aa67e573a049caf5be40d0d07b751724db9962b598d1b238320",
+  "page_title": "同途萬里人 (Live)",
+  "candidate_title": "同途萬里人 (Live)",
+  "candidate_singer": "李國祥",
+  "query": "同途萬里人 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (同途萬里人 ~ 同途萬里人)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

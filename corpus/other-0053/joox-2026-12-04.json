@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0053",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/AgfTb4D5FYS6ETnqAdVQLA==",
+  "retrieved_at": "2026-12-04T09:42:51+00:00",
+  "sha256": "9b2ce007c037ded7a0f39312a2d4e92e9f1102e9fd535f5782bf3aa131451639",
+  "page_title": "銘心戀",
+  "candidate_title": "銘心戀",
+  "candidate_singer": "羅文",
+  "query": "銘心戀 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (銘心戀 ~ 銘心戀)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

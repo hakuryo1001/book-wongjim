@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0132",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=194567",
+  "retrieved_at": "2026-12-04T09:51:20+00:00",
+  "sha256": "f951ba55957859b58d8540f0a2a5515884077ea28f3b831408e8835e1dabf44d",
+  "page_title": "昂首向天唱",
+  "candidate_title": "昂首向天唱",
+  "candidate_singer": "郑少秋",
+  "query": "昂首向天唱 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (昂首向天唱 ~ 昂首向天唱)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

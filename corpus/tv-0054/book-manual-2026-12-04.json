@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0054",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0054",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "e655c6a4396c25af89e659e5f5e72c02d7d9ed57c4e242f5281c13da7d9fab40",
+  "page_title": "情枷愛鎖",
+  "candidate_title": "情枷愛鎖",
+  "candidate_singer": "",
+  "query": "情枷愛鎖",
+  "text": "情如枷，愛如鎖，但我甘心去擔！\n萬樣痛，心中甜，愛他不會減！\n未悲也未悔，淚珠不輕彈，\n無邊，癡心，情意不會淡！\n情如山，愛如海，未怕風急雨慘！\n願面對，種種艱難，愛他不會減！\n願為他分擔恨怨，此生不會情淡。\n未悲也未悔，淚珠不輕彈，\n無邊，癡心，情意不會淡！\n情如山，愛如海，未怕風急雨慘！\n願面對，種種艱難，愛他不會減，\n願為他分擔恨怨，此生不會情淡。",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (情枷愛鎖 ~ 情枷愛鎖)"
+  ]
+}

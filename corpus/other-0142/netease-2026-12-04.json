@@ -1,0 +1,23 @@
+{
+  "song_id": "other-0142",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=3354826716",
+  "retrieved_at": "2026-12-04T10:02:28+00:00",
+  "sha256": "493e2129e603fa23ed4069c83c83476cebab75a2b1ce91e1a7918c606885404f",
+  "page_title": "普通人",
+  "candidate_title": "普通人",
+  "candidate_singer": "陈蕾",
+  "query": "普通人 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (普通人 ~ 普通人)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

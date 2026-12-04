@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0090",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=EvCcCKowcVE",
+  "retrieved_at": "2026-12-04T09:01:04+00:00",
+  "sha256": "4156268c0bafc174e15146c53b65e7221304fb09b4390459b3d65b39374275db",
+  "page_title": "少女心   汪明荃",
+  "candidate_title": "少女心   汪明荃",
+  "candidate_singer": "",
+  "query": "少女心 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: Patrick Tan. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (少女心 汪明荃 ~ 少女心)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Patrick Tan"
+}

@@ -1,0 +1,23 @@
+{
+  "song_id": "tv-0143",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/F8wz7N_VnU8KRYtQ63HOog==",
+  "retrieved_at": "2026-12-04T09:34:39+00:00",
+  "sha256": "82bae219f467b019a2d57b8f38a069fce15d321d2a88eac704f133cec5e7934e",
+  "page_title": "還有明天",
+  "candidate_title": "還有明天",
+  "candidate_singer": "鄺美雲",
+  "query": "還有明天 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 93.0,
+  "reasons": [
+    "title 100 (還有明天 ~ 還有明天)",
+    "singer match"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

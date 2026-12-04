@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0001",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=ADRxmSpT9qk",
+  "retrieved_at": "2026-12-04T09:20:02+00:00",
+  "sha256": "1c43d1bbb158f59d1424036351e8f37d057875956a3eaea625adf82f2e8a3031",
+  "page_title": "楊千嬅 友誼萬歲",
+  "candidate_title": "楊千嬅 友誼萬歲",
+  "candidate_singer": "",
+  "query": "友誼萬歲 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: Billy Fung. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (楊千嬅 友誼萬歲 ~ 友誼萬歲)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Billy Fung"
+}

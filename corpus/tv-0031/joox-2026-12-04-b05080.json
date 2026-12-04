@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0031",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/LRqt0o0eLVsqvq3wysWQ8A==",
+  "retrieved_at": "2026-12-04T09:31:21+00:00",
+  "sha256": "b0508051b5cd8ea4bfa61cc2e52b07ebb8bc9aabd6f457c4e9a4a63ff130a2ab",
+  "page_title": "奮鬥 (Live)",
+  "candidate_title": "奮鬥 (Live)",
+  "candidate_singer": "黃耀明",
+  "query": "奮鬥 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (奮鬥 ~ 奮鬥)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

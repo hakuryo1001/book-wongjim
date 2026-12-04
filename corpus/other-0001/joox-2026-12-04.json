@@ -1,0 +1,23 @@
+{
+  "song_id": "other-0001",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/be0QevIqTY1NECkLuJUrUQ==",
+  "retrieved_at": "2026-12-04T09:41:21+00:00",
+  "sha256": "a639ce6ee76a29716c61a12a7d3b4eb80003fa41783a575795a8d206cb8c2ce5",
+  "page_title": "友誼萬歲",
+  "candidate_title": "友誼萬歲",
+  "candidate_singer": "楊千嬅",
+  "query": "友誼萬歲 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (友誼萬歲 ~ 友誼萬歲)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

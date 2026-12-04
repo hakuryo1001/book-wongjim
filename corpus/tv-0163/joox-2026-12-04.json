@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0163",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/78fYPM9g2TUsUhwCaibx7Q==",
+  "retrieved_at": "2026-12-04T09:35:20+00:00",
+  "sha256": "8082035d24527cde9cbff6875d9ab03477dca6274a2b8a2d9cdb98314476823a",
+  "page_title": "一生拖你手 (完整版)",
+  "candidate_title": "一生拖你手 (完整版)",
+  "candidate_singer": "銀河甜豆",
+  "query": "一生拖你手 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (一生拖你手 ~ 一生拖你手)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

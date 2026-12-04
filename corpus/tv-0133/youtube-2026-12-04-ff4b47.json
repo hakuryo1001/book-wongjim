@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0133",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=bae3uaUL7oA",
+  "retrieved_at": "2026-12-04T09:03:42+00:00",
+  "sha256": "96881f4c888739a2e7bdfab0615c3af1ef8b15b1a2c2571411f9baf87d1b0bd8",
+  "page_title": "白鷹 于萬亭 石修 文泰來 書劍恩仇錄 1987《胡漢夢》詞.黃霑 曲.顧嘉煇 唱.方曉虹+劉錫明 The Legend of the Book and Sword",
+  "candidate_title": "白鷹 于萬亭 石修 文泰來 書劍恩仇錄 1987《胡漢夢》詞.黃霑 曲.顧嘉煇 唱.方曉虹+劉錫明 The Legend of the Book and Sword",
+  "candidate_singer": "",
+  "query": "胡漢夢 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (白鷹 于萬亭 石修 文泰來 書劍恩仇錄 1987《胡漢夢》詞.黃霑 曲.顧嘉煇 唱.方曉虹+劉錫明 The Legend of the Book and Sword ~ 胡漢夢)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

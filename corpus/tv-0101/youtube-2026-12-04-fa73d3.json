@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0101",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=hLwZTM_sFJ0",
+  "retrieved_at": "2026-12-04T09:01:41+00:00",
+  "sha256": "cdef65ee0891518011f7183c9968d47327de2348de9df4c56d81989fc11dfe2f",
+  "page_title": "巾幗英雄 (十三妹 主題曲) 主唱 葉麗儀",
+  "candidate_title": "巾幗英雄 (十三妹 主題曲) 主唱 葉麗儀",
+  "candidate_singer": "",
+  "query": "巾幗英雄 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: 楊靖. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (巾幗英雄 ~ 巾幗英雄)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "楊靖"
+}

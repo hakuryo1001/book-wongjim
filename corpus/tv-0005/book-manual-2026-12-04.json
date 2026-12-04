@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0005",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0005",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "a7d6fd8cd5ab1453116a1855ad93f30dddc2416a7f4334dcfd1a160359159578",
+  "page_title": "長相思（原曲：Scarborough Fair）",
+  "candidate_title": "長相思（原曲：Scarborough Fair）",
+  "candidate_singer": "",
+  "query": "長相思",
+  "text": "令我苦痛又悲傷\n天天不見君你面\n長相思最斷人腸\n\n愁眉深鎖淚眼茫茫\n令我苦痛又悲傷\n花開等到花已謝\n長相思最斷人腸\n\n何時君歸伴我旁\n為我解去痛苦創傷\n春天等到冬天雪落\n長相思最斷人腸\n\n何時君歸伴我旁\n為我解去痛苦創傷\n春天等到冬天雪落\n長相思最斷人腸",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (長相思 ~ 長相思)"
+  ]
+}

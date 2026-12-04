@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0103",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0103",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "08e9aa60e9b27375a67a26bbceaaf3c0aca9920502862672143f03d7fe373f4b",
+  "page_title": "織個幽夢",
+  "candidate_title": "織個幽夢",
+  "candidate_singer": "",
+  "query": "織個幽夢",
+  "text": "讓我今天織個幽夢\n共你享天邊清風\n夢裏彷彿掌握永恆\n時光不復流動\n\n盡心歡笑留住美妙\n此刻相見傾出愛寵\n\n用我痴心編個幽美夢\n共妳此刻輕輕抱擁\n就算他朝苦痛千百重\n記憶一世不會空\n\n記憶一世不會空",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (織個幽夢 ~ 織個幽夢)"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0161",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=318685",
+  "retrieved_at": "2026-12-04T10:03:01+00:00",
+  "sha256": "8f7adef5803d3292ccb621e6d2f645656d77ba33056dc41613871a44246a64c0",
+  "page_title": "同你同我",
+  "candidate_title": "同你同我",
+  "candidate_singer": "叶蒨文",
+  "query": "同你同我 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (同你同我 ~ 同你同我)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

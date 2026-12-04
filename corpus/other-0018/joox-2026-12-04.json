@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0018",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/81HxpUNSCjNU59nJ_SJVVw==",
+  "retrieved_at": "2026-12-04T09:41:50+00:00",
+  "sha256": "53c57f16acc927bdd96deb61eb9328360b32d55565b5cbf8afe38041f53b0ed7",
+  "page_title": "特別有型",
+  "candidate_title": "特別有型",
+  "candidate_singer": "黃霑",
+  "query": "特別有型 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (特別有型 ~ 特別有型)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0004",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0004",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "3d71bc86161a75daf505831c5a8345bc2ad7286636f95d14a23c11495e65e7c7",
+  "page_title": "思君（原曲：紅豆詞）",
+  "candidate_title": "思君（原曲：紅豆詞）",
+  "candidate_singer": "",
+  "query": "思君",
+  "text": "今日我心思君君知否\n枉有相思空寄付紅豆.\n那堪冷清寂寥亂我心\n怕對孤獨淒涼時候\n忍看此際鏡中花容瘦\n忍見早晚照影雙眉皺\n心哀傷 心悲懮\n此恨綿綿 此怨幽幽\n啊 啊\n剪不斷 理還亂紛紛\n恰似一江春水悠悠",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (思君 ~ 思君)"
+  ]
+}

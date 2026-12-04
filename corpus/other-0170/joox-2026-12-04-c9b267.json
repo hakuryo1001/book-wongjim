@@ -1,0 +1,23 @@
+{
+  "song_id": "other-0170",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/WdgNE2mSnXsOP6Z73NfBYg==",
+  "retrieved_at": "2026-12-04T09:46:17+00:00",
+  "sha256": "c9b26746f349bda6908a0890fdf60421f0f2c5f21d3573a15bc0d782568fb7a4",
+  "page_title": "紅燭淚",
+  "candidate_title": "紅燭淚",
+  "candidate_singer": "張德蘭",
+  "query": "紅燭淚 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (紅燭淚 ~ 紅燭淚)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0018",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/poFEcIdpHSUImZ7mmngIfQ==",
+  "retrieved_at": "2026-12-04T09:30:58+00:00",
+  "sha256": "9b0ac23191baad7f0a21e98fe31b04386e96f4a16f6554520c63fff36a889a0b",
+  "page_title": "晴雯撕扇，為甚麼能成為四大行為藝術美景",
+  "candidate_title": "晴雯撕扇，為甚麼能成為四大行為藝術美景",
+  "candidate_singer": "咖啡屋上的小喵",
+  "query": "晴雯撕扇 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (晴雯撕扇，為甚麼能成為四大行為藝術美景 ~ 晴雯撕扇)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0104",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=wGk2o2OTiaA",
+  "retrieved_at": "2026-12-04T09:01:52+00:00",
+  "sha256": "f6dee06d13392c434e6d27256b5a37e6385710b090301bea6507e8d5768ea640",
+  "page_title": "羅文vs甄妮【一生有意義 1983】(歌詞MV)(HD)(作曲：顧嘉煇)(填詞：黃霑)無綫《射鵰英雄傳之東邪西毒》主題曲",
+  "candidate_title": "羅文vs甄妮【一生有意義 1983】(歌詞MV)(HD)(作曲：顧嘉煇)(填詞：黃霑)無綫《射鵰英雄傳之東邪西毒》主題曲",
+  "candidate_singer": "",
+  "query": "一生有意義 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 沿途有你 2. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (羅文vs甄妮【一生有意義 1983】(歌詞MV)(HD)(作曲：顧嘉煇)(填詞：黃霑)無綫《射鵰英雄傳之東邪西毒》主題曲 ~ 一生有意義)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "沿途有你 2"
+}

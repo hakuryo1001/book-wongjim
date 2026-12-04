@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0182",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=FqHiVMOHDJE",
+  "retrieved_at": "2026-12-04T09:29:09+00:00",
+  "sha256": "d2e012b8a3bda2651934532121241cd9e3ee104efbd59df8e2fc65efc4f79a93",
+  "page_title": "岑南羚-流金歲月.回報未來 - 4 - 1964 - 全港業餘歌唱合奏组冠軍 movie",
+  "candidate_title": "岑南羚-流金歲月.回報未來 - 4 - 1964 - 全港業餘歌唱合奏组冠軍 movie",
+  "candidate_singer": "",
+  "query": "流金歲月 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 岑南羚 Lanny Shum. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (岑南羚-流金歲月.回報未來 - 4 - 1964 - 全港業餘歌唱合奏组冠軍 movie ~ 流金歲月)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "岑南羚 Lanny Shum"
+}

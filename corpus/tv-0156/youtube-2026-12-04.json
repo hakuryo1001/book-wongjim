@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0156",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=8KNkwHK-XSY",
+  "retrieved_at": "2026-12-04T09:04:57+00:00",
+  "sha256": "0adfeaa9c132e81ce79edf9e5911dcbd32806c7b3b4db8b00ffb2f26e465fab5",
+  "page_title": "姜育恒 梅花三弄《梅花烙》主题曲",
+  "candidate_title": "姜育恒 梅花三弄《梅花烙》主题曲",
+  "candidate_singer": "",
+  "query": "梅花烙 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: guest. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (姜育恒 梅花三弄《梅花烙》主题曲 ~ 梅花烙)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "guest"
+}

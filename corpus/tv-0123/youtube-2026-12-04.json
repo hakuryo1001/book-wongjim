@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0123",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=gVHgSJNeylg",
+  "retrieved_at": "2026-12-04T09:03:05+00:00",
+  "sha256": "c789bc2d8d2c2cac5c8838cb76a431fe7fff804803d573c0da8fee0a55d6aa0e",
+  "page_title": "八陣圖 (亞洲電視劇 . 諸葛亮 . 主題曲) - 鄭少秋 1985",
+  "candidate_title": "八陣圖 (亞洲電視劇 . 諸葛亮 . 主題曲) - 鄭少秋 1985",
+  "candidate_singer": "",
+  "query": "八陣圖 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: ELISA CHUNG. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (八陣圖 ~ 八陣圖)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "ELISA CHUNG"
+}

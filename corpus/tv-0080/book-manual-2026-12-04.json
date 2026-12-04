@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0080",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0080",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "3c610b818062a39066249989c94c0dda23ce1c85917a206e5cfe19fa0c3d210c",
+  "page_title": "命運",
+  "candidate_title": "命運",
+  "candidate_singer": "",
+  "query": "命運",
+  "text": "(凡人)　對抗命運　但我永不怕捱\n　　　　過去現在　難題迎刃解\n        人生的彩筆　蘸上悲歡愛恨\n        描畫世上百千態\n\n(魔鬼)　控制命運　任我巧安排\n　　　　看似夢幻　凡人難盡瞭解\n　　　　人間的好景　給我一朝破壞\n　　　　榮辱愛恨任分派\n\n＊(凡人)　努力未願未平賣　人性我沒法賤賣\n\n　(魔鬼)　今天死結應難解\n\n　(凡人)　努力與建\n\n　(魔鬼)　盡情破壞\n\n　(合唱)　彼此也在捱\n  (凡人)　世界腐敗　犯法那需領牌\n　(魔鬼)　看吧　邪力正強大\n\n　(凡人)　法理若在　為何強盜滿街\n　(魔鬼)　看吧　強盜滿街\n\n　(凡人)　人海的衝擊比那蒼海更大\n　(魔鬼)　啊～　啊～\n　(合唱)　難為正邪定分界",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (命運 ~ 命運)"
+  ]
+}

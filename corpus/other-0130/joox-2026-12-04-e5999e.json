@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0130",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/NjV6cJfqBcA7111MIn3PpQ==",
+  "retrieved_at": "2026-12-04T09:45:06+00:00",
+  "sha256": "e5999ea2e141ce851966cb61690a6365f59224f7c2f6dce791ce8cbf87559151",
+  "page_title": "男人女人",
+  "candidate_title": "男人女人",
+  "candidate_singer": "許茹芸",
+  "query": "男人女人 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (男人女人 ~ 男人女人)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

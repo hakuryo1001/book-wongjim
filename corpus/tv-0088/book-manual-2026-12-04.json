@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0088",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0088",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "7a4eb9ceb4e6dae59869137d85f83453791fd32b7221a59508ba54da42ba4c02",
+  "page_title": "星夜星塵",
+  "candidate_title": "星夜星塵",
+  "candidate_singer": "",
+  "query": "星夜星塵",
+  "text": "星夜　在我心中留痕\n隨著每次笑　每次深深吻\n隨每個夢入心坎中\n蔓延著無邊的興奮\n星夜　帶種種歡欣\n隨著你那愛　烙得深深印\n攜我美夢直飄天空\n任人捕捉天際妙韻\n我彷彿身心捉摸到星塵\n閃閃光輝使我得親近\n萬般暢快　萬般笑態\n無限美　無限俏　無限愛在我心\n可是　那種種歡欣\n隨著你那愛　與那深深吻\n如星的光逐漸消失\n換來萬次心坎淚印",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (星夜星塵 ~ 星夜星塵)"
+  ]
+}

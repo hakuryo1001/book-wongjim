@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0174",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/sbBRFJpCWHVlxNBidgL5jQ==",
+  "retrieved_at": "2026-12-04T09:46:24+00:00",
+  "sha256": "d70be94abdfb830316e4605c887b66216a24014c494569af87a4bffa1492a3db",
+  "page_title": "回憶",
+  "candidate_title": "回憶",
+  "candidate_singer": "南征北戰",
+  "query": "回憶 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (回憶 ~ 回憶)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0097",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/tXP+dFFB63aYuShCFDZxSg==",
+  "retrieved_at": "2026-12-04T09:33:17+00:00",
+  "sha256": "dee74cc079a9650e985d6b8e7f9603377777799fb348c8d308de6e7ac74d0dec",
+  "page_title": "心債 (電視劇 \"香城浪子\" 主題曲)",
+  "candidate_title": "心債 (電視劇 \"香城浪子\" 主題曲)",
+  "candidate_singer": "梅艷芳",
+  "query": "心債 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (心債 ~ 心債)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

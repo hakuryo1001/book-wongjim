@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0068",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0068",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "1d1fc92428eeb342e45cf525fcb35c8e94a2a047639be48dc5c9e9c3bc7db173",
+  "page_title": "長為曙光盼",
+  "candidate_title": "長為曙光盼",
+  "candidate_singer": "",
+  "query": "長為曙光盼",
+  "text": "血在翻，心在冷，你是忍心一去不復還，誰奪我歡樂，遺我失落，帶走朝陽金光燦。\n百樣悲，千重歎，我恨水枯山缺花亦殘，留下你的夢，留我悲慟，留下黑夜滿天冷。\n美好江山失青蔥，碧海血淚染斑，何日會青天再見，光輝再重返。\n雨在泣，風在歎，帶淚哭一聲你不復還，懷著你的夢，埋了悲慟，長為他日曙光盼。\n\n美好江山失青蔥，碧海血淚染斑，何日會青天再見，光輝再重返。\n雨在泣，風在歎，帶淚哭一聲你不復還，懷著你的夢，埋了悲慟，長為他日曙光盼。\n懷著你希望，抬眼天際望，長為他日曙光盼。",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (長為曙光盼 ~ 長為曙光盼)"
+  ]
+}

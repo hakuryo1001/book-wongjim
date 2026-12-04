@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0100",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/khLv_37KdfToMiYvaGDX4w==",
+  "retrieved_at": "2026-12-04T09:44:11+00:00",
+  "sha256": "767531765e7b2949e78e6dcd63c69a0fcca9584bcbf626cc7c5824603e559940",
+  "page_title": "年少",
+  "candidate_title": "年少",
+  "candidate_singer": "盧業瑂",
+  "query": "年少 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (年少 ~ 年少)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

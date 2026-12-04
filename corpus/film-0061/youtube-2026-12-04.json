@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0061",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=PWoUO5Ve8_E",
+  "retrieved_at": "2026-12-04T09:14:29+00:00",
+  "sha256": "c9c2435763cca47aae732d8ebb7ff1c98529ed83778f9aad0a1d7e0d4e67900b",
+  "page_title": "【無出碟(華星)】小虎隊 - 請你等等我 (電影《霹靂情》插曲) (1985)",
+  "candidate_title": "【無出碟(華星)】小虎隊 - 請你等等我 (電影《霹靂情》插曲) (1985)",
+  "candidate_singer": "",
+  "query": "請你等等我 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: CapitalArtistsFAN 華星無出碟歌曲記錄. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (【無出碟(華星)】小虎隊 - 請你等等我 (電影《霹靂情》插曲) (1985) ~ 請你等等我)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "CapitalArtistsFAN 華星無出碟歌曲記錄"
+}

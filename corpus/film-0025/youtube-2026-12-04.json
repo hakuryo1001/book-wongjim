@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0025",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=dKObhz67hyI",
+  "retrieved_at": "2026-12-04T09:12:25+00:00",
+  "sha256": "32333f4dd061bb30c52ba207ff3fb243ac23974e99134b1685f35224ca750910",
+  "page_title": "一代鬼才 黃霑｜黃霑包辦曲詞的《L-O-V-E Love》是溫拿樂隊代表作，鍾鎮濤提到霑叔可謂溫拿的恩師！｜黃霑｜紀念｜經典重溫｜音樂｜TVBUSA",
+  "candidate_title": "一代鬼才 黃霑｜黃霑包辦曲詞的《L-O-V-E Love》是溫拿樂隊代表作，鍾鎮濤提到霑叔可謂溫拿的恩師！｜黃霑｜紀念｜經典重溫｜音樂｜TVBUSA",
+  "candidate_singer": "",
+  "query": "L-O-V-E Love 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: TVB USA Official. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (一代鬼才 黃霑｜黃霑包辦曲詞的《L-O-V-E Love》是溫拿樂隊代表作，鍾鎮濤提到霑叔可謂溫拿的恩師！｜黃霑｜紀念｜經典重溫｜音樂｜TVBUSA ~ L-O-V-E Love)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "TVB USA Official"
+}

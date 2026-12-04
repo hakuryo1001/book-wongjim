@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0016",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/xH+yHWs2d7XqNNFetCU9WA==",
+  "retrieved_at": "2026-12-04T09:30:55+00:00",
+  "sha256": "8b4c0df766aa55ad7242ec8ece88d7683eee1e834a36a775cf62aaad97aad9e6",
+  "page_title": "黛玉葬花",
+  "candidate_title": "黛玉葬花",
+  "candidate_singer": "林錦屏",
+  "query": "黛玉葬花 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (黛玉葬花 ~ 黛玉葬花)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

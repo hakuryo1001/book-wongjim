@@ -1,0 +1,23 @@
+{
+  "song_id": "tv-0099",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/cKqBX+YWHKj4sjmBldAZuw==",
+  "retrieved_at": "2026-12-04T09:33:21+00:00",
+  "sha256": "a33089f30c93219f9fbbe3c854519d858148c9685b6d81da9e63e48613ff8338",
+  "page_title": "愛定你一個",
+  "candidate_title": "愛定你一個",
+  "candidate_singer": "甄妮",
+  "query": "愛定你一個 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 93.0,
+  "reasons": [
+    "title 100 (愛定你一個 ~ 愛定你一個)",
+    "singer match"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

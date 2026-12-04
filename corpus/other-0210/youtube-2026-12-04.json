@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0210",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=Ih6Fl7p2RXU",
+  "retrieved_at": "2026-12-04T09:30:03+00:00",
+  "sha256": "606e9dfad994c7d44321e5febb68f3061b4562026abf9179130c699c704e3957",
+  "page_title": "喇沙書院中文校歌 La Salle College Chinese School Song (80th Anniversary Version)",
+  "candidate_title": "喇沙書院中文校歌 La Salle College Chinese School Song (80th Anniversary Version)",
+  "candidate_singer": "",
+  "query": "喇沙書院中文校歌 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: La Salle College Campus TV. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (喇沙書院中文校歌 La Salle College Chinese School Song (80th Anniversary Version) ~ 喇沙書院中文校歌)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "La Salle College Campus TV"
+}

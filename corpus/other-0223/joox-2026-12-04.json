@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0223",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/DfoWtAYbdUrb2ICqC3oA2A==",
+  "retrieved_at": "2026-12-04T09:47:50+00:00",
+  "sha256": "ec9ba91494896ddf7525937b6be85e00cf0745412d61f1e20ca598b90bceced6",
+  "page_title": "少年夢想",
+  "candidate_title": "少年夢想",
+  "candidate_singer": "鄭中基",
+  "query": "少年夢想 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (少年夢想 ~ 少年夢想)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

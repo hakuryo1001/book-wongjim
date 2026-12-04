@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0030",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/whmtPwVcHiDZoqwtyUDQrw==",
+  "retrieved_at": "2026-12-04T09:42:12+00:00",
+  "sha256": "8822d035f2494117be74168c514ceed8b3d6aa59156152e1fdaaa54bc479d65f",
+  "page_title": "請你留一個夢",
+  "candidate_title": "請你留一個夢",
+  "candidate_singer": "許冠英",
+  "query": "請你留一個夢 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (請你留一個夢 ~ 請你留一個夢)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

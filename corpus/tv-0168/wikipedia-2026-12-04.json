@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0168",
+  "source": "wikipedia",
+  "kind": "locator",
+  "url": "https://zh.wikipedia.org/wiki/%E5%8D%81%E4%B8%89%E5%AF%86%E6%AE%BA%E4%BB%A4",
+  "retrieved_at": "2026-12-04T08:36:25+00:00",
+  "sha256": "d409636b853c6eaf852534b81a0b8fcddfe761f20b9210548cd615f3c4f022f5",
+  "page_title": "十三密殺令",
+  "candidate_title": "十三密殺令",
+  "candidate_singer": "",
+  "query": "十三密殺令",
+  "text": null,
+  "status_code": 200,
+  "note": "Locator only. The article body was not stored. Wikipedia's Action API is disallowed by robots.txt, so this is an article-title lookup.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (十三密殺令 ~ 十三密殺令)"
+  ]
+}

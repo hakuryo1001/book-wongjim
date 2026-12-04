@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0066",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/+4z4iuOTf2A1mNZwieSNlg==",
+  "retrieved_at": "2026-12-04T09:32:23+00:00",
+  "sha256": "ec39a48f932db41bf2b4f3524750afcaef46e84cc88f08b5f6a0be50dec08bf8",
+  "page_title": "四季情",
+  "candidate_title": "四季情",
+  "candidate_singer": "麥潔文",
+  "query": "四季情 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (四季情 ~ 四季情)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

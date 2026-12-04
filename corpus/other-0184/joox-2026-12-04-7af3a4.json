@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0184",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/6tHfTBDERUOjriHtaRmUFA==",
+  "retrieved_at": "2026-12-04T09:46:43+00:00",
+  "sha256": "7af3a4a10f9bce551ebd40b6432045a3edd42cd139b47a4db4d2028187c43df9",
+  "page_title": "是我自願當小丑 (伴奏)",
+  "candidate_title": "是我自願當小丑 (伴奏)",
+  "candidate_singer": "林星",
+  "query": "是我自願 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (是我自願當小丑 (伴奏) ~ 是我自願)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

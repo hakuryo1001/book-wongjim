@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0023",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=o9y7_OQumQQ",
+  "retrieved_at": "2026-12-04T08:56:53+00:00",
+  "sha256": "c3dc37ad3c9a6f854b48632e131b6ae68293ce804948c200f8f633b1997b2eef",
+  "page_title": "關正傑【無名英雄 1979】(歌詞MV)(1080p)(作曲：顧嘉煇)(填詞：黃霑)電視劇《無名英雄》主題曲",
+  "candidate_title": "關正傑【無名英雄 1979】(歌詞MV)(1080p)(作曲：顧嘉煇)(填詞：黃霑)電視劇《無名英雄》主題曲",
+  "candidate_singer": "",
+  "query": "無名英雄 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: 沿途有你 2. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (關正傑【無名英雄 1979】(歌詞MV)(1080p)(作曲：顧嘉煇)(填詞：黃霑)電視劇《無名英雄》主題曲 ~ 無名英雄)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "沿途有你 2"
+}

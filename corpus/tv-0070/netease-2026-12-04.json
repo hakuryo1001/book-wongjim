@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0070",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=1817484984",
+  "retrieved_at": "2026-12-04T09:49:47+00:00",
+  "sha256": "2465d4891e686e7b19029e64422a9c0f397086b5337a80febb5e2dba24b25bdb",
+  "page_title": "凱旋歌",
+  "candidate_title": "凱旋歌",
+  "candidate_singer": "Valkyrie",
+  "query": "凱旋歌 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (凱旋歌 ~ 凱旋歌)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

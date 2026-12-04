@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0084",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=MvWahbpVYQs",
+  "retrieved_at": "2026-12-04T09:00:38+00:00",
+  "sha256": "da738478fb3423e5fa237d6f9d34871ef8fb1e7bed18c952129a74977ef6b3a8",
+  "page_title": "關正傑【情愛幾多哀 1982】(歌詞MV)(HD)(作曲：顧嘉煇)(填詞：黃霑)《天龍八部之虛竹傳奇》插曲",
+  "candidate_title": "關正傑【情愛幾多哀 1982】(歌詞MV)(HD)(作曲：顧嘉煇)(填詞：黃霑)《天龍八部之虛竹傳奇》插曲",
+  "candidate_singer": "",
+  "query": "情愛幾多哀 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 沿途有你 2. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (關正傑【情愛幾多哀 1982】(歌詞MV)(HD)(作曲：顧嘉煇)(填詞：黃霑)《天龍八部之虛竹傳奇》插曲 ~ 情愛幾多哀)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "沿途有你 2"
+}

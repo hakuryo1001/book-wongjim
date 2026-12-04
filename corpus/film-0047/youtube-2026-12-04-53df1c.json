@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0047",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=j_cdx3O8Hrk",
+  "retrieved_at": "2026-12-04T09:13:46+00:00",
+  "sha256": "3b4ee8d5f7ad663528352b53b4d7edd2d5e34acceb6384a93b1bbad39309a901",
+  "page_title": "彭健新(七彩老夫子)電影＜七彩老夫子＞主題曲1981",
+  "candidate_title": "彭健新(七彩老夫子)電影＜七彩老夫子＞主題曲1981",
+  "candidate_singer": "",
+  "query": "七彩老夫子 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: Tiger Keung 制作樂園. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (彭健新(七彩老夫子)電影＜七彩老夫子＞主題曲1981 ~ 七彩老夫子)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Tiger Keung 制作樂園"
+}

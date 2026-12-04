@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0005",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=kiZiHOXFbAs",
+  "retrieved_at": "2026-12-04T09:20:13+00:00",
+  "sha256": "917ee97527a52feb70f0ad7590bb79a62e878e9ef1a95ac9d2149e3c721e3856",
+  "page_title": "1971年    姚蘇蓉  –  「愛你三百六十年」专辑 (2首)",
+  "candidate_title": "1971年    姚蘇蓉  –  「愛你三百六十年」专辑 (2首)",
+  "candidate_singer": "",
+  "query": "愛你三百六十年 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: fhlew (F H Lew). Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (1971年 姚蘇蓉 – 「愛你三百六十年」专辑 (2首) ~ 愛你三百六十年)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "fhlew (F H Lew)"
+}

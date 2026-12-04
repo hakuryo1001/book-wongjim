@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0019",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=31jgdY3lbro",
+  "retrieved_at": "2026-12-04T09:20:53+00:00",
+  "sha256": "bcf06300f5b32633ad66bcb30191cd0bf4552815a364bad70b74630139e9ac0d",
+  "page_title": "世界真細小 It's a Small World - 四朵金花：沈殿霞，汪明荃，张德兰，王爱明 （作曲 : Richard M./Robert B. Sherman 作词 : 黄霑)",
+  "candidate_title": "世界真細小 It's a Small World - 四朵金花：沈殿霞，汪明荃，张德兰，王爱明 （作曲 : Richard M./Robert B. Sherman 作词 : 黄霑)",
+  "candidate_singer": "",
+  "query": "世界真細小 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 真愛音樂Music-Love-Peace-Joy. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (世界真細小 It's a Small World - 四朵金花：沈殿霞，汪明荃，张德兰，王爱明 （作曲 : Richard M./Robert B. Sherman 作词 : 黄霑) ~ 世界真細小)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "真愛音樂Music-Love-Peace-Joy"
+}

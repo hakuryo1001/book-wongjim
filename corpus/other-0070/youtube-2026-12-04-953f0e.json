@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0070",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=2MPEmDFd5tY",
+  "retrieved_at": "2026-12-04T09:23:40+00:00",
+  "sha256": "33837ab5a753e21ad4290fb99dcf5100406a185b3edef19751cdf6f9670b74f9",
+  "page_title": "李香蘭經典《夜來香》管弦女聲版｜從弄堂木窗到十里洋場，一首未曾改變的深情 A Timeless Romance | \"Ye Lai Xiang\" Classic Orchestral Version",
+  "candidate_title": "李香蘭經典《夜來香》管弦女聲版｜從弄堂木窗到十里洋場，一首未曾改變的深情 A Timeless Romance | \"Ye Lai Xiang\" Classic Orchestral Version",
+  "candidate_singer": "",
+  "query": "夜來香 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: Soulful Synthetic. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (李香蘭經典《夜來香》管弦女聲版｜從弄堂木窗到十里洋場，一首未曾改變的深情 A Timeless Romance | \"Ye Lai Xiang\" Classic Orchestral Version ~ 夜來香)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Soulful Synthetic"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0028",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/G7M0hJIyO0jwO9nHcAnZZQ==",
+  "retrieved_at": "2026-12-04T09:42:10+00:00",
+  "sha256": "f75589a37bdfbe1ccb839bb77c0348dea70be62954b7a2310143009f85be497c",
+  "page_title": "確係愛得悶",
+  "candidate_title": "確係愛得悶",
+  "candidate_singer": "林子祥",
+  "query": "確係愛得悶 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (確係愛得悶 ~ 確係愛得悶)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

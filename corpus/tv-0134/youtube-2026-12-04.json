@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0134",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=IASAFj56a4w",
+  "retrieved_at": "2026-12-04T09:03:48+00:00",
+  "sha256": "d0fedf30fee32d003d3bc97d98a083a4412ebc95669d9500b2eaca1b77b2d7e0",
+  "page_title": "人類的錯(關正傑)",
+  "candidate_title": "人類的錯(關正傑)",
+  "candidate_singer": "",
+  "query": "人類的錯 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: gloryman1211. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (人類的錯 ~ 人類的錯)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "gloryman1211"
+}

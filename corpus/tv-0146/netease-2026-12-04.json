@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0146",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=112056",
+  "retrieved_at": "2026-12-04T09:51:43+00:00",
+  "sha256": "1ec7a05dd5b9d519fc992fc98a2b6f293048070c03a315053ab091ae32197596",
+  "page_title": "做人做到底",
+  "candidate_title": "做人做到底",
+  "candidate_singer": "罗文",
+  "query": "做人做到底 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (做人做到底 ~ 做人做到底)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

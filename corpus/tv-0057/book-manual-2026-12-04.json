@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0057",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0057",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "5fee258aea5ec0f19f64f9303d82822904a7645f9ff035a5dfa63ad837394ed8",
+  "page_title": "龍仇鳳血",
+  "candidate_title": "龍仇鳳血",
+  "candidate_singer": "",
+  "query": "龍仇鳳血",
+  "text": "人生百浪更湧千濤，轉眼起降升沉，充滿風暴。\n狂風塑造世間英豪，招引虎躍蛟騰，豹踴龍舞。\n開創紅塵萬里幸福路途，豪傑赤手衝開霄漢，撥雲散霧。\n人生哪懼百般苦惱，風裡展我心濤，與天高。\n狂風塑造世間英豪，招引虎躍蛟騰，豹踴龍舞。\n開創紅塵萬里幸福路途，豪傑赤手衝開霄漢，撥雲散霧。\n人生哪懼百般苦惱，風裡展我心濤，與天高，風裡展我心濤，與天高。",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (龍仇鳳血 ~ 龍仇鳳血)"
+  ]
+}

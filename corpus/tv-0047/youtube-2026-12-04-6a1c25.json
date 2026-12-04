@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0047",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=LaLW42EBOfY",
+  "retrieved_at": "2026-12-04T08:58:21+00:00",
+  "sha256": "f2e3a62ab2e08bba02b5b9beeedfdc038318742f6c6591b5e055b20d09cbe329",
+  "page_title": "發現灣 (羅文版本)(粵語)(歌手演唱版)",
+  "candidate_title": "發現灣 (羅文版本)(粵語)(歌手演唱版)",
+  "candidate_singer": "",
+  "query": "發現灣 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: jckaraok. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (發現灣 ~ 發現灣)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "jckaraok"
+}

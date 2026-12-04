@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0106",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=b7HjfZ7tQZQ",
+  "retrieved_at": "2026-12-04T09:16:59+00:00",
+  "sha256": "406781374177a966c18588740b67c36840030607eccdf5d373936122eec31f31",
+  "page_title": "關正傑 英雄出少年",
+  "candidate_title": "關正傑 英雄出少年",
+  "candidate_singer": "",
+  "query": "英雄出少年 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: tomoyo262. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (關正傑 英雄出少年 ~ 英雄出少年)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "tomoyo262"
+}

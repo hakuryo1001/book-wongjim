@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0091",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=2KIZTDATHfM",
+  "retrieved_at": "2026-12-04T09:24:47+00:00",
+  "sha256": "f18a249d98b0ea1f77b24789902d41fb8e2440923c4acef47e0d942d6570ae3d",
+  "page_title": "甄妮 - 心中的石像 (Sign-along)",
+  "candidate_title": "甄妮 - 心中的石像 (Sign-along)",
+  "candidate_singer": "",
+  "query": "心中的石像 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: Sing Along. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (甄妮 - 心中的石像 (Sign-along) ~ 心中的石像)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Sing Along"
+}

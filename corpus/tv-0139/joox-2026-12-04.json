@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0139",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/rMBJl6lL2JnG898ZIWwoJA==",
+  "retrieved_at": "2026-12-04T09:34:32+00:00",
+  "sha256": "03b155e30258cd454b08f716dc544500b3945f65f662324c504bbf93a0641965",
+  "page_title": "揮出一片心",
+  "candidate_title": "揮出一片心",
+  "candidate_singer": "鄭少秋",
+  "query": "揮出一片心 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (揮出一片心 ~ 揮出一片心)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

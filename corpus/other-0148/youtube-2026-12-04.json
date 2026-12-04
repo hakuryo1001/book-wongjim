@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0148",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=CAVcMLtgRR8",
+  "retrieved_at": "2026-12-04T09:27:33+00:00",
+  "sha256": "c77f9700278d1b106cbf11221b316e2b7980c8dfcc1e14c08e978bc09100a5aa",
+  "page_title": "羅文 賀岁歌曲 共享歡樂年 Roman Tam Chinese New Year Celebration 2023",
+  "candidate_title": "羅文 賀岁歌曲 共享歡樂年 Roman Tam Chinese New Year Celebration 2023",
+  "candidate_singer": "",
+  "query": "共享歡樂年 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 真愛珍藏羅文 Love Roman Music. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (羅文 賀岁歌曲 共享歡樂年 Roman Tam Chinese New Year Celebration 2023 ~ 共享歡樂年)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "真愛珍藏羅文 Love Roman Music"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0175",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/56cAE4sGXs8hoZaP3BuP8w==",
+  "retrieved_at": "2026-12-04T09:46:26+00:00",
+  "sha256": "a852a09a4099b09dddbe383410880129168020ac0af28370a46e6905eb3a3714",
+  "page_title": "忘憂草",
+  "candidate_title": "忘憂草",
+  "candidate_singer": "周華健",
+  "query": "忘憂草 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (忘憂草 ~ 忘憂草)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

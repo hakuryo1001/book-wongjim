@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0152",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/VL7DBAWl2eEH0_p04Og0Qg==",
+  "retrieved_at": "2026-12-04T09:45:44+00:00",
+  "sha256": "de061da0cc78c28b1be7ee23f28fa4f665cc6c92bea108d9d4dac36f5a6cab63",
+  "page_title": "這是我家(1986第九屆十大中文金曲頒獎典禮現場).",
+  "candidate_title": "這是我家(1986第九屆十大中文金曲頒獎典禮現場).",
+  "candidate_singer": "歆雅",
+  "query": "這是我家 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (這是我家 ~ 這是我家)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0162",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/Oh5Ics5pwrmOhw6fKEKAXw==",
+  "retrieved_at": "2026-12-04T09:35:19+00:00",
+  "sha256": "aa56d0a759c912bc6085b4d38226b6019ad4d254de8bf7d63414ee5c404a2236",
+  "page_title": "爸爸媽媽陪我放暑假",
+  "candidate_title": "爸爸媽媽陪我放暑假",
+  "candidate_singer": "華語群星",
+  "query": "爸爸媽媽陪我放暑假 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (爸爸媽媽陪我放暑假 ~ 爸爸媽媽陪我放暑假)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

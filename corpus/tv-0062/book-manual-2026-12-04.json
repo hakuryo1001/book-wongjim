@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0062",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0062",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "11dcf39117c06bbf3db7aa26c5b18075407df7d19fd502d62cac2ec268458874",
+  "page_title": "做人愛自由",
+  "candidate_title": "做人愛自由",
+  "candidate_singer": "",
+  "query": "做人愛自由",
+  "text": "天空海闊人開朗\n胸襟寬曠情意長\n清風令我心醉\n大海添我樂暢\n塵俗氣沾不上\n優悠歲月長\n不憂衣食呢不管世間事\n天生做人愛自由心歡暢\n春郊秋嶺萬方闖\n山青水秀人舒暢\n星燈耀我方向\n月影邀我往\n憑傲氣沖宵漢\n英雄心膽壯\n登高一嘯萬聲千響相和\n肝膽相照愛自由心相向",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (做人愛自由 ~ 做人愛自由)"
+  ]
+}

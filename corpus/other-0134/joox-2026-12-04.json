@@ -1,0 +1,23 @@
+{
+  "song_id": "other-0134",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/6QnK2ENvSRrElH2KRKL3DA==",
+  "retrieved_at": "2026-12-04T09:45:13+00:00",
+  "sha256": "49de4633eac61ea51a31984d30daed1f32468fa03f43a7952117892b00642e2f",
+  "page_title": "情盡於此 (Live)",
+  "candidate_title": "情盡於此 (Live)",
+  "candidate_singer": "葉麗儀",
+  "query": "情盡於此 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 93.0,
+  "reasons": [
+    "title 100 (情盡於此 ~ 情盡於此)",
+    "singer match"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

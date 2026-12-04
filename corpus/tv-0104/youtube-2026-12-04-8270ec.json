@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0104",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=p0VvK77vP3E",
+  "retrieved_at": "2026-12-04T09:01:52+00:00",
+  "sha256": "2fcc06fe88959c7f6db7827a0e4d91fab0d22d5d208e6ffcefb29d6d9e62c12d",
+  "page_title": "一生有意義     羅文 & 甄妮    黃沾 詞 / 顧嘉輝 曲    TVB《射鵰英雄傳之東邪西毒》   1983.",
+  "candidate_title": "一生有意義     羅文 & 甄妮    黃沾 詞 / 顧嘉輝 曲    TVB《射鵰英雄傳之東邪西毒》   1983.",
+  "candidate_singer": "",
+  "query": "一生有意義 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: JaguaRong. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (一生有意義 羅文 & 甄妮 黃沾 詞 / 顧嘉輝 曲 TVB《射鵰英雄傳之東邪西毒》 1983. ~ 一生有意義)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "JaguaRong"
+}

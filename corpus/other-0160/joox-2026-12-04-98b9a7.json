@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0160",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/4b9oWiqPu53jg1jns_QQsg==",
+  "retrieved_at": "2026-12-04T09:45:59+00:00",
+  "sha256": "98b9a751aaa202b53bc18da189699232de54c3636f7e227de2eee3484a697bec",
+  "page_title": "風中的情史",
+  "candidate_title": "風中的情史",
+  "candidate_singer": "彭珮綺",
+  "query": "風中 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (風中的情史 ~ 風中)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0102",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=pPZ1FamAtbs",
+  "retrieved_at": "2026-12-04T09:01:45+00:00",
+  "sha256": "ca2906db4f37df71559bf4a0544cd769182e4c5d8de7b4d760c586c44ea830bc",
+  "page_title": "鳳飛飛《碧海青天》高音質版  1991黃霑作詞作曲",
+  "candidate_title": "鳳飛飛《碧海青天》高音質版  1991黃霑作詞作曲",
+  "candidate_singer": "",
+  "query": "碧海青天 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: 神雕wlgq. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (鳳飛飛《碧海青天》高音質版 1991黃霑作詞作曲 ~ 碧海青天)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "神雕wlgq"
+}

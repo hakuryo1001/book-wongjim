@@ -1,0 +1,23 @@
+{
+  "song_id": "tv-0020",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=1347297038",
+  "retrieved_at": "2026-12-04T09:48:26+00:00",
+  "sha256": "fed3339363ee38e2792dba9d62cef6b6e2acc35945478b1475985d5377dc4318",
+  "page_title": "浪淘沙 (九首其一)",
+  "candidate_title": "浪淘沙 (九首其一)",
+  "candidate_singer": "李昕融",
+  "query": "浪淘沙 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (浪淘沙 ~ 浪淘沙)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

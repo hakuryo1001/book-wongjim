@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0125",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/hXlU9gcvqiaTxQArwEwDXQ==",
+  "retrieved_at": "2026-12-04T09:44:56+00:00",
+  "sha256": "c5864223240f263602bc0b161459f506d22c085b00b9b7e8ec29c7018fdb49f9",
+  "page_title": "過路人 (純音樂)",
+  "candidate_title": "過路人 (純音樂)",
+  "candidate_singer": "鍾一匡",
+  "query": "過路人 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (過路人 ~ 過路人)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

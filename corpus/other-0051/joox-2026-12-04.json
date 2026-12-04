@@ -1,0 +1,23 @@
+{
+  "song_id": "other-0051",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/AZkLww76R9zOJvY_GwTDKw==",
+  "retrieved_at": "2026-12-04T09:42:47+00:00",
+  "sha256": "8a73efa7ce6026b29ff18f04c4c44adb3d1b399d1f6684f7333f388557a67061",
+  "page_title": "美麗的小姑娘",
+  "candidate_title": "美麗的小姑娘",
+  "candidate_singer": "林子祥",
+  "query": "美麗的小姑娘 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 93.0,
+  "reasons": [
+    "title 100 (美麗的小姑娘 ~ 美麗的小姑娘)",
+    "singer match"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

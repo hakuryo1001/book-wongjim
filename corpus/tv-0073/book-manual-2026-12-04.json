@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0073",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0073",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "d37a5aa7d275fac9a4f95d91edcb744e0014b377bcd6bda0bf4915f2ba6eab54",
+  "page_title": "楊門女將",
+  "candidate_title": "楊門女將",
+  "candidate_singer": "",
+  "query": "楊門女將",
+  "text": "英姿煥發　威風震番邦\n手中槍　要敵人肝膽喪\n躍馬乘風往　丹心映日壯\n楊門有英雌　鐵血保國邦\n揮軍陣裡衝　女金剛\n放下那柔情　誓顯女兒強\n\n黃沙裡　衝鋒將敵創\n巾幗　英雌　橫挑馬上將\n顯我身手　兵翻馬走\n那梅花槍　保家保國萬馬千軍上\n威震八方　守土護疆\n英勇熱血豪情　群芳美譽揚",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (楊門女將 ~ 楊門女將)"
+  ]
+}

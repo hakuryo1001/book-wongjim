@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0076",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0076",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "e6a4e61f1dd21ae3939387d4cc0b1ede4aecec89594d2d8b4932646428e4c777",
+  "page_title": "千王群英會",
+  "candidate_title": "千王群英會",
+  "candidate_singer": "",
+  "query": "千王群英會",
+  "text": "看不清勝負成敗，難料結局悲喜境，\n命運幫我還是幫他，誰明此中究竟，\n各顯千秋世上群英，何日結局分得清，\n幸運歸我或幫他，誰人終會發生，\n快把握今天的先機，盡我力創造美好的新環境，\n將心中美意作注，以真愛換情義，\n拼他一拼，就算早知愛恨離合，\n難料人生結局輸與勝，亦願心意盡為他傾，贏得最後的勝。\n\n快把握今天的先機，盡我力創造美好的新環境，\n將心中美意作注，以真愛換情意，\n拼他一拼，就算早知愛恨離合，\n難料結局輸與勝，亦願心意盡為他傾，\n贏得人生最後的勝利，亦願心意盡為他傾，贏得人生最後的勝利。",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (千王群英會 ~ 千王群英會)"
+  ]
+}

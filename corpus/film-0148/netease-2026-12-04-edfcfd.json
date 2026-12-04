@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0148",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=3431154468",
+  "retrieved_at": "2026-12-04T09:57:47+00:00",
+  "sha256": "467f88454d1f5fadd6ed934bed5cf959434364798f05be24b209b6c7d0e6a026",
+  "page_title": "你你我我 (People Like Us)",
+  "candidate_title": "你你我我 (People Like Us)",
+  "candidate_singer": "Schoolgirl byebye",
+  "query": "你你我我 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (你你我我 ~ 你你我我)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0125",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/fASXJ7_YD0ylnJ2C408COQ==",
+  "retrieved_at": "2026-12-04T09:44:56+00:00",
+  "sha256": "7c91d482d9939d6ad8aba4cc38aad533e17b9fd00a84b51156000c00708820d5",
+  "page_title": "過路人",
+  "candidate_title": "過路人",
+  "candidate_singer": "盧冠廷",
+  "query": "過路人 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (過路人 ~ 過路人)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

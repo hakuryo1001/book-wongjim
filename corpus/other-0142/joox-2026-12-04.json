@@ -1,0 +1,23 @@
+{
+  "song_id": "other-0142",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/xTuGEYvG6aPiJt6_rb1XjA==",
+  "retrieved_at": "2026-12-04T09:45:27+00:00",
+  "sha256": "02d2bde46bb56e366b06718538a162558d824dee85fbff8d4f83aecc9f21775c",
+  "page_title": "普通人 (國語)",
+  "candidate_title": "普通人 (國語)",
+  "candidate_singer": "呂方",
+  "query": "普通人 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 93.0,
+  "reasons": [
+    "title 100 (普通人 ~ 普通人)",
+    "singer match"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

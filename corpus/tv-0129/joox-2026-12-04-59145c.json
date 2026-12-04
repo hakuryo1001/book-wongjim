@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0129",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/tFHtVVO7iZvucxe3JY6uOA==",
+  "retrieved_at": "2026-12-04T09:34:15+00:00",
+  "sha256": "59145c45ebefd3eacac950ae6b1922f4a769f9d9ec6fa4a0a7b16938a0177565",
+  "page_title": "梅豔芳_梁朝偉-深山唱我歌",
+  "candidate_title": "梅豔芳_梁朝偉-深山唱我歌",
+  "candidate_singer": "酒酒有聲",
+  "query": "深山唱我歌 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (梅豔芳_梁朝偉-深山唱我歌 ~ 深山唱我歌)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

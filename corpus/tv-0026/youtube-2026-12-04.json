@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0026",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=SE8xSxSOki0",
+  "retrieved_at": "2026-12-04T08:57:04+00:00",
+  "sha256": "3ffe1318888375f1793a2996ca8c1d8b42864f838e7187535f0da453532fe870",
+  "page_title": "袁麗嫦丨鱷魚淚丨1978麗的電視劇「鱷魚淚」主題曲",
+  "candidate_title": "袁麗嫦丨鱷魚淚丨1978麗的電視劇「鱷魚淚」主題曲",
+  "candidate_singer": "",
+  "query": "鱷魚淚 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 環星音樂 / 環星娛樂 WSM Music HK. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (袁麗嫦丨鱷魚淚丨1978麗的電視劇「鱷魚淚」主題曲 ~ 鱷魚淚)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "環星音樂 / 環星娛樂 WSM Music HK"
+}

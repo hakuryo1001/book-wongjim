@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0060",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=wx1nVrTvh1I",
+  "retrieved_at": "2026-12-04T09:14:24+00:00",
+  "sha256": "6728b28ca0f235e6d33fd4d3df7c1c00436ee7f07ea844fe24b45a4d4f3b80de",
+  "page_title": "呂方 - 酒不醉人自醉 (Sing-along)",
+  "candidate_title": "呂方 - 酒不醉人自醉 (Sing-along)",
+  "candidate_singer": "",
+  "query": "酒不醉人自醉 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: Sing Along. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (呂方 - 酒不醉人自醉 (Sing-along) ~ 酒不醉人自醉)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Sing Along"
+}

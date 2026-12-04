@@ -1,0 +1,20 @@
+{
+  "song_id": "film-0046",
+  "source": "wikipedia",
+  "kind": "locator",
+  "url": "https://zh.wikipedia.org/wiki/%E9%82%8A%E7%B7%A3%E4%BA%BA",
+  "retrieved_at": "2026-12-04T08:46:49+00:00",
+  "sha256": "844a7a9bbe01d4596378fe7b1b558586eb3dbd8fd5459b74c349dea768d876fa",
+  "page_title": "邊緣人",
+  "candidate_title": "邊緣人",
+  "candidate_singer": "",
+  "query": "邊緣人",
+  "text": null,
+  "status_code": 200,
+  "note": "Locator only. The article body was not stored. Wikipedia's Action API is disallowed by robots.txt, so this is an article-title lookup.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (邊緣人 ~ 邊緣人)"
+  ]
+}

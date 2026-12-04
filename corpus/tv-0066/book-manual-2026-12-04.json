@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0066",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0066",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "63a37b803aac34d2fe391cfb1e9e1d14f76b67c82422d01d640df1d32fe6ca27",
+  "page_title": "四季情",
+  "candidate_title": "四季情",
+  "candidate_singer": "",
+  "query": "四季情",
+  "text": "共對是喜　分開倒也不悲哀\n無恨無怨　先可以愛　未似落花\n離別了春風　心裡面充滿著恨與哀\n聚也是喜　分開倒也不悲哀\n緣盡緣至　不必強愛\n遇到盡歡　離別也安心\n知道是春到日　花必開\n\n*我不苦苦守候春風\n沒有癡癡為你待\n在我深心內　明白四季情\n有各種美存在\n\n做到自己　天天都有心花開\n無論何季　都充滿愛　就算白雪\n還是滿天飛　心裡面　溫暖亦永遠在*\n\n(**重唱)\n\n就算白雪\n還是滿天飛　心裡面　溫暖亦永遠在",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (四季情 ~ 四季情)"
+  ]
+}

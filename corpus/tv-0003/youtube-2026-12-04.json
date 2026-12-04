@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0003",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=zINAqtQUdAQ",
+  "retrieved_at": "2026-12-04T08:55:46+00:00",
+  "sha256": "c10b5ec7494f20b098b64cf581ed5bdbafcc000e1b20883dcbfa5ee67e9e1202",
+  "page_title": "1975 董小婉 花含笑 華娃(劉淑雯) 顧嘉煇曲 劉傑(黄霑)詞",
+  "candidate_title": "1975 董小婉 花含笑 華娃(劉淑雯) 顧嘉煇曲 劉傑(黄霑)詞",
+  "candidate_singer": "",
+  "query": "花含笑 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 忘了!忘不了. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (1975 董小婉 花含笑 華娃(劉淑雯) 顧嘉煇曲 劉傑(黄霑)詞 ~ 花含笑)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "忘了!忘不了"
+}

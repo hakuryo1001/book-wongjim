@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0026",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0026",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "53041a0f5c1db094f493029bd9f09706022271b780134b4aef320780739adab2",
+  "page_title": "鱷魚淚",
+  "candidate_title": "鱷魚淚",
+  "candidate_singer": "",
+  "query": "鱷魚淚",
+  "text": "成功的歡呼到處為他追隨\n人生的好境到處與他暢聚\n誰知巔峰的他　誰知頂尖的他\n悠悠流下兩行淚\n\n是否他心中永遠抹不去恐懼\n是否他心中永遠太多掛慮\n是否他心中所思　迷惘得不知所止\n茫然流下滿眼淚\n\n＊是否萬千感慨　從此迷失意義\n    茫茫然滿眼眼淚　是喜抑悲\n    什麼意義　什麼意義\n\n＃寧願終此生你我找得安然\n    唔想一生走到尾最終有淚\n    成功的幾多得失　難補他一世抑鬱\n    和茫然那滿眼淚",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (鱷魚淚 ~ 鱷魚淚)"
+  ]
+}

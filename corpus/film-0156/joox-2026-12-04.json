@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0156",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/bmvvld3sAFLumHpysFQpIQ==",
+  "retrieved_at": "2026-12-04T09:40:57+00:00",
+  "sha256": "79c84d9478c31a82c1eb4a1c1ee4ff82e2e8650a38f1f12e1edd5504f94c0ee9",
+  "page_title": "哈哈哈",
+  "candidate_title": "哈哈哈",
+  "candidate_singer": "孟慧圓",
+  "query": "哈哈哈 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (哈哈哈 ~ 哈哈哈)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

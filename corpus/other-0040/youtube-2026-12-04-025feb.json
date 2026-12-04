@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0040",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=tnHGoV_HI9k",
+  "retrieved_at": "2026-12-04T09:22:04+00:00",
+  "sha256": "87306377eac71232bc1c86085ecda4a03e26c492825aa0a226cc6293282c5f4d",
+  "page_title": "關菊英/ 獻盡我深深愛@永恆的琥珀 雙關語: 關菊英在寶麗金 (6xSACD)",
+  "candidate_title": "關菊英/ 獻盡我深深愛@永恆的琥珀 雙關語: 關菊英在寶麗金 (6xSACD)",
+  "candidate_singer": "",
+  "query": "獻盡我深深愛 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: Nothing At All. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (關菊英/ 獻盡我深深愛@永恆的琥珀 雙關語: 關菊英在寶麗金 (6xSACD) ~ 獻盡我深深愛)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Nothing At All"
+}

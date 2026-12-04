@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0116",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=xAOQKspbbus",
+  "retrieved_at": "2026-12-04T09:02:41+00:00",
+  "sha256": "400db42a635ce30da1db91369903ddff96f2500c7139e6914d13fa13cf572a52",
+  "page_title": "【TVB主題曲MV】 始終會行運 |張國榮 Leslie Cheung 主唱| (無線電視劇集《鹿鼎記》主題曲) |   曲: 顧嘉煇 | 詞: 黃霑 | 《鹿鼎記》 ( 梁朝偉、劉德華主演)",
+  "candidate_title": "【TVB主題曲MV】 始終會行運 |張國榮 Leslie Cheung 主唱| (無線電視劇集《鹿鼎記》主題曲) |   曲: 顧嘉煇 | 詞: 黃霑 | 《鹿鼎記》 ( 梁朝偉、劉德華主演)",
+  "candidate_singer": "",
+  "query": "始終會行運 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 華星唱片 Capital Artists Official Channel. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (【TVB主題曲MV】 始終會行運 |張國榮 Leslie Cheung 主唱| (無線電視劇集《鹿鼎記》主題曲) | 曲: 顧嘉煇 | 詞: 黃霑 | 《鹿鼎記》 ( 梁朝偉、劉德華主演) ~ 始終會行運)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "華星唱片 Capital Artists Official Channel"
+}

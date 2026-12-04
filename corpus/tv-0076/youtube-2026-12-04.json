@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0076",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=SEDoDBsIKIA",
+  "retrieved_at": "2026-12-04T09:00:06+00:00",
+  "sha256": "478806f54872e4775b9df1ea7ac53df057f3e95056894ae5da31f678ee20d743",
+  "page_title": "千王群英會(字幕版) 1981 詞黃霑 曲顧嘉煇 唱汪明荃",
+  "candidate_title": "千王群英會(字幕版) 1981 詞黃霑 曲顧嘉煇 唱汪明荃",
+  "candidate_singer": "",
+  "query": "千王群英會 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 忘了!忘不了. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (千王群英會 ~ 千王群英會)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "忘了!忘不了"
+}

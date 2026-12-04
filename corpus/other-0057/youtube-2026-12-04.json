@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0057",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=LIX_fQVytKI",
+  "retrieved_at": "2026-12-04T09:22:52+00:00",
+  "sha256": "fb99216eae8cc5c09221b66f2f3efd808b7363d4f04f88f161dcabfefded8be2",
+  "page_title": "甄妮《小姐宣言》1980 詞.黃霑 曲.水谷公生 編曲.顧嘉輝 ​日文原曲：《愛よいつまでも》（西城秀樹 1979)",
+  "candidate_title": "甄妮《小姐宣言》1980 詞.黃霑 曲.水谷公生 編曲.顧嘉輝 ​日文原曲：《愛よいつまでも》（西城秀樹 1979)",
+  "candidate_singer": "",
+  "query": "小姐宣言 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 忘了!忘不了. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (甄妮《小姐宣言》1980 詞.黃霑 曲.水谷公生 編曲.顧嘉輝 ​日文原曲：《愛よいつまでも》（西城秀樹 1979) ~ 小姐宣言)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "忘了!忘不了"
+}

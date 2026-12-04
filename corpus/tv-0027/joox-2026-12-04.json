@@ -1,0 +1,23 @@
+{
+  "song_id": "tv-0027",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/usiEPNyhfgtA+6xjeYWhIw==",
+  "retrieved_at": "2026-12-04T09:31:14+00:00",
+  "sha256": "f13b422043166273c692e65051b37314d2ac29292c643d8b934567732707d1fc",
+  "page_title": "強人 (cover: 羅文) (Live)",
+  "candidate_title": "強人 (cover: 羅文) (Live)",
+  "candidate_singer": "華術",
+  "query": "強人 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (強人 ~ 強人)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

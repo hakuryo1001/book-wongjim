@@ -1,0 +1,23 @@
+{
+  "song_id": "tv-0062",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/8C1QuxAndJy5IvAlXj5zYw==",
+  "retrieved_at": "2026-12-04T09:32:15+00:00",
+  "sha256": "2391aaea7c9dea60d2aca22bf0abc2008b5d1b04ce34b9bc5260f72978ab7a29",
+  "page_title": "做人愛自由",
+  "candidate_title": "做人愛自由",
+  "candidate_singer": "鄭少秋",
+  "query": "做人愛自由 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 93.0,
+  "reasons": [
+    "title 100 (做人愛自由 ~ 做人愛自由)",
+    "singer match"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

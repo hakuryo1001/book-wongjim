@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0031",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/_uE8K0jEIBik4v75sAijpQ==",
+  "retrieved_at": "2026-12-04T09:31:21+00:00",
+  "sha256": "95dfe73b748db5d07cabc67c4cc92de28a136410036e6c7792dc1c7a820cd0a1",
+  "page_title": "奮鬥 (非‧甄妮音樂會) (Live)",
+  "candidate_title": "奮鬥 (非‧甄妮音樂會) (Live)",
+  "candidate_singer": "甄妮",
+  "query": "奮鬥 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (奮鬥 ~ 奮鬥)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

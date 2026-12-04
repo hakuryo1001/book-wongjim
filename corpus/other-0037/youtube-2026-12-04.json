@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0037",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=CH9wJw5bolU",
+  "retrieved_at": "2026-12-04T09:21:53+00:00",
+  "sha256": "6d67936ab5e5644be0fd27a567ec020aa996a492bc2e15a1cb3d3a71bfa2c0df",
+  "page_title": "張武孝 Albert Cheung - 發你個財財",
+  "candidate_title": "張武孝 Albert Cheung - 發你個財財",
+  "candidate_singer": "",
+  "query": "發你個財財 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: AlbertCheungVEVO. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (張武孝 Albert Cheung - 發你個財財 ~ 發你個財財)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "AlbertCheungVEVO"
+}

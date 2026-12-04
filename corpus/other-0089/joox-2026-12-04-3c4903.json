@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0089",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/4PKN5jTX+AxEqP_4x2B+CA==",
+  "retrieved_at": "2026-12-04T09:43:52+00:00",
+  "sha256": "3c4903c5247d4196da3403f751d732fe2d8ab987e01e713686eef63aa28d0400",
+  "page_title": "仍然記得嗰一次 (Live)",
+  "candidate_title": "仍然記得嗰一次 (Live)",
+  "candidate_singer": "杜麗莎",
+  "query": "仍然記得嗰一次 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (仍然記得嗰一次 ~ 仍然記得嗰一次)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

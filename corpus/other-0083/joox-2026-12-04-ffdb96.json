@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0083",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/Oe9CvNY7HxhIBRbWUClwXA==",
+  "retrieved_at": "2026-12-04T09:43:44+00:00",
+  "sha256": "ffdb96f0f9ca174bcfdb3894f09da0b6b6d33588b8d5a57fae2991ae10dd682d",
+  "page_title": "惆悵舊歡如夢",
+  "candidate_title": "惆悵舊歡如夢",
+  "candidate_singer": "Renaissance Song Melody",
+  "query": "惆悵舊歡如夢 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (惆悵舊歡如夢 ~ 惆悵舊歡如夢)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

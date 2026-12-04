@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0053",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=fIXNFbEo4vM",
+  "retrieved_at": "2026-12-04T08:58:45+00:00",
+  "sha256": "7fa7e2706a46348952f369ce62bcad511f19f16199292ecc58b76c8274683fb3",
+  "page_title": "__汪明荃___用愛將心偷___hd720.MP4",
+  "candidate_title": "__汪明荃___用愛將心偷___hd720.MP4",
+  "candidate_singer": "",
+  "query": "用愛將心偷 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: Phan Dam. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (__汪明荃___用愛將心偷___hd720.MP4 ~ 用愛將心偷)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Phan Dam"
+}

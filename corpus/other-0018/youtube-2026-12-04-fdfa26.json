@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0018",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=3FQHNC5_dLM",
+  "retrieved_at": "2026-12-04T09:20:49+00:00",
+  "sha256": "0e9972584730288b8cfb516598da4ebcc8c74d59edcba604feb7fad9e8bf2e30",
+  "page_title": "李龍基 / 朱咪咪丨特別有型丨金曲滿天星演唱會",
+  "candidate_title": "李龍基 / 朱咪咪丨特別有型丨金曲滿天星演唱會",
+  "candidate_singer": "",
+  "query": "特別有型 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 環星音樂 / 環星娛樂 WSM Music HK. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (李龍基 / 朱咪咪丨特別有型丨金曲滿天星演唱會 ~ 特別有型)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "環星音樂 / 環星娛樂 WSM Music HK"
+}

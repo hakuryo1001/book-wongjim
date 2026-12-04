@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0170",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=yYKb_Zcscfg",
+  "retrieved_at": "2026-12-04T09:28:32+00:00",
+  "sha256": "acc6afa0520ee5d71649113f413ff5ddabecd0f084bef173dc24e5f46656c5ee",
+  "page_title": "紅燭淚 (1954年) - 紅線女 (原唱演繹 . 絕對經典)",
+  "candidate_title": "紅燭淚 (1954年) - 紅線女 (原唱演繹 . 絕對經典)",
+  "candidate_singer": "",
+  "query": "紅燭淚 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: Cantonesian. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (紅燭淚 ~ 紅燭淚)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Cantonesian"
+}

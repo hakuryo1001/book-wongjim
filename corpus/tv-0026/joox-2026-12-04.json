@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0026",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/7mdg02jnacIONbam2VyFsA==",
+  "retrieved_at": "2026-12-04T09:31:12+00:00",
+  "sha256": "5dcc3e3d49977ced4e5d41481c04b0d2dfc9f600ec7c7333f36519518e842177",
+  "page_title": "鱷魚淚(麗的電視劇\"鱷魚淚\"主題曲)",
+  "candidate_title": "鱷魚淚(麗的電視劇\"鱷魚淚\"主題曲)",
+  "candidate_singer": "袁麗嫦",
+  "query": "鱷魚淚 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (鱷魚淚 ~ 鱷魚淚)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

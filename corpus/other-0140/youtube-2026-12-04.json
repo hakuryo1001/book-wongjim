@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0140",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=MEJhMFrCruk",
+  "retrieved_at": "2026-12-04T09:27:08+00:00",
+  "sha256": "75e1f2b1c0a01302fe13b7639fc6f68017f38c93b4520c2868129b8a128d0c5e",
+  "page_title": "OT:お久しぶりね ST:浪子嬌娃/久違了",
+  "candidate_title": "OT:お久しぶりね ST:浪子嬌娃/久違了",
+  "candidate_singer": "",
+  "query": "浪子嬌娃 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: Initials AbBbC Initials MM. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (OT:お久しぶりね ST:浪子嬌娃/久違了 ~ 浪子嬌娃)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Initials AbBbC Initials MM"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0140",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/kKxdS4MjldPznyDcJkQW4Q==",
+  "retrieved_at": "2026-12-04T09:40:27+00:00",
+  "sha256": "5c412886a492f1324c188c02aa2c0839c1b8050104b36c1267433c6e817292e1",
+  "page_title": "迷",
+  "candidate_title": "迷",
+  "candidate_singer": "威廉",
+  "query": "迷 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (迷 ~ 迷)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

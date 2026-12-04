@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0164",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/dlxTJ3X6tBRexjHUGPvUHw==",
+  "retrieved_at": "2026-12-04T09:35:22+00:00",
+  "sha256": "21525fe9ea04feb7b8d95181842fa7238c6b2ae2f6b0775ae82b5614c989cf36",
+  "page_title": "留香曲 (cover: 鄭少秋) (完整版)",
+  "candidate_title": "留香曲 (cover: 鄭少秋) (完整版)",
+  "candidate_singer": "小不點-依然",
+  "query": "留香曲 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (留香曲 ~ 留香曲)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

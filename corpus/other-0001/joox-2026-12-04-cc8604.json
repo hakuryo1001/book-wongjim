@@ -1,0 +1,23 @@
+{
+  "song_id": "other-0001",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/dkKI3bKwHeUJFN7M7WLOUw==",
+  "retrieved_at": "2026-12-04T09:41:21+00:00",
+  "sha256": "cc8604ffca832715852bbe8dd4937cfb8d3169dce123a7adf1f4a081a4888dc9",
+  "page_title": "友誼萬歲",
+  "candidate_title": "友誼萬歲",
+  "candidate_singer": "李麗蕊",
+  "query": "友誼萬歲 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (友誼萬歲 ~ 友誼萬歲)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

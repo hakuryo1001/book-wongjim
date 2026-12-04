@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0172",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=V-_zwlbndMs",
+  "retrieved_at": "2026-12-04T09:28:38+00:00",
+  "sha256": "f95a0b544d61c5c1d377d75dadb0507b3ddb8b0832ec36cd17f17f8551cf0d6b",
+  "page_title": "葉蒨文　在夜裡寂靜時（1990）",
+  "candidate_title": "葉蒨文　在夜裡寂靜時（1990）",
+  "candidate_singer": "",
+  "query": "在夜裡寂靜時 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: Victor Wong. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (葉蒨文 在夜裡寂靜時（1990） ~ 在夜裡寂靜時)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Victor Wong"
+}

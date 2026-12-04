@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0160",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=SsJehdfpHRU",
+  "retrieved_at": "2026-12-04T09:19:40+00:00",
+  "sha256": "07141f8a8f7d41fa8985246b2bdfb6652e093858de5878104e9cb0cdd0a07b95",
+  "page_title": "Andy Lau (劉德華) - Zui Ai Shanghai Tan (最愛上海灘) | Chinese Style Cover by FM Station",
+  "candidate_title": "Andy Lau (劉德華) - Zui Ai Shanghai Tan (最愛上海灘) | Chinese Style Cover by FM Station",
+  "candidate_singer": "",
+  "query": "最愛上海灘 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: FM Station. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (Andy Lau (劉德華) - Zui Ai Shanghai Tan (最愛上海灘) | Chinese Style Cover by FM Station ~ 最愛上海灘)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "FM Station"
+}

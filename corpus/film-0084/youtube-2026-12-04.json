@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0084",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=jq4XlZvTSFk",
+  "retrieved_at": "2026-12-04T09:15:45+00:00",
+  "sha256": "1fa27c628fa4b81ab3259c120d882b65dcbf0e91e4a3c8e1ee36731e228c964a",
+  "page_title": "鍾鎮濤 Kenny Bee - 讓一切隨風【字幕歌詞】Cantonese Jyutping Lyrics I 1987年《聽濤》專輯",
+  "candidate_title": "鍾鎮濤 Kenny Bee - 讓一切隨風【字幕歌詞】Cantonese Jyutping Lyrics I 1987年《聽濤》專輯",
+  "candidate_singer": "",
+  "query": "讓一切隨風 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: NKstudio73. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (鍾鎮濤 Kenny Bee - 讓一切隨風【字幕歌詞】Cantonese Jyutping Lyrics I 1987年《聽濤》專輯 ~ 讓一切隨風)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "NKstudio73"
+}

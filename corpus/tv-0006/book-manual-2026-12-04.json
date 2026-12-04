@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0006",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0006",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "79986ae60b7793efa3cdbb75f9f8ebb824dc0f226bb304e0ac2b6368d4397704",
+  "page_title": "當你見到天上星星",
+  "candidate_title": "當你見到天上星星",
+  "candidate_singer": "",
+  "query": "當你見到天上星星",
+  "text": "當你見到天上星星　可有想起我\n可有記得當年我的臉　曾為你更比星星笑得多\n當你記起當年往事　你又會如何\n可會輕輕淒然歎喟　懷念我在你心中照耀過\n\n我像那銀河星星　讓你默默愛過\n—更讓那柔柔光輝　為你解痛楚\n\n當你見到光明星星　請你想想起我\n當你見到星河燦爛　求你在心中記住我",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (當你見到天上星星 ~ 當你見到天上星星)"
+  ]
+}

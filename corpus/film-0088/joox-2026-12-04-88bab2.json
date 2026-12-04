@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0088",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/SlZ3zo53XU55NVxTM_pLNA==",
+  "retrieved_at": "2026-12-04T09:38:54+00:00",
+  "sha256": "88bab24b507d21b18f314d916207b5ba88d7c493a8fd8847dfec26905819fbb9",
+  "page_title": "猛龍過江",
+  "candidate_title": "猛龍過江",
+  "candidate_singer": "鄭錦昌",
+  "query": "過江 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (猛龍過江 ~ 過江)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

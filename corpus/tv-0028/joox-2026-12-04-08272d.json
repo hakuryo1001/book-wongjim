@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0028",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/a7s9jOVtIZUpkxWilUwS9g==",
+  "retrieved_at": "2026-12-04T09:31:16+00:00",
+  "sha256": "08272d230bb17500acedfb8cbd38565f4bb5f9bb34c7b38c6b4e4d8fa7d812a8",
+  "page_title": "倚天屠龍記",
+  "candidate_title": "倚天屠龍記",
+  "candidate_singer": "鄭少秋",
+  "query": "倚天屠龍記 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (倚天屠龍記 ~ 倚天屠龍記)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

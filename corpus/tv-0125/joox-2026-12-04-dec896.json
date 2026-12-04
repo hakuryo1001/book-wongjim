@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0125",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/reGlqPnaiLh+8c1f4WsLkA==",
+  "retrieved_at": "2026-12-04T09:34:08+00:00",
+  "sha256": "dec8960cd72310fb16137c1424b1fc49cab1c0f5734ab97c1f17286d28df6b69",
+  "page_title": "留下我美夢 (港風女聲版)",
+  "candidate_title": "留下我美夢 (港風女聲版)",
+  "candidate_singer": "嘉欣",
+  "query": "留下我美夢 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (留下我美夢 ~ 留下我美夢)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

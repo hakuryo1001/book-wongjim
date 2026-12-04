@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0050",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/nyDPnUbDuUU5TkcppcgTYg==",
+  "retrieved_at": "2026-12-04T09:42:46+00:00",
+  "sha256": "ed825ef0a389e28d32887dc22a9bf65ffb2d7b2ecde7d3604e60cc521ff4e86b",
+  "page_title": "舊侶難忘",
+  "candidate_title": "舊侶難忘",
+  "candidate_singer": "顧嘉煇",
+  "query": "舊侶難忘 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (舊侶難忘 ~ 舊侶難忘)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0065",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=f_NQYO47QmA",
+  "retrieved_at": "2026-12-04T09:23:19+00:00",
+  "sha256": "46539466b81470645ffbe8c83e29e35f32392632bfa647c1bae31637dc7d4af8",
+  "page_title": "金曲重溫: 雷安娜 痴心再會期 1981 4K",
+  "candidate_title": "金曲重溫: 雷安娜 痴心再會期 1981 4K",
+  "candidate_singer": "",
+  "query": "痴心再會期 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: 金曲重溫 Golden songs. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (金曲重溫: 雷安娜 痴心再會期 1981 4K ~ 痴心再會期)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "金曲重溫 Golden songs"
+}

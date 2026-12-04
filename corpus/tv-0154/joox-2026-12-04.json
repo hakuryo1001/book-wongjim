@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0154",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/XYBCe86dFlyy_Bt+SDXX2Q==",
+  "retrieved_at": "2026-12-04T09:35:02+00:00",
+  "sha256": "f260558eec168b598dcff10731919cbd3e6565c734a290e4191bda33284b3938",
+  "page_title": "笑看風雲 (DJ沈念版)",
+  "candidate_title": "笑看風雲 (DJ沈念版)",
+  "candidate_singer": "黄后",
+  "query": "笑看風雲 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (笑看風雲 ~ 笑看風雲)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

@@ -1,0 +1,23 @@
+{
+  "song_id": "film-0120",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/r04i7lIC2kpeY+BuhoTXDg==",
+  "retrieved_at": "2026-12-04T09:39:52+00:00",
+  "sha256": "3e002c9d1e27c6a6493b6e3dbeeaced0dcc62b50b29bd434dad557e7ad87bae8",
+  "page_title": "長路漫漫伴你闖 (煙嗓版)",
+  "candidate_title": "長路漫漫伴你闖 (煙嗓版)",
+  "candidate_singer": "湫的歌",
+  "query": "長路漫漫伴你闖 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (長路漫漫伴你闖 ~ 長路漫漫伴你闖)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0108",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/RyKcKhwGWv0C2GtUkP_oJA==",
+  "retrieved_at": "2026-12-04T09:44:26+00:00",
+  "sha256": "c236266360e7b5a15f0a0bb4a3aaf5c1ffe3a08c8dd75f7b23af3e155ba75a38",
+  "page_title": "情話",
+  "candidate_title": "情話",
+  "candidate_singer": "鄧麗君",
+  "query": "情話 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (情話 ~ 情話)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

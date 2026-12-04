@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0010",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0010",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "ca0824731ca3dd92b7e3ae5057e33b4306b1625f08edc46c986ba447f1b85604",
+  "page_title": "神鵰俠侶",
+  "candidate_title": "神鵰俠侶",
+  "candidate_singer": "",
+  "query": "神鵰俠侶",
+  "text": "（女聲合唱）神鵰俠侶 英名世垂\n（男獨） 問世間幾許 俠客胸襟熱血之軀\n問世間多少 情人到死誓相隨 能死生相許\n（女聲合唱）神鵰 俠侶 啊～啊～啊～\n（男獨） 神鵰 俠侶 千秋萬世推許 啊～啊～\n楊過 小龍女 到死誓相隨 願死生相許\n（女聲合唱）啊～啊～啊～啊～啊～啊～\n（男女合唱）神鵰俠侶 千秋萬世推許 楊過 小龍女\n到死誓相隨 行俠仗義名垂",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (神鵰俠侶 ~ 神鵰俠侶)"
+  ]
+}

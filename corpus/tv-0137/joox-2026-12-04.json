@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0137",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/FklDblPGVGejPRIH9P0n5A==",
+  "retrieved_at": "2026-12-04T09:34:29+00:00",
+  "sha256": "11063bf0236524225c57215c274b8828867bea14b1b2c3a36c5e84ace5143bf3",
+  "page_title": "未了緣 (無線電視劇 \"名門\" 主題曲)",
+  "candidate_title": "未了緣 (無線電視劇 \"名門\" 主題曲)",
+  "candidate_singer": "呂方",
+  "query": "未了緣 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (未了緣 ~ 未了緣)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

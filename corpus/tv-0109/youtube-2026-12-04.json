@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0109",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=M0N3aW9Q5F4",
+  "retrieved_at": "2026-12-04T09:02:14+00:00",
+  "sha256": "17ad0533b336c1ea6ec44140480d5677ac79cd45f685206736f37defdcb8ad14",
+  "page_title": "【TVB主題曲MV】交出我的心 | 梅艷芳 Anita Mui 主唱| (無線電視劇集《警花出更》主題曲)|  曲: 顧嘉煇 | 詞: 黃霑 | 《警花出更》 ( 鄭裕玲、石修、馮淬帆主演)",
+  "candidate_title": "【TVB主題曲MV】交出我的心 | 梅艷芳 Anita Mui 主唱| (無線電視劇集《警花出更》主題曲)|  曲: 顧嘉煇 | 詞: 黃霑 | 《警花出更》 ( 鄭裕玲、石修、馮淬帆主演)",
+  "candidate_singer": "",
+  "query": "交出我的心 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 華星唱片 Capital Artists Official Channel. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (【TVB主題曲MV】交出我的心 | 梅艷芳 Anita Mui 主唱| (無線電視劇集《警花出更》主題曲)| 曲: 顧嘉煇 | 詞: 黃霑 | 《警花出更》 ( 鄭裕玲、石修、馮淬帆主演) ~ 交出我的心)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "華星唱片 Capital Artists Official Channel"
+}

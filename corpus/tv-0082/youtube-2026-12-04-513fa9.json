@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0082",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=aGvSyYhZUZQ",
+  "retrieved_at": "2026-12-04T09:00:30+00:00",
+  "sha256": "fb2a6e0872f0191cf8b7ffa87b6c73e1a6abaeecc8c3aa326aec356ccda8411d",
+  "page_title": "金曲重溫: 關菊英 付上千萬倍 1982 4K Remastered",
+  "candidate_title": "金曲重溫: 關菊英 付上千萬倍 1982 4K Remastered",
+  "candidate_singer": "",
+  "query": "付上千萬倍 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: 金曲重溫 Golden songs. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (金曲重溫: 關菊英 付上千萬倍 1982 4K Remastered ~ 付上千萬倍)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "金曲重溫 Golden songs"
+}

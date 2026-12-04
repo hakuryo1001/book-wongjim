@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0020",
+  "source": "wikipedia",
+  "kind": "locator",
+  "url": "https://zh.wikipedia.org/wiki/%E6%B5%AA%E6%B7%98%E6%B2%99",
+  "retrieved_at": "2026-12-04T08:25:53+00:00",
+  "sha256": "e736cc7569553834a065428a8fe9562b36a46fc3abb6ba84e04488d19ac4e717",
+  "page_title": "浪淘沙",
+  "candidate_title": "浪淘沙",
+  "candidate_singer": "",
+  "query": "浪淘沙",
+  "text": null,
+  "status_code": 200,
+  "note": "Locator only. The article body was not stored. Wikipedia's Action API is disallowed by robots.txt, so this is an article-title lookup.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (浪淘沙 ~ 浪淘沙)"
+  ]
+}

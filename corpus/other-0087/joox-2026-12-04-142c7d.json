@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0087",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/aeIm3J5p+hvqFOzH0W+F1A==",
+  "retrieved_at": "2026-12-04T09:43:49+00:00",
+  "sha256": "142c7d8041e0159240f2069d7d79fb4dab30b140e4789ff470d2b420833d5ba1",
+  "page_title": "曇花",
+  "candidate_title": "曇花",
+  "candidate_singer": "羅文",
+  "query": "曇花 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (曇花 ~ 曇花)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

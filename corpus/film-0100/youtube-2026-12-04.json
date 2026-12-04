@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0100",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=VZ3JI1NeGK8",
+  "retrieved_at": "2026-12-04T09:16:41+00:00",
+  "sha256": "a46f3bdd38dcbd5c4b3c229b77a7e6a23b15fe1c10d2d48622ac3be9972f3686",
+  "page_title": "甄楚倩 ~ 蒲公英之歌 電影《喋血街頭》主題曲 1990",
+  "candidate_title": "甄楚倩 ~ 蒲公英之歌 電影《喋血街頭》主題曲 1990",
+  "candidate_singer": "",
+  "query": "蒲公英之歌 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: Platinum and Gold. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (甄楚倩 ~ 蒲公英之歌 電影《喋血街頭》主題曲 1990 ~ 蒲公英之歌)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Platinum and Gold"
+}

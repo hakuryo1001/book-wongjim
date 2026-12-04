@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0164",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/H8KCHK7HMDBiUa2eUqo7UA==",
+  "retrieved_at": "2026-12-04T09:41:11+00:00",
+  "sha256": "1ad4f3ad5c036c366e4fcb9470d88cbacd00c59e40828480f5a5b0c8ef2c7396",
+  "page_title": "兩個世界",
+  "candidate_title": "兩個世界",
+  "candidate_singer": "楊小壯",
+  "query": "兩個世界 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (兩個世界 ~ 兩個世界)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

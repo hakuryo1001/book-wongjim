@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0059",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/THDmk1YGf+AcllfFLjmpLw==",
+  "retrieved_at": "2026-12-04T09:37:59+00:00",
+  "sha256": "1aa221d691f0ad961ac6e9221068ee1a901dcfd82fbde35086e556c04b821c45",
+  "page_title": "傾國傾城",
+  "candidate_title": "傾國傾城",
+  "candidate_singer": "莫文蔚",
+  "query": "傾國傾城 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (傾國傾城 ~ 傾國傾城)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

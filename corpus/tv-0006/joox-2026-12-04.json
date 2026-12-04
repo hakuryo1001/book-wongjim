@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0006",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/eOvmNcmsDR0SyYfkOAIveg==",
+  "retrieved_at": "2026-12-04T09:30:38+00:00",
+  "sha256": "e5465f3db49ef945d58b60cddc83b16b52907bbb5b5805b970e154dfa07e4743",
+  "page_title": "當你見到天上星星 (Live版伴奏)",
+  "candidate_title": "當你見到天上星星 (Live版伴奏)",
+  "candidate_singer": "黃霑",
+  "query": "當你見到天上星星 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (當你見到天上星星 ~ 當你見到天上星星)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0039",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=z5IiC1ggQkk",
+  "retrieved_at": "2026-12-04T09:22:00+00:00",
+  "sha256": "d56a84009b87b6748e597389288df29ca56eb728427b4cb0275b7733643a7c85",
+  "page_title": "一生享有真愛",
+  "candidate_title": "一生享有真愛",
+  "candidate_singer": "",
+  "query": "一生享有真愛 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: 陳麗斯 - Topic. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (一生享有真愛 ~ 一生享有真愛)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "陳麗斯 - Topic"
+}

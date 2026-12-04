@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0103",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/S36D1nsLb469dsa46AXFeg==",
+  "retrieved_at": "2026-12-04T09:39:21+00:00",
+  "sha256": "e6975d4e5e6237b011628270ca4dbcd07c34704fa5246b3ce8b9bccbf035dd45",
+  "page_title": "十里平湖",
+  "candidate_title": "十里平湖",
+  "candidate_singer": "黃霑",
+  "query": "十里平湖 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (十里平湖 ~ 十里平湖)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

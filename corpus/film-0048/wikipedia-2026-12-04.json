@@ -1,0 +1,20 @@
+{
+  "song_id": "film-0048",
+  "source": "wikipedia",
+  "kind": "locator",
+  "url": "https://zh.wikipedia.org/wiki/%E7%A6%8F%E6%98%9F%E9%AB%98%E7%85%A7",
+  "retrieved_at": "2026-12-04T08:46:53+00:00",
+  "sha256": "fa6956cf2bd68ba01bfc3b7353c82d3df4f746a16f34f6c7f15c087eae77b491",
+  "page_title": "福星高照",
+  "candidate_title": "福星高照",
+  "candidate_singer": "",
+  "query": "福星高照",
+  "text": null,
+  "status_code": 200,
+  "note": "Locator only. The article body was not stored. Wikipedia's Action API is disallowed by robots.txt, so this is an article-title lookup.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (福星高照 ~ 福星高照)"
+  ]
+}

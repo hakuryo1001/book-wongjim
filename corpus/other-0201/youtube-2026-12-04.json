@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0201",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=kFeruWbqxx0",
+  "retrieved_at": "2026-12-04T09:29:45+00:00",
+  "sha256": "5dfa03e7dffc1886df66ac7fa70227329df5631d978845c043f02a2937873860",
+  "page_title": "鄭秀文 Sammi Cheng - 真心多愛幾天 (Official Music Video)",
+  "candidate_title": "鄭秀文 Sammi Cheng - 真心多愛幾天 (Official Music Video)",
+  "candidate_singer": "",
+  "query": "真心多愛幾天 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 華星唱片 Capital Artists Official Channel. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (鄭秀文 Sammi Cheng - 真心多愛幾天 (Official Music Video) ~ 真心多愛幾天)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "華星唱片 Capital Artists Official Channel"
+}

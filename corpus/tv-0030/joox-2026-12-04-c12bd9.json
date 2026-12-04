@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0030",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/LA7WjfN86xhPV3fADDRAqw==",
+  "retrieved_at": "2026-12-04T09:31:19+00:00",
+  "sha256": "c12bd98a9d2b9b3ea9c8e6f0d87565ce6d59ca0b986129265f1e2c508e34e948",
+  "page_title": "情未了",
+  "candidate_title": "情未了",
+  "candidate_singer": "周慧敏",
+  "query": "情未了 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (情未了 ~ 情未了)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

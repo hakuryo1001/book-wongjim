@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0070",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=Q1n3P-Jb4sc",
+  "retrieved_at": "2026-12-04T09:23:40+00:00",
+  "sha256": "6e2b3f9f116bc39f9a1222526edab5103c857fbd4f9819d98b634f0a05988271",
+  "page_title": "林子祥【夜來香 1981】(歌詞MV)(1080p)(作曲：黎錦光)(填詞：黃霑)電影《鬼馬智多星》插曲(George Lam)",
+  "candidate_title": "林子祥【夜來香 1981】(歌詞MV)(1080p)(作曲：黎錦光)(填詞：黃霑)電影《鬼馬智多星》插曲(George Lam)",
+  "candidate_singer": "",
+  "query": "夜來香 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 沿途有你 2. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (林子祥【夜來香 1981】(歌詞MV)(1080p)(作曲：黎錦光)(填詞：黃霑)電影《鬼馬智多星》插曲(George Lam) ~ 夜來香)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "沿途有你 2"
+}

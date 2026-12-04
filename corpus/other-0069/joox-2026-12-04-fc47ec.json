@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0069",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/KvTIfFXx_DTekNRo7kh9cg==",
+  "retrieved_at": "2026-12-04T09:43:19+00:00",
+  "sha256": "fc47ecfc55571146e6a21ea24c0e2d98bfd7d479a111874bc41af288845f2654",
+  "page_title": "愛的音訊",
+  "candidate_title": "愛的音訊",
+  "candidate_singer": "Patrick",
+  "query": "愛的音訊 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (愛的音訊 ~ 愛的音訊)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

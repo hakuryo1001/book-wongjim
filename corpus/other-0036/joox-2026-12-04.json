@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0036",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/7n8RlnAMGc+APv3FzZXq1w==",
+  "retrieved_at": "2026-12-04T09:42:21+00:00",
+  "sha256": "511ae08be66a3a9b59a8155cb85a6ae375baf0259e326b8a9cc4fd27a2094e64",
+  "page_title": "我愛的人在那方",
+  "candidate_title": "我愛的人在那方",
+  "candidate_singer": "陳浩光",
+  "query": "我愛的人在那方 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (我愛的人在那方 ~ 我愛的人在那方)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

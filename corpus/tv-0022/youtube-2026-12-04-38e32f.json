@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0022",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=FMr-j830vNo",
+  "retrieved_at": "2026-12-04T08:56:49+00:00",
+  "sha256": "2c46124d5b287ec102e888b8cc7ab397fa2480e7fb5240ce576e6f12e7e63e0c",
+  "page_title": "羅文【家變 1977】(歌詞MV)(1080p)(作曲：顧嘉煇)(填詞：黃霑)電視劇《家變》主題曲(Roman Tam)",
+  "candidate_title": "羅文【家變 1977】(歌詞MV)(1080p)(作曲：顧嘉煇)(填詞：黃霑)電視劇《家變》主題曲(Roman Tam)",
+  "candidate_singer": "",
+  "query": "家變 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 沿途有你 2. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (羅文【家變 1977】(歌詞MV)(1080p)(作曲：顧嘉煇)(填詞：黃霑)電視劇《家變》主題曲(Roman Tam) ~ 家變)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "沿途有你 2"
+}

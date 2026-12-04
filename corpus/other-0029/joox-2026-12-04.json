@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0029",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/+41q0L2_UZsgidzoMU0NGw==",
+  "retrieved_at": "2026-12-04T09:42:12+00:00",
+  "sha256": "42ff8aae1feb5b177e09fa745f504655e65862086c2c4e4b9c12c0ebb77b8843",
+  "page_title": "心底的一句話",
+  "candidate_title": "心底的一句話",
+  "candidate_singer": "陳秋霞",
+  "query": "心底的一句話 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (心底的一句話 ~ 心底的一句話)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

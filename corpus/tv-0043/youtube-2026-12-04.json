@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0043",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=HyFQSdlsdas",
+  "retrieved_at": "2026-12-04T08:58:10+00:00",
+  "sha256": "c3b30c0ac8b0b99fc33a4cba2a857725d779a69edf126fa8eec59ed8f7c2ebde",
+  "page_title": "撲蝶 1980 京華春夢.插曲 詞.黃霑 曲.顧家煇 唱.汪明荃 (想聽撲蝶.音樂版 請到下面連結)",
+  "candidate_title": "撲蝶 1980 京華春夢.插曲 詞.黃霑 曲.顧家煇 唱.汪明荃 (想聽撲蝶.音樂版 請到下面連結)",
+  "candidate_singer": "",
+  "query": "撲蝶 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 忘了!忘不了. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (撲蝶 1980 京華春夢.插曲 詞.黃霑 曲.顧家煇 唱.汪明荃 (想聽撲蝶.音樂版 請到下面連結) ~ 撲蝶)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "忘了!忘不了"
+}

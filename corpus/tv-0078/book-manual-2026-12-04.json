@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0078",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0078",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "0ddf4a96fda80ef7f4f79fa8d317c57a9240bcc798b2365ece01b9989c689cc3",
+  "page_title": "快樂自由歌",
+  "candidate_title": "快樂自由歌",
+  "candidate_singer": "",
+  "query": "快樂自由歌",
+  "text": "天賜給我大好身手 天性生我熱愛自由\n一切不理亦不擔憂 一世絕未有話愁\n想要盡歡我就嗒杯酒 想要食飽我就咬饅頭\n天冧地崩照樣好輕鬆 一切事實都睇透\n\n開心笑完又笑 點樣都無我收\n無也快樂 有也快樂 乜都由佢無恨愁\n啱咩？我就留下去 否則即刻擰頭\n見也快樂 散也快樂 皆因一切有自由\n\n管佢係冬與夏春兼秋 只要係歡暢就乜都夠\n得快樂且快樂乜都假 只要自在與自由\n\n一切不理亦不擔憂 一世絕未有話愁",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (快樂自由歌 ~ 快樂自由歌)"
+  ]
+}

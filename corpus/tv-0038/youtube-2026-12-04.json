@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0038",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=9lhs7mr66CA",
+  "retrieved_at": "2026-12-04T08:57:49+00:00",
+  "sha256": "cf1daace40fa165f1caa28050645566e1338a430d8bd39a4c1efb3dccbe3c8ea",
+  "page_title": "電影竊聽風雲3插曲： 風雲  作詞：黃霑",
+  "candidate_title": "電影竊聽風雲3插曲： 風雲  作詞：黃霑",
+  "candidate_singer": "",
+  "query": "風雲 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: Blue ice. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (電影竊聽風雲3插曲： 風雲 作詞：黃霑 ~ 風雲)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Blue ice"
+}

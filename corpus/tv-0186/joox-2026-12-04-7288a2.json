@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0186",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/5OtzXW0zYhKVrftMVYYmfA==",
+  "retrieved_at": "2026-12-04T09:36:02+00:00",
+  "sha256": "7288a2e9a25fdf4993e09186369990df745958b4591e9e317354fc1107d2f407",
+  "page_title": "清平調 (钢琴曲) (鋼琴曲)",
+  "candidate_title": "清平調 (钢琴曲) (鋼琴曲)",
+  "candidate_singer": "文武貝",
+  "query": "清平調 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (清平調 ~ 清平調)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

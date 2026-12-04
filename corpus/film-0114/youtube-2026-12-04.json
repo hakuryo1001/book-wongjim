@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0114",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=9W5Koy2xBlU",
+  "retrieved_at": "2026-12-04T09:17:23+00:00",
+  "sha256": "ebd845d5cde74fed71964b6af72d9d43ed4fc9256e68d344023b3324920301ef",
+  "page_title": "Salute梅姐《何日》再共一次醉 倫永亮唱+曲 黄霑詞",
+  "candidate_title": "Salute梅姐《何日》再共一次醉 倫永亮唱+曲 黄霑詞",
+  "candidate_singer": "",
+  "query": "何日 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 忘了!忘不了. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (Salute梅姐《何日》再共一次醉 倫永亮唱+曲 黄霑詞 ~ 何日)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "忘了!忘不了"
+}

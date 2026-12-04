@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0058",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/x+wXBmY2jb5WmXrHp625PQ==",
+  "retrieved_at": "2026-12-04T09:37:57+00:00",
+  "sha256": "f5faf0bb382493a90e1775421161695df527f778aeb9b4c2ac811f834f70c08c",
+  "page_title": "不夜城",
+  "candidate_title": "不夜城",
+  "candidate_singer": "汪蘇瀧",
+  "query": "不夜城 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (不夜城 ~ 不夜城)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

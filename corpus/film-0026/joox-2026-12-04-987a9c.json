@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0026",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/kCl5JEVgyFjfUhQI+gnsHQ==",
+  "retrieved_at": "2026-12-04T09:37:03+00:00",
+  "sha256": "987a9c593c0bc4b422538696734234d94e692e8bb80fe308a22055b8307a9d93",
+  "page_title": "點解手牽手 (cover: 韋綺姍) (完整版)",
+  "candidate_title": "點解手牽手 (cover: 韋綺姍) (完整版)",
+  "candidate_singer": "連連順景",
+  "query": "點解手牽手 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (點解手牽手 ~ 點解手牽手)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

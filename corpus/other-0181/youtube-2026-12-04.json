@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0181",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=EexrnPGo_B0",
+  "retrieved_at": "2026-12-04T09:29:06+00:00",
+  "sha256": "a7971bb98765040ee0ff5669368a6a6b324c8775d1343406e67c8242c8a43a51",
+  "page_title": "譚又銘 - 終於找到LOVE (1992) | 流行經典50年",
+  "candidate_title": "譚又銘 - 終於找到LOVE (1992) | 流行經典50年",
+  "candidate_singer": "",
+  "query": "終於找到LOVE 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 香港流行經典金曲榜. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (譚又銘 - 終於找到LOVE (1992) | 流行經典50年 ~ 終於找到LOVE)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "香港流行經典金曲榜"
+}

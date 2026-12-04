@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0138",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=hG3m46vnQkc",
+  "retrieved_at": "2026-12-04T09:27:04+00:00",
+  "sha256": "154ea0a0f73084b8515ec1b8630e387781080a6c90ce85e12b5c36f60baddab2",
+  "page_title": "中國夢 - 羅文",
+  "candidate_title": "中國夢 - 羅文",
+  "candidate_singer": "",
+  "query": "中國夢 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: JuneFourth1989. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (中國夢 ~ 中國夢)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "JuneFourth1989"
+}

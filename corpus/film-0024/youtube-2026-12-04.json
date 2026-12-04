@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0024",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=mrfl0DIzljY",
+  "retrieved_at": "2026-12-04T09:12:22+00:00",
+  "sha256": "39b4b634c70e4fa0c9c351c2caca01a84aa35bf041dee5ccce34aba27da5e78f",
+  "page_title": "黃凱芹 Christopher Wong - 《今天我非常寂寞》 [官方完整版 OFFICIAL MV]",
+  "candidate_title": "黃凱芹 Christopher Wong - 《今天我非常寂寞》 [官方完整版 OFFICIAL MV]",
+  "candidate_singer": "",
+  "query": "今天我滿懷寂寞 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: Neway Star Official Channel. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (黃凱芹 Christopher Wong - 《今天我非常寂寞》 [官方完整版 OFFICIAL MV] ~ 今天我非常寂寞)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Neway Star Official Channel"
+}

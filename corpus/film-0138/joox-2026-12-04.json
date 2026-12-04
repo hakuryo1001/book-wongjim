@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0138",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/R6Tni_ezA1UKzlUtO5iMFw==",
+  "retrieved_at": "2026-12-04T09:40:24+00:00",
+  "sha256": "628ffad1786ef58ceb83d1030a2fa8e0786d2128bf750df41a1af070cc6a599c",
+  "page_title": "留戀",
+  "candidate_title": "留戀",
+  "candidate_singer": "周慧敏",
+  "query": "留戀 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (留戀 ~ 留戀)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

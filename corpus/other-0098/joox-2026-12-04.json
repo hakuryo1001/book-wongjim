@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0098",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/utrSxmaQDQxdO+B6RCeViQ==",
+  "retrieved_at": "2026-12-04T09:44:08+00:00",
+  "sha256": "09a428b93451a0dae811e48c5470df4eda6117cc0837449c2aff2c300c38cf34",
+  "page_title": "童年",
+  "candidate_title": "童年",
+  "candidate_singer": "蔡國權",
+  "query": "童年 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (童年 ~ 童年)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

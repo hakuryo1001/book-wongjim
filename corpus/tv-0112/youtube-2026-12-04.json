@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0112",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=hBIKiw-heag",
+  "retrieved_at": "2026-12-04T09:02:25+00:00",
+  "sha256": "3736755c0e31bddd5632b426275dd162f405c7e8d7419a3722c455922f0df6e1",
+  "page_title": "羅文【同途萬里人 1983】(歌詞MV)(1080p)(作曲：喜多郎)(填詞：黃霑)電視片集《絲綢之路》主題曲(Roman Tam)",
+  "candidate_title": "羅文【同途萬里人 1983】(歌詞MV)(1080p)(作曲：喜多郎)(填詞：黃霑)電視片集《絲綢之路》主題曲(Roman Tam)",
+  "candidate_singer": "",
+  "query": "同途萬里人 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 沿途有你 2. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (羅文【同途萬里人 1983】(歌詞MV)(1080p)(作曲：喜多郎)(填詞：黃霑)電視片集《絲綢之路》主題曲(Roman Tam) ~ 同途萬里人)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "沿途有你 2"
+}

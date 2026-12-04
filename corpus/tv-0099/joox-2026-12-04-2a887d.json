@@ -1,0 +1,23 @@
+{
+  "song_id": "tv-0099",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/vTepRMEZHI9H3hzZwNyWsQ==",
+  "retrieved_at": "2026-12-04T09:33:21+00:00",
+  "sha256": "2a887d4f56002808734a3ca6cfd1532c5e7e0c14b82ebc8d8d358057ae30a802",
+  "page_title": "愛定你一個 (非‧甄妮音樂會) (Live)",
+  "candidate_title": "愛定你一個 (非‧甄妮音樂會) (Live)",
+  "candidate_singer": "甄妮",
+  "query": "愛定你一個 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 93.0,
+  "reasons": [
+    "title 100 (愛定你一個 ~ 愛定你一個)",
+    "singer match"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

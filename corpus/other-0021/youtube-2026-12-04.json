@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0021",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=Ca1lnIDHM5g",
+  "retrieved_at": "2026-12-04T09:20:59+00:00",
+  "sha256": "198192d85785db3e1521d2de198181537f98541e389909dd962f39fd43e14fa1",
+  "page_title": "四朵金花 - 歡笑樂園開心地 [粵] (Sing-along)",
+  "candidate_title": "四朵金花 - 歡笑樂園開心地 [粵] (Sing-along)",
+  "candidate_singer": "",
+  "query": "歡笑樂園開心地 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: Sing Along. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (四朵金花 - 歡笑樂園開心地 [粵] (Sing-along) ~ 歡笑樂園開心地)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Sing Along"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0071",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=euI3sbJ56Z8",
+  "retrieved_at": "2026-12-04T08:59:49+00:00",
+  "sha256": "c0a756b8844670038632cdb330514004559d63a7dacdabaf3e964ad03967d5ea",
+  "page_title": "未了情 (無綫電視劇《相愛又如何》主題曲)",
+  "candidate_title": "未了情 (無綫電視劇《相愛又如何》主題曲)",
+  "candidate_singer": "",
+  "query": "未了情 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: Cally Kwong - Topic. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (未了情 ~ 未了情)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Cally Kwong - Topic"
+}

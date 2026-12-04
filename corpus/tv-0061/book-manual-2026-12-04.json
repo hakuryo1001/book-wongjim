@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0061",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0061",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "86d7fe81e5d90bf3ef4f8c9953c49a29e50edd427b6f5d32511012a18f2c6958",
+  "page_title": "難忍別離淚",
+  "candidate_title": "難忍別離淚",
+  "candidate_singer": "",
+  "query": "難忍別離淚",
+  "text": "人間因何有別離　勾起愛人熱淚\n情癡應要 從此相守  卻為何也未能聚\n\n問蒼天因何有別離　不許愛人共聚\n誰不牽掛　誰想分開　試問誰愛別離淚\n\n未願分 卻是難再聚　未盡歡　笑內還有淚\n就算他朝重逢 可以再會你　此刻人唏噓\n\n問多少英雄癡心漢　不想愛人共聚\n能忍一切人間悲哀  卻是難忍別離淚\n\n未願分 卻是難再聚  未盡歡 笑內還有淚\n就算他朝重逢 可以再會你　此刻人唏噓\n\n問多少英雄癡心漢　不想愛人共聚\n能忍一切人間悲哀  卻是難忍別離淚\n能忍一切人間悲哀　卻是難忍別離淚",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (難忍別離淚 ~ 難忍別離淚)"
+  ]
+}

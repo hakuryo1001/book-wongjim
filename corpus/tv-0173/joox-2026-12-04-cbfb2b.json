@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0173",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/nCpZl2KgAOXKWV9qogQCTg==",
+  "retrieved_at": "2026-12-04T09:35:39+00:00",
+  "sha256": "cbfb2bb7fe60b0139057f61b89df61aa3e56fe1c05d7553a41b0d2fca4bb6014",
+  "page_title": "難得有你",
+  "candidate_title": "難得有你",
+  "candidate_singer": "張振宇",
+  "query": "難得有你 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (難得有你 ~ 難得有你)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

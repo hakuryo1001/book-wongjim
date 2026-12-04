@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0067",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=YRW6bJBd9hk",
+  "retrieved_at": "2026-12-04T09:14:47+00:00",
+  "sha256": "77c63dfb3bbe3b11b8310869ec3fc4fa9a81e96fe20b055b94560357ab67c2ee",
+  "page_title": "【無出碟?!?】呂方 - 小河之歌 (國) (電影《南北少林》插曲) (1986)",
+  "candidate_title": "【無出碟?!?】呂方 - 小河之歌 (國) (電影《南北少林》插曲) (1986)",
+  "candidate_singer": "",
+  "query": "小河之歌 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: CapitalArtistsFAN 華星無出碟歌曲記錄. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (【無出碟?!?】呂方 - 小河之歌 (國) (電影《南北少林》插曲) (1986) ~ 小河之歌)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "CapitalArtistsFAN 華星無出碟歌曲記錄"
+}

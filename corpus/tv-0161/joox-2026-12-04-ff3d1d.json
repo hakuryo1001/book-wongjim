@@ -1,0 +1,23 @@
+{
+  "song_id": "tv-0161",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/NkxJY7XOV2NUgAkeweE1PA==",
+  "retrieved_at": "2026-12-04T09:35:17+00:00",
+  "sha256": "ff3d1d48c80bbbc98819b5c79fa4713872d0307deccb3e9fc1b292ea8391ad6b",
+  "page_title": "無悔愛你一生 (cover: 李樂詩)",
+  "candidate_title": "無悔愛你一生 (cover: 李樂詩)",
+  "candidate_singer": "潘家丞",
+  "query": "無悔愛你一生 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (無悔愛你一生 ~ 無悔愛你一生)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

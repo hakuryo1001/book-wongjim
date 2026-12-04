@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0136",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=LmGJahXya38",
+  "retrieved_at": "2026-12-04T09:03:55+00:00",
+  "sha256": "40eba6f0212ca4b7180d21f2a5a74a6c0e73aaf4b3923409abdd8aac15daaa98",
+  "page_title": "【無出碟(EMI)】雷安娜 - 傻夢 (TVB電視劇《大明群英》插曲) (1987)",
+  "candidate_title": "【無出碟(EMI)】雷安娜 - 傻夢 (TVB電視劇《大明群英》插曲) (1987)",
+  "candidate_singer": "",
+  "query": "傻夢 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: cantonpopmusic. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (【無出碟(EMI)】雷安娜 - 傻夢 (TVB電視劇《大明群英》插曲) (1987) ~ 傻夢)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "cantonpopmusic"
+}

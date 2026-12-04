@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0092",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=dblZWi58QzI",
+  "retrieved_at": "2026-12-04T09:01:11+00:00",
+  "sha256": "56624630f1d420c61d0b053854ed27c7b3028e57d0f94704115d4d8d8cf9a861",
+  "page_title": "勇敢的中國人",
+  "candidate_title": "勇敢的中國人",
+  "candidate_singer": "",
+  "query": "勇敢的中國人 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: john hu. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (勇敢的中國人 ~ 勇敢的中國人)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "john hu"
+}

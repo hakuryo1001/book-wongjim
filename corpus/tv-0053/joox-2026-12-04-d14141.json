@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0053",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/qHktTItP8oa2xBzWOslHjA==",
+  "retrieved_at": "2026-12-04T09:31:59+00:00",
+  "sha256": "d141410e447a5b9b3582a54e42948aa104dbc2e557daf29188f2d4f20ec09ec0",
+  "page_title": "用愛將心偷",
+  "candidate_title": "用愛將心偷",
+  "candidate_singer": "潘秀瓊",
+  "query": "用愛將心偷 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (用愛將心偷 ~ 用愛將心偷)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

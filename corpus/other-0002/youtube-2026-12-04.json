@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0002",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=Sj28scTVF_M",
+  "retrieved_at": "2026-12-04T09:20:06+00:00",
+  "sha256": "77d82746464d18960313fd8eb54b06dbbfbb54e251f6ecce873e6ad40d3f15ce",
+  "page_title": "黃霑.寫給前妻華娃家姐.夏丹的好歌《我要你忘了我》詞.黃霑 曲.王福齡 唱.夏丹",
+  "candidate_title": "黃霑.寫給前妻華娃家姐.夏丹的好歌《我要你忘了我》詞.黃霑 曲.王福齡 唱.夏丹",
+  "candidate_singer": "",
+  "query": "我要你忘了我 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 忘了!忘不了. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (黃霑.寫給前妻華娃家姐.夏丹的好歌《我要你忘了我》詞.黃霑 曲.王福齡 唱.夏丹 ~ 我要你忘了我)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "忘了!忘不了"
+}

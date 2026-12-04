@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0033",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0033",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "81336afe829dee32a113dccd995d8bb0c0e999ff04f15a27d34a5aa1c2b26183",
+  "page_title": "月光像姐兒",
+  "candidate_title": "月光像姐兒",
+  "candidate_singer": "",
+  "query": "月光像姐兒",
+  "text": "獨：月光高在天空上哎\n合：月光像姐兒一般漂亮哎\n獨：心裡便嘅光輝又怕哥未知以望見\n啊嘥咗光芒呀哎地喲\n合：月亮光光在天空上　照見地上小姑娘\n獨：未見倒哥哥面　哥哥呀幾時到心上\n合：啦\n獨：月光有情先至亮哎\n合：未似姐情光千丈哎\n獨：心裡便嘅相思就怕哥你未知人未見\n啊天天盼望呀哎地喲\n合：月亮光光天空上　照見姐姐老爹娘\n獨：原來哥哥在討親呀擇日免姐盼望\n合：啦　月光高在天空上哎\n獨：心裡便嘅光輝又怕哥你未知難望見\n啊嘥咗光芒呀哎地喲　月亮光光天空上\n照見地上小姑娘\n獨：未見倒哥哥面　哥哥呀幾時到心上\n合：月亮光光天空上　照見姐姐老爹娘\n獨：原來哥哥在　討親呀擇日日免姐盼望\n合：啦",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (月光像姐兒 ~ 月光像姐兒)"
+  ]
+}

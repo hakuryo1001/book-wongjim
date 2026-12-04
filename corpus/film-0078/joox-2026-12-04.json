@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0078",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/hVGOG40jezIYxDu6joWpjg==",
+  "retrieved_at": "2026-12-04T09:38:37+00:00",
+  "sha256": "62d862740f943481461fda28a7c98bbb9de9d302107b445765f879970d78063e",
+  "page_title": "奔向未來日子",
+  "candidate_title": "奔向未來日子",
+  "candidate_singer": "張國榮",
+  "query": "奔向未來日子 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (奔向未來日子 ~ 奔向未來日子)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

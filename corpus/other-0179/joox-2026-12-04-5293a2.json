@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0179",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/Q6NNm3Q2XNWTgRNR_WAYlg==",
+  "retrieved_at": "2026-12-04T09:46:33+00:00",
+  "sha256": "5293a218a2d51cb6b7b42f74aed76961ff20e572e2d38fcf2786aa2e61be26c5",
+  "page_title": "少年人",
+  "candidate_title": "少年人",
+  "candidate_singer": "吳栩瑜",
+  "query": "少年人 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (少年人 ~ 少年人)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

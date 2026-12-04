@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0031",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0031",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "32036ac3b14263a9d1c51fc24de86c7b752d770bdd29f8f9a06d76067f292bfc",
+  "page_title": "奮鬥",
+  "candidate_title": "奮鬥",
+  "candidate_singer": "",
+  "query": "奮鬥",
+  "text": "無論歷盡幾次浪\n無論受盡多少風霜\n無論再要奮鬥幾次\n才共你到得彼岸\n\n為你實現萬千美夢\n令你樣樣事心願能償\n寧願奮鬥到百千次\n創出幸福快樂鄉\n\n同我兩手相牽\n發千分熱千分光\n燃亮着我的愛\n為你照前方\n\n同你披荊斬棘\n為你衝破前途路障\n獻出千般愛心與痴情\n一切都奉上",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (奮鬥 ~ 奮鬥)"
+  ]
+}

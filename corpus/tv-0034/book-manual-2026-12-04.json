@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0034",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0034",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "b2aed2cc717f1953d1d2e8b80cb7627026aa53b2a91b5c661dddf78c0b036f45",
+  "page_title": "抉擇",
+  "candidate_title": "抉擇",
+  "candidate_singer": "",
+  "query": "抉擇",
+  "text": "幾多往時夢　幾許心惆悵\n別了昔日家　萬里而去　心潮千百丈\n收起往時夢　拋開心惆悵\n任那海和山　助我尋遍　天涯各處鄉\n闖一番新世界　挺身發奮圖強\n要將我根和苗　再種新土壤\n就算受挫折　也當平常\n發揮抉擇力量　再起我新門牆\n似那家鄉樣\n勝我舊家鄉",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (抉擇 ~ 抉擇)"
+  ]
+}

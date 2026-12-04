@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0020",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0020",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "24d3977bbe413d43dc7d926ea99e75ee28719b1efe3e439c1b42f2b7b538f215",
+  "page_title": "浪淘沙",
+  "candidate_title": "浪淘沙",
+  "candidate_singer": "",
+  "query": "浪淘沙",
+  "text": "浪淘盡了千千沙\n也留下了種種恨\n\n浪留下了千百印\n印中印千百心\n\n浪淘盡了千千沙\n卻留我種種恨\n\n浪連石也沖碎\n偏沖不淡我心\n\n浪花求你來淘盡我剩下的怨恨\n浪花留下那笑那恩那心\n留下苦痛舊痕\n\n～～～\n\n浪淘淨了海中沙\n快淘我心中恨\n讓我在心裡\n將他的笑重尋\n\n浪花求你來淘盡我剩下的怨恨\n浪花留下那笑那恩那心\n留下苦痛舊痕\n\n～～～\n\n浪淘淨了海中沙\n快淘我心中恨\n讓我在心裡將他的笑重尋",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (浪淘沙 ~ 浪淘沙)"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0086",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/RoBFosabzmd+FiG99+l_bQ==",
+  "retrieved_at": "2026-12-04T09:32:56+00:00",
+  "sha256": "60d0506a3cef796bdf0b75dcf113e412ff124651e267835f7e7cbf1c30e9c772",
+  "page_title": "Medley:\"當我人去後 - 無綫電視劇：飛越十八層 插曲 + 我願一生孤獨過 - 無綫電視劇：戲班小子 插曲 \"",
+  "candidate_title": "Medley:\"當我人去後 - 無綫電視劇：飛越十八層 插曲 + 我願一生孤獨過 - 無綫電視劇：戲班小子 插曲 \"",
+  "candidate_singer": "葉振棠",
+  "query": "當我人去後 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (Medley:\"當我人去後 - 無綫電視劇：飛越十八層 插曲 + 我願一生孤獨過 - 無綫電視劇：戲班小子 插曲 \" ~ 當我人去後)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

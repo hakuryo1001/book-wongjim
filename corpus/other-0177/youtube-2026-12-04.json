@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0177",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=TPG6kVYJn64",
+  "retrieved_at": "2026-12-04T09:28:58+00:00",
+  "sha256": "71f939aaeb9e002dfffd772cf0d255b52b5cc9d877dff56ad87e5793931a4777",
+  "page_title": "串串牽掛",
+  "candidate_title": "串串牽掛",
+  "candidate_singer": "",
+  "query": "串串牽掛 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: 鳳飛飛 Feng Fei Fei | 東尼機構官方頻道. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (串串牽掛 ~ 串串牽掛)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "鳳飛飛 Feng Fei Fei | 東尼機構官方頻道"
+}

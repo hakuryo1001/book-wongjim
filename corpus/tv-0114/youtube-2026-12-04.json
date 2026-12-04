@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0114",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=vb3zKZG6_cU",
+  "retrieved_at": "2026-12-04T09:02:33+00:00",
+  "sha256": "45359a0fb6b122acf49aba20b0bbd113386a705bd69870c188a31369a2b3a2e8",
+  "page_title": "鮑翠薇【不見我淚流 1984】(歌詞MV)(1080p)(作曲：顧嘉煇 )(填詞：黃霑)電視劇《決戰玄武門》插曲",
+  "candidate_title": "鮑翠薇【不見我淚流 1984】(歌詞MV)(1080p)(作曲：顧嘉煇 )(填詞：黃霑)電視劇《決戰玄武門》插曲",
+  "candidate_singer": "",
+  "query": "不見我淚流 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 沿途有你 2. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (鮑翠薇【不見我淚流 1984】(歌詞MV)(1080p)(作曲：顧嘉煇 )(填詞：黃霑)電視劇《決戰玄武門》插曲 ~ 不見我淚流)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "沿途有你 2"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0119",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=RRxy4Ux4AHQ",
+  "retrieved_at": "2026-12-04T09:02:50+00:00",
+  "sha256": "5a38333345c95ce2fcc7e8f3200c934325bc96cdff5b9fee1bb715f4e731c79b",
+  "page_title": "金庸 1985 雪山飛狐 心語 黄霑詞 顧嘉煇曲 呂方 關菊英",
+  "candidate_title": "金庸 1985 雪山飛狐 心語 黄霑詞 顧嘉煇曲 呂方 關菊英",
+  "candidate_singer": "",
+  "query": "心語 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 忘了!忘不了. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (金庸 1985 雪山飛狐 心語 黄霑詞 顧嘉煇曲 呂方 關菊英 ~ 心語)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "忘了!忘不了"
+}

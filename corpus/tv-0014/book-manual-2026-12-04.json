@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0014",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0014",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "ec7a511f78eb4f8819bc5e936ddeacac2803bc47fe1b39c427a689f4d2910f9f",
+  "page_title": "近代豪俠傳",
+  "candidate_title": "近代豪俠傳",
+  "candidate_singer": "",
+  "query": "近代豪俠傳",
+  "text": "英雄好漢　胸懷大義　五湖七海里\n俠客多君子　奸徒披靡　鬼神避忌\n凜然肝膽照　俠客重仁義　拳風鎮住邪惡類\n大刀劈盡無理事　豪氣壓絕強淚\n伏霸揚正義　當仁拋小我　捨身成大事\n永垂青史裡　熱血是男兒　當仁拋小我\n捨身成大事　永垂青史裡　熱血是男兒\n永垂青史裡　熱血是男兒",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (近代豪俠傳 ~ 近代豪俠傳)"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0039",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=sCAIGuJRzZE",
+  "retrieved_at": "2026-12-04T09:13:16+00:00",
+  "sha256": "88ac1c7690858709a7cae262fb70cb8cb330db4a2a28b54d761eeceed5452514",
+  "page_title": "【香港海鮮酒家鼻祖】灣仔新亞怪魚酒家 30年代始創科學魚池及奇趣徵婚廣告 名菜「老虎魚蝦蟹」成為上一代潮語 一部舊電單車 促使香港日後成為海鮮美食之都Ep398  #50代 #60代 #70s",
+  "candidate_title": "【香港海鮮酒家鼻祖】灣仔新亞怪魚酒家 30年代始創科學魚池及奇趣徵婚廣告 名菜「老虎魚蝦蟹」成為上一代潮語 一部舊電單車 促使香港日後成為海鮮美食之都Ep398  #50代 #60代 #70s",
+  "candidate_singer": "",
+  "query": "老虎魚蝦蟹 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 禪飛解密. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (【香港海鮮酒家鼻祖】灣仔新亞怪魚酒家 30年代始創科學魚池及奇趣徵婚廣告 名菜「老虎魚蝦蟹」成為上一代潮語 一部舊電單車 促使香港日後成為海鮮美食之都Ep398 #50代 #60代 #70s ~ 老虎魚蝦蟹)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "禪飛解密"
+}

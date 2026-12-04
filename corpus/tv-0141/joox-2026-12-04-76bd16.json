@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0141",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/WL2ls+70PCGXuy0LQpHD9g==",
+  "retrieved_at": "2026-12-04T09:34:36+00:00",
+  "sha256": "76bd165dd40a9a25f600af39963600f01e6ce8818e36a80b040c5c0112b7027e",
+  "page_title": "浪滔滔 (Demo)",
+  "candidate_title": "浪滔滔 (Demo)",
+  "candidate_singer": "嘻嘻哈哈麼麼噠",
+  "query": "浪滔滔 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (浪滔滔 ~ 浪滔滔)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

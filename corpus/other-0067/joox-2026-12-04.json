@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0067",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/F6nxzXaCBEEp67lRmVp3KQ==",
+  "retrieved_at": "2026-12-04T09:43:16+00:00",
+  "sha256": "7afc6d556ae43cb8d8bd6d1c5e9d42900c1662ba9b35e84e006a6319978b16b4",
+  "page_title": "歡笑全為你",
+  "candidate_title": "歡笑全為你",
+  "candidate_singer": "羅文",
+  "query": "歡笑全為你 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (歡笑全為你 ~ 歡笑全為你)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

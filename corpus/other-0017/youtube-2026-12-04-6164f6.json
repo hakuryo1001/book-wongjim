@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0017",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=kT_9FPxAgVs",
+  "retrieved_at": "2026-12-04T09:20:45+00:00",
+  "sha256": "59c4720b0fda4954bdd9bf520d8f5c217b1f875ca06bd6c329ad7c84923d29dc",
+  "page_title": "輕鬆面對.保存良知 黄霑《笑哈哈》1975 詞+唱黃霑 曲顧嘉煇 那些年.有良知.好年代",
+  "candidate_title": "輕鬆面對.保存良知 黄霑《笑哈哈》1975 詞+唱黃霑 曲顧嘉煇 那些年.有良知.好年代",
+  "candidate_singer": "",
+  "query": "笑哈哈 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 忘了!忘不了. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (輕鬆面對.保存良知 黄霑《笑哈哈》1975 詞+唱黃霑 曲顧嘉煇 那些年.有良知.好年代 ~ 笑哈哈)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "忘了!忘不了"
+}

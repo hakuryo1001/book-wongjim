@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0057",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=2vjTcrOrRaw",
+  "retrieved_at": "2026-12-04T09:22:52+00:00",
+  "sha256": "320af8ef223f3dd6ffa39fc55e010e88f23e27056d07e5d3dba59b30d57f9c02",
+  "page_title": "甄妮 - 小姐宣言 (Sing-along)",
+  "candidate_title": "甄妮 - 小姐宣言 (Sing-along)",
+  "candidate_singer": "",
+  "query": "小姐宣言 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: Sing Along. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (甄妮 - 小姐宣言 (Sing-along) ~ 小姐宣言)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Sing Along"
+}

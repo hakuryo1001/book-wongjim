@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0068",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=Aw2-SVAdpRs",
+  "retrieved_at": "2026-12-04T09:14:52+00:00",
+  "sha256": "9ef2632ef7238e647b7f49b67bf09c66f16c601942f79a3c763dc5f279b297e6",
+  "page_title": "金曲重溫: 英雄故事 1985 4K Remastered",
+  "candidate_title": "金曲重溫: 英雄故事 1985 4K Remastered",
+  "candidate_singer": "",
+  "query": "英雄故事 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: 金曲重溫 Golden songs. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (金曲重溫: 英雄故事 1985 4K Remastered ~ 英雄故事)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "金曲重溫 Golden songs"
+}

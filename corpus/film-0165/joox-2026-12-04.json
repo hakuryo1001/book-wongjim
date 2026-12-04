@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0165",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/Rut4oIE83gUTGdoUHNE7_g==",
+  "retrieved_at": "2026-12-04T09:41:13+00:00",
+  "sha256": "739e3b8cb57ed80e9685a45d51727e83eefb4dda18e293179e5136239473c739",
+  "page_title": "世界睇清楚",
+  "candidate_title": "世界睇清楚",
+  "candidate_singer": "周華健",
+  "query": "世界睇清楚 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (世界睇清楚 ~ 世界睇清楚)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

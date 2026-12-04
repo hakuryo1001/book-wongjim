@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0022",
+  "source": "wikipedia",
+  "kind": "locator",
+  "url": "https://zh.wikipedia.org/wiki/%E5%AE%B6%E8%AE%8A",
+  "retrieved_at": "2026-12-04T08:26:03+00:00",
+  "sha256": "d08ef64db0e70d0ef519378016bd1c975a1409b3c3311c1ff04c4591615470a9",
+  "page_title": "家變",
+  "candidate_title": "家變",
+  "candidate_singer": "",
+  "query": "家變",
+  "text": null,
+  "status_code": 200,
+  "note": "Locator only. The article body was not stored. Wikipedia's Action API is disallowed by robots.txt, so this is an article-title lookup.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (家變 ~ 家變)"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0011",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/mvamss90jhsQ2PUAMaCn5g==",
+  "retrieved_at": "2026-12-04T09:36:33+00:00",
+  "sha256": "0620e7286a76111614c34c3917b59ccfa6ba4cb8c8dd05456792b960788b865c",
+  "page_title": "因為我有了你的愛",
+  "candidate_title": "因為我有了你的愛",
+  "candidate_singer": "尤雅",
+  "query": "因為我有了你的愛 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (因為我有了你的愛 ~ 因為我有了你的愛)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

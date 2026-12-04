@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0052",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=M4uFZ-vVFVs",
+  "retrieved_at": "2026-12-04T08:58:41+00:00",
+  "sha256": "39d10a54aa98f3efe27d0da74490b57eee0621a29beedb9e6bb9b997a952ba3a",
+  "page_title": "女中豪傑   葉麗儀〈歌手演唱版〉",
+  "candidate_title": "女中豪傑   葉麗儀〈歌手演唱版〉",
+  "candidate_singer": "",
+  "query": "女中豪傑 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: KaraOK4Ever. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (女中豪傑 葉麗儀〈歌手演唱版〉 ~ 女中豪傑)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "KaraOK4Ever"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0145",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=bswPMAnAQ2Q",
+  "retrieved_at": "2026-12-04T09:27:24+00:00",
+  "sha256": "ad8001b1fee7b8d6d8d8d2cbc9ee4b385d3a6faf83f489d90038f9433fc3a6de",
+  "page_title": "梅艷芳 - 人在風裡 [1985 黑膠]",
+  "candidate_title": "梅艷芳 - 人在風裡 [1985 黑膠]",
+  "candidate_singer": "",
+  "query": "人在風裡 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: Retro Tracks【復古音道】. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (梅艷芳 - 人在風裡 [1985 黑膠] ~ 人在風裡)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Retro Tracks【復古音道】"
+}

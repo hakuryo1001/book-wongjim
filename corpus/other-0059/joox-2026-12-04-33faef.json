@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0059",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/FqiEYin0pb0hZ+PJbNq2FQ==",
+  "retrieved_at": "2026-12-04T09:43:02+00:00",
+  "sha256": "33faefc5ab414e0c6e47e17cc60bf2b85fc259a780f8d87c1690c0dbeaac93df",
+  "page_title": "得失寸心知 (完整版)",
+  "candidate_title": "得失寸心知 (完整版)",
+  "candidate_singer": "吳挺吉",
+  "query": "得失寸心知 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (得失寸心知 ~ 得失寸心知)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

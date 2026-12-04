@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0129",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/thYTAY8EUzWXdWirB4s5Tw==",
+  "retrieved_at": "2026-12-04T09:45:03+00:00",
+  "sha256": "4a314163d94f066bdb1426c136b0afc187433246ce080d9adb3d534ce7b216aa",
+  "page_title": "你問我 (完整版)",
+  "candidate_title": "你問我 (完整版)",
+  "candidate_singer": "不正不歪",
+  "query": "你問我 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (你問我 ~ 你問我)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

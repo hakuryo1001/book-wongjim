@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0187",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/ZaA3Y882unDCeA1Twu9ZxQ==",
+  "retrieved_at": "2026-12-04T09:36:04+00:00",
+  "sha256": "64b058c2d2f3737f8f37e92fbc70df5a6d206c718fa5f9ad73d3a07e0b643642",
+  "page_title": "長恨歌 (\"長恨歌\" 主題曲)",
+  "candidate_title": "長恨歌 (\"長恨歌\" 主題曲)",
+  "candidate_singer": "鄭秀文",
+  "query": "長恨歌 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (長恨歌 ~ 長恨歌)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

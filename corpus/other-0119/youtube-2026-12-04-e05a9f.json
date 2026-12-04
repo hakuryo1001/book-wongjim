@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0119",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=hb2Oj622bH0",
+  "retrieved_at": "2026-12-04T09:26:07+00:00",
+  "sha256": "065cab974910ccc9a94ef3ab241eaca063509eda0b9bba2b00f1e83d1c6db186",
+  "page_title": "寶玉成婚 - 羅文主唱",
+  "candidate_title": "寶玉成婚 - 羅文主唱",
+  "candidate_singer": "",
+  "query": "寶玉成婚 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: Tracy小翠絲. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (寶玉成婚 ~ 寶玉成婚)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Tracy小翠絲"
+}

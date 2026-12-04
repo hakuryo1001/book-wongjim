@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0073",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=UxmdJZ_SLIQ",
+  "retrieved_at": "2026-12-04T08:59:56+00:00",
+  "sha256": "106c33cddf892d13955bd733b21abe32df916ab31b6d7cd3f5ae69748e60f1a0",
+  "page_title": "楊門女將 主唱 汪明荃",
+  "candidate_title": "楊門女將 主唱 汪明荃",
+  "candidate_singer": "",
+  "query": "楊門女將 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: 楊靖. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (楊門女將 主唱 汪明荃 ~ 楊門女將)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "楊靖"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0067",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=3M5Adz9Qedc",
+  "retrieved_at": "2026-12-04T08:59:35+00:00",
+  "sha256": "da920f1e701d721b3909dfeffeb3a7935610e8380004c7d5fa2910fe8c2cc65c",
+  "page_title": "鄭少秋【烽火飛花 1981】(歌詞MV)(1080p)(作曲：顧嘉煇)(填詞：黃霑)(Adam Cheng)電視劇《烽火飛花》主題曲",
+  "candidate_title": "鄭少秋【烽火飛花 1981】(歌詞MV)(1080p)(作曲：顧嘉煇)(填詞：黃霑)(Adam Cheng)電視劇《烽火飛花》主題曲",
+  "candidate_singer": "",
+  "query": "烽火飛花 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 沿途有你 2. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (鄭少秋【烽火飛花 1981】(歌詞MV)(1080p)(作曲：顧嘉煇)(填詞：黃霑)(Adam Cheng)電視劇《烽火飛花》主題曲 ~ 烽火飛花)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "沿途有你 2"
+}

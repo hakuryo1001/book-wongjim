@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0043",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/VqKwJshQSTkCnEYwzYphww==",
+  "retrieved_at": "2026-12-04T09:42:34+00:00",
+  "sha256": "f929bac9203b7e999944d1824c24080c6ec7fa749442dd44be2ffb24b457f1cd",
+  "page_title": "我是痴情無限",
+  "candidate_title": "我是痴情無限",
+  "candidate_singer": "張偉文",
+  "query": "我是痴情無限 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (我是痴情無限 ~ 我是痴情無限)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

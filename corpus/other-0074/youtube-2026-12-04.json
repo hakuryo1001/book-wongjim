@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0074",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=EAOlC4haYm8",
+  "retrieved_at": "2026-12-04T09:23:55+00:00",
+  "sha256": "4df079268d456dc0dd9e867d27aae6172f923f62dfab061a1c85560bb116052c",
+  "page_title": "葉德嫻 人生究竟乜事（1981）",
+  "candidate_title": "葉德嫻 人生究竟乜事（1981）",
+  "candidate_singer": "",
+  "query": "人生究竟乜事 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: Victor Wong. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (葉德嫻 人生究竟乜事（1981） ~ 人生究竟乜事)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Victor Wong"
+}

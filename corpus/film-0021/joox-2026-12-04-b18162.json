@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0021",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/PKclBjUNCpppHiXinr08YA==",
+  "retrieved_at": "2026-12-04T09:36:52+00:00",
+  "sha256": "b18162765ed2122e4df842b6b404cfd134ea389d1db70ea7b3d24656be9f5467",
+  "page_title": "地球圓又圓",
+  "candidate_title": "地球圓又圓",
+  "candidate_singer": "華娃",
+  "query": "地球圓又圓 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (地球圓又圓 ~ 地球圓又圓)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

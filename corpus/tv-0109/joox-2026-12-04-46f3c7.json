@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0109",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/L23hL_VUNvPdUEqvZknkug==",
+  "retrieved_at": "2026-12-04T09:33:39+00:00",
+  "sha256": "46f3c79eee25dbbbd0df0c3de3fab6aa3d88397d41c28413117f7a2f85a153a4",
+  "page_title": "交出我的心",
+  "candidate_title": "交出我的心",
+  "candidate_singer": "呂珊",
+  "query": "交出我的心 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (交出我的心 ~ 交出我的心)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

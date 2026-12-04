@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0031",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/iazjxpHteBdygpReoRQ9xQ==",
+  "retrieved_at": "2026-12-04T09:31:21+00:00",
+  "sha256": "568cf5cfd3ddf4302758f8d9b1cd7b42055b77bd998c03384c53f905d44ed530",
+  "page_title": "奮鬥",
+  "candidate_title": "奮鬥",
+  "candidate_singer": "羅文",
+  "query": "奮鬥 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (奮鬥 ~ 奮鬥)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

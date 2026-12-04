@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0097",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=MRk_3p8Mk1s",
+  "retrieved_at": "2026-12-04T09:01:25+00:00",
+  "sha256": "6dbeebe18ad5a3eff4fe78bc126d02b012782af284460edeb56be963d64eb5b4",
+  "page_title": "【流行經典50年】黃翊-心債",
+  "candidate_title": "【流行經典50年】黃翊-心債",
+  "candidate_singer": "",
+  "query": "心債 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: TVB (official). Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (【流行經典50年】黃翊-心債 ~ 心債)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "TVB (official)"
+}

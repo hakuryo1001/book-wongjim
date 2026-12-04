@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0142",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/DY+ygU6mWsAkyRS9BWBSrQ==",
+  "retrieved_at": "2026-12-04T09:40:31+00:00",
+  "sha256": "b90c497c6e4b3d211f0a024f12a8005277aacffa1ae32cc293b38c995cad6acc",
+  "page_title": "我 Love 你",
+  "candidate_title": "我 Love 你",
+  "candidate_singer": "張學友",
+  "query": "我Love你 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (我 Love 你 ~ 我Love你)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

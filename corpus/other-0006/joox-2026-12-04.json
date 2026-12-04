@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0006",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/SsCbKFJLkdXRY6KnRJPqjQ==",
+  "retrieved_at": "2026-12-04T09:41:29+00:00",
+  "sha256": "147d74d09bc42036ce592a7674c85a9228d5336db051343d598c248b873580a2",
+  "page_title": "被傷過的心永遠不再愛 (完整版)",
+  "candidate_title": "被傷過的心永遠不再愛 (完整版)",
+  "candidate_singer": "文渲",
+  "query": "永遠不再愛 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (被傷過的心永遠不再愛 (完整版) ~ 永遠不再愛)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0017",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/gHxUX9iqRnBlx5Ea6Ddw2w==",
+  "retrieved_at": "2026-12-04T09:41:48+00:00",
+  "sha256": "cdc39138e249b13e7aacd245f168c486012d63a10c0e9aa89bf951c5cdaff047",
+  "page_title": "笑哈哈 (完整版)",
+  "candidate_title": "笑哈哈 (完整版)",
+  "candidate_singer": "陳易欣",
+  "query": "笑哈哈 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (笑哈哈 ~ 笑哈哈)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

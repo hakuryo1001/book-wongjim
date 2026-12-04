@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0118",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/dF_oe4tX3SxQJlVwlznFCw==",
+  "retrieved_at": "2026-12-04T09:39:49+00:00",
+  "sha256": "b269490cba5a10b874cf146ddbb580508c58d33ecb30e659b0a6a3eff047da59",
+  "page_title": "男人的心",
+  "candidate_title": "男人的心",
+  "candidate_singer": "苑瑞明",
+  "query": "男人的心 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (男人的心 ~ 男人的心)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

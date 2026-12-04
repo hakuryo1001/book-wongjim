@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0151",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/BAZy+9+mKPOqe1BCe_pW2g==",
+  "retrieved_at": "2026-12-04T09:34:57+00:00",
+  "sha256": "b11b14cf12c7c0dead2ab3ab2f7a2037cce559f1aa305b0a418f81200826b860",
+  "page_title": "願世間有青天﹙電視劇包青天粵語主題曲﹚ (Live)",
+  "candidate_title": "願世間有青天﹙電視劇包青天粵語主題曲﹚ (Live)",
+  "candidate_singer": "李麗霞",
+  "query": "願世間有青天 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (願世間有青天﹙電視劇包青天粵語主題曲﹚ (Live) ~ 願世間有青天)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

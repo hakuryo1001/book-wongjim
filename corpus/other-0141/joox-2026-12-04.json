@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0141",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/RFZy79Jvv4TNjbEr649pwA==",
+  "retrieved_at": "2026-12-04T09:45:25+00:00",
+  "sha256": "ee83cfaf3e0bdfa78d7cfb2123673fea9f8aa3139252920368e9810422c3106b",
+  "page_title": "今晚哈哈笑",
+  "candidate_title": "今晚哈哈笑",
+  "candidate_singer": "李龍基",
+  "query": "今晚哈哈笑 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (今晚哈哈笑 ~ 今晚哈哈笑)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

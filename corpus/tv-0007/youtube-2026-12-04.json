@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0007",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=yOFWnlJdUrg",
+  "retrieved_at": "2026-12-04T08:55:57+00:00",
+  "sha256": "62b1c3a3857ded63e540c4f696c1867166d4883d0fcfba6b82bb39efd8339309",
+  "page_title": "1976 佳視劇 明星 插曲《好想忘記你》曲+詞 黃霑 唱+演 張瑪莉 合演 曾江",
+  "candidate_title": "1976 佳視劇 明星 插曲《好想忘記你》曲+詞 黃霑 唱+演 張瑪莉 合演 曾江",
+  "candidate_singer": "",
+  "query": "好想忘記你 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 忘了!忘不了. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (1976 佳視劇 明星 插曲《好想忘記你》曲+詞 黃霑 唱+演 張瑪莉 合演 曾江 ~ 好想忘記你)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "忘了!忘不了"
+}

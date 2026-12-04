@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0039",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=ImYpZ5gnW0E",
+  "retrieved_at": "2026-12-04T08:57:54+00:00",
+  "sha256": "638c6908bd3567f1a9d1fa111bd681b5aa486a1115b0aeece5f6e2839e7cb0af",
+  "page_title": "黃霑 上海灘",
+  "candidate_title": "黃霑 上海灘",
+  "candidate_singer": "",
+  "query": "上海灘 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: Ching Lau. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (黃霑 上海灘 ~ 上海灘)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Ching Lau"
+}

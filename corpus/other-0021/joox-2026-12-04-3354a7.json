@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0021",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/OR3B9iiFZg3dnwFVIMdl_g==",
+  "retrieved_at": "2026-12-04T09:41:55+00:00",
+  "sha256": "3354a759ea986da44f68b1666ba4b70a8d6827c798c1917a77f3da25ed1428d3",
+  "page_title": "歡笑樂園開心地 (完整版)",
+  "candidate_title": "歡笑樂園開心地 (完整版)",
+  "candidate_singer": "小朋友",
+  "query": "歡笑樂園開心地 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (歡笑樂園開心地 ~ 歡笑樂園開心地)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

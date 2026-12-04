@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0104",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/WLif11DFkjgHUCwe1+uFvg==",
+  "retrieved_at": "2026-12-04T09:33:30+00:00",
+  "sha256": "25a260c1baa0d96bd90a4f845f5f02aa9cd03dfb47af38828b716c2ed6a8ebc0",
+  "page_title": "一生有意義",
+  "candidate_title": "一生有意義",
+  "candidate_singer": "李羿慧",
+  "query": "一生有意義 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (一生有意義 ~ 一生有意義)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

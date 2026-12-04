@@ -1,0 +1,23 @@
+{
+  "song_id": "film-0027",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/8j6B5cn7pKG8_qn57ni5HA==",
+  "retrieved_at": "2026-12-04T09:37:05+00:00",
+  "sha256": "41f47a18a0ff08d774256c47dd2e10512982cecbeef083179aba32a60d26a9f1",
+  "page_title": "大丈夫 (亞洲電視劇《大丈夫》主題曲）",
+  "candidate_title": "大丈夫 (亞洲電視劇《大丈夫》主題曲）",
+  "candidate_singer": "葉振棠",
+  "query": "大丈夫 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (大丈夫 ~ 大丈夫)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

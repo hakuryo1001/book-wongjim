@@ -1,0 +1,23 @@
+{
+  "song_id": "tv-0181",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/IWnp_V4eJNtEPDXukFUqnQ==",
+  "retrieved_at": "2026-12-04T09:35:54+00:00",
+  "sha256": "33bb61ce29aa5491261b97a2b6e71ab6f609cce2db7a17386cc1281b48c60c1e",
+  "page_title": "大時代過客 (cover: 鄭少秋) (完整版)",
+  "candidate_title": "大時代過客 (cover: 鄭少秋) (完整版)",
+  "candidate_singer": "宏少",
+  "query": "大時代過客 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (大時代過客 ~ 大時代過客)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

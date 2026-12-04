@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0059",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=ATZ1LxNwJ6c",
+  "retrieved_at": "2026-12-04T08:59:02+00:00",
+  "sha256": "400366d06dde277c807c93883fae45f540dace0f3612ea6bc87a8db7eb2b13d5",
+  "page_title": "黃霑遺產風波20年真相大白！長子黃宇恆罕見發聲：父親嘅情債，我哋三兄妹用一生嚟還，但最後我哋都原諒咗佢【港圈暗室】#黃霑#黃宇恆",
+  "candidate_title": "黃霑遺產風波20年真相大白！長子黃宇恆罕見發聲：父親嘅情債，我哋三兄妹用一生嚟還，但最後我哋都原諒咗佢【港圈暗室】#黃霑#黃宇恆",
+  "candidate_singer": "",
+  "query": "情債 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (黃霑遺產風波20年真相大白！長子黃宇恆罕見發聲：父親嘅情債，我哋三兄妹用一生嚟還，但最後我哋都原諒咗佢【港圈暗室】#黃霑#黃宇恆 ~ 情債)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

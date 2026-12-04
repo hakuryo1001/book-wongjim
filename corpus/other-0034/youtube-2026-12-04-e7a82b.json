@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0034",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=YLY2UQkMpJU",
+  "retrieved_at": "2026-12-04T09:21:44+00:00",
+  "sha256": "4fbd50468389dd1a414df904d8246dd59d21899d4fb222aec0ae4af40f7e2fe1",
+  "page_title": "羅文 - 當你寂寞記住我",
+  "candidate_title": "羅文 - 當你寂寞記住我",
+  "candidate_singer": "",
+  "query": "當你寂寞 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: timoyueo. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (羅文 - 當你寂寞記住我 ~ 當你寂寞)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "timoyueo"
+}

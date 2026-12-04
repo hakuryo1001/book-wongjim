@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0149",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=406089320",
+  "retrieved_at": "2026-12-04T10:02:40+00:00",
+  "sha256": "7b7ceb0247200c6548ca7528eff1b88b3f73296243f87fcab75e8f0dea1968a3",
+  "page_title": "珍重",
+  "candidate_title": "珍重",
+  "candidate_singer": "叶蒨文",
+  "query": "珍重 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (珍重 ~ 珍重)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

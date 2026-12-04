@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0049",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0049",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "94b2d3cef61c2d8f42ef28e89f7cafd6c7a9f44655f431f2ea54993ae1ac0a9d",
+  "page_title": "輪流傳",
+  "candidate_title": "輪流傳",
+  "candidate_singer": "",
+  "query": "輪流傳",
+  "text": "輪流轉　幾多重轉　循環中　幾段情緣\n千秋百樣事　幾多次輪迴　點解世事萬千轉\n\n凡塵裡　種種留戀　命運中　各自隨緣\n今天少年人　他朝老年人　不知有沒有改變\n\n剩下了　多少牽掛　還留得多少溫暖\n抑或到頭來一切消逝　失去了就難再現\n\n人群裡　幾多奇傳　情緣中　幾多愛戀\n當一切循環　當一切輪流　此中有沒有改變",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (輪流傳 ~ 輪流傳)"
+  ]
+}

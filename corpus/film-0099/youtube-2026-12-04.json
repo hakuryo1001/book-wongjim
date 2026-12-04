@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0099",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=j0K27MndYBk",
+  "retrieved_at": "2026-12-04T09:16:37+00:00",
+  "sha256": "67351ab3c31603705bbb653201db3b95b95a032813cb8a1184316b50862ff5ae",
+  "page_title": "黃霑 James Wong&羅大佑 Lo Da-Yu&徐克 Tsui Hark【滄海一聲笑】電影「笑傲江湖」主題曲 Official Music Video",
+  "candidate_title": "黃霑 James Wong&羅大佑 Lo Da-Yu&徐克 Tsui Hark【滄海一聲笑】電影「笑傲江湖」主題曲 Official Music Video",
+  "candidate_singer": "",
+  "query": "滄海一聲笑 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 滾石唱片 ROCK RECORDS. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (黃霑 James Wong&羅大佑 Lo Da-Yu&徐克 Tsui Hark【滄海一聲笑】電影「笑傲江湖」主題曲 Official Music Video ~ 滄海一聲笑)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "滾石唱片 ROCK RECORDS"
+}

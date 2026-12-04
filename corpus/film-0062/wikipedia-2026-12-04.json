@@ -1,0 +1,20 @@
+{
+  "song_id": "film-0062",
+  "source": "wikipedia",
+  "kind": "locator",
+  "url": "https://zh.wikipedia.org/wiki/%E6%83%85",
+  "retrieved_at": "2026-12-04T08:47:18+00:00",
+  "sha256": "057b9a5a058c0bb2885a172b3300dc0ee444f1f23b1388f1253d743947fe5b4d",
+  "page_title": "情",
+  "candidate_title": "情",
+  "candidate_singer": "",
+  "query": "情",
+  "text": null,
+  "status_code": 200,
+  "note": "Locator only. The article body was not stored. Wikipedia's Action API is disallowed by robots.txt, so this is an article-title lookup.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (情 ~ 情)"
+  ]
+}

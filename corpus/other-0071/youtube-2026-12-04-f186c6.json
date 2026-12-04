@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0071",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=df1ZPVMGPCo",
+  "retrieved_at": "2026-12-04T09:23:45+00:00",
+  "sha256": "8343c074053d99f4fc6e0fcf4dec09fda771486a8f08501fd9d1dd3c6885aed4",
+  "page_title": "葉德嫻【星塵 1981】(歌詞MV)(1080p)(作曲：出門英)(填詞：黃霑)(Deanie Ip)小柳留美子- 星の砂",
+  "candidate_title": "葉德嫻【星塵 1981】(歌詞MV)(1080p)(作曲：出門英)(填詞：黃霑)(Deanie Ip)小柳留美子- 星の砂",
+  "candidate_singer": "",
+  "query": "星塵 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 沿途有你 2. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (葉德嫻【星塵 1981】(歌詞MV)(1080p)(作曲：出門英)(填詞：黃霑)(Deanie Ip)小柳留美子- 星の砂 ~ 星塵)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "沿途有你 2"
+}

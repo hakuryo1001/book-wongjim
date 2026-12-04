@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0086",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/dFs_vU5GHANzHcWuxZal5g==",
+  "retrieved_at": "2026-12-04T09:32:56+00:00",
+  "sha256": "d657f6f48a0299936913c6bb5afbde9dccac456d8222c072afe8a1de10ef19d8",
+  "page_title": "當我人去後 (無線電視劇《飛越十八層》插曲)",
+  "candidate_title": "當我人去後 (無線電視劇《飛越十八層》插曲)",
+  "candidate_singer": "葉振棠",
+  "query": "當我人去後 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (當我人去後 ~ 當我人去後)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

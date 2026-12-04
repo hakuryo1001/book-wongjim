@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0040",
+  "source": "wikipedia",
+  "kind": "locator",
+  "url": "https://zh.wikipedia.org/wiki/%E8%A6%AA%E6%83%85",
+  "retrieved_at": "2026-12-04T08:27:19+00:00",
+  "sha256": "e6d69de1d4e167913fab90e57a6ac802fa374b25d4ff1cdc28e8bd0380c85a3f",
+  "page_title": "親情",
+  "candidate_title": "親情",
+  "candidate_singer": "",
+  "query": "親情",
+  "text": null,
+  "status_code": 200,
+  "note": "Locator only. The article body was not stored. Wikipedia's Action API is disallowed by robots.txt, so this is an article-title lookup.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (親情 ~ 親情)"
+  ]
+}

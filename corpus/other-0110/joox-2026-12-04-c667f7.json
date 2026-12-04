@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0110",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/5iwrpiYP8EKsZJsEPwG3CA==",
+  "retrieved_at": "2026-12-04T09:44:29+00:00",
+  "sha256": "c667f7d26ab9d93b77f0934aa11f9cb15ef9a688d4ac776d1ae68d4f0380b84d",
+  "page_title": "朋友告訴我價值不在金錢上而在那份真摯的友情 (完整版)",
+  "candidate_title": "朋友告訴我價值不在金錢上而在那份真摯的友情 (完整版)",
+  "candidate_singer": "MEHJ冬華",
+  "query": "朋友告訴我 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (朋友告訴我價值不在金錢上而在那份真摯的友情 (完整版) ~ 朋友告訴我)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

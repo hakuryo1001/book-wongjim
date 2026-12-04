@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0173",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=JgmRPEdB9MA",
+  "retrieved_at": "2026-12-04T09:28:42+00:00",
+  "sha256": "49537ffc14566f575fb73eddea1a5b5c0122eb833a0819115591d2951fb1e7ea",
+  "page_title": "金潤吉翻唱《遲來的愛》，傷痛的心一片空白，如何面對那遲來的愛",
+  "candidate_title": "金潤吉翻唱《遲來的愛》，傷痛的心一片空白，如何面對那遲來的愛",
+  "candidate_singer": "",
+  "query": "遲來的愛 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: 夕照影音. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (金潤吉翻唱《遲來的愛》，傷痛的心一片空白，如何面對那遲來的愛 ~ 遲來的愛)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "夕照影音"
+}

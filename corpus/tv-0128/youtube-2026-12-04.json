@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0128",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=kGiW19S3QXI",
+  "retrieved_at": "2026-12-04T09:03:23+00:00",
+  "sha256": "11ef6b9d99acf1b1994dea273a65db41fcb7ea82645a3843306ee8af8a34d00d",
+  "page_title": "【TVB主題曲MV】 劍伴誰在  (《倚天屠龍記》主題曲 )|  梅艷芳、梁朝偉主唱 | 作詞：黃霑     作曲：黎小田 |  梁朝偉、鄧萃雯、黎美嫻主演",
+  "candidate_title": "【TVB主題曲MV】 劍伴誰在  (《倚天屠龍記》主題曲 )|  梅艷芳、梁朝偉主唱 | 作詞：黃霑     作曲：黎小田 |  梁朝偉、鄧萃雯、黎美嫻主演",
+  "candidate_singer": "",
+  "query": "劍伴誰在 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 華星唱片 Capital Artists Official Channel. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (【TVB主題曲MV】 劍伴誰在 (《倚天屠龍記》主題曲 )| 梅艷芳、梁朝偉主唱 | 作詞：黃霑 作曲：黎小田 | 梁朝偉、鄧萃雯、黎美嫻主演 ~ 劍伴誰在)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "華星唱片 Capital Artists Official Channel"
+}

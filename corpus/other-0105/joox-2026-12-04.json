@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0105",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/un5pxvjWG7wxG420dwRCcg==",
+  "retrieved_at": "2026-12-04T09:44:20+00:00",
+  "sha256": "8406019d6528939bd27e1366e38b06b1a1e91bb132cf944fe83a1b00a8cca6c4",
+  "page_title": "珍珠淚",
+  "candidate_title": "珍珠淚",
+  "candidate_singer": "陳美齡",
+  "query": "珍珠淚 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (珍珠淚 ~ 珍珠淚)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0090",
+  "source": "wikipedia",
+  "kind": "locator",
+  "url": "https://zh.wikipedia.org/wiki/%E5%B0%91%E5%A5%B3%E5%BF%83",
+  "retrieved_at": "2026-12-04T08:30:50+00:00",
+  "sha256": "fd48a91f2cef8280c5e8d0f1519c36a4210e3f45cd816f4d767a59cdc83afeae",
+  "page_title": "少女心",
+  "candidate_title": "少女心",
+  "candidate_singer": "",
+  "query": "少女心",
+  "text": null,
+  "status_code": 200,
+  "note": "Locator only. The article body was not stored. Wikipedia's Action API is disallowed by robots.txt, so this is an article-title lookup.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (少女心 ~ 少女心)"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0057",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/LHaJyhsTiP9vxIAfzS8lOg==",
+  "retrieved_at": "2026-12-04T09:37:56+00:00",
+  "sha256": "9d094924c645b3c62df8dfc1fb95c166736bbf9ad0958f05b30be783f776fdfd",
+  "page_title": "天堂 (重編版)",
+  "candidate_title": "天堂 (重編版)",
+  "candidate_singer": "騰格爾",
+  "query": "天堂 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (天堂 ~ 天堂)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

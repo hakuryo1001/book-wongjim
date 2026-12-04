@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0089",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0089",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "2430d28ea597cb87e0375cac3dc3d404b0806a2f254101704e564dc042f34141",
+  "page_title": "今晚夜",
+  "candidate_title": "今晚夜",
+  "candidate_singer": "",
+  "query": "今晚夜",
+  "text": "啦啦 啦啦啦啦啦啦啦　啦啦 知否明天一到鮮花就會謝\n同聚暢飲今晚夜　莫理今宵星稀月也斜\n尋樂趁萬花嬌俏　知否明天一過花就會謝\n同樂碰杯今晚夜　就趁美酒芬芳香四射\n能盡興就開心笑　知否明天一到花亦會謝\n緣份到展開歡顏　省得過後怨嗟\n謀共醉拋開心事  快樂能借得且去賒\n同渡這一晚夜　願你此刻珍惜今晚夜\n陪伴你讓心花放　知否明天一到花亦會謝\n\n我願同你一起過今晚夜",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (今晚夜 ~ 今晚夜)"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0079",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=JOlSrO6yabQ",
+  "retrieved_at": "2026-12-04T09:00:15+00:00",
+  "sha256": "eba79d7df9be2db247880056b4fff478fba31c85690f046fabfed53830ce4de2",
+  "page_title": "1981 富貴榮華 主題曲 黄霑詞 顧嘉煇曲 鄭少秋唱",
+  "candidate_title": "1981 富貴榮華 主題曲 黄霑詞 顧嘉煇曲 鄭少秋唱",
+  "candidate_singer": "",
+  "query": "富貴榮華 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 忘了!忘不了. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (1981 富貴榮華 主題曲 黄霑詞 顧嘉煇曲 鄭少秋唱 ~ 富貴榮華)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "忘了!忘不了"
+}

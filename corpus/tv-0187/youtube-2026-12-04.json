@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0187",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=L_yxSazjtzA",
+  "retrieved_at": "2026-12-04T09:06:41+00:00",
+  "sha256": "d2022f7662032c772e1de15618f3f055495d1b7910d2393cc6cb80dae142a6e1",
+  "page_title": "黃霑 X 紅線女 之 長恨歌",
+  "candidate_title": "黃霑 X 紅線女 之 長恨歌",
+  "candidate_singer": "",
+  "query": "長恨歌 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: 水月戲臺. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (黃霑 X 紅線女 之 長恨歌 ~ 長恨歌)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "水月戲臺"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0057",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/H5e8kuPKm6i9AtMHUxVoYw==",
+  "retrieved_at": "2026-12-04T09:37:56+00:00",
+  "sha256": "c39ed09711b1382c3e9e0e7ffa2be949f3cf6cffbd88c04317dcd2383a5a17a4",
+  "page_title": "天堂",
+  "candidate_title": "天堂",
+  "candidate_singer": "光良",
+  "query": "天堂 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (天堂 ~ 天堂)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

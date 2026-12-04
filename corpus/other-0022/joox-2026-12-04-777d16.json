@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0022",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/V0VU+ms5dnY2Ky3fc4UB2Q==",
+  "retrieved_at": "2026-12-04T09:41:57+00:00",
+  "sha256": "777d163cf6c3ecba4d4697d5585899f0187d65729133541b9805e235d071260e",
+  "page_title": "請你別再找我 (cover: 快手飛總) (完整版)",
+  "candidate_title": "請你別再找我 (cover: 快手飛總) (完整版)",
+  "candidate_singer": "Br博",
+  "query": "請你別再找我 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (請你別再找我 ~ 請你別再找我)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

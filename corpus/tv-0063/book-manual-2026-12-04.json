@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0063",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0063",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "eed1161b3a88d16f800db6d327a1c7c58702ae277ce84caf6743a14a207d7d21",
+  "page_title": "飲勝",
+  "candidate_title": "飲勝",
+  "candidate_singer": "",
+  "query": "飲勝",
+  "text": "(合)飲勝 咁至醒\n倒哂落肚先至醒\n飲勝 先算醒\n杯莫停 勝！\n飲勝 一次清\n今晚盡興杯要清\n飲勝 一於清\n咁至盡情 勝！\n(獨)人人確係高興　大眾叫弟呼兄\n你點可以剩 勝！\n飲到連埋埕\n無一杯會剩 (合)勝！\n飲勝 梗要清\n酒靚就要飲到清\n飲勝 必要清\n杯莫停 勝！\n飲勝 起勢清\n一個二個都要清\n\n飲勝 飲到清\n咁至盡情 勝！\n(獨)大啖呷係恭敬\n絕對無話搵丁\n飲到好開心\n醉左先夠勁 勝！\n飲到好開心\n四邊響處擰 勝！\n越哽我越高興\n成個肚係孖蒸\n飲到暈佗佗\n我都不會停 (合)勝！\n飲到暈佗佗\n個頭起勢Fing 勝！\n(獨)大啖我又先敬\n盡興你就飲清\n飲到朦查查\n暢飲真夠勁 (合)勝！\n飲到朦查查\n醉貓雙眼定　勝！",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (飲勝 ~ 飲勝)"
+  ]
+}

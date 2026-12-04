@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0141",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/QbF7mGxGegr7zBF3HzbsNQ==",
+  "retrieved_at": "2026-12-04T09:34:36+00:00",
+  "sha256": "47677b2308c6ca5f198ad31ad78b0e3c25ab30b01b6ab934b957e9300acb4d3a",
+  "page_title": "倆倆相忘 (浪滔滔人渺渺)",
+  "candidate_title": "倆倆相忘 (浪滔滔人渺渺)",
+  "candidate_singer": "燼歌",
+  "query": "浪滔滔 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (倆倆相忘 (浪滔滔人渺渺) ~ 浪滔滔)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

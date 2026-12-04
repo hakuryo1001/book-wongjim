@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0111",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=t3HFdiw637k",
+  "retrieved_at": "2026-12-04T09:02:20+00:00",
+  "sha256": "c9ef33ced48b683fa30353d5b39cbf66b33ff714ecead30cf7936bd820938f84",
+  "page_title": "冤鬼再見",
+  "candidate_title": "冤鬼再見",
+  "candidate_singer": "",
+  "query": "冤鬼再見 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: Release - Topic. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (冤鬼再見 ~ 冤鬼再見)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Release - Topic"
+}

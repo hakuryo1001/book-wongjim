@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0018",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/JqkOMICmdy8nz99z0PIFOQ==",
+  "retrieved_at": "2026-12-04T09:30:58+00:00",
+  "sha256": "00fbda73446d8d092104641f8c230bc7953701337a85c057caa3527ebdd7985d",
+  "page_title": "晴雯撕扇",
+  "candidate_title": "晴雯撕扇",
+  "candidate_singer": "曹元珠",
+  "query": "晴雯撕扇 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (晴雯撕扇 ~ 晴雯撕扇)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0061",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/BpIZW8tHbFr3ssu9s0FDPg==",
+  "retrieved_at": "2026-12-04T09:38:03+00:00",
+  "sha256": "22cede877f89b4ad59a7ebff84f0222afdd687585e006607a4a1da86d6df9c61",
+  "page_title": "請你等等我",
+  "candidate_title": "請你等等我",
+  "candidate_singer": "冷漠",
+  "query": "請你等等我 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (請你等等我 ~ 請你等等我)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

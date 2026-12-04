@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0083",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=AbXPrno-lRc",
+  "retrieved_at": "2026-12-04T09:15:40+00:00",
+  "sha256": "cbd1baf6cff6a596421444ddee0ec9aa0e1be0b49e8ef70ef1c82ba540d2c445",
+  "page_title": "林子祥 - 海市蜃樓 (我愛夜來香)電影片尾曲",
+  "candidate_title": "林子祥 - 海市蜃樓 (我愛夜來香)電影片尾曲",
+  "candidate_singer": "",
+  "query": "海市蜃樓 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: Kam Yim. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (林子祥 - 海市蜃樓 (我愛夜來香)電影片尾曲 ~ 海市蜃樓)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Kam Yim"
+}

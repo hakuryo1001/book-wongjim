@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0090",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=26NTtcmJuwQ",
+  "retrieved_at": "2026-12-04T09:16:04+00:00",
+  "sha256": "a4698bb1b7ea7de323aebab621a7accd0d7881ddcc4726aa6a2a9f6d13c60382",
+  "page_title": "📽大丈夫日記 (粵)【周潤發 & 葉倩文 & 王祖賢】「大丈夫日記 The Diary of a Big Man」[ Trailer ] (Movieclips Ver.) MV",
+  "candidate_title": "📽大丈夫日記 (粵)【周潤發 & 葉倩文 & 王祖賢】「大丈夫日記 The Diary of a Big Man」[ Trailer ] (Movieclips Ver.) MV",
+  "candidate_singer": "",
+  "query": "大丈夫日記 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: Digital learning. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (📽大丈夫日記 (粵)【周潤發 & 葉倩文 & 王祖賢】「大丈夫日記 The Diary of a Big Man」[ Trailer ] (Movieclips Ver.) MV ~ 大丈夫日記)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Digital learning"
+}

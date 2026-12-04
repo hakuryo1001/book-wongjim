@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0054",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/NCJiH4EmCZDjTxgLyP9hEA==",
+  "retrieved_at": "2026-12-04T09:42:53+00:00",
+  "sha256": "01605596829abc9a6431f9e4e4cc31c096c8a1827258021f70b7434754555b61",
+  "page_title": "愛到你發狂",
+  "candidate_title": "愛到你發狂",
+  "candidate_singer": "譚詠麟",
+  "query": "愛到你發狂 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (愛到你發狂 ~ 愛到你發狂)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

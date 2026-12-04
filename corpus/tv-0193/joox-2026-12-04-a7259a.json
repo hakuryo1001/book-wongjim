@@ -1,0 +1,23 @@
+{
+  "song_id": "tv-0193",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/iMKteJICkd7NYUlxDnH52g==",
+  "retrieved_at": "2026-12-04T09:36:15+00:00",
+  "sha256": "a7259a09848b9bfcc71ed991e14f7a1f2b63fb85b98362ec8db74efd7c2b3d60",
+  "page_title": "真愛是苦味 (cover: 劉德華) (完整版)",
+  "candidate_title": "真愛是苦味 (cover: 劉德華) (完整版)",
+  "candidate_singer": "梁盛榮",
+  "query": "真愛是苦味 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (真愛是苦味 ~ 真愛是苦味)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

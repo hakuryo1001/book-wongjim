@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0151",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=5QazcU4qlMY",
+  "retrieved_at": "2026-12-04T09:04:39+00:00",
+  "sha256": "410c99576e373e227a1d1541762ca6cfd63b8f261254de84cbd480220071698c",
+  "page_title": "林子祥 George Lam -《願世間有青天》Official Audio (電視劇《包青天》主題曲)｜93創作歌集 全碟聽 7/12",
+  "candidate_title": "林子祥 George Lam -《願世間有青天》Official Audio (電視劇《包青天》主題曲)｜93創作歌集 全碟聽 7/12",
+  "candidate_singer": "",
+  "query": "願世間有青天 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: Timeless Music Hong Kong天碟. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (林子祥 George Lam -《願世間有青天》Official Audio (電視劇《包青天》主題曲)｜93創作歌集 全碟聽 7/12 ~ 願世間有青天)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Timeless Music Hong Kong天碟"
+}

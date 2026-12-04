@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0012",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/T_Osyh4INdHpq6CvrnveLA==",
+  "retrieved_at": "2026-12-04T09:30:48+00:00",
+  "sha256": "96fdbe6b88976ea78cdc50e4fa6712bfc7dccee156ac9c7fa631b8c2feeddcc5",
+  "page_title": "好哥哥",
+  "candidate_title": "好哥哥",
+  "candidate_singer": "韋秀嫻",
+  "query": "好哥哥 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (好哥哥 ~ 好哥哥)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

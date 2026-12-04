@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0051",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=eFU0AJmZGAA",
+  "retrieved_at": "2026-12-04T09:13:57+00:00",
+  "sha256": "560eba0e4eef2c6a93895bb4563d6bf274ec1627edf35112f2ea9ddd99531143",
+  "page_title": "梅艷芳 Anita Mui - 過河田雞 - 電影《田雞過河》主題曲 唱: 蔣慶龍 (Official Audio)",
+  "candidate_title": "梅艷芳 Anita Mui - 過河田雞 - 電影《田雞過河》主題曲 唱: 蔣慶龍 (Official Audio)",
+  "candidate_singer": "",
+  "query": "過河田雞 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 華星唱片 Capital Artists Official Channel. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (梅艷芳 Anita Mui - 過河田雞 - 電影《田雞過河》主題曲 唱: 蔣慶龍 (Official Audio) ~ 過河田雞)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "華星唱片 Capital Artists Official Channel"
+}

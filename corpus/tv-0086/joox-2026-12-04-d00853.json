@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0086",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/YTBVgeNBp28REpjEQTVRiA==",
+  "retrieved_at": "2026-12-04T09:32:56+00:00",
+  "sha256": "d008536d40470c47ea68edb748585b8dd84d6c395cad1f40953ec9522424fede",
+  "page_title": "當我人去後",
+  "candidate_title": "當我人去後",
+  "candidate_singer": "葉振棠",
+  "query": "當我人去後 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (當我人去後 ~ 當我人去後)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

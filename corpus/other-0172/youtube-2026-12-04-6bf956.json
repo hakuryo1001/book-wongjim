@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0172",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=iZujIE8DLWI",
+  "retrieved_at": "2026-12-04T09:28:38+00:00",
+  "sha256": "f52174b604ad56d58390db751389c44ad8b0257334419d8d58545482f64a7bc6",
+  "page_title": "葉蒨文 - 在夜裡寂靜時",
+  "candidate_title": "葉蒨文 - 在夜裡寂靜時",
+  "candidate_singer": "",
+  "query": "在夜裡寂靜時 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 零時框. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (葉蒨文 - 在夜裡寂靜時 ~ 在夜裡寂靜時)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "零時框"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0054",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/PvA4lCPYV8P4QngNh40Qfw==",
+  "retrieved_at": "2026-12-04T09:42:53+00:00",
+  "sha256": "60355d6f2ed3a94b52bbf954b611afe255a917c24f15cec74e8bab8a0ff57212",
+  "page_title": "愛到你發狂",
+  "candidate_title": "愛到你發狂",
+  "candidate_singer": "Krusty",
+  "query": "愛到你發狂 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (愛到你發狂 ~ 愛到你發狂)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

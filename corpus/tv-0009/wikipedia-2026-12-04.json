@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0009",
+  "source": "wikipedia",
+  "kind": "locator",
+  "url": "https://zh.wikipedia.org/wiki/%E5%B0%84%E9%B5%B0%E8%8B%B1%E9%9B%84%E5%82%B3",
+  "retrieved_at": "2026-12-04T08:24:04+00:00",
+  "sha256": "d389eaf50478e475c8c08f9f6b86c540495171327c8748ed2adc1cee0c4dd820",
+  "page_title": "射鵰英雄傳",
+  "candidate_title": "射鵰英雄傳",
+  "candidate_singer": "",
+  "query": "射鵰英雄傳",
+  "text": null,
+  "status_code": 200,
+  "note": "Locator only. The article body was not stored. Wikipedia's Action API is disallowed by robots.txt, so this is an article-title lookup.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (射鵰英雄傳 ~ 射鵰英雄傳)"
+  ]
+}

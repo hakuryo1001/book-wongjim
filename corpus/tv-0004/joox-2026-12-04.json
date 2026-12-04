@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0004",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/4vkh9d91pIAGz1f7JDzyWQ==",
+  "retrieved_at": "2026-12-04T09:30:34+00:00",
+  "sha256": "8f6df6adb598fc0a82ae483dc6450087cfc6121ecb224d494d99d5c572ad37ae",
+  "page_title": "思君",
+  "candidate_title": "思君",
+  "candidate_singer": "鄧麗君",
+  "query": "思君 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (思君 ~ 思君)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

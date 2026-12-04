@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0166",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/k9xCfmFFEs3Oy_UBq0EXRg==",
+  "retrieved_at": "2026-12-04T09:41:15+00:00",
+  "sha256": "d69158ae7f35daf5d1ddc1206e7f8ddc8d155433f6238653d75c0c957e01bb63",
+  "page_title": "天之驕子",
+  "candidate_title": "天之驕子",
+  "candidate_singer": "PPIKS",
+  "query": "天之驕子 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (天之驕子 ~ 天之驕子)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

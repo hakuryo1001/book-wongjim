@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0053",
+  "source": "wikipedia",
+  "kind": "locator",
+  "url": "https://zh.wikipedia.org/wiki/%E7%94%A8%E6%84%9B%E5%B0%87%E5%BF%83%E5%81%B7",
+  "retrieved_at": "2026-12-04T08:28:13+00:00",
+  "sha256": "2ee4057c5e33b07a79f9c0e7abd7511b4e1f044dd3952c59aac36506ee44196a",
+  "page_title": "用愛將心偷",
+  "candidate_title": "用愛將心偷",
+  "candidate_singer": "",
+  "query": "用愛將心偷",
+  "text": null,
+  "status_code": 200,
+  "note": "Locator only. The article body was not stored. Wikipedia's Action API is disallowed by robots.txt, so this is an article-title lookup.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (用愛將心偷 ~ 用愛將心偷)"
+  ]
+}

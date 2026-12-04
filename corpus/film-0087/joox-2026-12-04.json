@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0087",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/fOGYNdYocAC549LWcPISSg==",
+  "retrieved_at": "2026-12-04T09:38:53+00:00",
+  "sha256": "62d6819569e9d61163c65c2511731a9961380716ecbb35e827ad87216d3b7377",
+  "page_title": "熱溶你與我",
+  "candidate_title": "熱溶你與我",
+  "candidate_singer": "梅艷芳",
+  "query": "熱溶你與我 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (熱溶你與我 ~ 熱溶你與我)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

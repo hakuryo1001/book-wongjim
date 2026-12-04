@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0180",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=qGzQbwBdT3I",
+  "retrieved_at": "2026-12-04T09:06:17+00:00",
+  "sha256": "73d0b4a43d91042075a6ca72dcab0a90d5519dae796505168c4619ebee5e3441",
+  "page_title": "一個人 - 陳奕迅 MV (TVB電視劇 洗冤錄1&2 主題曲) 歌詞",
+  "candidate_title": "一個人 - 陳奕迅 MV (TVB電視劇 洗冤錄1&2 主題曲) 歌詞",
+  "candidate_singer": "",
+  "query": "一個人 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: OngMercy. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (一個人 ~ 一個人)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "OngMercy"
+}

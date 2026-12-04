@@ -1,0 +1,23 @@
+{
+  "song_id": "tv-0020",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/+q3_iOreQ7LG17BeGp_skw==",
+  "retrieved_at": "2026-12-04T09:31:01+00:00",
+  "sha256": "813ba7f15a31c3c9b4aedfd2c498c921cc4ae52aa87ed6e34715fd8d3414a53d",
+  "page_title": "浪淘沙",
+  "candidate_title": "浪淘沙",
+  "candidate_singer": "羅文",
+  "query": "浪淘沙 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (浪淘沙 ~ 浪淘沙)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

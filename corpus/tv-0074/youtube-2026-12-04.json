@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0074",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=vnmsoPfLz4s",
+  "retrieved_at": "2026-12-04T09:00:00+00:00",
+  "sha256": "34cfe2570e29aa4d93557bca3cca559a388ff90cbc18c605fa610b06a6c5e1cb",
+  "page_title": "遊山樂  （汪明荃 20）",
+  "candidate_title": "遊山樂  （汪明荃 20）",
+  "candidate_singer": "",
+  "query": "遊山樂 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: Hor Mooi Yit. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (遊山樂 ~ 遊山樂)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Hor Mooi Yit"
+}

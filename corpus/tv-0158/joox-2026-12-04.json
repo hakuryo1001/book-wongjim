@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0158",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/_8xmdYq8qRaRhOdajnV2Ww==",
+  "retrieved_at": "2026-12-04T09:35:12+00:00",
+  "sha256": "9ab76de322a99fbfc4775d45b08945591c72518449eea8c4033f477f497b4e2a",
+  "page_title": "心箭",
+  "candidate_title": "心箭",
+  "candidate_singer": "關淑怡",
+  "query": "心箭 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (心箭 ~ 心箭)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

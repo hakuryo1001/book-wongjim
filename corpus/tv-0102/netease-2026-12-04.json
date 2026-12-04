@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0102",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=5248838",
+  "retrieved_at": "2026-12-04T09:50:37+00:00",
+  "sha256": "02ffe1c3a10ce2bd7e3d7af3615d693ff9f81e679b0fb5cde1b67cf6dec0e2a2",
+  "page_title": "碧海青天",
+  "candidate_title": "碧海青天",
+  "candidate_singer": "关正杰",
+  "query": "碧海青天 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (碧海青天 ~ 碧海青天)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

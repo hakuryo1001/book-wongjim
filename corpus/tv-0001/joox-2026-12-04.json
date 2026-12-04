@@ -1,0 +1,23 @@
+{
+  "song_id": "tv-0001",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/sLWeT_BVs0gF9cCOhBxsbg==",
+  "retrieved_at": "2026-12-04T08:54:04+00:00",
+  "sha256": "360d7692d1e9b5bd4644d2c12d35386e943bce582c51e80d58e7e89af9ee9781",
+  "page_title": "黛綠年華",
+  "candidate_title": "黛綠年華",
+  "candidate_singer": "蔡咪咪",
+  "query": "黛綠年華 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (黛綠年華 ~ 黛綠年華)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

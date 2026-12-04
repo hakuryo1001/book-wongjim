@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0087",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0087",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "18cda476c4616fbfed74866e315a9081a32efb4c7ec4dd8e4c07eb4c9d087995",
+  "page_title": "忘盡心中情",
+  "candidate_title": "忘盡心中情",
+  "candidate_singer": "",
+  "query": "忘盡心中情",
+  "text": "忘盡心中情 遺下愛與痴\n任笑聲送走舊愁 讓美酒洗清前事\n四海家鄉是 何地我懶知\n順意趨寸心自如 任腳走尺軀隨遇\n\n難分醉醒玩世就容易 始終勝負只有天知\n披散頭髮獨自行 得失唯我事\n昨天種種夢 難望再有詩\n就與他永久別離 未去想那非和是\n\n難分醉醒玩世就容易 始終勝負只有天知\n披散頭髮獨自行 得失唯我事\n昨天種種夢 難望再有詩\n就與他永久別離 未去想那非和是\n未記起 從前名字",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (忘盡心中情 ~ 忘盡心中情)"
+  ]
+}

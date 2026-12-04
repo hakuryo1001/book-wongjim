@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0087",
+  "source": "wikipedia",
+  "kind": "locator",
+  "url": "https://zh.wikipedia.org/wiki/%E5%BF%98%E7%9B%A1%E5%BF%83%E4%B8%AD%E6%83%85",
+  "retrieved_at": "2026-12-04T08:30:37+00:00",
+  "sha256": "8ad365945e3e629e33f12c8b6ad36edaa888a2eee401e81a7788c7190a37825a",
+  "page_title": "忘盡心中情",
+  "candidate_title": "忘盡心中情",
+  "candidate_singer": "",
+  "query": "忘盡心中情",
+  "text": null,
+  "status_code": 200,
+  "note": "Locator only. The article body was not stored. Wikipedia's Action API is disallowed by robots.txt, so this is an article-title lookup.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (忘盡心中情 ~ 忘盡心中情)"
+  ]
+}

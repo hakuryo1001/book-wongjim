@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0029",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=UOti92irVus",
+  "retrieved_at": "2026-12-04T09:21:31+00:00",
+  "sha256": "7db7e9a2ece3b410bca7fdfa3ed639e6f9d26daa3e90bc5a4ce5b19f2304fd40",
+  "page_title": "陳秋霞【心底的一句話 1978】(歌詞MV)(作曲：顧嘉煇)(填詞：黃霑)(Chelsia Chan)",
+  "candidate_title": "陳秋霞【心底的一句話 1978】(歌詞MV)(作曲：顧嘉煇)(填詞：黃霑)(Chelsia Chan)",
+  "candidate_singer": "",
+  "query": "心底的一句話 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 沿途有你 2. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (陳秋霞【心底的一句話 1978】(歌詞MV)(作曲：顧嘉煇)(填詞：黃霑)(Chelsia Chan) ~ 心底的一句話)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "沿途有你 2"
+}

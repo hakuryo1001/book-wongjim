@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0167",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/RuWXA+H7zkrdVHX9Ks8bfw==",
+  "retrieved_at": "2026-12-04T09:41:16+00:00",
+  "sha256": "305756baf720c8b0a2ab0dbb662c32e98141a2d069e499eb1316f3233a3c143f",
+  "page_title": "我深心的愛",
+  "candidate_title": "我深心的愛",
+  "candidate_singer": "周華健",
+  "query": "我深心的愛 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (我深心的愛 ~ 我深心的愛)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

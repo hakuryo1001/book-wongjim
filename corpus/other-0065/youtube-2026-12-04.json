@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0065",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=0DgFPZKltFU",
+  "retrieved_at": "2026-12-04T09:23:19+00:00",
+  "sha256": "227f744b8e57d983e38b449658de5c1986e94a32f5d6fb4c4905069ff0e98866",
+  "page_title": "雷安娜【痴心再會期 1981】(歌詞MV)(1080p)(作曲/填詞：黃霑)(Annabelle Lui)",
+  "candidate_title": "雷安娜【痴心再會期 1981】(歌詞MV)(1080p)(作曲/填詞：黃霑)(Annabelle Lui)",
+  "candidate_singer": "",
+  "query": "痴心再會期 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 沿途有你 2. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (雷安娜【痴心再會期 1981】(歌詞MV)(1080p)(作曲/填詞：黃霑)(Annabelle Lui) ~ 痴心再會期)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "沿途有你 2"
+}

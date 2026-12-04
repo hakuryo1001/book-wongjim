@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0057",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/NxFilVgPcVhlXIzbfA9ZXQ==",
+  "retrieved_at": "2026-12-04T09:42:57+00:00",
+  "sha256": "f680af5cb714b4c72a82353e84d41bddaec58bd945621d585d9ebcb90cb3ae1b",
+  "page_title": "小姐宣言",
+  "candidate_title": "小姐宣言",
+  "candidate_singer": "甄妮",
+  "query": "小姐宣言 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (小姐宣言 ~ 小姐宣言)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

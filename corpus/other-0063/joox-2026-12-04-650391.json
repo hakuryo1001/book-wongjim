@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0063",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/PqLLGDb8H55LVkfhggK7cw==",
+  "retrieved_at": "2026-12-04T09:43:09+00:00",
+  "sha256": "65039137b2fae76cb0e49eeb0fac59db9c08f027cc01f58f623ecfdb35044475",
+  "page_title": "忘記他",
+  "candidate_title": "忘記他",
+  "candidate_singer": "關淑怡",
+  "query": "忘記他 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (忘記他 ~ 忘記他)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0009",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=YE9K66Jzu98",
+  "retrieved_at": "2026-12-04T09:07:12+00:00",
+  "sha256": "389ea74f026b76c8c3f06bf462abcf509c6a9e6f3e3f9151537e5e1bdd415de7",
+  "page_title": "ドラゴンへの道（李小龍的猛龍過江）／ﾀｲﾄﾙﾊﾞｯｸ＆ｴﾝﾃﾞｨﾝｸﾞ＆ｺﾛｼｱﾑの決闘リミックス　　（BRUCE LEE  in THE WAY OF THE DRAGON  remix）",
+  "candidate_title": "ドラゴンへの道（李小龍的猛龍過江）／ﾀｲﾄﾙﾊﾞｯｸ＆ｴﾝﾃﾞｨﾝｸﾞ＆ｺﾛｼｱﾑの決闘リミックス　　（BRUCE LEE  in THE WAY OF THE DRAGON  remix）",
+  "candidate_singer": "",
+  "query": "The Way of the Dragon 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: KING OF J-K-D CHANNEL. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (ドラゴンへの道（李小龍的猛龍過江）／ﾀｲﾄﾙﾊﾞｯｸ＆ｴﾝﾃﾞｨﾝｸﾞ＆ｺﾛｼｱﾑの決闘リミックス （BRUCE LEE in THE WAY OF THE DRAGON remix） ~ The Way of the Dragon)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "KING OF J-K-D CHANNEL"
+}

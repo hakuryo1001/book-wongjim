@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0174",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=7KB4rimoRpM",
+  "retrieved_at": "2026-12-04T09:28:47+00:00",
+  "sha256": "cae65bbbca98fffd4dc184ac94f579d7e875b4a59e67e502477d0b55f62f1516",
+  "page_title": "經典回憶-黃霑，顧嘉輝，許冠傑三人曠世巨獻",
+  "candidate_title": "經典回憶-黃霑，顧嘉輝，許冠傑三人曠世巨獻",
+  "candidate_singer": "",
+  "query": "回憶 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: nam ol. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (經典回憶-黃霑，顧嘉輝，許冠傑三人曠世巨獻 ~ 回憶)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "nam ol"
+}

@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0060",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0060",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "0f390996e1eb6a1944655b3126d0eb850e90cc0987f7836af933e62d423647c8",
+  "page_title": "上海灘龍虎鬥",
+  "candidate_title": "上海灘龍虎鬥",
+  "candidate_singer": "",
+  "query": "上海灘龍虎鬥",
+  "text": "浪滔滔　湧出心裡無盡愛恨\n龍虎爭鬥　成敗也不去問\n湖海飄泊　幾多恩怨值得記掛\n我願我心我願我身　再覓我真\n上海灘中　清風催我隨他歸隱\n乘風歸去　忘掉愛癡怨恨\n人且揮手　拋開心裡萬億百記\n作別了山　作別了水　別了眼淚",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (上海灘龍虎鬥 ~ 上海灘龍虎鬥)"
+  ]
+}

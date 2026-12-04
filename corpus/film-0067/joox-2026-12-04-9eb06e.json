@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0067",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/W4CXfMQZJ_lJNgYtYmZOxg==",
+  "retrieved_at": "2026-12-04T09:38:17+00:00",
+  "sha256": "9eb06eea47cb046b3dd779e7c2fdf93cb5711c4009885fc575bb74bd8f9c33ce",
+  "page_title": "小河之歌",
+  "candidate_title": "小河之歌",
+  "candidate_singer": "佚名",
+  "query": "小河之歌 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (小河之歌 ~ 小河之歌)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

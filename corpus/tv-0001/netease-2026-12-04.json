@@ -1,0 +1,23 @@
+{
+  "song_id": "tv-0001",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=2040142440",
+  "retrieved_at": "2026-12-04T09:47:54+00:00",
+  "sha256": "ae13a7f74e637484f6a9fe78ecde8d2bf90dc3aa75461947f519066abc0309c1",
+  "page_title": "黛綠年華",
+  "candidate_title": "黛綠年華",
+  "candidate_singer": "徐小凤",
+  "query": "黛綠年華 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (黛綠年華 ~ 黛綠年華)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

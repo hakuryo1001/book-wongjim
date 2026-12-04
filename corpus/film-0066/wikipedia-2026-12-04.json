@@ -1,0 +1,20 @@
+{
+  "song_id": "film-0066",
+  "source": "wikipedia",
+  "kind": "locator",
+  "url": "https://zh.wikipedia.org/wiki/%E9%98%BF%E7%BE%85%E6%BC%A2",
+  "retrieved_at": "2026-12-04T08:47:27+00:00",
+  "sha256": "5d2a98b5c679c3d65353ece6197b8e1fa10f5d924c9a83f1eaa2ee93df1faf17",
+  "page_title": "阿羅漢",
+  "candidate_title": "阿羅漢",
+  "candidate_singer": "",
+  "query": "阿羅漢",
+  "text": null,
+  "status_code": 200,
+  "note": "Locator only. The article body was not stored. Wikipedia's Action API is disallowed by robots.txt, so this is an article-title lookup.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (阿羅漢 ~ 阿羅漢)"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0151",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=aO09z4IBZhs",
+  "retrieved_at": "2026-12-04T09:27:43+00:00",
+  "sha256": "5da8978def7c1fb91a5f76a62e4cb52ce5b4ecd04f3eace599de9b8f73945fe0",
+  "page_title": "徐小鳳 - 夜長無夢 (Karaoke)",
+  "candidate_title": "徐小鳳 - 夜長無夢 (Karaoke)",
+  "candidate_singer": "",
+  "query": "夜長無夢 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: Sing Along. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (徐小鳳 - 夜長無夢 (Karaoke) ~ 夜長無夢)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Sing Along"
+}

@@ -1,0 +1,23 @@
+{
+  "song_id": "tv-0013",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=82131",
+  "retrieved_at": "2026-12-04T09:48:14+00:00",
+  "sha256": "f30aff421a4b35e305b8bf70d82aa435b5b8f0cda1608da32d4fcae2d03a0452",
+  "page_title": "狂潮",
+  "candidate_title": "狂潮",
+  "candidate_singer": "方大同",
+  "query": "狂潮 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (狂潮 ~ 狂潮)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

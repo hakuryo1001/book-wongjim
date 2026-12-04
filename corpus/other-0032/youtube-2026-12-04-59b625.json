@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0032",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=eebfxSQXF_8",
+  "retrieved_at": "2026-12-04T09:21:38+00:00",
+  "sha256": "41f5338cc33640fed4c539d2723b3173134d0d4cf4d5bc157888b5b07dc53e60",
+  "page_title": "落葉勾起愛的夢（小心秋虎版）",
+  "candidate_title": "落葉勾起愛的夢（小心秋虎版）",
+  "candidate_singer": "",
+  "query": "落葉勾起愛的夢 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 醇歌. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (落葉勾起愛的夢 ~ 落葉勾起愛的夢)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "醇歌"
+}

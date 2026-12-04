@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0180",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=qYUbnIDNQ2A",
+  "retrieved_at": "2026-12-04T09:06:17+00:00",
+  "sha256": "b7278c3fc37ccedaa827a91c601f6e7bd997674f9383f7561d60aaa2d8339b19",
+  "page_title": "【TVB 洗冤錄 主題曲 一個人 陳奕迅】中文粵語歌詞",
+  "candidate_title": "【TVB 洗冤錄 主題曲 一個人 陳奕迅】中文粵語歌詞",
+  "candidate_singer": "",
+  "query": "一個人 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 艾音樂. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (【TVB 洗冤錄 主題曲 一個人 陳奕迅】中文粵語歌詞 ~ 一個人)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "艾音樂"
+}

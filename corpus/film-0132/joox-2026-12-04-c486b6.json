@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0132",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/Qcqy5qawnLtBFdeBsXuqqw==",
+  "retrieved_at": "2026-12-04T09:40:13+00:00",
+  "sha256": "c486b6b5f2ef2ba7aa7b83596209c44838c47aa217a6a4699fe0b531cabdd1d5",
+  "page_title": "愛的BICYCLE (cover: 譚詠麟) (完整版)",
+  "candidate_title": "愛的BICYCLE (cover: 譚詠麟) (完整版)",
+  "candidate_singer": "Tong",
+  "query": "愛的Bicycle 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (愛的BICYCLE ~ 愛的Bicycle)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

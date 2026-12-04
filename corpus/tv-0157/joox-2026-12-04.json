@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0157",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/VKgh6+0tbpEgb1JG5or82g==",
+  "retrieved_at": "2026-12-04T09:35:10+00:00",
+  "sha256": "283b3a6f59c2fffb74fc129e2bcf40a9168d410aad3072255ae5e2ebd4aae554",
+  "page_title": "梅花三弄之紅塵故事",
+  "candidate_title": "梅花三弄之紅塵故事",
+  "candidate_singer": "王傑",
+  "query": "梅花三弄之紅塵故事 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (梅花三弄之紅塵故事 ~ 梅花三弄之紅塵故事)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

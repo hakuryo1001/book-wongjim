@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0159",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/MRGBn7rqHNc5N+Eg2mo6xA==",
+  "retrieved_at": "2026-12-04T09:35:13+00:00",
+  "sha256": "90a78500a4660c6fe1eb8b92f924a86524cc8ed20a9df825c43630a1af85aa61",
+  "page_title": "江山如此多fun",
+  "candidate_title": "江山如此多fun",
+  "candidate_singer": "黃霑",
+  "query": "江山如此多FUN 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (江山如此多fun ~ 江山如此多FUN)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

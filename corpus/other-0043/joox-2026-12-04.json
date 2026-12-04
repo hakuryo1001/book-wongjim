@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0043",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/QVI3hXOxH_4oijkBb4LtPA==",
+  "retrieved_at": "2026-12-04T09:42:34+00:00",
+  "sha256": "e14ec99d223526fc4b87d69ff0d3973fe0efe83d8def70787b4afa92f6097357",
+  "page_title": "我是痴情無限",
+  "candidate_title": "我是痴情無限",
+  "candidate_singer": "關菊英",
+  "query": "我是痴情無限 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (我是痴情無限 ~ 我是痴情無限)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

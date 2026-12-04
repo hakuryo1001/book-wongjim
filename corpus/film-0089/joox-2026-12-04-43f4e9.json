@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0089",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/OdR5tUqR1lRzXc1p5zGplw==",
+  "retrieved_at": "2026-12-04T09:38:56+00:00",
+  "sha256": "43f4e9d7a2d4e83d8ee0c0b8ac065ae9aeb34a8258092ea7b6c503804ed43224",
+  "page_title": "綠水清風 - 動畫電影﹕風之谷 歌曲",
+  "candidate_title": "綠水清風 - 動畫電影﹕風之谷 歌曲",
+  "candidate_singer": "羅敏莊",
+  "query": "綠水清風 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (綠水清風 ~ 綠水清風)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0010",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/lL98lZZgUXUj1DNC4pShQw==",
+  "retrieved_at": "2026-12-04T09:41:36+00:00",
+  "sha256": "544e056f7043ac7f22ea2f1720af20df2567352347eee35ef87430ff6d12b07b",
+  "page_title": "恭喜你",
+  "candidate_title": "恭喜你",
+  "candidate_singer": "太極樂隊‎",
+  "query": "恭喜你 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (恭喜你 ~ 恭喜你)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

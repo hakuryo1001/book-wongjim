@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0024",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=2Bcmvxk7Qrw",
+  "retrieved_at": "2026-12-04T09:21:14+00:00",
+  "sha256": "0d60aef972aab24e09e02da35733f0523ed799523c79f94217de15f6a5abb96f",
+  "page_title": "鍾玲玲.唱 黃霑.詞《青春博愛自由 》Peter Pan 小飛俠 Youth, Joy, Freedom 香港版 1976 曲.Jule Styne? Moose Charlap?",
+  "candidate_title": "鍾玲玲.唱 黃霑.詞《青春博愛自由 》Peter Pan 小飛俠 Youth, Joy, Freedom 香港版 1976 曲.Jule Styne? Moose Charlap?",
+  "candidate_singer": "",
+  "query": "小飛俠 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 忘了!忘不了. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (鍾玲玲.唱 黃霑.詞《青春博愛自由 》Peter Pan 小飛俠 Youth, Joy, Freedom 香港版 1976 曲.Jule Styne? Moose Charlap? ~ 小飛俠)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "忘了!忘不了"
+}

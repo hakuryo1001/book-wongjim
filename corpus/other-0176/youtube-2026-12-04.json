@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0176",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=4TXajud39ig",
+  "retrieved_at": "2026-12-04T09:28:55+00:00",
+  "sha256": "3d45f674c9ec6016e95ff47adedc9538777b876639dc7f4aa7d620643f9fec4c",
+  "page_title": "尋覓我小溪溪",
+  "candidate_title": "尋覓我小溪溪",
+  "candidate_singer": "",
+  "query": "尋覓我小溪溪 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: 尹光 - Topic. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (尋覓我小溪溪 ~ 尋覓我小溪溪)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "尹光 - Topic"
+}

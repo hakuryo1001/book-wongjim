@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0181",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=W4PyE6NdsxI",
+  "retrieved_at": "2026-12-04T09:06:20+00:00",
+  "sha256": "73ed901fe0115b7e6206e34716f65168454c7c1077c3c72f5ecd19686c15101a",
+  "page_title": "大時代過客-世紀之戰主題曲 鄭少秋(Frank設計版). avi",
+  "candidate_title": "大時代過客-世紀之戰主題曲 鄭少秋(Frank設計版). avi",
+  "candidate_singer": "",
+  "query": "大時代過客 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (大時代過客 ~ 大時代過客)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

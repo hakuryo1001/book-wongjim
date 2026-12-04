@@ -1,0 +1,23 @@
+{
+  "song_id": "other-0170",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/U1jLaM9nfas7rM+igoKR2A==",
+  "retrieved_at": "2026-12-04T09:46:17+00:00",
+  "sha256": "8513bf7d76e1bf6b0c5d4d5c0830a1d05117c97ab77f05239f44b2f5fd845eef",
+  "page_title": "紅燭淚",
+  "candidate_title": "紅燭淚",
+  "candidate_singer": "May Ho",
+  "query": "紅燭淚 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (紅燭淚 ~ 紅燭淚)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

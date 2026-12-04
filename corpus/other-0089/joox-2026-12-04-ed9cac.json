@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0089",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/VWZlKbB923oQqZ3h6_g6LQ==",
+  "retrieved_at": "2026-12-04T09:43:52+00:00",
+  "sha256": "ed9cac3754cedd12c27bb4ea8eaebf4b236f2afff49c582af5d6d05e962af44c",
+  "page_title": "仍然記得嗰一次",
+  "candidate_title": "仍然記得嗰一次",
+  "candidate_singer": "王菀之",
+  "query": "仍然記得嗰一次 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (仍然記得嗰一次 ~ 仍然記得嗰一次)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

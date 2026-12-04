@@ -1,0 +1,23 @@
+{
+  "song_id": "film-0095",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/x8dgkMigxyFOzDGqoyFUUA==",
+  "retrieved_at": "2026-12-04T09:39:07+00:00",
+  "sha256": "0f379bcb38d30c170a99d60ec19618c6ee052f8d8f0bc30616b1c4b4361b0530",
+  "page_title": "焚心以火",
+  "candidate_title": "焚心以火",
+  "candidate_singer": "陳潔麗",
+  "query": "焚心以火 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (焚心以火 ~ 焚心以火)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

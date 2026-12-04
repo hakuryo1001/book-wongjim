@@ -1,0 +1,23 @@
+{
+  "song_id": "tv-0002",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/1lny59+9SI83AZqatmSMmw==",
+  "retrieved_at": "2026-12-04T08:54:04+00:00",
+  "sha256": "a6dacb75ad787ffdfdac621b4993b7c4611d3f84800b59de2da3708c7f465a5e",
+  "page_title": "惜別",
+  "candidate_title": "惜別",
+  "candidate_singer": "巫啓賢",
+  "query": "惜別 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (惜別 ~ 惜別)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

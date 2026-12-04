@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0040",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/z2Xs0Fl3w1OkdN1Qwoen7g==",
+  "retrieved_at": "2026-12-04T09:31:36+00:00",
+  "sha256": "1fc4174e6baafdb5b30e93ff39d741516c8c86473d243a2d059e02fe235c1b98",
+  "page_title": "親情",
+  "candidate_title": "親情",
+  "candidate_singer": "林家謙",
+  "query": "親情 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (親情 ~ 親情)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

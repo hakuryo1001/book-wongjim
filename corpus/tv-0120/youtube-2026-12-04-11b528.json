@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0120",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=kU1R10EU068",
+  "retrieved_at": "2026-12-04T09:02:54+00:00",
+  "sha256": "42a2b21eceb066a5aba56f16cfab7f62e3058b1abdd4a7ff1d54c5e904a972ff",
+  "page_title": "大步上青雲1985六指琴魔 主題曲 詞黃霑 曲顧嘉煇 唱關正傑  (倪匡.六指琴魔.創作意念:鄰國魔頭 妖琴一奏 愚民發狂 盲蟲應聲 低頭叩首)",
+  "candidate_title": "大步上青雲1985六指琴魔 主題曲 詞黃霑 曲顧嘉煇 唱關正傑  (倪匡.六指琴魔.創作意念:鄰國魔頭 妖琴一奏 愚民發狂 盲蟲應聲 低頭叩首)",
+  "candidate_singer": "",
+  "query": "大步上青雲 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 忘了!忘不了. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (大步上青雲1985六指琴魔 主題曲 詞黃霑 曲顧嘉煇 唱關正傑 (倪匡.六指琴魔.創作意念:鄰國魔頭 妖琴一奏 愚民發狂 盲蟲應聲 低頭叩首) ~ 大步上青雲)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "忘了!忘不了"
+}

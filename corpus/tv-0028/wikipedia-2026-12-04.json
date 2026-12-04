@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0028",
+  "source": "wikipedia",
+  "kind": "locator",
+  "url": "https://zh.wikipedia.org/wiki/%E5%80%9A%E5%A4%A9%E5%B1%A0%E9%BE%8D%E8%A8%98",
+  "retrieved_at": "2026-12-04T08:26:29+00:00",
+  "sha256": "acc1dbeda4e8e9ee0e0269abba83ec8947e3dce9aada4d2e90ac242705619c54",
+  "page_title": "倚天屠龍記",
+  "candidate_title": "倚天屠龍記",
+  "candidate_singer": "",
+  "query": "倚天屠龍記",
+  "text": null,
+  "status_code": 200,
+  "note": "Locator only. The article body was not stored. Wikipedia's Action API is disallowed by robots.txt, so this is an article-title lookup.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (倚天屠龍記 ~ 倚天屠龍記)"
+  ]
+}

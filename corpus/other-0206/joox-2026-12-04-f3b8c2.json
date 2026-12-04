@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0206",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/q6PO4ufjcA672b8pSVOQug==",
+  "retrieved_at": "2026-12-04T09:47:20+00:00",
+  "sha256": "f3b8c2370ad23cfa8735c15effd67db63a6486815dfc5929a6261059f20f3667",
+  "page_title": "這雙眼只望你",
+  "candidate_title": "這雙眼只望你",
+  "candidate_singer": "劉美君",
+  "query": "望你 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (這雙眼只望你 ~ 望你)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

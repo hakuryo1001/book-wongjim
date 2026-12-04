@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0122",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=XAA2sMNwLjw",
+  "retrieved_at": "2026-12-04T09:17:53+00:00",
+  "sha256": "5f606c728a2289eb9f23d87c55048acb829f89d3d20095b55e6a73027f3cd707",
+  "page_title": "黃霑 - 開心做齣戲 (國語版)",
+  "candidate_title": "黃霑 - 開心做齣戲 (國語版)",
+  "candidate_singer": "",
+  "query": "開心做齣戲 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 董柏緯 - 21 (華語專輯). Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (黃霑 - 開心做齣戲 (國語版) ~ 開心做齣戲)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "董柏緯 - 21 (華語專輯)"
+}

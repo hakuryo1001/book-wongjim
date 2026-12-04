@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0085",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0085",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "b3c707d32d8c46aa9644b875bf8ac72eb7a1704dd26124237078f2486fc76dac",
+  "page_title": "星宿老仙",
+  "candidate_title": "星宿老仙",
+  "candidate_singer": "",
+  "query": "星宿老仙",
+  "text": "星宿老仙 威震天地\n聲勢萬里 一身奇技\n功夫豪傑 欽佩江湖技\n\n星宿老仙 德配天地\n稀蔭民眾 施恩送喜\n辟妖且逢魔怪鬼神避\n\n本派教主 誰人可比\n曠古同人 武林得利\n七海傳頌 景仰英雄事\n\n星宿老仙 福滿天地\n英武全在 一身仁義\n不朽奇業 開創千秋百紀",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (星宿老仙 ~ 星宿老仙)"
+  ]
+}

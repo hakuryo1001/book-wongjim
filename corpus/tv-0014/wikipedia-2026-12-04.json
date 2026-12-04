@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0014",
+  "source": "wikipedia",
+  "kind": "locator",
+  "url": "https://zh.wikipedia.org/wiki/%E8%BF%91%E4%BB%A3%E8%B1%AA%E4%BF%A0%E5%82%B3",
+  "retrieved_at": "2026-12-04T08:25:28+00:00",
+  "sha256": "3b99eb6e6c97d5fc92a5afb31278f1ec77c364fe774b5ce029431cb46164e3a8",
+  "page_title": "近代豪俠傳",
+  "candidate_title": "近代豪俠傳",
+  "candidate_singer": "",
+  "query": "近代豪俠傳",
+  "text": null,
+  "status_code": 200,
+  "note": "Locator only. The article body was not stored. Wikipedia's Action API is disallowed by robots.txt, so this is an article-title lookup.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (近代豪俠傳 ~ 近代豪俠傳)"
+  ]
+}

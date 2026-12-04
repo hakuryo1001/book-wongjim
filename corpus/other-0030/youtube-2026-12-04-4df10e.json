@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0030",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=qDGMffBH6Xs",
+  "retrieved_at": "2026-12-04T09:21:31+00:00",
+  "sha256": "ad08dd23136d3fa62be8293a9d0e7737f627ed21d1f85fe70bb3f349be17c0e2",
+  "page_title": "許冠英 - 請你留一個夢",
+  "candidate_title": "許冠英 - 請你留一個夢",
+  "candidate_singer": "",
+  "query": "請你留一個夢 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: 黑膠物語. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (許冠英 - 請你留一個夢 ~ 請你留一個夢)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "黑膠物語"
+}

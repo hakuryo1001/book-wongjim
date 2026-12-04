@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0166",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=LQeO7-oPFDA",
+  "retrieved_at": "2026-12-04T09:28:24+00:00",
+  "sha256": "ec5f7414a40ddb021558070e22348ef4c6fed897a1dc9a668d23c907fa9b12e6",
+  "page_title": "銀白 聖誕夢想 wmv",
+  "candidate_title": "銀白 聖誕夢想 wmv",
+  "candidate_singer": "",
+  "query": "銀白聖誕 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: TheNsthf. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (銀白 聖誕夢想 wmv ~ 銀白聖誕)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "TheNsthf"
+}

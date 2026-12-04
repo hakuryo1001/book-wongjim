@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0182",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/c0DXaU9d82mC2ZU6DjTPzg==",
+  "retrieved_at": "2026-12-04T09:46:39+00:00",
+  "sha256": "e652999eb42db9f1774874c820d0dd687439638a47acca79e663d65df817b35e",
+  "page_title": "流金歲月",
+  "candidate_title": "流金歲月",
+  "candidate_singer": "葉蒨文",
+  "query": "流金歲月 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (流金歲月 ~ 流金歲月)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

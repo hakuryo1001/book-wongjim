@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0175",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/Hvd99wpc0mPC_TRSzQa0hA==",
+  "retrieved_at": "2026-12-04T09:46:26+00:00",
+  "sha256": "e9f0596c43d50033986152421d3550b5cd70a76872e9ac6c64a7d9ada603732d",
+  "page_title": "忘憂草",
+  "candidate_title": "忘憂草",
+  "candidate_singer": "容祖兒",
+  "query": "忘憂草 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (忘憂草 ~ 忘憂草)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

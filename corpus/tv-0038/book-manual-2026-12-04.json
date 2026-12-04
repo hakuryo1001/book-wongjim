@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0038",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0038",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "82e93b0ef662cd5151b034516e96970181a91bf211f75f65b72214edead294e1",
+  "page_title": "風雲",
+  "candidate_title": "風雲",
+  "candidate_singer": "",
+  "query": "風雲",
+  "text": "青山原是我身邊伴，\n伴着白雲在我前，\n碧海是我的心中樂，\n與我風裡渡童年。\n\n當初你面對山海約誓，\n此生相愛永不變，\n想不到海山竟多變幻，\n再也不見舊時面。\n\n是誰令青山也變，\n變了俗氣的咀臉，\n又是誰令碧海也變，\n變作濁流滔天。\n\n風中仍共你痴痴愛在，\n未讓暴雲壞諾言，\n即是那海枯青山陷，\n與你的約誓，也不變遷。\n\n是誰令青山也變，\n變了俗氣的咀臉，\n又是誰令碧海也變，\n變作濁流滔天。\n\n風中仍共你痴痴愛在，\n未讓暴雲壞諾言，\n即是那海枯青山陷，\n與你的約誓，也不變遷。",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (風雲 ~ 風雲)"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0156",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/uRwfoRznQd3aSe5Vl479Fw==",
+  "retrieved_at": "2026-12-04T09:40:57+00:00",
+  "sha256": "79ca8f87ac5bd1b979542ed432f74ccfffcf2ccd8e01f7fd8c71aa9d20172408",
+  "page_title": "哈 哈哈",
+  "candidate_title": "哈 哈哈",
+  "candidate_singer": "Fubon Guardians 富邦悍將棒球隊",
+  "query": "哈哈哈 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (哈 哈哈 ~ 哈哈哈)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

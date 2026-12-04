@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0118",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=F-Tl0uPW8i4",
+  "retrieved_at": "2026-12-04T09:17:36+00:00",
+  "sha256": "13e422486dcf7e2c973d05c9f0a43b422ec3a300739075c3ab40fb5253e1f2a4",
+  "page_title": "【無出碟(華星)】梅艷芳 - 男人的心 (國) (電影《何日君再來》插曲) (1991)",
+  "candidate_title": "【無出碟(華星)】梅艷芳 - 男人的心 (國) (電影《何日君再來》插曲) (1991)",
+  "candidate_singer": "",
+  "query": "男人的心 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: CapitalArtistsFAN 華星無出碟歌曲記錄. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (【無出碟(華星)】梅艷芳 - 男人的心 (國) (電影《何日君再來》插曲) (1991) ~ 男人的心)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "CapitalArtistsFAN 華星無出碟歌曲記錄"
+}

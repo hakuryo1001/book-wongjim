@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0036",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=JTmB1zIeYAo",
+  "retrieved_at": "2026-12-04T08:57:41+00:00",
+  "sha256": "9f4afbd890780d5297afabdb5fcc1e00d1501e4fcf3593e141aaf81329aa8dfd",
+  "page_title": "鄭少秋【楚留香 1979】(歌詞MV)(1080p)(作曲：顧嘉煇)(填詞：黃霑)電視劇《楚留香》主題曲(Adam Cheng)",
+  "candidate_title": "鄭少秋【楚留香 1979】(歌詞MV)(1080p)(作曲：顧嘉煇)(填詞：黃霑)電視劇《楚留香》主題曲(Adam Cheng)",
+  "candidate_singer": "",
+  "query": "楚留香 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 沿途有你 2. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (鄭少秋【楚留香 1979】(歌詞MV)(1080p)(作曲：顧嘉煇)(填詞：黃霑)電視劇《楚留香》主題曲(Adam Cheng) ~ 楚留香)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "沿途有你 2"
+}

@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0019",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0019",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "12a23e0b182c66951f0163f36159401f74c3b09bd1ef9521f7d1a3c54c8e0c4e",
+  "page_title": "碧血劍",
+  "candidate_title": "碧血劍",
+  "candidate_singer": "",
+  "query": "碧血劍",
+  "text": "拋碧血誓保山河國土\n揮寶劍力殲惡匪邪徒\n扶持弱幼  維揚武道\n奸鬼避開  衰神卻步\n浩氣比天高\n\n痴心兒女痴情事\n忠心俠客忠烈圖\n誠和愛  仁和義\n千秋萬載  得人敬慕\n萬世也敬慕\n\n位位名家  江湖豪俠\n招招武功 四海獨步\n袁承志  鋤強除暴\n金蛇郎君  英雄志氣豪\n\n拋碧血誓保山河國土\n揮寶劍力殲惡匪邪徒\n扶持弱幼  維揚武道\n奸鬼避開  衰神卻步\n浩氣比天高",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (碧血劍 ~ 碧血劍)"
+  ]
+}

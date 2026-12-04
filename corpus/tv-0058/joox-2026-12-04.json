@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0058",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/UjDn3fJqhTlhbTUnnEjkAg==",
+  "retrieved_at": "2026-12-04T09:32:07+00:00",
+  "sha256": "1a902f6440784fc9d0abd47737ba77d312ddf46d6045f45e8204b712e109b86f",
+  "page_title": "衝擊",
+  "candidate_title": "衝擊",
+  "candidate_singer": "甄妮",
+  "query": "衝擊 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (衝擊 ~ 衝擊)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

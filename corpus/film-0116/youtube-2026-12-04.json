@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0116",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=go3Ye5pZeB0",
+  "retrieved_at": "2026-12-04T09:17:29+00:00",
+  "sha256": "d24b71d1c555a1c310093bdd000cd649bc74519a2a9e9f4314db20dcb47b46aa",
+  "page_title": "【無出碟(華星)】梅艷芳 - 來醉吧 (電影《何日君再來》插曲) (1991)",
+  "candidate_title": "【無出碟(華星)】梅艷芳 - 來醉吧 (電影《何日君再來》插曲) (1991)",
+  "candidate_singer": "",
+  "query": "來醉吧 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: cantonpopmusic. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (【無出碟(華星)】梅艷芳 - 來醉吧 (電影《何日君再來》插曲) (1991) ~ 來醉吧)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "cantonpopmusic"
+}

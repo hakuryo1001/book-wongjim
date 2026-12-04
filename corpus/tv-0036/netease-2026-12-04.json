@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0036",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=195075",
+  "retrieved_at": "2026-12-04T09:48:55+00:00",
+  "sha256": "e1dd339adb5031293b806ba0adb3e49df9d24fa18499a5e77323f2d028f38303",
+  "page_title": "楚留香",
+  "candidate_title": "楚留香",
+  "candidate_singer": "郑少秋",
+  "query": "楚留香 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (楚留香 ~ 楚留香)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

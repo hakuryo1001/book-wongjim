@@ -1,0 +1,20 @@
+{
+  "song_id": "film-0058",
+  "source": "wikipedia",
+  "kind": "locator",
+  "url": "https://zh.wikipedia.org/wiki/%E4%B8%8D%E5%A4%9C%E5%9F%8E",
+  "retrieved_at": "2026-12-04T08:47:11+00:00",
+  "sha256": "10f2729843b8fdb386d9cd38baed9f344ffb399b0021264be9c3c91b8670f98c",
+  "page_title": "不夜城",
+  "candidate_title": "不夜城",
+  "candidate_singer": "",
+  "query": "不夜城",
+  "text": null,
+  "status_code": 200,
+  "note": "Locator only. The article body was not stored. Wikipedia's Action API is disallowed by robots.txt, so this is an article-title lookup.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (不夜城 ~ 不夜城)"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0112",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/3tQVOfRvOum+JD00KNykIg==",
+  "retrieved_at": "2026-12-04T09:39:38+00:00",
+  "sha256": "7b7aa5ee0daa21a06a025aaaf712b2d74b363143a77554ca4d7784c7cb8c8d95",
+  "page_title": "狐狸精 (cover: 羅志祥) (完整版)",
+  "candidate_title": "狐狸精 (cover: 羅志祥) (完整版)",
+  "candidate_singer": "林火火",
+  "query": "狐狸精 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (狐狸精 ~ 狐狸精)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

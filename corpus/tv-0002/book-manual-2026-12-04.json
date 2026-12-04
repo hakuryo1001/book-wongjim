@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0002",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0002",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "94e919154f467ca4634d4146ec2b236bfaeecd3cfa95a365207ff960c67c0f33",
+  "page_title": "惜別",
+  "candidate_title": "惜別",
+  "candidate_singer": "",
+  "query": "惜別",
+  "text": "君心喚我心 始知相愛深\n萬種恩義千般愛 未知別離恨\n\n昔日與君 與君心印心\n萬種恩義千般愛 莫教別離恨\n\n相思呀 苦滋味 心中掛念君\n憶君呀 芳心盡碎 滿襟血淚痕\n\n今日與君 與君千里分\n萬種恩義千般愛 剩得別離恨\n萬種恩義千般愛 剩得別離恨",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (惜別 ~ 惜別)"
+  ]
+}

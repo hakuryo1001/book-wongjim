@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0037",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0037",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "20690ccb3c5fb2c95d5aef4a76064a1ce7c4b978bd68421f583de5031c3e2252",
+  "page_title": "女人三十",
+  "candidate_title": "女人三十",
+  "candidate_singer": "",
+  "query": "女人三十",
+  "text": "女人三十 人是燦爛如花俏\n問你怎樣抵抗 那百媚千嬌\n那瀟灑與美妙\n\n女人三十 無限韻味無比俏\n煥發千樣風韻 呈視千種風姿\n惹起心中百樣潮\n\n難拒她一句呼 難抗她一句召\n對住盈盈笑 令你輕飄飄 魂魄飛上九宵\n\n女人三十 明白了情懷千竅\n令你心裡萬種愛 發出千重美妙\n引出千千百百 熱情浪潮\n\n難拒她一句呼 難抗她一句召\n對住盈盈笑 令你輕飄飄 魂魄飛上九宵\n\n女人三十 明白了情懷千竅\n令你心裡萬種愛 發出千重美妙\n引出千千百百 熱情浪潮",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (女人三十 ~ 女人三十)"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0138",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=lS-mCkGwBvY",
+  "retrieved_at": "2026-12-04T09:04:00+00:00",
+  "sha256": "f7ca3fc612ae2a961da9163a6368fa062e5fddda6b9024f153c743c0204cb430",
+  "page_title": "《情在昨日》名門 插曲 1987 詞.黃霑 曲.黎小田 唱.呂方 Withered in the Wind 演.張兆輝、林俊賢、黎美嫻、張衛健、毛舜筠、詹秉熙、岳華、黃允材、謝寧、秦沛",
+  "candidate_title": "《情在昨日》名門 插曲 1987 詞.黃霑 曲.黎小田 唱.呂方 Withered in the Wind 演.張兆輝、林俊賢、黎美嫻、張衛健、毛舜筠、詹秉熙、岳華、黃允材、謝寧、秦沛",
+  "candidate_singer": "",
+  "query": "情在昨日 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 忘了!忘不了. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (《情在昨日》名門 插曲 1987 詞.黃霑 曲.黎小田 唱.呂方 Withered in the Wind 演.張兆輝、林俊賢、黎美嫻、張衛健、毛舜筠、詹秉熙、岳華、黃允材、謝寧、秦沛 ~ 情在昨日)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "忘了!忘不了"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0047",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=MjeuxNHmAL4",
+  "retrieved_at": "2026-12-04T09:13:46+00:00",
+  "sha256": "5c13ab6f7a546eba2eac4691dcdba2f94a2848e86df43bb3fa9f67adc8652732",
+  "page_title": "七彩老夫子 (電影《七彩老夫子》主題曲)",
+  "candidate_title": "七彩老夫子 (電影《七彩老夫子》主題曲)",
+  "candidate_singer": "",
+  "query": "七彩老夫子 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: Bennett Pang - Topic. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (七彩老夫子 ~ 七彩老夫子)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Bennett Pang - Topic"
+}

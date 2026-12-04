@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0045",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/hMk_NagXwbtsItTOT3eECg==",
+  "retrieved_at": "2026-12-04T09:37:35+00:00",
+  "sha256": "4f88d8d21fe37b6bd490647e119bdc78e7cb03802c82799838e9154ce42db949",
+  "page_title": "我問",
+  "candidate_title": "我問",
+  "candidate_singer": "許冠傑",
+  "query": "我問 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (我問 ~ 我問)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

@@ -1,0 +1,20 @@
+{
+  "song_id": "film-0013",
+  "source": "wikipedia",
+  "kind": "locator",
+  "url": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E5%AE%B6%E6%A8%82",
+  "retrieved_at": "2026-12-04T08:45:47+00:00",
+  "sha256": "5170304055e81911912eb022f728ebf60611b98d8e37cf6384659e1f0127bd42",
+  "page_title": "大家樂",
+  "candidate_title": "大家樂",
+  "candidate_singer": "",
+  "query": "大家樂",
+  "text": null,
+  "status_code": 200,
+  "note": "Locator only. The article body was not stored. Wikipedia's Action API is disallowed by robots.txt, so this is an article-title lookup.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (大家樂 ~ 大家樂)"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0052",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0052",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "8bf23cbab24c5c1fe5e41dfe347bc3c40f668ae4e39481ff84c1878bea6aa24e",
+  "page_title": "女中豪傑",
+  "candidate_title": "女中豪傑",
+  "candidate_singer": "",
+  "query": "女中豪傑",
+  "text": "懷著愛心千萬 發出心裡光\n人是百般嬌媚 卻敢堅守理想\n\n懷著我的希望 創出新路向\n留下女中英豪 美好形象\n\n人生女健將 俏嬌娃一呼千里響\n除惡驅暴 要知以柔能制剛\n\n懷著滿心堅毅 獻出芬芳\n人是永不低頭 勇於前望\n尋覓我的將來 我的理想",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (女中豪傑 ~ 女中豪傑)"
+  ]
+}

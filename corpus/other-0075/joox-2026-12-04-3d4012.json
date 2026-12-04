@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0075",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/wbeaaTn5h2DDet_DZhxBIA==",
+  "retrieved_at": "2026-12-04T09:43:31+00:00",
+  "sha256": "3d4012b8d28c0acc5a40f8aeb9600ad97eac5bd21fbc308f710c6353dd65a3e6",
+  "page_title": "橋（輕音樂）",
+  "candidate_title": "橋（輕音樂）",
+  "candidate_singer": "轻松音乐",
+  "query": "橋 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (橋 ~ 橋)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

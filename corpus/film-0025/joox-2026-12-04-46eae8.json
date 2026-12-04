@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0025",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/rwY_actSpA6L1tTEV3T0Mg==",
+  "retrieved_at": "2026-12-04T09:37:01+00:00",
+  "sha256": "46eae8097406c2e0ad1f1c356614fc417c5bbbee89da1ee5d454869082329472",
+  "page_title": "L-O-V-E Love",
+  "candidate_title": "L-O-V-E Love",
+  "candidate_singer": "溫拿樂隊",
+  "query": "L-O-V-E Love 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (L-O-V-E Love ~ L-O-V-E Love)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0064",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/vGnLK631SilArEcB1l4tPA==",
+  "retrieved_at": "2026-12-04T09:38:09+00:00",
+  "sha256": "e3903a5167c32f524f4b1e8c3d90071b60c8eb007a005c0f02b0cb57dc4500de",
+  "page_title": "東方的威風",
+  "candidate_title": "東方的威風",
+  "candidate_singer": "小虎隊",
+  "query": "東方的威風 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (東方的威風 ~ 東方的威風)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

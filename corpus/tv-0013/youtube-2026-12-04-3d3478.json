@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0013",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=BoauJB1qi4I",
+  "retrieved_at": "2026-12-04T08:56:20+00:00",
+  "sha256": "34a341b7aab913089e6c4b7012ab9dc403ea717a7a549b1d571922f837e1427b",
+  "page_title": "翡翠劇場 狂潮 1976 詞黃霑 曲顧嘉煇 唱關菊英",
+  "candidate_title": "翡翠劇場 狂潮 1976 詞黃霑 曲顧嘉煇 唱關菊英",
+  "candidate_singer": "",
+  "query": "狂潮 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 忘了!忘不了. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (翡翠劇場 狂潮 1976 詞黃霑 曲顧嘉煇 唱關菊英 ~ 狂潮)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "忘了!忘不了"
+}

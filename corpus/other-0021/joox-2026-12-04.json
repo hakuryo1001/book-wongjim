@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0021",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/ig8QgUlegzkdL2dzQhBbKg==",
+  "retrieved_at": "2026-12-04T09:41:55+00:00",
+  "sha256": "a5e2c718a154605203cd85d4a5993c1c7fe048979fffb7ec96a1ca577535b3c6",
+  "page_title": "歡笑樂園開心地",
+  "candidate_title": "歡笑樂園開心地",
+  "candidate_singer": "環星兒童合唱團",
+  "query": "歡笑樂園開心地 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (歡笑樂園開心地 ~ 歡笑樂園開心地)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

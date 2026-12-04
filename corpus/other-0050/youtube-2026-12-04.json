@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0050",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=XaGmA7z_1P4",
+  "retrieved_at": "2026-12-04T09:22:28+00:00",
+  "sha256": "34d12423620c1def310d7609054a2c6c0ba97b530e154b7e777c7e8f217b2b15",
+  "page_title": "羅文【舊侶難忘 1979】(歌詞MV)(HD)(作曲：顧嘉煇)(填詞：黃霑)香港電台廣播劇《沈勝衣》主題曲",
+  "candidate_title": "羅文【舊侶難忘 1979】(歌詞MV)(HD)(作曲：顧嘉煇)(填詞：黃霑)香港電台廣播劇《沈勝衣》主題曲",
+  "candidate_singer": "",
+  "query": "舊侶難忘 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 沿途有你 2. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (羅文【舊侶難忘 1979】(歌詞MV)(HD)(作曲：顧嘉煇)(填詞：黃霑)香港電台廣播劇《沈勝衣》主題曲 ~ 舊侶難忘)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "沿途有你 2"
+}

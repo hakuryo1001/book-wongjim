@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0039",
+  "source": "wikipedia",
+  "kind": "locator",
+  "url": "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E7%81%98",
+  "retrieved_at": "2026-12-04T08:27:15+00:00",
+  "sha256": "98ba011c9641a35a550dc0c43402afc20e1bb6f8876e4f10a3dde60a6ffa016e",
+  "page_title": "上海灘",
+  "candidate_title": "上海灘",
+  "candidate_singer": "",
+  "query": "上海灘",
+  "text": null,
+  "status_code": 200,
+  "note": "Locator only. The article body was not stored. Wikipedia's Action API is disallowed by robots.txt, so this is an article-title lookup.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (上海灘 ~ 上海灘)"
+  ]
+}

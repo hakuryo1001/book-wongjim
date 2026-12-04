@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0048",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=ozrRq7V7MOs",
+  "retrieved_at": "2026-12-04T09:22:22+00:00",
+  "sha256": "a88cf67372a22c9d3a855cf1aadb0e0a94a4c7468b44e83118cf859c07fd91d7",
+  "page_title": "黃霑.詞《點解娶老婆》1979 唱+曲 林子祥 演.汪明荃 陳嘉儀 白茵 片.The Couples 不是寃家不聚頭 1979",
+  "candidate_title": "黃霑.詞《點解娶老婆》1979 唱+曲 林子祥 演.汪明荃 陳嘉儀 白茵 片.The Couples 不是寃家不聚頭 1979",
+  "candidate_singer": "",
+  "query": "點解娶老婆 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 忘了!忘不了. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (黃霑.詞《點解娶老婆》1979 唱+曲 林子祥 演.汪明荃 陳嘉儀 白茵 片.The Couples 不是寃家不聚頭 1979 ~ 點解娶老婆)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "忘了!忘不了"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0098",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/V_nqjp7RlMU2FTc5sD58Jg==",
+  "retrieved_at": "2026-12-04T09:33:19+00:00",
+  "sha256": "6c2a1e4c2386d5727f592606f73962387cf5723fc0930d7bd1e42dfc8663df1a",
+  "page_title": "胸懷大志",
+  "candidate_title": "胸懷大志",
+  "candidate_singer": "楊威",
+  "query": "胸懷大志 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (胸懷大志 ~ 胸懷大志)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

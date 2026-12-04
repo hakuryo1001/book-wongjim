@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0083",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=04GHsjmhLUE",
+  "retrieved_at": "2026-12-04T09:00:34+00:00",
+  "sha256": "91c82a4790e67565b6ab75877e54a9c992002eebd0546cef9f3ba38bef6accbf",
+  "page_title": "關正傑 - 萬水千山縱橫 （1982）| 天龍八部之虛竹傳奇主题曲 | 原聲原影  FHD 60FPS",
+  "candidate_title": "關正傑 - 萬水千山縱橫 （1982）| 天龍八部之虛竹傳奇主题曲 | 原聲原影  FHD 60FPS",
+  "candidate_singer": "",
+  "query": "萬水千山縱橫 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 善知識. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (關正傑 - 萬水千山縱橫 （1982）| 天龍八部之虛竹傳奇主题曲 | 原聲原影 FHD 60FPS ~ 萬水千山縱橫)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "善知識"
+}

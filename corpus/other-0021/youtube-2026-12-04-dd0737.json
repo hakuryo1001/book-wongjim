@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0021",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=ZV7h2V-HO_g",
+  "retrieved_at": "2026-12-04T09:20:59+00:00",
+  "sha256": "6c5f159813317d918e479aaf2614799c090e03278c5fbea37ef6f23d13e2c3d8",
+  "page_title": "歡笑樂園開心地",
+  "candidate_title": "歡笑樂園開心地",
+  "candidate_singer": "",
+  "query": "歡笑樂園開心地 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: Release - Topic. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (歡笑樂園開心地 ~ 歡笑樂園開心地)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Release - Topic"
+}

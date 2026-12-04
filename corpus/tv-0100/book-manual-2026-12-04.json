@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0100",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0100",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "a7cc9ff1305d5aa914ccda07b0ea3c92855465e0f46549c5a7ec1d8ebbfb7756",
+  "page_title": "為你做夢",
+  "candidate_title": "為你做夢",
+  "candidate_singer": "",
+  "query": "為你做夢",
+  "text": "為你做夢\n\n讓我做夢，夢裡幸福萬重，\n無限柔情隨著憧憬傾送，\n以癡與愛，以歡與樂去織幽夢。\n\n為你做夢，就算夢醒匆匆，\n甜夢來時，忘掉人生苦痛，\n我需要你，每一晚夜伴我入夢。\n\n讓我夜夜共你雙雙到夢中，\n滿懷熱愛相擁，\n為了獲得甜夢裡的快樂幸福，\n此刻我將身心去一一獻奉。\n\n就算是夢，就算夢醒匆匆，\n寧願隨時承受人生苦痛，\n也需要你，你的笑臉入我美夢。\n\n讓我夜夜共你雙雙到夢中，\n滿懷熱愛相擁，\n為了獲得甜夢裡的快樂幸福，\n此刻我將身心去一一獻奉。\n\n就算是夢，就算夢醒匆匆，\n寧願隨時承受人生苦痛，\n也需要你，你的笑臉入我美夢。\n\n也需要你，你的笑臉入我美夢。",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (為你做夢 ~ 為你做夢)"
+  ]
+}

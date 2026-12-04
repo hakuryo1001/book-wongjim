@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0046",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=GmGPc859B0A",
+  "retrieved_at": "2026-12-04T09:13:41+00:00",
+  "sha256": "747a70c498ebd09fa0298fea0b390210067386b21b97351f7acc23addb5076b7",
+  "page_title": "章國明電影，顧嘉輝作曲，黃霑填詞《邊緣人》",
+  "candidate_title": "章國明電影，顧嘉輝作曲，黃霑填詞《邊緣人》",
+  "candidate_singer": "",
+  "query": "邊緣人 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: 章國明 Alex YouTube channel. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (章國明電影，顧嘉輝作曲，黃霑填詞《邊緣人》 ~ 邊緣人)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "章國明 Alex YouTube channel"
+}

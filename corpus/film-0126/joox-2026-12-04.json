@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0126",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/p1JArmKmV__DVpZIpAY1Og==",
+  "retrieved_at": "2026-12-04T09:40:03+00:00",
+  "sha256": "5b8efd998b6984728b7f8eef7973ad09d8b9e406fd39d131163e64b0753c6556",
+  "page_title": "傲",
+  "candidate_title": "傲",
+  "candidate_singer": "王加一",
+  "query": "傲 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (傲 ~ 傲)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

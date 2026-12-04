@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0119",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/d6+3NQZ7WfH78gDZoBSarQ==",
+  "retrieved_at": "2026-12-04T09:33:56+00:00",
+  "sha256": "2661e1c8a8fd970294631f9cbee165f8fd800f25eab60ab1f619b90d9b7ecc72",
+  "page_title": "心語 (with David Lui)",
+  "candidate_title": "心語 (with David Lui)",
+  "candidate_singer": "關菊英",
+  "query": "心語 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (心語 ~ 心語)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

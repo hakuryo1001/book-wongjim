@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0109",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/mfVFPdyUtlP8+1y7SCzpDg==",
+  "retrieved_at": "2026-12-04T09:39:31+00:00",
+  "sha256": "e3fe64595356da2aa6b49faeefb2597e4c2a735565477b6dbc398050b8cee79d",
+  "page_title": "今晚夜醉了",
+  "candidate_title": "今晚夜醉了",
+  "candidate_singer": "羅文",
+  "query": "醉了 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (今晚夜醉了 ~ 醉了)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

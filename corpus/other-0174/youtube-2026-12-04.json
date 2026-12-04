@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0174",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=tCTUY9y7c2U",
+  "retrieved_at": "2026-12-04T09:28:47+00:00",
+  "sha256": "dd9f9029b7e11dbe42cfbeb008b2095287b3d1eff3e8099904485be51b5d8c92",
+  "page_title": "經典回憶 -黃霑 顧家輝 關正傑 合唱團",
+  "candidate_title": "經典回憶 -黃霑 顧家輝 關正傑 合唱團",
+  "candidate_singer": "",
+  "query": "回憶 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: Chung Yin So (Gordon So). Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (經典回憶 -黃霑 顧家輝 關正傑 合唱團 ~ 回憶)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Chung Yin So (Gordon So)"
+}

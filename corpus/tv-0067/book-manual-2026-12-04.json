@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0067",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0067",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "23a33970649622e233ea0d80749773a8c1a1aae9621d1479c4b87de4e17e02e8",
+  "page_title": "烽火飛花",
+  "candidate_title": "烽火飛花",
+  "candidate_singer": "",
+  "query": "烽火飛花",
+  "text": "河山滿目烽煙起 神州漫天風雨飛\n雄獅醒覺顯威風 決心拚生死\n縱有熱愛熱情兒女事 忍心不記起\n獻上熱血熱腸男子氣 犧牲小我見仁義\n人生性命本可貴 情癡亦一世回味\n為保家國肯輕拋 兩者都不記起\n\n河山滿目烽煙起 神州漫天風雨飛\n雄獅醒覺顯威風 決心拚生死\n縱有熱愛熱情兒女事 忍心不記起\n獻上熱血熱腸男子氣 犧牲小我見仁義\n人生性命本可貴 情癡亦一世回味\n為保家國肯輕拋 兩者都不記起",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (烽火飛花 ~ 烽火飛花)"
+  ]
+}

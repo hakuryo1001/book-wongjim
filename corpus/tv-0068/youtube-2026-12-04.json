@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0068",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=iEHTThqVvfQ",
+  "retrieved_at": "2026-12-04T08:59:39+00:00",
+  "sha256": "0f737d8e8de42221a55d2625383edc0ae477aad4b5536ee3c67752053a9afeb6",
+  "page_title": "(電視插曲) 長為曙光盼 - 鄭少秋 3.30",
+  "candidate_title": "(電視插曲) 長為曙光盼 - 鄭少秋 3.30",
+  "candidate_singer": "",
+  "query": "長為曙光盼 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: bywalker223. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 ((電視插曲) 長為曙光盼 - 鄭少秋 3.30 ~ 長為曙光盼)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "bywalker223"
+}

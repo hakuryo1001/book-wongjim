@@ -1,0 +1,23 @@
+{
+  "song_id": "other-0026",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/Otq6ZrokapcLmWbv0hj4tA==",
+  "retrieved_at": "2026-12-04T09:42:06+00:00",
+  "sha256": "9ecb5962858e8eee926dc15057cf733419dc3b29345a2510c0013a46bb0402cb",
+  "page_title": "請你留一個夢",
+  "candidate_title": "請你留一個夢",
+  "candidate_singer": "陳秋霞",
+  "query": "請你留一個夢 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (請你留一個夢 ~ 請你留一個夢)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

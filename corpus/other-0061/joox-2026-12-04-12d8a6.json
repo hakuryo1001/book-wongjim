@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0061",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/281NLPPSk3tqW4no6WwJig==",
+  "retrieved_at": "2026-12-04T09:43:05+00:00",
+  "sha256": "12d8a61de9e1540692b96111f4acc06a421a53fba3035fbcf38a5d726508f416",
+  "page_title": "快穿之非定義高危職業 119 同你在一起",
+  "candidate_title": "快穿之非定義高危職業 119 同你在一起",
+  "candidate_singer": "遊美有聲",
+  "query": "同你在一起 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (快穿之非定義高危職業 119 同你在一起 ~ 同你在一起)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

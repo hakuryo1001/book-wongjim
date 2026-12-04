@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0006",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/6t2kvH3XP5KxSoerlzhBbg==",
+  "retrieved_at": "2026-12-04T09:41:29+00:00",
+  "sha256": "6c41d0655832364dd25b5339de1263145733f4a44edd2065a996fef52fb0735e",
+  "page_title": "永遠不再愛",
+  "candidate_title": "永遠不再愛",
+  "candidate_singer": "張慧",
+  "query": "永遠不再愛 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (永遠不再愛 ~ 永遠不再愛)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

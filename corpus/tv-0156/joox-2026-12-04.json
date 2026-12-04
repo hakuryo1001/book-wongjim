@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0156",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/EB3mhQrox3fFjkkRWQmgfw==",
+  "retrieved_at": "2026-12-04T09:35:08+00:00",
+  "sha256": "8300f2c5211c14d9dccc78eeadaedae52ec9996c877c2e46286cc6a59eaa5481",
+  "page_title": "梅花烙",
+  "candidate_title": "梅花烙",
+  "candidate_singer": "葉蒨文",
+  "query": "梅花烙 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (梅花烙 ~ 梅花烙)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

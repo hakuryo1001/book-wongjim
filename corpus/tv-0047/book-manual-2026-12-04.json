@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0047",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0047",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "028aeff08e842390f9d37b27543650642ead0e0c1325a4f89274325761ced42c",
+  "page_title": "發現灣",
+  "candidate_title": "發現灣",
+  "candidate_singer": "",
+  "query": "發現灣",
+  "text": "伴你去找 不怕遠途未畏難\n尋覓自我的真 踏平萬水千山\n\n在遠方 有個灣 使我遠離俗世凡\n寧靜在我心 突然幸福已在眼\n\n看透一切不用追 世態只使你迷幻\n種種變化 不斷在輪迴 愛恨循環往返\n\n幸福 遠境 本已儲存在心間\n尋覓自我的真 就從內心去盼",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (發現灣 ~ 發現灣)"
+  ]
+}

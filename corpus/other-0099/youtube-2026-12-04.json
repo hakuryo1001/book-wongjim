@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0099",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=cv7yBmzzdIU",
+  "retrieved_at": "2026-12-04T09:25:07+00:00",
+  "sha256": "9158774662de8dad39aefd9659d9ac62a899ca39fc49e66bea10b931d7ae44df",
+  "page_title": "陳百強 Danny Chan -《傾訴》Official Audio｜傾訴 專輯 07",
+  "candidate_title": "陳百強 Danny Chan -《傾訴》Official Audio｜傾訴 專輯 07",
+  "candidate_singer": "",
+  "query": "傾訴 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: Timeless Music Hong Kong天碟. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (陳百強 Danny Chan -《傾訴》Official Audio｜傾訴 專輯 07 ~ 傾訴)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Timeless Music Hong Kong天碟"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0028",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=nMfzSSDNESo",
+  "retrieved_at": "2026-12-04T08:57:12+00:00",
+  "sha256": "3b3236211c56a253f40b9287030cd37804a53fb180fa75654a3e9457440197ee",
+  "page_title": "鄭少秋 - 倚天屠龍記 ( 1978 TVB 電視劇 \"倚天屠龍記\" 主題曲 )",
+  "candidate_title": "鄭少秋 - 倚天屠龍記 ( 1978 TVB 電視劇 \"倚天屠龍記\" 主題曲 )",
+  "candidate_singer": "",
+  "query": "倚天屠龍記 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: Francis Lo. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (鄭少秋 - 倚天屠龍記 ( 1978 TVB 電視劇 \"倚天屠龍記\" 主題曲 ) ~ 倚天屠龍記)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Francis Lo"
+}

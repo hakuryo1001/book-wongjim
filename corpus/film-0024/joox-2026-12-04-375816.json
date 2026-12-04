@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0024",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/VfT6Q+6KtmYKtc4ec8H_dw==",
+  "retrieved_at": "2026-12-04T09:36:59+00:00",
+  "sha256": "375816b11bc6e85a72973db569ef3b56eba459ee57a96fab30c91c52917c5476",
+  "page_title": "今天我非常寂寞",
+  "candidate_title": "今天我非常寂寞",
+  "candidate_singer": "溫拿樂隊",
+  "query": "今天我滿懷寂寞 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (今天我非常寂寞 ~ 今天我非常寂寞)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

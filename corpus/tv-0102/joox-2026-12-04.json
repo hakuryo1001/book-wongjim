@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0102",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/+s+Wjbsv4HqZX6Fv7G2OWg==",
+  "retrieved_at": "2026-12-04T09:33:26+00:00",
+  "sha256": "cb72459c5fdc19473a9880a85ff557a734669a0ea646ed44cfdb1f90fbe5f930",
+  "page_title": "碧海青天",
+  "candidate_title": "碧海青天",
+  "candidate_singer": "關正傑",
+  "query": "碧海青天 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (碧海青天 ~ 碧海青天)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

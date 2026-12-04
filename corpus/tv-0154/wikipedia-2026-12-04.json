@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0154",
+  "source": "wikipedia",
+  "kind": "locator",
+  "url": "https://zh.wikipedia.org/wiki/%E7%AC%91%E7%9C%8B%E9%A2%A8%E9%9B%B2",
+  "retrieved_at": "2026-12-04T08:35:25+00:00",
+  "sha256": "547b957ca93757fe57b129d086daaf8cd74135eccc923a3e1a7f8b887bf9b9f1",
+  "page_title": "笑看風雲",
+  "candidate_title": "笑看風雲",
+  "candidate_singer": "",
+  "query": "笑看風雲",
+  "text": null,
+  "status_code": 200,
+  "note": "Locator only. The article body was not stored. Wikipedia's Action API is disallowed by robots.txt, so this is an article-title lookup.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (笑看風雲 ~ 笑看風雲)"
+  ]
+}

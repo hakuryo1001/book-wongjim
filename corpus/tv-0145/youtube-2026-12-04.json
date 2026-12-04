@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0145",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=B6jhlWw_MFg",
+  "retrieved_at": "2026-12-04T09:04:19+00:00",
+  "sha256": "ab48a137a3bf1f120ac389c0e606d1867ce5d478a1034b62a6ed4999ea0b55d9",
+  "page_title": "江山萬里情主題曲-江山如此多嬌",
+  "candidate_title": "江山萬里情主題曲-江山如此多嬌",
+  "candidate_singer": "",
+  "query": "江山如此多嬌 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: 一只可爱的小松鼠. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (江山萬里情主題曲-江山如此多嬌 ~ 江山如此多嬌)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "一只可爱的小松鼠"
+}

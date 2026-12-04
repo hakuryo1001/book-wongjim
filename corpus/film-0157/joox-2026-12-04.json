@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0157",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/fx7ux6RtSjTRlthG2VZvxQ==",
+  "retrieved_at": "2026-12-04T09:40:58+00:00",
+  "sha256": "c0f5fdec4d3b19aedfa7cfca79e22450bb5a711d227881d27269eaf7b0ce765e",
+  "page_title": "是不是你 是不是你",
+  "candidate_title": "是不是你 是不是你",
+  "candidate_singer": "陳慧琳",
+  "query": "是不是你 是不是你 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (是不是你 是不是你 ~ 是不是你 是不是你)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0014",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=OA2pzEsq6sk",
+  "retrieved_at": "2026-12-04T08:56:24+00:00",
+  "sha256": "d4cbb51a54d70168e4ed26111909b901dfaba7e632e8c3707fbbc838e91038ae",
+  "page_title": "《近代豪俠傳》1976 詞.黃霑 曲.顧嘉煇 唱.關正傑 When the Legend Dies 大刀王五 演.劉松仁 王青 楊盼盼 葉尚華 丁羽 江毅 劉國誠 羅卡",
+  "candidate_title": "《近代豪俠傳》1976 詞.黃霑 曲.顧嘉煇 唱.關正傑 When the Legend Dies 大刀王五 演.劉松仁 王青 楊盼盼 葉尚華 丁羽 江毅 劉國誠 羅卡",
+  "candidate_singer": "",
+  "query": "近代豪俠傳 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 忘了!忘不了. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (《近代豪俠傳》1976 詞.黃霑 曲.顧嘉煇 唱.關正傑 When the Legend Dies 大刀王五 演.劉松仁 王青 楊盼盼 葉尚華 丁羽 江毅 劉國誠 羅卡 ~ 近代豪俠傳)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "忘了!忘不了"
+}

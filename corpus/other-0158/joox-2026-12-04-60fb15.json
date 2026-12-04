@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0158",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/t4wQ9UXZ7LICNwpZrP5CBw==",
+  "retrieved_at": "2026-12-04T09:45:56+00:00",
+  "sha256": "60fb15ff9fc2cbeef101fd77a733430f0a6999719d1abe434dba626059d5e03a",
+  "page_title": "拼搏榮光勵志背景音樂 - 同心攜手 - 實幹贏榮光",
+  "candidate_title": "拼搏榮光勵志背景音樂 - 同心攜手 - 實幹贏榮光",
+  "candidate_singer": "ANFISA MUSIC",
+  "query": "同心攜手 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (拼搏榮光勵志背景音樂 - 同心攜手 - 實幹贏榮光 ~ 同心攜手)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

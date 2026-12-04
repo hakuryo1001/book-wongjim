@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0132",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=2HepE6BRjjQ",
+  "retrieved_at": "2026-12-04T09:26:40+00:00",
+  "sha256": "61306c52af14b53458580857d743a1b7289890f649479c0510415cc7386ed71e",
+  "page_title": "徐小鳳 - 說不出假說話 (1984)",
+  "candidate_title": "徐小鳳 - 說不出假說話 (1984)",
+  "candidate_singer": "",
+  "query": "說不出假說話 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: Pepsi Tang. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (徐小鳳 - 說不出假說話 (1984) ~ 說不出假說話)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Pepsi Tang"
+}

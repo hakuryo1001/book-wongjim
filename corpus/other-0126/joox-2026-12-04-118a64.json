@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0126",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/+wIN8VpQaRg8CZjB4bT5Ow==",
+  "retrieved_at": "2026-12-04T09:44:58+00:00",
+  "sha256": "118a64c21520fe7ce882f599f4efb777c310c005800113552df761ae62923c0b",
+  "page_title": "傷逝水 (cover: 太平記) (Live)",
+  "candidate_title": "傷逝水 (cover: 太平記) (Live)",
+  "candidate_singer": "老虎歌皇",
+  "query": "逝水 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (傷逝水 (cover: 太平記) (Live) ~ 逝水)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

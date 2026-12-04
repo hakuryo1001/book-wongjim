@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0105",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/iiIyw1LGYmggeJeNyIXA5g==",
+  "retrieved_at": "2026-12-04T09:33:32+00:00",
+  "sha256": "6d70ebb00fa44ddeb8dfa1bad3c79f5425e5fc9706131d88c514d25b28d86c66",
+  "page_title": "桃花開(無線電視劇[射鵰英雄傳之東邪西毒]插曲)",
+  "candidate_title": "桃花開(無線電視劇[射鵰英雄傳之東邪西毒]插曲)",
+  "candidate_singer": "甄妮",
+  "query": "桃花開 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (桃花開 ~ 桃花開)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

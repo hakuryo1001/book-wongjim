@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0109",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=sTe1cbf0evU",
+  "retrieved_at": "2026-12-04T09:02:14+00:00",
+  "sha256": "cbcc33670a198a229f00c7a2a628257ea0661226de21be23b6534008e3fa5b25",
+  "page_title": "梅艷芳 Anita Mui - 交出我的心 - 電視劇《警花出更》主題曲 (Official Audio)",
+  "candidate_title": "梅艷芳 Anita Mui - 交出我的心 - 電視劇《警花出更》主題曲 (Official Audio)",
+  "candidate_singer": "",
+  "query": "交出我的心 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 華星唱片 Capital Artists Official Channel. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (梅艷芳 Anita Mui - 交出我的心 - 電視劇《警花出更》主題曲 (Official Audio) ~ 交出我的心)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "華星唱片 Capital Artists Official Channel"
+}

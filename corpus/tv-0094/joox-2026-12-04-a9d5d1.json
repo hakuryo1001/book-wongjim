@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0094",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/S5K4UUjjkx2SNEd610yheQ==",
+  "retrieved_at": "2026-12-04T09:33:12+00:00",
+  "sha256": "a9d5d1cc6ca62326509923be868822e2e697d4e521113de54882b155b14ca339",
+  "page_title": "面對山青水秀 (cover: 汪明荃) (完整版)",
+  "candidate_title": "面對山青水秀 (cover: 汪明荃) (完整版)",
+  "candidate_singer": "靖筱",
+  "query": "面對山青水秀 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (面對山青水秀 ~ 面對山青水秀)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

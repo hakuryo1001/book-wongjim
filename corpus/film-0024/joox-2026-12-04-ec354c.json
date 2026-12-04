@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0024",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/dbr6bF_gkhNGJWia2pCorg==",
+  "retrieved_at": "2026-12-04T09:36:59+00:00",
+  "sha256": "ec354c0bae94de3863d2b376abf229cdb75d0785c30efed1a0b3839e3d134198",
+  "page_title": "今天我非常寂寞",
+  "candidate_title": "今天我非常寂寞",
+  "candidate_singer": "梅艷芳",
+  "query": "今天我非常寂寞 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (今天我非常寂寞 ~ 今天我非常寂寞)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

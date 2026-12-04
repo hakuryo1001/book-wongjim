@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0061",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=p5hYX1DONyc",
+  "retrieved_at": "2026-12-04T08:59:10+00:00",
+  "sha256": "568eb7626736865cdaaf2c01f8bbd1bfb698a8cc7c73709eb45d07430d9541e8",
+  "page_title": "鄭少秋【難忍別離淚 1980】(歌詞MV)(1080p)(作曲：顧嘉煇)(填詞：黃霑)電視劇《離别鈎》主題曲(Adam Cheng)",
+  "candidate_title": "鄭少秋【難忍別離淚 1980】(歌詞MV)(1080p)(作曲：顧嘉煇)(填詞：黃霑)電視劇《離别鈎》主題曲(Adam Cheng)",
+  "candidate_singer": "",
+  "query": "難忍別離淚 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 沿途有你 2. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (鄭少秋【難忍別離淚 1980】(歌詞MV)(1080p)(作曲：顧嘉煇)(填詞：黃霑)電視劇《離别鈎》主題曲(Adam Cheng) ~ 難忍別離淚)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "沿途有你 2"
+}

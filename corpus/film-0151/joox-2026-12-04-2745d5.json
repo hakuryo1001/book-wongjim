@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0151",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/FmqC8kdVelFJo4Gpugmrtg==",
+  "retrieved_at": "2026-12-04T09:40:48+00:00",
+  "sha256": "2745d583fe0b5e763e495988bfc32916ceb39e04041602e74d6eac93d1b2708a",
+  "page_title": "垓下歌（我還要做霸王） (完整版)",
+  "candidate_title": "垓下歌（我還要做霸王） (完整版)",
+  "candidate_singer": "嶽沐晨",
+  "query": "垓下歌 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (垓下歌 ~ 垓下歌)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

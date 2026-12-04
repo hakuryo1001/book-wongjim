@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0104",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0104",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "fe8569863b76c053fb1d7e9c4b346df7556216a1b815a999b086b23033fdd7d7",
+  "page_title": "一生有意義",
+  "candidate_title": "一生有意義",
+  "candidate_singer": "",
+  "query": "一生有意義",
+  "text": "人海之中 找到了你\n一切變了有情義\n從今心中 就找到了美\n找到了痴愛所依\n\n人生匆匆 心裡有愛 一世有了意義\n啊～ 此生有意思\n萬水千山此生有人\n啊～\n相攜又相倚\n相靠倚\n\n同聲\n同心\n同氣\n同意\n無分(無分) 彼此\n用盡愛與我痴\n與你生死相依\n\n情痴心痴 真意愛意 此世也永無異\n啊～ 真心永無貳\n共闖刀山不會辭 英雄俠義\n啊～ 現仁義\n\n同聲\n同心\n同氣\n同意\n無分(無分) 彼此\n用盡愛與我痴\n與你生死相依\n\n情痴心痴 真意愛意 此世也永無異\n啊～ 真心永無貳\n共闖刀山不會辭 英雄俠義\n啊～ 現仁義\n射鵰英姿青史永留 英雄俠義\n啊～ 現仁義",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (一生有意義 ~ 一生有意義)"
+  ]
+}

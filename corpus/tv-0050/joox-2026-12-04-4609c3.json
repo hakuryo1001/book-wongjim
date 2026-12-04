@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0050",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/cqJC2G7Z6kbo0li8QxB8Mg==",
+  "retrieved_at": "2026-12-04T09:31:53+00:00",
+  "sha256": "4609c37c1bce31c17a75d719e455887864ae4d84ebb7580c6e9559115af0e7e1",
+  "page_title": "萬般情 (Live)",
+  "candidate_title": "萬般情 (Live)",
+  "candidate_singer": "葉麗儀",
+  "query": "萬般情 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (萬般情 ~ 萬般情)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

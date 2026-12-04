@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0161",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/T8s5rIvUvkvUb_cHXbXdPA==",
+  "retrieved_at": "2026-12-04T09:46:01+00:00",
+  "sha256": "bc3a936a640e592671466ba00fd879a14a169d460af4f0f3e863aa7aa3425c83",
+  "page_title": "同你同我",
+  "candidate_title": "同你同我",
+  "candidate_singer": "葉蒨文",
+  "query": "同你同我 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (同你同我 ~ 同你同我)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

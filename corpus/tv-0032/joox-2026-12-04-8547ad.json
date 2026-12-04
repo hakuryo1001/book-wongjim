@@ -1,0 +1,23 @@
+{
+  "song_id": "tv-0032",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/OpqUy8R3rZgmMgnM0jEw5A==",
+  "retrieved_at": "2026-12-04T09:31:22+00:00",
+  "sha256": "8547ad5e5e60b9dbba2e761850ab64b90b356eb37a8a3068895644f26f8b6779",
+  "page_title": "天虹 (cover: 汪明荃) (完整版)",
+  "candidate_title": "天虹 (cover: 汪明荃) (完整版)",
+  "candidate_singer": "靖筱",
+  "query": "天虹 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (天虹 ~ 天虹)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

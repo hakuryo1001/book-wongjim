@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0022",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/_z_WfOtTRgdMXFM7VMrrzw==",
+  "retrieved_at": "2026-12-04T09:41:57+00:00",
+  "sha256": "da4d0a8cf48692bc96dcf3a9e1d4aba78a9ef0e9a8ded0287d2a3f1bea8dfa3c",
+  "page_title": "請你別再找我",
+  "candidate_title": "請你別再找我",
+  "candidate_singer": "鄧麗君",
+  "query": "請你別再找我 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (請你別再找我 ~ 請你別再找我)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0064",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=s4eFfHAw93w",
+  "retrieved_at": "2026-12-04T08:59:22+00:00",
+  "sha256": "913a89f202f2c49d36ff88e6e6e0c1892862a7168ffd5d4918202010986eb844",
+  "page_title": "鄭少秋〈男兒志在四方〉｜動態歌詞MV",
+  "candidate_title": "鄭少秋〈男兒志在四方〉｜動態歌詞MV",
+  "candidate_singer": "",
+  "query": "男兒志在四方 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: CROWN 娛樂音樂. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (鄭少秋〈男兒志在四方〉｜動態歌詞MV ~ 男兒志在四方)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "CROWN 娛樂音樂"
+}

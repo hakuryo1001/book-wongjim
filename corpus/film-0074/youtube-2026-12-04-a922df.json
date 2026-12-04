@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0074",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=QySHm3oMIlo",
+  "retrieved_at": "2026-12-04T09:15:08+00:00",
+  "sha256": "e572fa4dec9fa12e7257c2ecc31f341929734c6e088a6040942fd0fd1ddbd7ee",
+  "page_title": "葉蒨文 Sally Yeh -《躲也躲不了》(國) Official Audio（電影《刀馬旦》主題曲)｜Cha Cha Cha 全碟聽 3/10",
+  "candidate_title": "葉蒨文 Sally Yeh -《躲也躲不了》(國) Official Audio（電影《刀馬旦》主題曲)｜Cha Cha Cha 全碟聽 3/10",
+  "candidate_singer": "",
+  "query": "躲也躲不了 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (葉蒨文 Sally Yeh -《躲也躲不了》(國) Official Audio（電影《刀馬旦》主題曲)｜Cha Cha Cha 全碟聽 3/10 ~ 躲也躲不了)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

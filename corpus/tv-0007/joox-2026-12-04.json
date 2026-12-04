@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0007",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/wO7K3q4htAnaZ8oN8KCi+Q==",
+  "retrieved_at": "2026-12-04T09:30:39+00:00",
+  "sha256": "8b689568161a3e6e0fd90fbead55019f31ee9e9ec7da21c91f016a5083ba5d4e",
+  "page_title": "好想忘記你",
+  "candidate_title": "好想忘記你",
+  "candidate_singer": "張瑪莉",
+  "query": "好想忘記你 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (好想忘記你 ~ 好想忘記你)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

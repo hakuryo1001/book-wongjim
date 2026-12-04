@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0162",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=B2xQLf_9224",
+  "retrieved_at": "2026-12-04T09:05:19+00:00",
+  "sha256": "7d0544f521d7c7aa24488ddafe6800d7e2c1bfe3b8b6fd2f0d8c59298033be3a",
+  "page_title": "爸爸媽媽陪我放暑假 (1998) - 唱：《閃電傳真機》主持 - 無綫兒歌 MV",
+  "candidate_title": "爸爸媽媽陪我放暑假 (1998) - 唱：《閃電傳真機》主持 - 無綫兒歌 MV",
+  "candidate_singer": "",
+  "query": "爸爸媽媽陪我放暑假 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 老孩子兒歌網 - 真人版 MV. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (爸爸媽媽陪我放暑假 ~ 爸爸媽媽陪我放暑假)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "老孩子兒歌網 - 真人版 MV"
+}

@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0003",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0003",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "9085cec772f3617d2f839e2721942b3c748fa64ee60f924b99f77d52126f70e8",
+  "page_title": "花含笑",
+  "candidate_title": "花含笑",
+  "candidate_singer": "",
+  "query": "花含笑",
+  "text": "花含笑，玉生香，\n幾世修得有情郎，\n郎有痴心我多情義，\n從今相依誠心相向。\n飄泊身世奴心苦，\n一生渴望守身以待有情郎，\n雀兒唱，樂聲響，酒滿金樽客滿堂，\n同醉一杯百年釀，銀鐲高燒情歌輕唱。\n家國遭亂世勞心苦，今生有幸委身以事有情郎，\n花前笑，步生香，\n歡笑相看倆情長，緣訂今生結鸞鳳，\n從今相依誠心相向，從今相依誠心相向。",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (花含笑 ~ 花含笑)"
+  ]
+}

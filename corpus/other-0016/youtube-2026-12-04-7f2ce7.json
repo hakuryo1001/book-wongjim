@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0016",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=TSdVXhR0zlU",
+  "retrieved_at": "2026-12-04T09:20:41+00:00",
+  "sha256": "8d28d8729e1000f4841e12008b5064bcb93a7a0a43122a482beb9269b2b4d039",
+  "page_title": "仙杜拉〈好彩又到SUNDAY〉｜動態歌詞MV",
+  "candidate_title": "仙杜拉〈好彩又到SUNDAY〉｜動態歌詞MV",
+  "candidate_singer": "",
+  "query": "好彩又到Sunday 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: CROWN 娛樂音樂. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (仙杜拉〈好彩又到SUNDAY〉｜動態歌詞MV ~ 好彩又到Sunday)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "CROWN 娛樂音樂"
+}

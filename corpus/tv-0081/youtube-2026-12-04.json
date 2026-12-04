@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0081",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=F949y103OHo",
+  "retrieved_at": "2026-12-04T09:00:26+00:00",
+  "sha256": "0c000e7e813fb8aa58920b0fb20d1244ad2612848714f6f55f7cdaf00dfa0718",
+  "page_title": "倆忘煙水裡—關正傑／關菊英 (1982）| 《天龍八部之六脈神劍》主题曲 | 原聲原影 FHD 60FPS",
+  "candidate_title": "倆忘煙水裡—關正傑／關菊英 (1982）| 《天龍八部之六脈神劍》主题曲 | 原聲原影 FHD 60FPS",
+  "candidate_singer": "",
+  "query": "倆忘煙水裡 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: Dy Sun. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (倆忘煙水裡 ~ 倆忘煙水裡)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Dy Sun"
+}

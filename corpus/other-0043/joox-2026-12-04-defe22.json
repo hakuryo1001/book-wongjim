@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0043",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/jMIGlzrzb5tzuItH+7ytbA==",
+  "retrieved_at": "2026-12-04T09:42:34+00:00",
+  "sha256": "defe225dca5616fd335a332e90121473f4350a1009d43990103aa24625140680",
+  "page_title": "我是痴情無限",
+  "candidate_title": "我是痴情無限",
+  "candidate_singer": "陳浩德",
+  "query": "我是痴情無限 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (我是痴情無限 ~ 我是痴情無限)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

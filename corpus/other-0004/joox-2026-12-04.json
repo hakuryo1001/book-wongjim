@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0004",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/7wIEdUwhyMmX_nDgERbeaA==",
+  "retrieved_at": "2026-12-04T09:41:26+00:00",
+  "sha256": "4c39592fc3cf7ae2d23181a0e48993034c9dc193c61b874a3cd14552915685eb",
+  "page_title": "Tears of Love",
+  "candidate_title": "Tears of Love",
+  "candidate_singer": "Zarara",
+  "query": "Tears Of Love 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (Tears of Love ~ Tears Of Love)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

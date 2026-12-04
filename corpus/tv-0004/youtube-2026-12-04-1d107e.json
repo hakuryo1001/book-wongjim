@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0004",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=Jpj0RADn3P8",
+  "retrieved_at": "2026-12-04T08:55:50+00:00",
+  "sha256": "5f2c4a97e1c7aa4e48384658f7d4bc5a81d5a3313dcf0f585c8f0367b354cb11",
+  "page_title": "華娃〈思君〉封面MV｜娛樂唱片",
+  "candidate_title": "華娃〈思君〉封面MV｜娛樂唱片",
+  "candidate_singer": "",
+  "query": "思君 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: CROWN 娛樂音樂. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (華娃〈思君〉封面MV｜娛樂唱片 ~ 思君)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "CROWN 娛樂音樂"
+}

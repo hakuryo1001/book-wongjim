@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0134",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=AI0PNa-ApIU",
+  "retrieved_at": "2026-12-04T09:26:49+00:00",
+  "sha256": "b453c25d61f00f1654df09096dae8bc2d948e2f39d1255d2fdfc32610de1614f",
+  "page_title": "葉麗儀-情盡於此(1984年)",
+  "candidate_title": "葉麗儀-情盡於此(1984年)",
+  "candidate_singer": "",
+  "query": "情盡於此 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 8228me. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (葉麗儀-情盡於此(1984年) ~ 情盡於此)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "8228me"
+}

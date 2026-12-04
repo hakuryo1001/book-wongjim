@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0118",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/+HPZJ9So7s4nchs8Tc0ulQ==",
+  "retrieved_at": "2026-12-04T09:39:49+00:00",
+  "sha256": "b859711dc1609a039f20ceaac5a38d95b80f18ffbdeec090b0cf3aa586d448b5",
+  "page_title": "男人的心 (完整版)",
+  "candidate_title": "男人的心 (完整版)",
+  "candidate_singer": "霧中雲海",
+  "query": "男人的心 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (男人的心 ~ 男人的心)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

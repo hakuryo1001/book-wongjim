@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0016",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/I1OPHt8Pt_lyf_1UCB7Wvg==",
+  "retrieved_at": "2026-12-04T09:36:44+00:00",
+  "sha256": "c8acdc4fa498e23841bebad25ca3bc6e7e8ec70a5ce43e51062180a8ed1dcf04",
+  "page_title": "但我愛你 (抖音原版)",
+  "candidate_title": "但我愛你 (抖音原版)",
+  "candidate_singer": "乌合",
+  "query": "但我愛你 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (但我愛你 ~ 但我愛你)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

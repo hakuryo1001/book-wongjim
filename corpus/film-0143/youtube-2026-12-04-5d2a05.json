@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0143",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=oTNccpQ4Y8s",
+  "retrieved_at": "2026-12-04T09:18:58+00:00",
+  "sha256": "1763198ecaceb84b67d2d1926c18c793641626d8466b864a1cd947aaa5fb036f",
+  "page_title": "黃霑.唱《這才是帥》1993 東成西就 電影插曲 詞.黃霑 曲.黄霑改黄梅調 (網上傳曲名:新一代的開山怪)",
+  "candidate_title": "黃霑.唱《這才是帥》1993 東成西就 電影插曲 詞.黃霑 曲.黄霑改黄梅調 (網上傳曲名:新一代的開山怪)",
+  "candidate_singer": "",
+  "query": "這才是帥 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 忘了!忘不了. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (黃霑.唱《這才是帥》1993 東成西就 電影插曲 詞.黃霑 曲.黄霑改黄梅調 (網上傳曲名:新一代的開山怪) ~ 這才是帥)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "忘了!忘不了"
+}

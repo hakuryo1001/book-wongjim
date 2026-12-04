@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0016",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=27927321",
+  "retrieved_at": "2026-12-04T09:48:19+00:00",
+  "sha256": "3b2f653f9e79cf01bbe93433b2d336fb593bd5342c49fc43111879aedd88d6af",
+  "page_title": "黛玉葬花 (越剧)",
+  "candidate_title": "黛玉葬花 (越剧)",
+  "candidate_singer": "王文娟",
+  "query": "黛玉葬花 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (黛玉葬花 ~ 黛玉葬花)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

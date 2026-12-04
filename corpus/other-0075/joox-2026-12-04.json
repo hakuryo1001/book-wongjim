@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0075",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/udOG5GIcuQ1+l2V96ynQOw==",
+  "retrieved_at": "2026-12-04T09:43:31+00:00",
+  "sha256": "0320046672155efac28182b9ef0abf61b8894f3e5a7fcfb8cbcbb1788f8023d0",
+  "page_title": "橋",
+  "candidate_title": "橋",
+  "candidate_singer": "劉美娟",
+  "query": "橋 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (橋 ~ 橋)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

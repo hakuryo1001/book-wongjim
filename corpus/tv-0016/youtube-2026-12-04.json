@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0016",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=TK0a4AaemB8",
+  "retrieved_at": "2026-12-04T08:56:31+00:00",
+  "sha256": "c7c8e1f7bd1aa53a767637fd8dd6698810c75970bf862ec252620af6682da1c3",
+  "page_title": "黛玉葬花 1977 唱.華娃 曲.黄霑 詞.曹雪芹+黄霑 佳視.紅樓夢.插曲",
+  "candidate_title": "黛玉葬花 1977 唱.華娃 曲.黄霑 詞.曹雪芹+黄霑 佳視.紅樓夢.插曲",
+  "candidate_singer": "",
+  "query": "黛玉葬花 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 忘了!忘不了. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (黛玉葬花 1977 唱.華娃 曲.黄霑 詞.曹雪芹+黄霑 佳視.紅樓夢.插曲 ~ 黛玉葬花)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "忘了!忘不了"
+}

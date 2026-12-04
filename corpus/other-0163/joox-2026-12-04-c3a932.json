@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0163",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/6bKjCeeTezokrlnDhcxASg==",
+  "retrieved_at": "2026-12-04T09:46:05+00:00",
+  "sha256": "c3a932c851af13722cb2717d4ef235645e12a489379c2f558fb97d1949992ff3",
+  "page_title": "又到聖誕",
+  "candidate_title": "又到聖誕",
+  "candidate_singer": "Bunny",
+  "query": "又到聖誕 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (又到聖誕 ~ 又到聖誕)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

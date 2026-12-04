@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0083",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/BVhoQFL52jJi3L7vi1l8rQ==",
+  "retrieved_at": "2026-12-04T09:38:46+00:00",
+  "sha256": "2e8e8e0be12f1f5e4ebdd19231509736ee660f533e114244e5131bf6de2d1d4f",
+  "page_title": "海市蜃樓 (女聲版)",
+  "candidate_title": "海市蜃樓 (女聲版)",
+  "candidate_singer": "一颗狼星_许篮心",
+  "query": "海市蜃樓 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (海市蜃樓 ~ 海市蜃樓)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

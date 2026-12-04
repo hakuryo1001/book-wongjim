@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0108",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/iJbxmxWwmjKfZlIiNOqWkA==",
+  "retrieved_at": "2026-12-04T09:44:26+00:00",
+  "sha256": "117869cdb032d7cbcf85c3eca124bb1c428b629ca16282dc7cc82a89c751a148",
+  "page_title": "Butterflies (情話)",
+  "candidate_title": "Butterflies (情話)",
+  "candidate_singer": "時敘Asher Bloom",
+  "query": "情話 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (Butterflies (情話) ~ 情話)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

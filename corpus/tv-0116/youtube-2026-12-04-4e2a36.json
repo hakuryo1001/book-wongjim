@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0116",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=nXjbxifccBk",
+  "retrieved_at": "2026-12-04T09:02:41+00:00",
+  "sha256": "b893a7a75d2536568283a7c5f3926d445109c9013f08efd07ffc65ac764591cd",
+  "page_title": "張國榮 Leslie Cheung - 始終會行運 (Official Music Video)",
+  "candidate_title": "張國榮 Leslie Cheung - 始終會行運 (Official Music Video)",
+  "candidate_singer": "",
+  "query": "始終會行運 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 華星唱片 Capital Artists Official Channel. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (張國榮 Leslie Cheung - 始終會行運 (Official Music Video) ~ 始終會行運)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "華星唱片 Capital Artists Official Channel"
+}

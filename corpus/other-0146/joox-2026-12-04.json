@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0146",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/a9OFrs6IENqwh8I8D3vCmw==",
+  "retrieved_at": "2026-12-04T09:45:34+00:00",
+  "sha256": "346d5734d214bb6934b10faf2c9cb9d4fdef23bcf3f9a1abb83b7ce6c78f7892",
+  "page_title": "問一問你",
+  "candidate_title": "問一問你",
+  "candidate_singer": "梅艷芳",
+  "query": "問一問你 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (問一問你 ~ 問一問你)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

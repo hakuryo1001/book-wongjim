@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0069",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=qn0b5Bj3nYM",
+  "retrieved_at": "2026-12-04T08:59:43+00:00",
+  "sha256": "27a68755eaf08d949b2ce81211ee81c1fc45ae56b09f2413440ec42b0202b115",
+  "page_title": "【無出碟(娛樂)】曾慶瑜 - 留下你的夢 (TVB電視劇《烽火飛花》插曲) (1981)",
+  "candidate_title": "【無出碟(娛樂)】曾慶瑜 - 留下你的夢 (TVB電視劇《烽火飛花》插曲) (1981)",
+  "candidate_singer": "",
+  "query": "留下你的夢 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (【無出碟(娛樂)】曾慶瑜 - 留下你的夢 (TVB電視劇《烽火飛花》插曲) (1981) ~ 留下你的夢)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

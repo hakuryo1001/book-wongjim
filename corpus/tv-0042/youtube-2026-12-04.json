@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0042",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=Gl5DaGTfdAI",
+  "retrieved_at": "2026-12-04T08:58:06+00:00",
+  "sha256": "7fc4ac84fea4e5296248cbaf75a104f8f1ba5b4c1874bac59c3b2cbd16115e54",
+  "page_title": "汪明荃【今生不負愛 1980】(歌詞MV)(1080p)(作曲：顧嘉煇)(填詞：黃霑)電視劇《京華春夢》插曲(Lisa Wang)",
+  "candidate_title": "汪明荃【今生不負愛 1980】(歌詞MV)(1080p)(作曲：顧嘉煇)(填詞：黃霑)電視劇《京華春夢》插曲(Lisa Wang)",
+  "candidate_singer": "",
+  "query": "今生不負愛 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 沿途有你 2. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (汪明荃【今生不負愛 1980】(歌詞MV)(1080p)(作曲：顧嘉煇)(填詞：黃霑)電視劇《京華春夢》插曲(Lisa Wang) ~ 今生不負愛)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "沿途有你 2"
+}

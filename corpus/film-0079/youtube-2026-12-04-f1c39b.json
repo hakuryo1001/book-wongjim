@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0079",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=xVSqdH7EdeE",
+  "retrieved_at": "2026-12-04T09:15:23+00:00",
+  "sha256": "dec5ae1a78ed60e63a48a0da1e090e2b8ee269d2155927f3f912b3abdc18ed4a",
+  "page_title": "黄霑为《倩女幽魂》量身打造的四首配乐，首首经典，至今无法超越",
+  "candidate_title": "黄霑为《倩女幽魂》量身打造的四首配乐，首首经典，至今无法超越",
+  "candidate_singer": "",
+  "query": "倩女幽魂 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: PARTY音乐汇. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (黄霑为《倩女幽魂》量身打造的四首配乐，首首经典，至今无法超越 ~ 倩女幽魂)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "PARTY音乐汇"
+}

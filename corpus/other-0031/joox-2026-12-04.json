@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0031",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/YbRHdjsVdZnnqQ7J1h6hng==",
+  "retrieved_at": "2026-12-04T09:42:13+00:00",
+  "sha256": "87ad5cebb320bf66729b80faa3c86a397e2c729a5794e93e3df350078e1d293d",
+  "page_title": "朋友，你寂寞嗎？",
+  "candidate_title": "朋友，你寂寞嗎？",
+  "candidate_singer": "陳秋霞",
+  "query": "朋友，你寂寞嗎？ 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (朋友，你寂寞嗎？ ~ 朋友，你寂寞嗎？)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

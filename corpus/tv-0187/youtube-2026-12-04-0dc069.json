@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0187",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=AVa6-geURa4",
+  "retrieved_at": "2026-12-04T09:06:41+00:00",
+  "sha256": "ec01c87ceb8fc652a0bff1e28b320a1bc3da5d95c1ad5634eca93144c376df02",
+  "page_title": "長恨歌   紅線女演唱    黃霑 紅線女撰曲",
+  "candidate_title": "長恨歌   紅線女演唱    黃霑 紅線女撰曲",
+  "candidate_singer": "",
+  "query": "長恨歌 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: 陳星-慧星粵韻（慧星粵韻）. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (長恨歌 紅線女演唱 黃霑 紅線女撰曲 ~ 長恨歌)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "陳星-慧星粵韻（慧星粵韻）"
+}

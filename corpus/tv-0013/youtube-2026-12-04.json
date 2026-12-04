@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0013",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=HSSJxQ3Hh48",
+  "retrieved_at": "2026-12-04T08:56:20+00:00",
+  "sha256": "24b605bd4fe14c0265fb9f1a429b13ad3adf9e1168c124ba562ff8ac0dc34ba6",
+  "page_title": "關菊英【狂潮 1976】(歌詞MV)(HD)(作曲：顧嘉煇)(填詞：黃霑)電視劇《狂潮》主題曲",
+  "candidate_title": "關菊英【狂潮 1976】(歌詞MV)(HD)(作曲：顧嘉煇)(填詞：黃霑)電視劇《狂潮》主題曲",
+  "candidate_singer": "",
+  "query": "狂潮 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: 沿途有你 2. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (關菊英【狂潮 1976】(歌詞MV)(HD)(作曲：顧嘉煇)(填詞：黃霑)電視劇《狂潮》主題曲 ~ 狂潮)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "沿途有你 2"
+}

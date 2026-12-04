@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0170",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/4vH799ZluiEkrQyU_jhPGQ==",
+  "retrieved_at": "2026-12-04T09:35:33+00:00",
+  "sha256": "9c175b1ad7b053d03b3d256cc4efe4f18f4c06af1b6888e2af555c1e660e1afc",
+  "page_title": "問江山（獨白版） (完整版)",
+  "candidate_title": "問江山（獨白版） (完整版)",
+  "candidate_singer": "莫加文",
+  "query": "問江山 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (問江山 ~ 問江山)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

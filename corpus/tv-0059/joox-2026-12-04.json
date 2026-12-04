@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0059",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/V0DIbht9kODHrexzk2g9HQ==",
+  "retrieved_at": "2026-12-04T09:32:09+00:00",
+  "sha256": "13da04d21de4e93edb9ee1d9702eea0172d7e0d06c6df172ca1b732df272a45a",
+  "page_title": "情債",
+  "candidate_title": "情債",
+  "candidate_singer": "陳明真",
+  "query": "情債 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (情債 ~ 情債)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

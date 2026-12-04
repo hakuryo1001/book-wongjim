@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0115",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/0TYpnoIle+W9Rv_+H+dA1g==",
+  "retrieved_at": "2026-12-04T09:44:38+00:00",
+  "sha256": "719d66c1d738cb53f5108f0998bd4051ec807a914c93e961da09c6cb2e6142e4",
+  "page_title": "珍珠指環的約誓",
+  "candidate_title": "珍珠指環的約誓",
+  "candidate_singer": "梅艷芳",
+  "query": "珍珠指環的約誓 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (珍珠指環的約誓 ~ 珍珠指環的約誓)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0128",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/njratwEoAajwNYw5apijZA==",
+  "retrieved_at": "2026-12-04T09:34:13+00:00",
+  "sha256": "7f1cacfb573ab89cd6e51192f6f2731401bc2b09fd1126c17565c2a84c9be09e",
+  "page_title": "劍伴誰在 (電視劇《倚天屠龍記》主題曲)",
+  "candidate_title": "劍伴誰在 (電視劇《倚天屠龍記》主題曲)",
+  "candidate_singer": "梅艷芳",
+  "query": "劍伴誰在 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (劍伴誰在 ~ 劍伴誰在)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

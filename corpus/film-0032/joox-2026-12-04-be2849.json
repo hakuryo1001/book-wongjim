@@ -1,0 +1,23 @@
+{
+  "song_id": "film-0032",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/Zt2teJIGRIaYrg_9w+LiEw==",
+  "retrieved_at": "2026-12-04T09:37:13+00:00",
+  "sha256": "be28494aeb25ea4183f6d1c7d7d69d3daeed0e2afbc7207c55ccb4ee2a69027d",
+  "page_title": "人生小配角",
+  "candidate_title": "人生小配角",
+  "candidate_singer": "夏韶聲",
+  "query": "人生小配角 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (人生小配角 ~ 人生小配角)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0112",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/yI5D5j9DKCKdj8sF9V_AJw==",
+  "retrieved_at": "2026-12-04T09:33:44+00:00",
+  "sha256": "9073ddc4087b285086c8e5dc836b6d1c74343279ae30114d4471d5a5eeb8ee50",
+  "page_title": "同途萬里人",
+  "candidate_title": "同途萬里人",
+  "candidate_singer": "鄭少秋",
+  "query": "同途萬里人 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (同途萬里人 ~ 同途萬里人)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

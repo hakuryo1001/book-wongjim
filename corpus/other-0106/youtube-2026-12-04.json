@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0106",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=DNgdNtzm-3Y",
+  "retrieved_at": "2026-12-04T09:25:30+00:00",
+  "sha256": "c01cd571d26b6fcfc0ee819cd7511a5d579c0065945a2f3be44e04d274aec68c",
+  "page_title": "張德蘭【可知道 1983】(歌詞MV)(1080p)(作曲/填詞：黃霑)(Teresa Cheung)",
+  "candidate_title": "張德蘭【可知道 1983】(歌詞MV)(1080p)(作曲/填詞：黃霑)(Teresa Cheung)",
+  "candidate_singer": "",
+  "query": "可知道 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 沿途有你 2. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (張德蘭【可知道 1983】(歌詞MV)(1080p)(作曲/填詞：黃霑)(Teresa Cheung) ~ 可知道)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "沿途有你 2"
+}

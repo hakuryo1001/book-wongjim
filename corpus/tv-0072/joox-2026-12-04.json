@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0072",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/X6smeDfRPyAvW+c3IDchVA==",
+  "retrieved_at": "2026-12-04T09:32:33+00:00",
+  "sha256": "78c7d6ef2b56fcda6bfda8d0a0fe59327dd574bf1bb1e5b89107122387c49d63",
+  "page_title": "寰宇心聲",
+  "candidate_title": "寰宇心聲",
+  "candidate_singer": "羅文",
+  "query": "寰宇心聲 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (寰宇心聲 ~ 寰宇心聲)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

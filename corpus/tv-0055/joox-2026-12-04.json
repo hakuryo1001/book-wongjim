@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0055",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/F9MeRmWf779+n0LlY5aEJw==",
+  "retrieved_at": "2026-12-04T09:32:02+00:00",
+  "sha256": "45be5b90f3401f60f3548c1ab31d7aaa6132dcb3da1da302481e2ab99df99c37",
+  "page_title": "美麗原野",
+  "candidate_title": "美麗原野",
+  "candidate_singer": "华语群星",
+  "query": "美麗原野 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (美麗原野 ~ 美麗原野)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0012",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/kOsJh+J2ET8EMgbX0zZn2A==",
+  "retrieved_at": "2026-12-04T09:30:48+00:00",
+  "sha256": "448fd9ab71a1cc0730b61335e2a8125cf954a766837fbe4691debae104ac0ab6",
+  "page_title": "好哥哥 (翻奏: 彭鵬飛) (完整版)",
+  "candidate_title": "好哥哥 (翻奏: 彭鵬飛) (完整版)",
+  "candidate_singer": "李琴師",
+  "query": "好哥哥 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (好哥哥 ~ 好哥哥)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

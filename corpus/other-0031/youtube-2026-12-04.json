@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0031",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=JG3vb_CWC_Y",
+  "retrieved_at": "2026-12-04T09:21:34+00:00",
+  "sha256": "9d14d5f2d3cd0624f3c662a82c795e4ea3f879737daf4d6093d2094f86a4dfa6",
+  "page_title": "朋友，你寂寞嗎？",
+  "candidate_title": "朋友，你寂寞嗎？",
+  "candidate_singer": "",
+  "query": "朋友，你寂寞嗎？ 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: Chelsia Chan - Topic. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (朋友，你寂寞嗎？ ~ 朋友，你寂寞嗎？)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Chelsia Chan - Topic"
+}

@@ -1,0 +1,23 @@
+{
+  "song_id": "film-0147",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/yBOlHvrxCanQ_LFKLeWOjQ==",
+  "retrieved_at": "2026-12-04T09:40:39+00:00",
+  "sha256": "3daab4ea3a7f91cba8c0442524ebd43b8a215baa614a75a0fac81ee9c14defb8",
+  "page_title": "梁祝 (雷鬼版)",
+  "candidate_title": "梁祝 (雷鬼版)",
+  "candidate_singer": "雷鬼白蘭的",
+  "query": "梁祝 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (梁祝 ~ 梁祝)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

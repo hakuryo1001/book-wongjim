@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0024",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=XEzpiS_PkxI",
+  "retrieved_at": "2026-12-04T08:56:59+00:00",
+  "sha256": "e72e16879158ee3b95d14dfe984b9867e7011c061dfc72b5606eba2e7c4934d3",
+  "page_title": "永恒 MV  - 《大亨》顧嘉煇作曲、黃霑填詞，徐小鳳主唱   |  無綫電視劇《大亨》 主題曲",
+  "candidate_title": "永恒 MV  - 《大亨》顧嘉煇作曲、黃霑填詞，徐小鳳主唱   |  無綫電視劇《大亨》 主題曲",
+  "candidate_singer": "",
+  "query": "大亨 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 永恒唱片 Wing Hang Record. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (永恒 MV - 《大亨》顧嘉煇作曲、黃霑填詞，徐小鳳主唱 | 無綫電視劇《大亨》 主題曲 ~ 大亨)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "永恒唱片 Wing Hang Record"
+}

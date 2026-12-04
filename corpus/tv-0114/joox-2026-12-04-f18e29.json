@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0114",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/cLp0C4_Zg1Wl9NAGcuI78g==",
+  "retrieved_at": "2026-12-04T09:33:47+00:00",
+  "sha256": "f18e2997c53251fa98b7d36050a4787731f0add1151c89b5dd1343ccb982f991",
+  "page_title": "不見我淚流 (翻奏: 鮑翠薇) (完整版)",
+  "candidate_title": "不見我淚流 (翻奏: 鮑翠薇) (完整版)",
+  "candidate_singer": "冰侍狐",
+  "query": "不見我淚流 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (不見我淚流 ~ 不見我淚流)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

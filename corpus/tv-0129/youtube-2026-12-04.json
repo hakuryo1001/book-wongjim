@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0129",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=mKhdnjyB0n4",
+  "retrieved_at": "2026-12-04T09:03:28+00:00",
+  "sha256": "dd5b4170611e2e9ce60b2f6078addd6a346a662d03040ce4e2aff259db1dcb93",
+  "page_title": "深山唱我歌 1986 倚天屠龍記 插曲 唱：梅艷芳、梁朝偉 詞：黃霑 曲：黎小田",
+  "candidate_title": "深山唱我歌 1986 倚天屠龍記 插曲 唱：梅艷芳、梁朝偉 詞：黃霑 曲：黎小田",
+  "candidate_singer": "",
+  "query": "深山唱我歌 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 忘了!忘不了. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (深山唱我歌 1986 倚天屠龍記 插曲 唱：梅艷芳、梁朝偉 詞：黃霑 曲：黎小田 ~ 深山唱我歌)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "忘了!忘不了"
+}

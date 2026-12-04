@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0010",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=1813786794",
+  "retrieved_at": "2026-12-04T09:58:46+00:00",
+  "sha256": "a4a4be6fb1470281ea22cbe7ce29f3885e5c9af96fd82deb6f74054a03e2a2ce",
+  "page_title": "恭喜你",
+  "candidate_title": "恭喜你",
+  "candidate_singer": "谢天笑",
+  "query": "恭喜你 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (恭喜你 ~ 恭喜你)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

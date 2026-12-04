@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0212",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/RehMcLeDo8irQhq2ozORbQ==",
+  "retrieved_at": "2026-12-04T09:47:31+00:00",
+  "sha256": "1f4e44aebf4fc6b0f110bd242804975dfa63d2484aa8446570328a67cdebadf9",
+  "page_title": "這樣享受戀愛",
+  "candidate_title": "這樣享受戀愛",
+  "candidate_singer": "許志安",
+  "query": "這樣享受戀愛 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (這樣享受戀愛 ~ 這樣享受戀愛)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

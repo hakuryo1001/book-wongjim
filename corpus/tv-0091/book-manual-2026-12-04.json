@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0091",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0091",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "8d0be2cd232a3cd972a10c927fbac4f011c90a9793df3c81e1aeec9b43ae7edb",
+  "page_title": "人生曲",
+  "candidate_title": "人生曲",
+  "candidate_singer": "",
+  "query": "人生曲",
+  "text": "人生幾次的快樂，其中幾多失意，不必問，不必恨，凡事也不出天意。人生種種的波折，也是 世間必經的考試，應該知道，一切世事多少身不由己。\n留得幾次的快樂，毋須怨恨失意，幾番願，一點緣，就會使一生寫意。\n人生種種的波折，你實在不必多記，一生只要心裡記住，一點痴癡情意。\n留得幾次的快樂，毋須怨恨失意，幾番願，一點緣，就會使一生寫意。\n人生種種的波折，你實在不必多記，一生只要心裡記住，一點痴癡情意。",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (人生曲 ~ 人生曲)"
+  ]
+}

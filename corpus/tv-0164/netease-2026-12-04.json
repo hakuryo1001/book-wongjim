@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0164",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=1965625388",
+  "retrieved_at": "2026-12-04T09:52:15+00:00",
+  "sha256": "c2e63c7c7e292e7159504858c6c1838aed29bc0aedcbe675b663ab791cfa8c4f",
+  "page_title": "留香曲 (专注内心古筝曲)",
+  "candidate_title": "留香曲 (专注内心古筝曲)",
+  "candidate_singer": "禅修音乐盒",
+  "query": "留香曲 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (留香曲 ~ 留香曲)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0161",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=N69DRqGR_js",
+  "retrieved_at": "2026-12-04T09:05:14+00:00",
+  "sha256": "03952d7986b0d2531358f20662c05ed8e5103be0be0a2d48bdfd61ee3427cff8",
+  "page_title": "[TV•POP] 無悔愛你一生•鄺美雲 (TVB Official MV) 1998",
+  "candidate_title": "[TV•POP] 無悔愛你一生•鄺美雲 (TVB Official MV) 1998",
+  "candidate_singer": "",
+  "query": "無悔愛你一生 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: T Lai. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 ([TV•POP] 無悔愛你一生•鄺美雲 (TVB Official MV) 1998 ~ 無悔愛你一生)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "T Lai"
+}

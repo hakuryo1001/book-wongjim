@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0098",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=Xqmi9TidqY8",
+  "retrieved_at": "2026-12-04T09:01:29+00:00",
+  "sha256": "6cdf29439da01e5e3e1935b92e72eaa68b027f0d6a5329c573fe25162d427e9a",
+  "page_title": "金曲重溫: 威利(馮偉林) 胸懷大志 1982 4K Remastered",
+  "candidate_title": "金曲重溫: 威利(馮偉林) 胸懷大志 1982 4K Remastered",
+  "candidate_singer": "",
+  "query": "胸懷大志 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: 金曲重溫 Golden songs. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (金曲重溫: 威利(馮偉林) 胸懷大志 1982 4K Remastered ~ 胸懷大志)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "金曲重溫 Golden songs"
+}

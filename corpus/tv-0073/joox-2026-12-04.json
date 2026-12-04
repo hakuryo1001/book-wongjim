@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0073",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/6lMpvGnL9D1urPxmPmxJPA==",
+  "retrieved_at": "2026-12-04T09:32:34+00:00",
+  "sha256": "232007b8d6833460e2c3601cf1a701ed318ae48d13329c6edf22b20a9eeb4b54",
+  "page_title": "楊門女將",
+  "candidate_title": "楊門女將",
+  "candidate_singer": "樑玉嶸",
+  "query": "楊門女將 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (楊門女將 ~ 楊門女將)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

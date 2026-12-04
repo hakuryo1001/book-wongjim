@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0180",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/eDnGtbBjv73O4K9Bs4lb4A==",
+  "retrieved_at": "2026-12-04T09:35:52+00:00",
+  "sha256": "40a5039c86bb947b2967626fb78d7875168ece1c8694e982296aad67955dc63f",
+  "page_title": "一個人 (cover: 陳奕迅) (完整版)",
+  "candidate_title": "一個人 (cover: 陳奕迅) (完整版)",
+  "candidate_singer": "林火火",
+  "query": "一個人 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (一個人 ~ 一個人)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0028",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/YR0ZT3y7ipAH+3QFKKyL6w==",
+  "retrieved_at": "2026-12-04T09:31:16+00:00",
+  "sha256": "fb113a99bf202ddc536077bc808cde9d92f86dca00030efb0b7250daa691b0a1",
+  "page_title": "得失一笑中 (電視劇《倚天屠龍記》主題曲)",
+  "candidate_title": "得失一笑中 (電視劇《倚天屠龍記》主題曲)",
+  "candidate_singer": "謝東閔",
+  "query": "倚天屠龍記 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (得失一笑中 (電視劇《倚天屠龍記》主題曲) ~ 倚天屠龍記)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0049",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=i2GuuTNZeMs",
+  "retrieved_at": "2026-12-04T08:58:30+00:00",
+  "sha256": "9ba049e6ede946476738f043915fae0a0739b720ea13b1efd8d52d69f0725ac8",
+  "page_title": "輪流轉 (1980年電視劇《輪流傳》主題曲)",
+  "candidate_title": "輪流轉 (1980年電視劇《輪流傳》主題曲)",
+  "candidate_singer": "",
+  "query": "輪流傳 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: Song Old. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (輪流轉 (1980年電視劇《輪流傳》主題曲) ~ 輪流傳)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Song Old"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0188",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=u9b1FG6OjoA",
+  "retrieved_at": "2026-12-04T09:29:19+00:00",
+  "sha256": "ba94a04c7f5c7a0b13e0d3f867cf0b898e255dc001bc93454a294659602fc56c",
+  "page_title": "吳君如 - 恭喜發財利是來 [1993 卡式帶]",
+  "candidate_title": "吳君如 - 恭喜發財利是來 [1993 卡式帶]",
+  "candidate_singer": "",
+  "query": "恭喜發財利是來 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: Retro Tracks【復古音道】. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (吳君如 - 恭喜發財利是來 [1993 卡式帶] ~ 恭喜發財利是來)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Retro Tracks【復古音道】"
+}

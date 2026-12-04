@@ -1,0 +1,23 @@
+{
+  "song_id": "tv-0161",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/lv5TYlLSh_IZ602hFE1bkQ==",
+  "retrieved_at": "2026-12-04T09:35:17+00:00",
+  "sha256": "42a2ed6aaa1c4592ec61432d948597824e51cbe9a77bd023a1c03f6d23193562",
+  "page_title": "無悔愛你一生 (cover: 李樂詩) (完整版)",
+  "candidate_title": "無悔愛你一生 (cover: 李樂詩) (完整版)",
+  "candidate_singer": "只因有你",
+  "query": "無悔愛你一生 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (無悔愛你一生 ~ 無悔愛你一生)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

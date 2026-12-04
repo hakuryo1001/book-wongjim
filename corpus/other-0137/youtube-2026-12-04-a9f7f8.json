@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0137",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=U4dpY0BF_G4",
+  "retrieved_at": "2026-12-04T09:27:00+00:00",
+  "sha256": "1ec772fe5795ec209e33c8f5c8d73383d48e902cfe8447f4cf257915fc81c343",
+  "page_title": "小虎隊｜忍著淚說Goodbye丨大名鼎鼎靚聲唱家班",
+  "candidate_title": "小虎隊｜忍著淚說Goodbye丨大名鼎鼎靚聲唱家班",
+  "candidate_singer": "",
+  "query": "忍著淚說Goodbye 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 環星音樂 / 環星娛樂 WSM Music HK. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (小虎隊｜忍著淚說Goodbye丨大名鼎鼎靚聲唱家班 ~ 忍著淚說Goodbye)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "環星音樂 / 環星娛樂 WSM Music HK"
+}

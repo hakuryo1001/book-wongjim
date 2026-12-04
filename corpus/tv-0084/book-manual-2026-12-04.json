@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0084",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0084",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "4fc82e41dc7395bb7d729f0a05e97b77361aa076520c42c8d32723390565651e",
+  "page_title": "情愛幾多哀",
+  "candidate_title": "情愛幾多哀",
+  "candidate_singer": "",
+  "query": "情愛幾多哀",
+  "text": "情和愛 幾多哀 幾度痛苦無奈\n無窮怨 幾多冤 幾許淒然期待\n\n情和愛 幾多災 幾度要將人害\n迷茫網 一張開 要你蹈進孽海\n\n幾多次枉痴心 換了幾多傷害來\n衝不過 千般障礙 剩得斷腸感慨\n\n明明知 愛有害 可是我偏也期待\n但求得 她一笑 彷彿抵上萬次災\n\n幾多次枉痴心 換了幾多傷害來\n衝不過 千般障礙 剩得斷腸感慨\n\n明明知 愛有害 可是我偏也期待\n但求得 她一笑 彷彿抵上萬次災\n為換到 她的愛 甘心衝進恨海\n\n\n% https://www.youtube.com/watch?v=9pWBOlJ7ONY\n% 星宿老仙 大合唱 收錄於《天龍八部特別版電視原聲帶》",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (情愛幾多哀 ~ 情愛幾多哀)"
+  ]
+}

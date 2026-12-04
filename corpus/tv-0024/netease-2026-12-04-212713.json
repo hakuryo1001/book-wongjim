@@ -1,0 +1,23 @@
+{
+  "song_id": "tv-0024",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=439100784",
+  "retrieved_at": "2026-12-04T09:48:34+00:00",
+  "sha256": "d6ead050af4cfeaa3efd232f32b3f46f583348d0805d206264c753a25c3dccdc",
+  "page_title": "大亨",
+  "candidate_title": "大亨",
+  "candidate_singer": "张国荣",
+  "query": "大亨 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (大亨 ~ 大亨)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

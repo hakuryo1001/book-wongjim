@@ -1,0 +1,23 @@
+{
+  "song_id": "other-0173",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/fv9lM+YOnCmB9v4yeX7wDQ==",
+  "retrieved_at": "2026-12-04T09:46:22+00:00",
+  "sha256": "6c0f6e73996b6046008c0b31845a17ae065c1294e8e7584b91fcbedb1a65a415",
+  "page_title": "遲來的愛",
+  "candidate_title": "遲來的愛",
+  "candidate_singer": "半吨兄弟",
+  "query": "遲來的愛 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (遲來的愛 ~ 遲來的愛)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

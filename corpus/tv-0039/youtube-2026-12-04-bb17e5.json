@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0039",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=PpVNdL9Wz_M",
+  "retrieved_at": "2026-12-04T08:57:54+00:00",
+  "sha256": "5c41074e965af99608ab7cb8b6a96e3a139cd80eacee0fc5af3eac894577d4a2",
+  "page_title": "葉麗儀丨上海灘丨HKPO & Frances Yip 港樂葉麗儀 DIVA",
+  "candidate_title": "葉麗儀丨上海灘丨HKPO & Frances Yip 港樂葉麗儀 DIVA",
+  "candidate_singer": "",
+  "query": "上海灘 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 環星音樂 / 環星娛樂 WSM Music HK. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (葉麗儀丨上海灘丨HKPO & Frances Yip 港樂葉麗儀 DIVA ~ 上海灘)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "環星音樂 / 環星娛樂 WSM Music HK"
+}

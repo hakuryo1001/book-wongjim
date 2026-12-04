@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0117",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=pTFApHqBqzU",
+  "retrieved_at": "2026-12-04T09:25:58+00:00",
+  "sha256": "57376464c33fda8fa5433a080624fdbddaa31cb8eb3ab76aa15fb3813234e108",
+  "page_title": "一句舊調",
+  "candidate_title": "一句舊調",
+  "candidate_singer": "",
+  "query": "一句舊調 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: Roman Tam - Topic. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (一句舊調 ~ 一句舊調)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Roman Tam - Topic"
+}

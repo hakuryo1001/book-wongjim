@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0010",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=luQOEE7c1wQ",
+  "retrieved_at": "2026-12-04T08:56:11+00:00",
+  "sha256": "4da591523efc19ee9c56333ed969c80ae03d0d6f3c3b6fed7170b32c23d03227",
+  "page_title": "神鵰俠侶 -- 關正傑 韋秀嫻  麥韻 -- 1976年 佳藝電視劇 神鵰俠侶 主題曲加長版",
+  "candidate_title": "神鵰俠侶 -- 關正傑 韋秀嫻  麥韻 -- 1976年 佳藝電視劇 神鵰俠侶 主題曲加長版",
+  "candidate_singer": "",
+  "query": "神鵰俠侶 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: nganhp. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (神鵰俠侶 ~ 神鵰俠侶)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "nganhp"
+}

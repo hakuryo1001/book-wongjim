@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0017",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/9Y9JAbRhNBTxqHu4y2Igaw==",
+  "retrieved_at": "2026-12-04T09:30:56+00:00",
+  "sha256": "c22cf8820157b94cb321a0d40246280b178f820a3a7293691317ac0d010dcdf0",
+  "page_title": "警幻曲",
+  "candidate_title": "警幻曲",
+  "candidate_singer": "华语群星",
+  "query": "警幻曲 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (警幻曲 ~ 警幻曲)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

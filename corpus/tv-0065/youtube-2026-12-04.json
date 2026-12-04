@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0065",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=zLofzXzFhqM",
+  "retrieved_at": "2026-12-04T08:59:27+00:00",
+  "sha256": "b59d8d8d6381e6a483fddfea75e501706f9d31153d409a671e2150974d68da6d",
+  "page_title": "愛在心內暖 靚聲完整版 1981年無線電視劇 流氓皇帝 插曲 詞黃霑 曲顧嘉煇 唱鄭少秋 李芷苓 演李司棋 (想看劇場版 MV 請到下面連結)",
+  "candidate_title": "愛在心內暖 靚聲完整版 1981年無線電視劇 流氓皇帝 插曲 詞黃霑 曲顧嘉煇 唱鄭少秋 李芷苓 演李司棋 (想看劇場版 MV 請到下面連結)",
+  "candidate_singer": "",
+  "query": "愛在心內暖 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 忘了!忘不了. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (愛在心內暖 靚聲完整版 1981年無線電視劇 流氓皇帝 插曲 詞黃霑 曲顧嘉煇 唱鄭少秋 李芷苓 演李司棋 (想看劇場版 MV 請到下面連結) ~ 愛在心內暖)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "忘了!忘不了"
+}

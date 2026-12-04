@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0157",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=U_s7mlsEWUQ",
+  "retrieved_at": "2026-12-04T09:28:01+00:00",
+  "sha256": "99cdfb2f35fed0287c57c424afda4c6298587490f809dc42bf5b30b12c5459f8",
+  "page_title": "劉美君 - 忘情",
+  "candidate_title": "劉美君 - 忘情",
+  "candidate_singer": "",
+  "query": "忘情 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (劉美君 - 忘情 ~ 忘情)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

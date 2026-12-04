@@ -1,0 +1,23 @@
+{
+  "song_id": "tv-0011",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/IgOK68M5nHu0AHzVF3wR5w==",
+  "retrieved_at": "2026-12-04T09:30:46+00:00",
+  "sha256": "f53c88dbcb214479cc02d7d1a3a6a0590fd0fef5ab5627d7ba77b2a68b69b4b9",
+  "page_title": "相愛不相聚佳藝電視「神鵰俠侶」",
+  "candidate_title": "相愛不相聚佳藝電視「神鵰俠侶」",
+  "candidate_singer": "關正傑",
+  "query": "相愛不相聚 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 93.0,
+  "reasons": [
+    "title 99 (相愛不相聚佳藝電視「神鵰俠侶」 ~ 相愛不相聚)",
+    "singer match"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0043",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/PrbJDTpexY2Ln_0vMDqPow==",
+  "retrieved_at": "2026-12-04T09:31:41+00:00",
+  "sha256": "b8440c4bd1ea9eb2019337837c014acf27f1a7d8e8fb51c401abf81637339f3d",
+  "page_title": "撲蝶",
+  "candidate_title": "撲蝶",
+  "candidate_singer": "薛瑩",
+  "query": "撲蝶 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (撲蝶 ~ 撲蝶)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

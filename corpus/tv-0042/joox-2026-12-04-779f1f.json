@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0042",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/vQ121x1SPuhMyvJZEfUXUw==",
+  "retrieved_at": "2026-12-04T09:31:40+00:00",
+  "sha256": "779f1f616e19f72963b2d88a411a49b2bf2ae1c5f3f661e83e0975419cf8608e",
+  "page_title": "今生不負愛 (cover: 汪明荃) (完整版)",
+  "candidate_title": "今生不負愛 (cover: 汪明荃) (完整版)",
+  "candidate_singer": "粵韻妙妙",
+  "query": "今生不負愛 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (今生不負愛 ~ 今生不負愛)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

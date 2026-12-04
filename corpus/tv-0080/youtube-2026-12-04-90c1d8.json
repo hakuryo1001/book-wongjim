@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0080",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=3-lL38vOczY",
+  "retrieved_at": "2026-12-04T09:00:22+00:00",
+  "sha256": "ae417c5f87a69269d0653621c37af8f4a692eff035f50349da2969f397933cc1",
+  "page_title": "甄妮【命運 1981】(歌詞MV)(HD)(曲詞：黃霑)電視劇《火鳳凰》主題曲",
+  "candidate_title": "甄妮【命運 1981】(歌詞MV)(HD)(曲詞：黃霑)電視劇《火鳳凰》主題曲",
+  "candidate_singer": "",
+  "query": "命運 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 沿途有你 2. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (甄妮【命運 1981】(歌詞MV)(HD)(曲詞：黃霑)電視劇《火鳳凰》主題曲 ~ 命運)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "沿途有你 2"
+}

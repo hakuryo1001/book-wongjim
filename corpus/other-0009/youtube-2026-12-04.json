@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0009",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=BRXlgwLZasA",
+  "retrieved_at": "2026-12-04T09:20:19+00:00",
+  "sha256": "82ed5045be5dd74efbfbd3638ef198919ab96a30754358eca29aa3b0c94815ca",
+  "page_title": "崔萍 - 拾夢的人",
+  "candidate_title": "崔萍 - 拾夢的人",
+  "candidate_singer": "",
+  "query": "拾夢的人 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: 李仕成. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (崔萍 - 拾夢的人 ~ 拾夢的人)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "李仕成"
+}

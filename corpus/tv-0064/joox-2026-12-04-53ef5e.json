@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0064",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/2211XFWWXbgKO7cR3gt62g==",
+  "retrieved_at": "2026-12-04T09:32:19+00:00",
+  "sha256": "53ef5ebdf1ba528578d19dd6baf082ba9a5ad8f6af38bf134786f306b5059f02",
+  "page_title": "男兒志在四方(浴室氛圍版）",
+  "candidate_title": "男兒志在四方(浴室氛圍版）",
+  "candidate_singer": "404Hz",
+  "query": "男兒志在四方 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (男兒志在四方 ~ 男兒志在四方)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

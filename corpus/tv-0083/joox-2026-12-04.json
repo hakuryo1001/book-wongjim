@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0083",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/DEzrrXBC+D+RLXOq9OynbA==",
+  "retrieved_at": "2026-12-04T09:32:51+00:00",
+  "sha256": "4abce32bc0304ea18c8518b38b86850cd6c18bfffeb4163ef0d7de28318415b7",
+  "page_title": "萬水千山縱橫 (Live)",
+  "candidate_title": "萬水千山縱橫 (Live)",
+  "candidate_singer": "林一峰",
+  "query": "萬水千山縱橫 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (萬水千山縱橫 ~ 萬水千山縱橫)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

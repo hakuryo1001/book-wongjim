@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0051",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0051",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "5308daa125b80d5c93ea80328f925dc4a0f943d88c43904de14387fb08255ede",
+  "page_title": "勇往直前",
+  "candidate_title": "勇往直前",
+  "candidate_singer": "",
+  "query": "勇往直前",
+  "text": "人勇敢只因為要盡責任，大丈夫得失要問寸心，能勇往直前，面對風刀霜箭，全為我要去盡那一點心盡我本份。\n誰知深心內那份堅忍，大丈夫好歹拼盡我身，惟願拼到盡頭，我於心不愧，能令你見我的確是硬漢身。\n誰知深心內那份堅忍，大丈夫好歹拼盡我身，惟願拼到盡頭，我於心不愧，能令你見我的確是硬漢身。",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (勇往直前 ~ 勇往直前)"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0076",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=bSjuGq-vIbs",
+  "retrieved_at": "2026-12-04T09:24:00+00:00",
+  "sha256": "c7f06c9203b2a10beefd3b7dc2db89bc40972aef4c6cd834164bc57687acca74",
+  "page_title": "葉德嫻 從前的我（1981）",
+  "candidate_title": "葉德嫻 從前的我（1981）",
+  "candidate_singer": "",
+  "query": "從前的我 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: Victor Wong. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (葉德嫻 從前的我（1981） ~ 從前的我)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Victor Wong"
+}

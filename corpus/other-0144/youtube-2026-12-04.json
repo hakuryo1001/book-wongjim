@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0144",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=kg1z6E5GVK0",
+  "retrieved_at": "2026-12-04T09:27:17+00:00",
+  "sha256": "391762564d3be7b4479ec074b096133a4c92303993ea6f76f8dce371fff7d804",
+  "page_title": "[TV•POP] 長城長江萬里長•汪明荃(1985大年初一特備節目)",
+  "candidate_title": "[TV•POP] 長城長江萬里長•汪明荃(1985大年初一特備節目)",
+  "candidate_singer": "",
+  "query": "長城長江萬里長 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: T Lai. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 ([TV•POP] 長城長江萬里長•汪明荃(1985大年初一特備節目) ~ 長城長江萬里長)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "T Lai"
+}

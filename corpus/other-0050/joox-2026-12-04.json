@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0050",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/E7+x_GmIU4qsQCqbLk9rtA==",
+  "retrieved_at": "2026-12-04T09:42:46+00:00",
+  "sha256": "7b30dae68996dc74dbfd10ac828db38325ec2fe820ad61d398c838e751cf4934",
+  "page_title": "舊侶難忘",
+  "candidate_title": "舊侶難忘",
+  "candidate_singer": "羅文",
+  "query": "舊侶難忘 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (舊侶難忘 ~ 舊侶難忘)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

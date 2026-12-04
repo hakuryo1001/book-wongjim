@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0127",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/rAQ9+1Ehjwm8qRBz7PR2Sw==",
+  "retrieved_at": "2026-12-04T09:45:00+00:00",
+  "sha256": "0dc37924457987f9b9eed9a21b0f4bdc0decc103e4c70c6c6352efa816ac087e",
+  "page_title": "情人是你是他",
+  "candidate_title": "情人是你是他",
+  "candidate_singer": "陳潔靈",
+  "query": "情人是你是他 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (情人是你是他 ~ 情人是你是他)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

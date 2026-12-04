@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0113",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=V8quoVUk1I4",
+  "retrieved_at": "2026-12-04T09:02:28+00:00",
+  "sha256": "97850f12dbb20c054254527dabaed351895d781a743a413a0db3729d1fd3cd5b",
+  "page_title": "鮑翠薇 - 夢裡幾番哀 (時裝)",
+  "candidate_title": "鮑翠薇 - 夢裡幾番哀 (時裝)",
+  "candidate_singer": "",
+  "query": "夢裡幾番哀 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: 紅豆沙姐姐. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (鮑翠薇 - 夢裡幾番哀 (時裝) ~ 夢裡幾番哀)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "紅豆沙姐姐"
+}

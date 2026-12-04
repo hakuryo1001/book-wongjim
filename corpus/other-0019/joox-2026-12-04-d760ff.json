@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0019",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/qEWg0Xo+xrcCNeLRSgR95Q==",
+  "retrieved_at": "2026-12-04T09:41:52+00:00",
+  "sha256": "d760ff1a523c8335739b1f4e276c09499c8fbffea3448a26c47a9e2c28219d4b",
+  "page_title": "世界真細小 (cover: 黃霑) (Demo)",
+  "candidate_title": "世界真細小 (cover: 黃霑) (Demo)",
+  "candidate_singer": "TT同同",
+  "query": "世界真細小 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (世界真細小 ~ 世界真細小)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

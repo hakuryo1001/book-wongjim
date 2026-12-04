@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0140",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/yugbWYv5Bj01KBm9ee8KkA==",
+  "retrieved_at": "2026-12-04T09:40:27+00:00",
+  "sha256": "1cc1e98aceb6d20196360fae5e596dee5761878e20e4b68f5c9a80f13e75623a",
+  "page_title": "迷 - 電視劇 : 迷 主題曲",
+  "candidate_title": "迷 - 電視劇 : 迷 主題曲",
+  "candidate_singer": "鄭俊弘",
+  "query": "迷 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (迷 ~ 迷)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0072",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=yTWryXJM0qE",
+  "retrieved_at": "2026-12-04T08:59:51+00:00",
+  "sha256": "d8a3b37461cabc591986a3c2b88434816a32c3e3553b515faee1d3b453c327c7",
+  "page_title": "寰宇心聲 (香港無綫電視劇集《未了情》插曲)",
+  "candidate_title": "寰宇心聲 (香港無綫電視劇集《未了情》插曲)",
+  "candidate_singer": "",
+  "query": "寰宇心聲 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: Roman Tam - Topic. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (寰宇心聲 ~ 寰宇心聲)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Roman Tam - Topic"
+}

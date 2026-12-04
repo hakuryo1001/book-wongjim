@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0061",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/J6rUbxZDTfIX9KZi+NakpA==",
+  "retrieved_at": "2026-12-04T09:32:13+00:00",
+  "sha256": "79e177d38a2c8d2e6dba40dfb84e4e923ed16421ef5974c5de71052525f277f2",
+  "page_title": "難忍別離淚 (cover: 鄭少秋) (完整版)",
+  "candidate_title": "難忍別離淚 (cover: 鄭少秋) (完整版)",
+  "candidate_singer": "賢視聽",
+  "query": "難忍別離淚 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (難忍別離淚 ~ 難忍別離淚)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

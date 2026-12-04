@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0030",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/18oaGw1YVH6LvE7mxtBjMw==",
+  "retrieved_at": "2026-12-04T09:31:19+00:00",
+  "sha256": "2a47624c1e64de2cfd6f61ea3732f165abe1517b534838b4df32e22e61f292b2",
+  "page_title": "情未了",
+  "candidate_title": "情未了",
+  "candidate_singer": "黃凱芹",
+  "query": "情未了 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (情未了 ~ 情未了)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

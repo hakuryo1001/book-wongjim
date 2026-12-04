@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0222",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=xh6y1HVtl3o",
+  "retrieved_at": "2026-12-04T09:30:28+00:00",
+  "sha256": "b5354489c7d73bb8e594a3c1dba5a023d711237f039d2154ab67fe063a7f2263",
+  "page_title": "Blessing",
+  "candidate_title": "Blessing",
+  "candidate_singer": "",
+  "query": "Blessing 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: 張敬軒 Hins Cheung. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (Blessing ~ Blessing)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "張敬軒 Hins Cheung"
+}

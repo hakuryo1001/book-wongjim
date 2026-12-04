@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0154",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=1ywfj88F0Vo",
+  "retrieved_at": "2026-12-04T09:27:52+00:00",
+  "sha256": "9c6d5b0c88a30dfab3b1b8dc1eca37f20fa3abdfad402bc5a683d2c19af99602",
+  "page_title": "我鍾意地球 (1987) - 唱：張德蘭、王渭蘭 - 無綫兒歌 MV (1990)",
+  "candidate_title": "我鍾意地球 (1987) - 唱：張德蘭、王渭蘭 - 無綫兒歌 MV (1990)",
+  "candidate_singer": "",
+  "query": "我鍾意地球 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 老孩子兒歌網 - 真人版 MV. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (我鍾意地球 ~ 我鍾意地球)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "老孩子兒歌網 - 真人版 MV"
+}

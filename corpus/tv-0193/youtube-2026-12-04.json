@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0193",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=c6jq_i2PGqE",
+  "retrieved_at": "2026-12-04T09:06:54+00:00",
+  "sha256": "2ba860580df40262e13aaeb8c80de74f18f812d74e2d7715bc7976c1d2ccd6ac",
+  "page_title": "【經典回帶】神雕俠侶動畫版—真愛是苦味 香港版主題歌 5.1 Stereo（高清修復/中文字幕）",
+  "candidate_title": "【經典回帶】神雕俠侶動畫版—真愛是苦味 香港版主題歌 5.1 Stereo（高清修復/中文字幕）",
+  "candidate_singer": "",
+  "query": "真愛是苦味 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: Flying Club Media飛信社娛樂. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (【經典回帶】神雕俠侶動畫版—真愛是苦味 香港版主題歌 5.1 Stereo（高清修復/中文字幕） ~ 真愛是苦味)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Flying Club Media飛信社娛樂"
+}

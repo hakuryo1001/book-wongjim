@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0087",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=VeNZJPi_Hec",
+  "retrieved_at": "2026-12-04T09:00:49+00:00",
+  "sha256": "2b899d91e8e0965ca1de3ec6ec5adf95f25219487e0911916be0c1a32c912a9c",
+  "page_title": "忘盡心中情丨葉振棠丨大名鼎鼎靚聲唱家班演唱會",
+  "candidate_title": "忘盡心中情丨葉振棠丨大名鼎鼎靚聲唱家班演唱會",
+  "candidate_singer": "",
+  "query": "忘盡心中情 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 環星音樂 / 環星娛樂 WSM Music HK. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (忘盡心中情丨葉振棠丨大名鼎鼎靚聲唱家班演唱會 ~ 忘盡心中情)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "環星音樂 / 環星娛樂 WSM Music HK"
+}

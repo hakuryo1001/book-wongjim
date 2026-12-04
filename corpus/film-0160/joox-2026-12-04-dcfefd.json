@@ -1,0 +1,23 @@
+{
+  "song_id": "film-0160",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/eHt1jFuIeOKQIkKuXQKy_Q==",
+  "retrieved_at": "2026-12-04T09:41:04+00:00",
+  "sha256": "dcfefd0ba8b0cb22ad46733483a6e3b36d11aaf62fd831a577eb159d6744e1b7",
+  "page_title": "最愛上海灘 (cover: 劉德華) (完整版)",
+  "candidate_title": "最愛上海灘 (cover: 劉德華) (完整版)",
+  "candidate_singer": "絕版哥",
+  "query": "最愛上海灘 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (最愛上海灘 ~ 最愛上海灘)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

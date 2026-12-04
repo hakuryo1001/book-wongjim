@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0066",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/rP4mIdkRZ9ncGyYvERVaPg==",
+  "retrieved_at": "2026-12-04T09:43:14+00:00",
+  "sha256": "c703741d94ffbf2bcce206ebd097d073443a164663cd3362dde62b97905fa8f3",
+  "page_title": "山和海 我問你",
+  "candidate_title": "山和海 我問你",
+  "candidate_singer": "汪明荃",
+  "query": "山和海我問你 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (山和海 我問你 ~ 山和海我問你)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

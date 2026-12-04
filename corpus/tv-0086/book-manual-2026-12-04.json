@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0086",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0086",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "ee92cc18531e9416d2205d5fc55dbaee229b28f2908f491330a6ed929d057e50",
+  "page_title": "當我人去後",
+  "candidate_title": "當我人去後",
+  "candidate_singer": "",
+  "query": "當我人去後",
+  "text": "濃情令我心中\n痴迷似夢\n人隨着你愛意\n心潮輕湧\n\n時時為你心中\n心絃震動\n時時願意去為你\n編成美夢\n將愛情獻奉\n\n但塵世千魔\n刻意將人弄\n形成人生匆匆\n暗流洶湧\n\n如明日我去風中\n不再人相擁\n唯願你永遠\n當我人去後\n不忘美夢\n\n但塵世千魔\n刻意將人弄\n形成人生匆匆\n暗流洶湧\n\n如明日我去風中\n不再人相擁\n唯願你永遠\n當我人去後\n不忘美夢",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (當我人去後 ~ 當我人去後)"
+  ]
+}

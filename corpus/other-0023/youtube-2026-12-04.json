@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0023",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=IgCfNKm8xpo",
+  "retrieved_at": "2026-12-04T09:21:05+00:00",
+  "sha256": "7e7fae0175605a8d5743f65b622694b3905d5e68dce8b926edbb82c83577b807",
+  "page_title": "許冠英【懷念著你 1977】(歌詞MV)(HD)(作曲：許冠傑)(填詞：黃霑)",
+  "candidate_title": "許冠英【懷念著你 1977】(歌詞MV)(HD)(作曲：許冠傑)(填詞：黃霑)",
+  "candidate_singer": "",
+  "query": "懷念著你 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: 沿途有你 2. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (許冠英【懷念著你 1977】(歌詞MV)(HD)(作曲：許冠傑)(填詞：黃霑) ~ 懷念著你)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "沿途有你 2"
+}

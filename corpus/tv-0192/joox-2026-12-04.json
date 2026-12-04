@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0192",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/d4sxo3QeYeNhsPc3AeMpSg==",
+  "retrieved_at": "2026-12-04T09:36:13+00:00",
+  "sha256": "858e73a905bf9cba38644b296c2b35037b0686363a9e59516910507c0f8821d3",
+  "page_title": "美麗緣份",
+  "candidate_title": "美麗緣份",
+  "candidate_singer": "馬浚偉",
+  "query": "美麗緣份 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (美麗緣份 ~ 美麗緣份)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

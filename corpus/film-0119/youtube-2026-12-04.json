@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0119",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=lcoFR0Z4uqA",
+  "retrieved_at": "2026-12-04T09:17:40+00:00",
+  "sha256": "54ed5720c4b4b0145af6dfa939a475fd533c7c6de1f69f1dc464c232a23e7a95",
+  "page_title": "黃霑  男兒當自強",
+  "candidate_title": "黃霑  男兒當自強",
+  "candidate_singer": "",
+  "query": "男兒當自強 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: 紅塵賣笑人. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (黃霑 男兒當自強 ~ 男兒當自強)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "紅塵賣笑人"
+}

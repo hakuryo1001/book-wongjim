@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0074",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=X5jCqh6rPTo",
+  "retrieved_at": "2026-12-04T09:00:00+00:00",
+  "sha256": "caee6598c585f2f9d9c60dd6c17b64c8c05699eb9dab55543b3aaade5ecccc7e",
+  "page_title": "華山美 只因你 汪明荃 遊山樂 Mt. Huashan 華山 China Shaanxi province, Huayin City 120 km from Xi'an  遊山樂 汪明荃",
+  "candidate_title": "華山美 只因你 汪明荃 遊山樂 Mt. Huashan 華山 China Shaanxi province, Huayin City 120 km from Xi'an  遊山樂 汪明荃",
+  "candidate_singer": "",
+  "query": "遊山樂 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 忘了!忘不了. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (華山美 只因你 汪明荃 遊山樂 Mt. Huashan 華山 China Shaanxi province, Huayin City 120 km from Xi'an 遊山樂 汪明荃 ~ 遊山樂)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "忘了!忘不了"
+}

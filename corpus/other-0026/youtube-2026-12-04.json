@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0026",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=qRA2Hms68FA",
+  "retrieved_at": "2026-12-04T09:21:23+00:00",
+  "sha256": "01ec1f3967af9b966ae5aab227cabe03b3305bec635f4c2f61df8a1dc865905d",
+  "page_title": "許冠英【請你留一個夢 1977】(歌詞MV)(1080p)(作曲：許冠傑)(填詞：黃霑)(Ricky Hui)",
+  "candidate_title": "許冠英【請你留一個夢 1977】(歌詞MV)(1080p)(作曲：許冠傑)(填詞：黃霑)(Ricky Hui)",
+  "candidate_singer": "",
+  "query": "請你留一個夢 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 沿途有你 2. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (許冠英【請你留一個夢 1977】(歌詞MV)(1080p)(作曲：許冠傑)(填詞：黃霑)(Ricky Hui) ~ 請你留一個夢)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "沿途有你 2"
+}

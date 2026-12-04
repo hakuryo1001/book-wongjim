@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0008",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/AkC0oJ3_ysTu1UiIkTqNFA==",
+  "retrieved_at": "2026-12-04T09:41:33+00:00",
+  "sha256": "ad047a3225c535c247328ce009709d4b8e9be1c6d6ef1082fd6d245278ce064f",
+  "page_title": "Love You Completely   全心全意愛你",
+  "candidate_title": "Love You Completely   全心全意愛你",
+  "candidate_singer": "Angel Forest 天使旋律",
+  "query": "全心全意愛你 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (Love You Completely 全心全意愛你 ~ 全心全意愛你)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

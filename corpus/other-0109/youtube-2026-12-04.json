@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0109",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=FYSXw7-xFC4",
+  "retrieved_at": "2026-12-04T09:25:39+00:00",
+  "sha256": "0e2f1bcbf76feac723267b9aed006a6cadff74c0c669922c49100af84aa0d97f",
+  "page_title": "遇見舊情人",
+  "candidate_title": "遇見舊情人",
+  "candidate_singer": "",
+  "query": "遇見舊情人 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: 鄧麗君 Teresa Teng テレサ・テン. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (遇見舊情人 ~ 遇見舊情人)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "鄧麗君 Teresa Teng テレサ・テン"
+}

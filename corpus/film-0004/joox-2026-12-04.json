@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0004",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/HVzSTE_KtDyvAUOW+FSV6w==",
+  "retrieved_at": "2026-12-04T09:36:22+00:00",
+  "sha256": "1855d19915021710b24fc26b095dcf20c98de9507b324ff33fab034cc57b87a0",
+  "page_title": "不褪色的玫瑰",
+  "candidate_title": "不褪色的玫瑰",
+  "candidate_singer": "陳寶珠",
+  "query": "不褪色的玫瑰 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (不褪色的玫瑰 ~ 不褪色的玫瑰)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

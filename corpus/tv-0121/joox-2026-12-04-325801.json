@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0121",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/5__uWXdm+Ms0I+EsCkETgQ==",
+  "retrieved_at": "2026-12-04T09:34:00+00:00",
+  "sha256": "325801ce0532da7fe59e23080f52f497ccd90dfae2617ec5803cf1b51aada483",
+  "page_title": "柔情似水 (Live)",
+  "candidate_title": "柔情似水 (Live)",
+  "candidate_singer": "黃耀明",
+  "query": "柔情似水 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (柔情似水 ~ 柔情似水)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

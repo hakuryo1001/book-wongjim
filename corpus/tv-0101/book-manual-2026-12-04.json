@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0101",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0101",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "96f1ec0bb1c52f22065fc81a43f6e442962e51c4ba241a2ea1e5c6f37f2c6522",
+  "page_title": "巾幗英雄",
+  "candidate_title": "巾幗英雄",
+  "candidate_singer": "",
+  "query": "巾幗英雄",
+  "text": "身雖女兒身 心是壯士心\n巾幗英雄 肝膽勝鬚眉漢 敢於去肩承重任\n\n柔中剛 當那眼淚如醇酒吞\n強哉矯 未怕苦雨寒霜侵\n\n莫問愛莫問情過去不再尋 讓彗劍揮開我心裡遺憾\n獨自去獨自來笑說風裡事絕未吐舊日悲音\n\n不枉女兒身光輝磊落心\n巾幗襟懷有沖天干雲志 一身去擔承重任\n千秋也留下我清音",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (巾幗英雄 ~ 巾幗英雄)"
+  ]
+}

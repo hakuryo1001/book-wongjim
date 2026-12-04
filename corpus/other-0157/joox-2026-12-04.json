@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0157",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/okaHQN3gMrnRLvqvyotpaw==",
+  "retrieved_at": "2026-12-04T09:45:54+00:00",
+  "sha256": "2ade311a5f83f84852f4bca17ac539485c5a98c1f11b282c9b17ce210cd6993c",
+  "page_title": "忘情",
+  "candidate_title": "忘情",
+  "candidate_singer": "劉美君",
+  "query": "忘情 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (忘情 ~ 忘情)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

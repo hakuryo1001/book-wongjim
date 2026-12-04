@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0212",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=luL5sHR35Lg",
+  "retrieved_at": "2026-12-04T09:30:08+00:00",
+  "sha256": "c85347290c7815b85f4c501b955cdb6621761e0cf3a469191fbf2d96dbe72881",
+  "page_title": "許志安 - 這樣享受戀愛",
+  "candidate_title": "許志安 - 這樣享受戀愛",
+  "candidate_singer": "",
+  "query": "這樣享受戀愛 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: Memories Song. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (許志安 - 這樣享受戀愛 ~ 這樣享受戀愛)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Memories Song"
+}

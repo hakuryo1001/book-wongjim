@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0036",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/mWjy7enz6NIzTdOJXklEIQ==",
+  "retrieved_at": "2026-12-04T09:31:29+00:00",
+  "sha256": "58b62f38f43c9c398e4c97e86a5d7d7a9ae9bf94ad27e31eebcd45e3fd86f239",
+  "page_title": "楚留香",
+  "candidate_title": "楚留香",
+  "candidate_singer": "鄭少秋",
+  "query": "楚留香 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (楚留香 ~ 楚留香)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

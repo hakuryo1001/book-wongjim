@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0131",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/CXBWC+NWpI_NVZ5OUiSMMw==",
+  "retrieved_at": "2026-12-04T09:45:07+00:00",
+  "sha256": "ae5a0a055c35db4748fbb4e4ca65004ecd151b175f1e5245f1f6cd12f7c20b7e",
+  "page_title": "(再)請你留步 (Remix)",
+  "candidate_title": "(再)請你留步 (Remix)",
+  "candidate_singer": "馬浚偉",
+  "query": "請你留步 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 ((再)請你留步 (Remix) ~ 請你留步)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0008",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=450553138",
+  "retrieved_at": "2026-12-04T09:53:15+00:00",
+  "sha256": "8abdd91a7510ff897913fa6b97d07e611bf883490eb0efb0d3de8dcbf8149054",
+  "page_title": "Fist Of Fury (Main Theme)",
+  "candidate_title": "Fist Of Fury (Main Theme)",
+  "candidate_singer": "顾嘉煇",
+  "query": "Fist of Fury 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (Fist Of Fury ~ Fist of Fury)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0107",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=-sox8oRxhEE",
+  "retrieved_at": "2026-12-04T09:02:04+00:00",
+  "sha256": "d74e99eb306e200b701c00b276ace3b35dee8b3e2c187d5d6648970447fa5831",
+  "page_title": "世間始終你好   香港中樂團 Hong Kong Chinese Orchestra ",
+  "candidate_title": "世間始終你好   香港中樂團 Hong Kong Chinese Orchestra ",
+  "candidate_singer": "",
+  "query": "世間始終你好 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (世間始終你好 香港中樂團 Hong Kong Chinese Orchestra ~ 世間始終你好)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

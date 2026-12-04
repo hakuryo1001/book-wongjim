@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0054",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/2ZomM7J+xuaV4JDKMnMYQw==",
+  "retrieved_at": "2026-12-04T09:32:00+00:00",
+  "sha256": "71e7d7633fb504c0a664798b4658d2361ff32ce12b801578eaa5cf7886f2f262",
+  "page_title": "情枷愛鎖(電影\"一夜風流\"插曲)",
+  "candidate_title": "情枷愛鎖(電影\"一夜風流\"插曲)",
+  "candidate_singer": "李香蘭",
+  "query": "情枷愛鎖 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (情枷愛鎖 ~ 情枷愛鎖)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

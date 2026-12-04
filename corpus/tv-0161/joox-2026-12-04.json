@@ -1,0 +1,23 @@
+{
+  "song_id": "tv-0161",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/fGLGhqISMiKJQEqp+vcJGg==",
+  "retrieved_at": "2026-12-04T09:35:17+00:00",
+  "sha256": "dfccc2ce023b81381042a96b74e34291da1c05d897fb8a0e0e926d38fde9bd96",
+  "page_title": "無悔愛你一生",
+  "candidate_title": "無悔愛你一生",
+  "candidate_singer": "李樂詩",
+  "query": "無悔愛你一生 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 93.0,
+  "reasons": [
+    "title 100 (無悔愛你一生 ~ 無悔愛你一生)",
+    "singer match"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

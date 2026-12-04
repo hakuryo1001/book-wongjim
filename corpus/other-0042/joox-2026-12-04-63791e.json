@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0042",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/vEzPX1qiqf3icievxW4tbg==",
+  "retrieved_at": "2026-12-04T09:42:32+00:00",
+  "sha256": "63791ecf24ecca9c0d9169904272b3e1906d42704fd67fd15082dd61382b22b0",
+  "page_title": "我想",
+  "candidate_title": "我想",
+  "candidate_singer": "劉宇寧",
+  "query": "我想 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (我想 ~ 我想)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

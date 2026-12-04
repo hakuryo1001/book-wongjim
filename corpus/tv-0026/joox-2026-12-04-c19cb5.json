@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0026",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/_VK5Kj7_ZGpBRhrdcidu0g==",
+  "retrieved_at": "2026-12-04T09:31:12+00:00",
+  "sha256": "c19cb56f6906d9b93ec5a19815d98538d1465664971a6eba59f067653e690ab6",
+  "page_title": "鱷魚淚 (Live)",
+  "candidate_title": "鱷魚淚 (Live)",
+  "candidate_singer": "袁麗嫦",
+  "query": "鱷魚淚 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (鱷魚淚 ~ 鱷魚淚)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

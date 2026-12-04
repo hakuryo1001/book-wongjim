@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0072",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/gKp91Vk4S9TarVD9cKQ0rA==",
+  "retrieved_at": "2026-12-04T09:43:25+00:00",
+  "sha256": "ff0c4e00e2c4980ef31f782ae23019b779c30712de7d975ee905de618cc65279",
+  "page_title": "愛情味道 (完整版)",
+  "candidate_title": "愛情味道 (完整版)",
+  "candidate_singer": "劉秒",
+  "query": "愛情味道 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (愛情味道 ~ 愛情味道)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

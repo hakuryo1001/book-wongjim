@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0034",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=KGst_cn6TqA",
+  "retrieved_at": "2026-12-04T08:57:33+00:00",
+  "sha256": "2116a94a0d18e2ebb17bfe71aea576b9afd72aaa0aac0c999f25be9580b34708",
+  "page_title": "林子祥【抉擇 1979】(歌詞MV)(1080p)(作曲：顧嘉煇)(填詞：黃霑)電視劇《抉擇》主題曲(George Lam)",
+  "candidate_title": "林子祥【抉擇 1979】(歌詞MV)(1080p)(作曲：顧嘉煇)(填詞：黃霑)電視劇《抉擇》主題曲(George Lam)",
+  "candidate_singer": "",
+  "query": "抉擇 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 沿途有你 2. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (林子祥【抉擇 1979】(歌詞MV)(1080p)(作曲：顧嘉煇)(填詞：黃霑)電視劇《抉擇》主題曲(George Lam) ~ 抉擇)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "沿途有你 2"
+}

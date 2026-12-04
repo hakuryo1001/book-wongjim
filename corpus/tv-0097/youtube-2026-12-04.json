@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0097",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=0yoImiGQ3eY",
+  "retrieved_at": "2026-12-04T09:01:25+00:00",
+  "sha256": "fcb9e5d0ffafe05aae25f98da10e180f71ba6ee2c6f768a39a6f72368a68c686",
+  "page_title": "【TVB主題曲MV】 心債 | 梅艷芳 Anita Mui 主唱| (無線電視劇集《香城浪子》主題曲) | 曲:顧嘉煇| 詞:黃霑 | 《香城浪子》 ( 黃日華、莊靜而、湯鎮業主演)",
+  "candidate_title": "【TVB主題曲MV】 心債 | 梅艷芳 Anita Mui 主唱| (無線電視劇集《香城浪子》主題曲) | 曲:顧嘉煇| 詞:黃霑 | 《香城浪子》 ( 黃日華、莊靜而、湯鎮業主演)",
+  "candidate_singer": "",
+  "query": "心債 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 華星唱片 Capital Artists Official Channel. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (【TVB主題曲MV】 心債 | 梅艷芳 Anita Mui 主唱| (無線電視劇集《香城浪子》主題曲) | 曲:顧嘉煇| 詞:黃霑 | 《香城浪子》 ( 黃日華、莊靜而、湯鎮業主演) ~ 心債)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "華星唱片 Capital Artists Official Channel"
+}

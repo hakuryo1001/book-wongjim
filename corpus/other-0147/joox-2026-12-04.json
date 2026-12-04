@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0147",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/lbgEXmmEUHV4WIO0FzAPkw==",
+  "retrieved_at": "2026-12-04T09:45:36+00:00",
+  "sha256": "d86ab1d8197ec9ead31cc4fbe1205c2893964412e9e207dde9738c54d9367704",
+  "page_title": "留住昨天",
+  "candidate_title": "留住昨天",
+  "candidate_singer": "張國榮",
+  "query": "留住昨天 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (留住昨天 ~ 留住昨天)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0114",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/fpmCzKc6OWZYud6V3iliHg==",
+  "retrieved_at": "2026-12-04T09:33:47+00:00",
+  "sha256": "a0d2e7b84568e135278e60cd6c049df2c4039f864f940f07db920b79134a5d90",
+  "page_title": "不見我淚流 (cover: 鮑翠薇) (完整版)",
+  "candidate_title": "不見我淚流 (cover: 鮑翠薇) (完整版)",
+  "candidate_singer": "捌捌",
+  "query": "不見我淚流 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (不見我淚流 ~ 不見我淚流)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0048",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/vZKVsDS1af87yrtsjWBnkg==",
+  "retrieved_at": "2026-12-04T09:42:42+00:00",
+  "sha256": "5a3aae87e05355530b5e4918e6faa49636f8383801e17b66242c7eea806f46e3",
+  "page_title": "點解娶老婆",
+  "candidate_title": "點解娶老婆",
+  "candidate_singer": "林子祥",
+  "query": "點解娶老婆 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (點解娶老婆 ~ 點解娶老婆)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

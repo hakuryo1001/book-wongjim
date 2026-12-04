@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0067",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/hGRM8rvhbBaqyvizvZBbew==",
+  "retrieved_at": "2026-12-04T09:32:24+00:00",
+  "sha256": "a6cb5921bbc6c3bae0daaf220d5d57a6118741f0fb1f11cff37a52d0c5e48591",
+  "page_title": "烽火飛花 (cover: 鄭少秋) (完整版)",
+  "candidate_title": "烽火飛花 (cover: 鄭少秋) (完整版)",
+  "candidate_singer": "日明",
+  "query": "烽火飛花 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (烽火飛花 ~ 烽火飛花)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

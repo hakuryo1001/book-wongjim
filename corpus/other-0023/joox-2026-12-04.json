@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0023",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/5l8vu7N4o5yuDXrSsXYKPQ==",
+  "retrieved_at": "2026-12-04T09:41:59+00:00",
+  "sha256": "18ca3795e68732d4a00268f733409ea98c527175a7f4d3075ce39aeb232e7ca3",
+  "page_title": "懷念著你",
+  "candidate_title": "懷念著你",
+  "candidate_singer": "許冠英",
+  "query": "懷念著你 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (懷念著你 ~ 懷念著你)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

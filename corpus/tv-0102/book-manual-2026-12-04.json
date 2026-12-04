@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0102",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0102",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "b27da59c51b9af32936e3f395ca991033535521bf1cfb8983720245ec1e60aab",
+  "page_title": "碧海青天",
+  "candidate_title": "碧海青天",
+  "candidate_singer": "",
+  "query": "碧海青天",
+  "text": "讓碧海將青天來抱擁\n讓世間山川秀色 織出千回夢\n願相皆 悠悠綠裡訪清風\n共你高山深處 覓得安樂重重\n看山見情操 看水見懷抱\n讓大地情懷奮發萬里心\n翻山跨峻嶺 四處覓發掘藏龍\n讓那風與水將身心來抱擁\n為你找到福山蔭海 清幽千年共\n\n讓碧海將青天來抱擁\n讓世間山川秀色 織出千回夢\n願相皆 悠悠綠裡訪清風\n共你高山深處 覓得安樂重重\n看山見情操 看水見懷抱\n讓大地情懷奮發萬里心\n翻山跨峻嶺 四處覓發掘藏龍\n讓那風與水將身心來抱擁\n為你找到福山蔭海 清幽千年共",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (碧海青天 ~ 碧海青天)"
+  ]
+}

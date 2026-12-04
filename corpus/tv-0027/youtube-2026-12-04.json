@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0027",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=SRBMsMvkYK8",
+  "retrieved_at": "2026-12-04T08:57:07+00:00",
+  "sha256": "f23c3f95a94b666de98b1eb0f5561f973af0abae717c7bc0d7521803feb12608",
+  "page_title": "Roman Tam 羅文 - 強人 | 是與非 如何分對錯",
+  "candidate_title": "Roman Tam 羅文 - 強人 | 是與非 如何分對錯",
+  "candidate_singer": "",
+  "query": "強人 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: BHT X Wmb. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (Roman Tam 羅文 - 強人 | 是與非 如何分對錯 ~ 強人)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "BHT X Wmb"
+}

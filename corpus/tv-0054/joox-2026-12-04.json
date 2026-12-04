@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0054",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/tiYBiP8xH3EaGm7+EFcwow==",
+  "retrieved_at": "2026-12-04T09:32:00+00:00",
+  "sha256": "524a51432d69c06b4000e83b1748a2e70301e812071b7d2104854e55c2da5000",
+  "page_title": "情枷愛鎖",
+  "candidate_title": "情枷愛鎖",
+  "candidate_singer": "华语群星",
+  "query": "情枷愛鎖 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (情枷愛鎖 ~ 情枷愛鎖)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

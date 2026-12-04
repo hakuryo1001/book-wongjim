@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0010",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/IoZKUVx6mCxb5Zp6znfEgw==",
+  "retrieved_at": "2026-12-04T09:41:36+00:00",
+  "sha256": "b80f8eefbf7e0fa9e21199fb239c1e3c2501d4a3ce130c3a264d87dbdd95e933",
+  "page_title": "恭喜你 (cover: 太極樂隊) (完整版)",
+  "candidate_title": "恭喜你 (cover: 太極樂隊) (完整版)",
+  "candidate_singer": "林淼良",
+  "query": "恭喜你 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (恭喜你 ~ 恭喜你)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

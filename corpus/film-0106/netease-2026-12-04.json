@@ -1,0 +1,23 @@
+{
+  "song_id": "film-0106",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=27927918",
+  "retrieved_at": "2026-12-04T09:56:19+00:00",
+  "sha256": "ebf2a085f7d48c21c359fa6c1bba919d7c53268bdf1d5d5b457b4de748458a09",
+  "page_title": "英雄出少年",
+  "candidate_title": "英雄出少年",
+  "candidate_singer": "黄霑",
+  "query": "英雄出少年 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (英雄出少年 ~ 英雄出少年)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0003",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/B0xbX+4J5dBpLAHzA1eZdA==",
+  "retrieved_at": "2026-12-04T09:30:32+00:00",
+  "sha256": "dcb725ac1545c951f2b760bd67e416132c8fda959c15ea3976df8733ea0eaca7",
+  "page_title": "月花含笑（編輯）",
+  "candidate_title": "月花含笑（編輯）",
+  "candidate_singer": "夏婷",
+  "query": "花含笑 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (月花含笑（編輯） ~ 花含笑)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

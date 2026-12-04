@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0055",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/GZlRl1VwV53vFZMeKDKD5g==",
+  "retrieved_at": "2026-12-04T09:32:02+00:00",
+  "sha256": "178c66029e1ef974ab63e346dc32663c2338d44e502341db3aa68a0b98bbfc71",
+  "page_title": "美麗原野 (cover: 汪明荃) (完整版)",
+  "candidate_title": "美麗原野 (cover: 汪明荃) (完整版)",
+  "candidate_singer": "靖筱",
+  "query": "美麗原野 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (美麗原野 ~ 美麗原野)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

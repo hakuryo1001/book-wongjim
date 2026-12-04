@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0044",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/aHwR+iF555_ORCyKkVkDIw==",
+  "retrieved_at": "2026-12-04T09:31:43+00:00",
+  "sha256": "c802a234f5a38f1c759bc6f7ac4f058d7e235cfd71ced493c0dd066fccf86940",
+  "page_title": "等郎歸 (cover: 汪明荃) (完整版)",
+  "candidate_title": "等郎歸 (cover: 汪明荃) (完整版)",
+  "candidate_singer": "婷婷",
+  "query": "等郎歸 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (等郎歸 ~ 等郎歸)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

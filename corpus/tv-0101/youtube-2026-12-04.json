@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0101",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=cKltzytPtCE",
+  "retrieved_at": "2026-12-04T09:01:41+00:00",
+  "sha256": "3953d470bcd6fa07e6ff3a51b3ef7b40308e95ce6b337add39955c5a8b63dbdb",
+  "page_title": "《巾幗英雄》1983 十三妹 主題曲 黄霑.詞 顧嘉煇.曲 葉麗儀.唱 The Legend of the Unknowns",
+  "candidate_title": "《巾幗英雄》1983 十三妹 主題曲 黄霑.詞 顧嘉煇.曲 葉麗儀.唱 The Legend of the Unknowns",
+  "candidate_singer": "",
+  "query": "巾幗英雄 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 忘了!忘不了. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (《巾幗英雄》1983 十三妹 主題曲 黄霑.詞 顧嘉煇.曲 葉麗儀.唱 The Legend of the Unknowns ~ 巾幗英雄)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "忘了!忘不了"
+}

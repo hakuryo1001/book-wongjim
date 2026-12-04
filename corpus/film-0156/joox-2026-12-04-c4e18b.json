@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0156",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/FJTxEhsgex40mzmZ3idRkQ==",
+  "retrieved_at": "2026-12-04T09:40:57+00:00",
+  "sha256": "c4e18b641b06fbc1623d6c5944dfcb54f74b7c79fcea072ee85f4cc61c4bdcb1",
+  "page_title": "哈哈哈",
+  "candidate_title": "哈哈哈",
+  "candidate_singer": "陳慧琳",
+  "query": "哈哈哈 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (哈哈哈 ~ 哈哈哈)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

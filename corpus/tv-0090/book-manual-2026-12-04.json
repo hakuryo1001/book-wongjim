@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0090",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0090",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "f6ea0c9b7f162837a3a7077f2201215b6f818825e09ccfc1382ee0406d2c4290",
+  "page_title": "少女心",
+  "candidate_title": "少女心",
+  "candidate_singer": "",
+  "query": "少女心",
+  "text": "秋天的月與春的風，令人煥發嬌美，春風秋月裡遇著你使我歡喜。青春的詩，少女心有不盡意，幽幽的夢，借句歌唱出心事。\n\n新生的感覺令心內躍起，伴著你同行，望著那旁人，份外開眉。飄飄的感覺令我回味，輕鬆的樂趣，歡欣的迷醉，就因陪著你。\n\n青春的夢有纏綿意，願甜蜜向你，相思的情懷盡為你，想你歡喜。痴痴的愛，少女心暗中傾慕你，心中希望你會知我的心事。\n\n新生的感覺令心內躍起，伴著你同行，望著那旁人，份外開眉。飄飄的感覺令我回味，輕鬆的樂趣，歡欣的迷醉，就因陪著你。\n\n青春的夢有纏綿意，願甜蜜向你，相思的情懷盡為你，想你歡喜。痴痴的愛，少女心暗中傾慕你，心中希望你會知我的心事。",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (少女心 ~ 少女心)"
+  ]
+}

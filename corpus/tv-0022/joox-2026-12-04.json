@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0022",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/n9kOd_vP4sJzv4w5IkfF8A==",
+  "retrieved_at": "2026-12-04T09:31:05+00:00",
+  "sha256": "e3c650835db948b3e06f5719898bbfd5d99267aabcfc1f224905d8b6bd2b4bfa",
+  "page_title": "家變 (cover: 羅文) (完整版)",
+  "candidate_title": "家變 (cover: 羅文) (完整版)",
+  "candidate_singer": "豪仔",
+  "query": "家變 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (家變 ~ 家變)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

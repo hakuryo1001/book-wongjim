@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0046",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/TCmyc6oQUVL9+tupPjhiYQ==",
+  "retrieved_at": "2026-12-04T09:37:36+00:00",
+  "sha256": "b59b3aba5de1210d6c1b98d938273952c19d721f04697b0624d92becd23d874f",
+  "page_title": "邊緣人",
+  "candidate_title": "邊緣人",
+  "candidate_singer": "玖壹壹",
+  "query": "邊緣人 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (邊緣人 ~ 邊緣人)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

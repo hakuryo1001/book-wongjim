@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0058",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/9yscbrfdw7JeJfMbGr8UrQ==",
+  "retrieved_at": "2026-12-04T09:32:07+00:00",
+  "sha256": "b7a8d1c406ba1c6039258a4d0862edb5db2e3e49393a91e6d688e24744a66045",
+  "page_title": "春雨彎刀/衝擊/播音人 (黑膠版)",
+  "candidate_title": "春雨彎刀/衝擊/播音人 (黑膠版)",
+  "candidate_singer": "甄妮",
+  "query": "衝擊 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (春雨彎刀/衝擊/播音人 (黑膠版) ~ 衝擊)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

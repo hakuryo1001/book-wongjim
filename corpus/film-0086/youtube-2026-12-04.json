@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0086",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=ITrTFK773Ww",
+  "retrieved_at": "2026-12-04T09:15:50+00:00",
+  "sha256": "6ae4cc031a72c9bbd9e518cca4e6b5d0daac55afa7e8b87c4fbcc42a12c14e27",
+  "page_title": "劉美君　生活是怎樣的歌（1988）",
+  "candidate_title": "劉美君　生活是怎樣的歌（1988）",
+  "candidate_singer": "",
+  "query": "生活是怎樣的歌 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: Victor Wong. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (劉美君 生活是怎樣的歌（1988） ~ 生活是怎樣的歌)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Victor Wong"
+}

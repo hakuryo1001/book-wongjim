@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0097",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=FbVBGMQ6OK8",
+  "retrieved_at": "2026-12-04T09:24:58+00:00",
+  "sha256": "5428581d1899b752938273a406bafd858b7b35f776d4cdb2788db7ddcbaceb9b",
+  "page_title": "ST: 莉莉瑪蓮/浪/就算 (very rough music play)",
+  "candidate_title": "ST: 莉莉瑪蓮/浪/就算 (very rough music play)",
+  "candidate_singer": "",
+  "query": "莉莉瑪蓮 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: Initials AbBbC Initials MM. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (ST: 莉莉瑪蓮/浪/就算 (very rough music play) ~ 莉莉瑪蓮)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Initials AbBbC Initials MM"
+}

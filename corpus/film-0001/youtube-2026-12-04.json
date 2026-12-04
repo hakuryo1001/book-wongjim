@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0001",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=Or8RGoUGLms",
+  "retrieved_at": "2026-12-04T09:06:56+00:00",
+  "sha256": "b72205edc8d39b673a93575b45be3d1fee75928f20ad7a539e3c88dc1d6f8787",
+  "page_title": "關正傑 惜別歌 1982",
+  "candidate_title": "關正傑 惜別歌 1982",
+  "candidate_singer": "",
+  "query": "惜別歌 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: shiraruhi. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (關正傑 惜別歌 1982 ~ 惜別歌)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "shiraruhi"
+}

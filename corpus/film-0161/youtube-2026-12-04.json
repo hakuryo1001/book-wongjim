@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0161",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=JPrBnGZWcd4",
+  "retrieved_at": "2026-12-04T09:19:45+00:00",
+  "sha256": "201963a3bb201e0a8d9d87e05beba4de447c9144cac92a68a1a080ee247d15cc",
+  "page_title": "陳琪 Angel Chan - 親親桃花 (CD Version)",
+  "candidate_title": "陳琪 Angel Chan - 親親桃花 (CD Version)",
+  "candidate_singer": "",
+  "query": "親親桃花 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: wahwahlui. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (陳琪 Angel Chan - 親親桃花 (CD Version) ~ 親親桃花)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "wahwahlui"
+}

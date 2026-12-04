@@ -1,0 +1,23 @@
+{
+  "song_id": "other-0222",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=473294396",
+  "retrieved_at": "2026-12-04T10:04:41+00:00",
+  "sha256": "0047eb87ecde8d6682956e476d046be55f100af905c4f8dc1b36621323e5b7b3",
+  "page_title": "Blessing",
+  "candidate_title": "Blessing",
+  "candidate_singer": "黄霑、张敬轩",
+  "query": "Blessing 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (Blessing ~ Blessing)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

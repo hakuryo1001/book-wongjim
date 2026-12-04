@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0088",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/kt1MnyFCW005DyYDBJRg_A==",
+  "retrieved_at": "2026-12-04T09:33:00+00:00",
+  "sha256": "0811a26a071383a460927593d7d91611eb51902382c6db62b7ba79f2f9953e1c",
+  "page_title": "星夜星塵",
+  "candidate_title": "星夜星塵",
+  "candidate_singer": "陳潔靈",
+  "query": "星夜星塵 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (星夜星塵 ~ 星夜星塵)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

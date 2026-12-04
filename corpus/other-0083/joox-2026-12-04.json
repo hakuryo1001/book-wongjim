@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0083",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/fFMSRJo3ejYyItvzzT5n1A==",
+  "retrieved_at": "2026-12-04T09:43:44+00:00",
+  "sha256": "a8624e644e8439ece2f12b11102e165cbd7a7a8b7cf171d11ceafb6df878a2ef",
+  "page_title": "惆悵舊歡如夢",
+  "candidate_title": "惆悵舊歡如夢",
+  "candidate_singer": "雷安娜",
+  "query": "惆悵舊歡如夢 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (惆悵舊歡如夢 ~ 惆悵舊歡如夢)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

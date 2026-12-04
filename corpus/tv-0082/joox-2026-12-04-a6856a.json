@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0082",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/ZEWF+4NYGsvPw+y5tu9hFw==",
+  "retrieved_at": "2026-12-04T09:32:49+00:00",
+  "sha256": "a6856ad35fa32acbe79b2b0b285715ccd2b47c2a9ea63dd8c071c7fc43a386f3",
+  "page_title": "付上千萬倍",
+  "candidate_title": "付上千萬倍",
+  "candidate_singer": "關菊英",
+  "query": "付上千萬倍 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (付上千萬倍 ~ 付上千萬倍)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

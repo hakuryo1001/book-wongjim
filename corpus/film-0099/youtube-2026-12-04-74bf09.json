@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0099",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=1360XZjnLJI",
+  "retrieved_at": "2026-12-04T09:16:37+00:00",
+  "sha256": "d33061d94a08d784583e9a0e8c4bc967c0e3f71447bdf88bf5f5abdac9595d02",
+  "page_title": "滄海一聲笑 (feat. 羅大佑, 徐克)",
+  "candidate_title": "滄海一聲笑 (feat. 羅大佑, 徐克)",
+  "candidate_singer": "",
+  "query": "滄海一聲笑 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: James Wong - Topic. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (滄海一聲笑 ~ 滄海一聲笑)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "James Wong - Topic"
+}

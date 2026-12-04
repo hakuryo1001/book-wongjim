@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0158",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=Du-w__RMvIU",
+  "retrieved_at": "2026-12-04T09:28:04+00:00",
+  "sha256": "28e93f3e5b6834c3ac667320f9172ace0fda0f190ea6aa4ff272ca0d229a7f47",
+  "page_title": "同心攜手",
+  "candidate_title": "同心攜手",
+  "candidate_singer": "",
+  "query": "同心攜手 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: Ka Keung Fung. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (同心攜手 ~ 同心攜手)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Ka Keung Fung"
+}

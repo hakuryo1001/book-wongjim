@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0087",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/gcN7RZEinCElWgd227cm0g==",
+  "retrieved_at": "2026-12-04T09:32:59+00:00",
+  "sha256": "4c187e2c57589fcf9e5c557cc37a01d510215309fabe8716ad9b9f226d1a2095",
+  "page_title": "忘盡心中情",
+  "candidate_title": "忘盡心中情",
+  "candidate_singer": "葉振棠",
+  "query": "忘盡心中情 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (忘盡心中情 ~ 忘盡心中情)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

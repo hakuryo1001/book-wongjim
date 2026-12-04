@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0149",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=yuiSAEqmXAY",
+  "retrieved_at": "2026-12-04T09:27:37+00:00",
+  "sha256": "7591fbfcfbb7bd3ef2936c6607213cfee5b4619471306f4175fbec6cd71d1ee8",
+  "page_title": "金曲重溫: 珍 重 1986 4K Remastered",
+  "candidate_title": "金曲重溫: 珍 重 1986 4K Remastered",
+  "candidate_singer": "",
+  "query": "珍重 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: 金曲重溫 Golden songs. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (金曲重溫: 珍 重 1986 4K Remastered ~ 珍重)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "金曲重溫 Golden songs"
+}

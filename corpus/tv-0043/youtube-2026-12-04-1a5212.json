@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0043",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=CneWhdXDEvE",
+  "retrieved_at": "2026-12-04T08:58:10+00:00",
+  "sha256": "c8c9d60aa035b32a1c80a51dc706c0e7b0f6635a6f8d7ef112f33831e46e4455",
+  "page_title": "撲蝶 (汪明荃) \"京華春夢\" 插曲 作詞:黃霑 作曲:顧家輝 by Angela Saik 石依湄",
+  "candidate_title": "撲蝶 (汪明荃) \"京華春夢\" 插曲 作詞:黃霑 作曲:顧家輝 by Angela Saik 石依湄",
+  "candidate_singer": "",
+  "query": "撲蝶 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: Angela Saik 石依湄. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (撲蝶 ~ 撲蝶)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Angela Saik 石依湄"
+}

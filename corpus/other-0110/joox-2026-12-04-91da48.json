@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0110",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/a6v1G+pES8lmUMXLEElurQ==",
+  "retrieved_at": "2026-12-04T09:44:29+00:00",
+  "sha256": "91da48a322688f99dd036ceeec4ad66d17d757d4c29c3b7e7a386e88e8a4cdf5",
+  "page_title": "朋友告訴我離開她會有片星海 (完整版)",
+  "candidate_title": "朋友告訴我離開她會有片星海 (完整版)",
+  "candidate_singer": "心動超市",
+  "query": "朋友告訴我 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (朋友告訴我離開她會有片星海 (完整版) ~ 朋友告訴我)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

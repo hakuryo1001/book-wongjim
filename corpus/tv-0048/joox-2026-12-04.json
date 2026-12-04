@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0048",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/xumJgnEe5zYcVvfThD2oQQ==",
+  "retrieved_at": "2026-12-04T09:31:50+00:00",
+  "sha256": "b50f1248df41b8d01dbd9dd3fcdb3a7f75acced6d85e1d4737286a9412097aba",
+  "page_title": "仁者無敵",
+  "candidate_title": "仁者無敵",
+  "candidate_singer": "甄妮",
+  "query": "仁者無敵 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (仁者無敵 ~ 仁者無敵)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

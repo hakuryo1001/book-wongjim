@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0019",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=j1_IuPAabQ8",
+  "retrieved_at": "2026-12-04T09:20:53+00:00",
+  "sha256": "d308d7095c8a31abbdceeae58316eb91a18237d762daf2aa555f37ff699d8f43",
+  "page_title": "黃霑傳世傳唱經典（1）（内附歌詞）世界真細小 – 四朵金花；心裏有個謎 – 羅文；點解手牽手 – 陳秋霞；愛你變成害你 – 潘迪華（超高音質）",
+  "candidate_title": "黃霑傳世傳唱經典（1）（内附歌詞）世界真細小 – 四朵金花；心裏有個謎 – 羅文；點解手牽手 – 陳秋霞；愛你變成害你 – 潘迪華（超高音質）",
+  "candidate_singer": "",
+  "query": "世界真細小 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 真愛音樂Music-Love-Peace-Joy. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (黃霑傳世傳唱經典（1）（内附歌詞）世界真細小 – 四朵金花；心裏有個謎 – 羅文；點解手牽手 – 陳秋霞；愛你變成害你 – 潘迪華（超高音質） ~ 世界真細小)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "真愛音樂Music-Love-Peace-Joy"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0008",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=HL4iB5XMzzM",
+  "retrieved_at": "2026-12-04T08:56:02+00:00",
+  "sha256": "17ed0731fae78e599d41ff1e1c3024e8f1097e9c2549af9c05e6cc8a38b7477e",
+  "page_title": "《隋唐風雲》1976佳視劇集.主題曲 詞+曲.黃霑 唱.張武孝 和唱.關正傑？黎小田？黄愷欣？ (片.徐少強 宇文化及 隋唐演義 2013)",
+  "candidate_title": "《隋唐風雲》1976佳視劇集.主題曲 詞+曲.黃霑 唱.張武孝 和唱.關正傑？黎小田？黄愷欣？ (片.徐少強 宇文化及 隋唐演義 2013)",
+  "candidate_singer": "",
+  "query": "隋唐風雲 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 忘了!忘不了. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (《隋唐風雲》1976佳視劇集.主題曲 詞+曲.黃霑 唱.張武孝 和唱.關正傑？黎小田？黄愷欣？ (片.徐少強 宇文化及 隋唐演義 2013) ~ 隋唐風雲)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "忘了!忘不了"
+}

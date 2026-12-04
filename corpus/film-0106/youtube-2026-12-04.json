@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0106",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=LDhK3AonpUw",
+  "retrieved_at": "2026-12-04T09:16:59+00:00",
+  "sha256": "4ab5603e06c136574dabe7fc93e1b63352e4fd31ccda706d7e0852e33f620c7f",
+  "page_title": "黃霑 英雄出少年(電影 摩登如來神掌)",
+  "candidate_title": "黃霑 英雄出少年(電影 摩登如來神掌)",
+  "candidate_singer": "",
+  "query": "英雄出少年 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: 信泰. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (黃霑 英雄出少年(電影 摩登如來神掌) ~ 英雄出少年)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "信泰"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0163",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/e57bz93wQkRZx_8PHQ3nWw==",
+  "retrieved_at": "2026-12-04T09:46:05+00:00",
+  "sha256": "066d7d51e424de9d4ebe7b5e023a5be2d5a548e81b27ca79683a31c5f3af85f7",
+  "page_title": "又到聖誕",
+  "candidate_title": "又到聖誕",
+  "candidate_singer": "吳浩康",
+  "query": "又到聖誕 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (又到聖誕 ~ 又到聖誕)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

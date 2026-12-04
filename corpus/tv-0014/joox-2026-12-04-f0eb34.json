@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0014",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/9biC0zrzdFjpnkVv+gE5jA==",
+  "retrieved_at": "2026-12-04T09:30:51+00:00",
+  "sha256": "f0eb3451c9740a1726836e478c029ba1eb23bd6e026c0effed172f7ce5aba50a",
+  "page_title": "近代豪俠傳",
+  "candidate_title": "近代豪俠傳",
+  "candidate_singer": "顧嘉煇",
+  "query": "近代豪俠傳 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (近代豪俠傳 ~ 近代豪俠傳)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

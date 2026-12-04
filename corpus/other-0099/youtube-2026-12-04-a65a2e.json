@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0099",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=BX895977R7s",
+  "retrieved_at": "2026-12-04T09:25:07+00:00",
+  "sha256": "f165a426a81be1d1d2b228376ab437a89a7f21f2518d87b87c17887c261c8a7a",
+  "page_title": "陳百強 - 傾訴 (Sing-along)",
+  "candidate_title": "陳百強 - 傾訴 (Sing-along)",
+  "candidate_singer": "",
+  "query": "傾訴 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: Sing Along. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (陳百強 - 傾訴 (Sing-along) ~ 傾訴)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Sing Along"
+}

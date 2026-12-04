@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0076",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/7ejsBUhiAr4ahka3lOENqQ==",
+  "retrieved_at": "2026-12-04T09:38:33+00:00",
+  "sha256": "008384a22c4929f4b52868e1d87c518556ce1128f533b8f29c96068b30a4e795",
+  "page_title": "我是清風 (電影[女人風情畫] 主題曲)",
+  "candidate_title": "我是清風 (電影[女人風情畫] 主題曲)",
+  "candidate_singer": "陳潔靈",
+  "query": "我是清風 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (我是清風 ~ 我是清風)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

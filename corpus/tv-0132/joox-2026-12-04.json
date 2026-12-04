@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0132",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/u1drb35Udpr3Q2RnS+ONBA==",
+  "retrieved_at": "2026-12-04T09:34:20+00:00",
+  "sha256": "bf2f04dfde7680f5edbdaf11166f3c355b081a3ea19cb42c1d7a207333463952",
+  "page_title": "昂首向天唱",
+  "candidate_title": "昂首向天唱",
+  "candidate_singer": "鄭少秋",
+  "query": "昂首向天唱 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (昂首向天唱 ~ 昂首向天唱)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

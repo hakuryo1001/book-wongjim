@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0145",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=cVz-T2g2Qo0",
+  "retrieved_at": "2026-12-04T09:27:24+00:00",
+  "sha256": "6f928c42ae2018c0669e57c3227f5c97dc6dd8ba84969795cfd423b5f4312d03",
+  "page_title": "梅艷芳【人在風裡 1985】(歌詞MV)(1080p)(作曲：黎小田)(填詞：黃霑)(Anita Mui)",
+  "candidate_title": "梅艷芳【人在風裡 1985】(歌詞MV)(1080p)(作曲：黎小田)(填詞：黃霑)(Anita Mui)",
+  "candidate_singer": "",
+  "query": "人在風裡 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 沿途有你 2. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (梅艷芳【人在風裡 1985】(歌詞MV)(1080p)(作曲：黎小田)(填詞：黃霑)(Anita Mui) ~ 人在風裡)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "沿途有你 2"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0082",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/_gOxQa2xUzCjdogc4GTNFw==",
+  "retrieved_at": "2026-12-04T09:38:44+00:00",
+  "sha256": "e7cc78937c1cf84c352f4e5815d02d04ce26e929cad1b31c57df1231b61418de",
+  "page_title": "朝花",
+  "candidate_title": "朝花",
+  "candidate_singer": "李晉曄",
+  "query": "朝花 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (朝花 ~ 朝花)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

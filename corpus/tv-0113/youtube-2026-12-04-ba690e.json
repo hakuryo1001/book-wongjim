@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0113",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=bmMiQ-3_lYI",
+  "retrieved_at": "2026-12-04T09:02:28+00:00",
+  "sha256": "3ded9358b6386c931c12d5547fe9420d5cbf886a7c130ee5c16da08ffe022f0e",
+  "page_title": "鮑翠薇【夢裡幾番哀 1984】(歌詞MV)(HD)(作曲：顧嘉煇)(填詞：黃霑)電視劇《決戰玄武門》主題曲",
+  "candidate_title": "鮑翠薇【夢裡幾番哀 1984】(歌詞MV)(HD)(作曲：顧嘉煇)(填詞：黃霑)電視劇《決戰玄武門》主題曲",
+  "candidate_singer": "",
+  "query": "夢裡幾番哀 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 沿途有你 2. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (鮑翠薇【夢裡幾番哀 1984】(歌詞MV)(HD)(作曲：顧嘉煇)(填詞：黃霑)電視劇《決戰玄武門》主題曲 ~ 夢裡幾番哀)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "沿途有你 2"
+}

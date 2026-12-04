@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0156",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=1379663217",
+  "retrieved_at": "2026-12-04T09:58:06+00:00",
+  "sha256": "23e58fedad422cddd989e1bf53f82f7f8042b723da8d6307848c78cff8354be7",
+  "page_title": "哈哈哈",
+  "candidate_title": "哈哈哈",
+  "candidate_singer": "孟慧圆",
+  "query": "哈哈哈 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (哈哈哈 ~ 哈哈哈)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

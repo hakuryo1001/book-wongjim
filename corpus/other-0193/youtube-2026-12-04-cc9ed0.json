@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0193",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=xYME2fPgv28",
+  "retrieved_at": "2026-12-04T09:29:29+00:00",
+  "sha256": "fdc4c2ad869d71f6c9605e8763019fcbcf43ab7e11d4890235864bf4fa01922a",
+  "page_title": "最好聽的粵語兒歌11 開心小懶豬 黃霑 帶CD歌詞本",
+  "candidate_title": "最好聽的粵語兒歌11 開心小懶豬 黃霑 帶CD歌詞本",
+  "candidate_singer": "",
+  "query": "開心小懶豬 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: li li. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (最好聽的粵語兒歌11 開心小懶豬 黃霑 帶CD歌詞本 ~ 開心小懶豬)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "li li"
+}

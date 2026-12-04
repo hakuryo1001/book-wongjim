@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0023",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/RDTKmc+R4Blhy2M+PcG4TQ==",
+  "retrieved_at": "2026-12-04T09:36:56+00:00",
+  "sha256": "5e96ac3f3036f0b80d4eaf6301080d917fe40b60221f94f9975a1c55e920a48c",
+  "page_title": "投向青山綠水",
+  "candidate_title": "投向青山綠水",
+  "candidate_singer": "華娃",
+  "query": "投向青山綠水 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (投向青山綠水 ~ 投向青山綠水)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

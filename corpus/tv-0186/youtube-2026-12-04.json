@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0186",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=UgEgZUfsZSw",
+  "retrieved_at": "2026-12-04T09:06:37+00:00",
+  "sha256": "bdc389c77b59be4b30b7505ed4ef52e59f0bbcf93b9763cad51462a564f12813",
+  "page_title": "清平調 (獨唱版) - 王菲【歌詞字幕 / 完整高清音質】♫「清平調 作者：李白」",
+  "candidate_title": "清平調 (獨唱版) - 王菲【歌詞字幕 / 完整高清音質】♫「清平調 作者：李白」",
+  "candidate_singer": "",
+  "query": "清平調 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: NIMBUSFI MUSIC CHANNEL. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (清平調 ~ 清平調)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "NIMBUSFI MUSIC CHANNEL"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0164",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/UmDceBNTuyz6aJ1gepDY4A==",
+  "retrieved_at": "2026-12-04T09:41:11+00:00",
+  "sha256": "7aaaead5aa4377ca0db50de49b7200acdb30208780d044870500d1f403be0021",
+  "page_title": "兩個世界",
+  "candidate_title": "兩個世界",
+  "candidate_singer": "胡清藍",
+  "query": "兩個世界 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (兩個世界 ~ 兩個世界)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

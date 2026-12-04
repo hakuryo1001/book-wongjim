@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0103",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/iqVSkbk7IG6LLdquDAsPEg==",
+  "retrieved_at": "2026-12-04T09:44:17+00:00",
+  "sha256": "f42159b1555c8d747bacf3b7f3d1f8867937e15d69b9101c9acd5e63109ad8f0",
+  "page_title": "天使",
+  "candidate_title": "天使",
+  "candidate_singer": "五月天",
+  "query": "天使 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (天使 ~ 天使)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

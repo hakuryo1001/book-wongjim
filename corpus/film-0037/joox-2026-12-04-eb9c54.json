@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0037",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/C6k4UtQ+j6NG+JkuKlcAlQ==",
+  "retrieved_at": "2026-12-04T09:37:20+00:00",
+  "sha256": "eb9c54196cd9142d50be28cb20d1fc451427ef3e5cb203768854f72c313a45da",
+  "page_title": "等爸爸（精簡版） (伴奏)",
+  "candidate_title": "等爸爸（精簡版） (伴奏)",
+  "candidate_singer": "宇呈",
+  "query": "等爸爸 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (等爸爸 ~ 等爸爸)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

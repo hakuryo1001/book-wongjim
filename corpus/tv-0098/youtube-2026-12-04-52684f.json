@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0098",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=e-HgTwM0eqc",
+  "retrieved_at": "2026-12-04T09:01:29+00:00",
+  "sha256": "20e23451c589f654fa3507a8d9292f0f47fe7851ba95934c3cbfb9e33352db74",
+  "page_title": "1982年 劉德華成名電視劇「獵鷹」(同場加映梁朝偉/周星馳/歐陽震華演出) 主題曲胸懷大志 威利主唱",
+  "candidate_title": "1982年 劉德華成名電視劇「獵鷹」(同場加映梁朝偉/周星馳/歐陽震華演出) 主題曲胸懷大志 威利主唱",
+  "candidate_singer": "",
+  "query": "胸懷大志 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: A C. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (1982年 劉德華成名電視劇「獵鷹」(同場加映梁朝偉/周星馳/歐陽震華演出) 主題曲胸懷大志 威利主唱 ~ 胸懷大志)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "A C"
+}

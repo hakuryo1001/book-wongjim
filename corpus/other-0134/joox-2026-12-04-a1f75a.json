@@ -1,0 +1,23 @@
+{
+  "song_id": "other-0134",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/gH3PLq3xqFUVuFxsn+dBJw==",
+  "retrieved_at": "2026-12-04T09:45:13+00:00",
+  "sha256": "a1f75ac0add13c907a5bdb3fab981773afdf14c15a5e2f3d37071afc0e78e682",
+  "page_title": "情盡於此 (完整版)",
+  "candidate_title": "情盡於此 (完整版)",
+  "candidate_singer": "李麗宣",
+  "query": "情盡於此 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (情盡於此 ~ 情盡於此)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

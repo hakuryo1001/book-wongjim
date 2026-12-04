@@ -1,0 +1,23 @@
+{
+  "song_id": "film-0106",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/7aliom+utlLhXbqF0WL2uw==",
+  "retrieved_at": "2026-12-04T09:39:26+00:00",
+  "sha256": "bcf9028a392673050082d26f5b4f8ec0b4f3f44ec9e1999a9e360149f3c075b4",
+  "page_title": "英雄出少年",
+  "candidate_title": "英雄出少年",
+  "candidate_singer": "關正傑",
+  "query": "英雄出少年 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (英雄出少年 ~ 英雄出少年)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

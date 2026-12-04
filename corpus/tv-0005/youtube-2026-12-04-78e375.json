@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0005",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=MVOUxdxvJv0",
+  "retrieved_at": "2026-12-04T08:55:54+00:00",
+  "sha256": "b519734a5f29d3de56bad12a76bd2ee2532972e1ebcb28e9c8e353df1902dd64",
+  "page_title": "華娃.唱 荷里活.廣東歌 畢業生《長相思》1975 詞.黄霑  曲.Simon & Garfunkel 原曲.Scarborough Fair 1967",
+  "candidate_title": "華娃.唱 荷里活.廣東歌 畢業生《長相思》1975 詞.黄霑  曲.Simon & Garfunkel 原曲.Scarborough Fair 1967",
+  "candidate_singer": "",
+  "query": "長相思 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 忘了!忘不了. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (華娃.唱 荷里活.廣東歌 畢業生《長相思》1975 詞.黄霑 曲.Simon & Garfunkel 原曲.Scarborough Fair 1967 ~ 長相思)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "忘了!忘不了"
+}

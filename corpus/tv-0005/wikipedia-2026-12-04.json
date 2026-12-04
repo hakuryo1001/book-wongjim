@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0005",
+  "source": "wikipedia",
+  "kind": "locator",
+  "url": "https://zh.wikipedia.org/wiki/%E9%95%B7%E7%9B%B8%E6%80%9D",
+  "retrieved_at": "2026-12-04T08:23:46+00:00",
+  "sha256": "f9d268fdaea27546fd7b5f6f573389f2991b92db231c62aa3083413f10791009",
+  "page_title": "長相思",
+  "candidate_title": "長相思",
+  "candidate_singer": "",
+  "query": "長相思",
+  "text": null,
+  "status_code": 200,
+  "note": "Locator only. The article body was not stored. Wikipedia's Action API is disallowed by robots.txt, so this is an article-title lookup.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (長相思 ~ 長相思)"
+  ]
+}

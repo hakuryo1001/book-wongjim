@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0087",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=Jev4-Npo_lw",
+  "retrieved_at": "2026-12-04T09:24:33+00:00",
+  "sha256": "48da4445846c075052286545d88763fe3ab9b97cd1001e870c91529af702747a",
+  "page_title": "曇花",
+  "candidate_title": "曇花",
+  "candidate_singer": "",
+  "query": "曇花 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: Roman Tam - Topic. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (曇花 ~ 曇花)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Roman Tam - Topic"
+}

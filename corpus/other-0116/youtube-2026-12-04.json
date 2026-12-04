@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0116",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=tNs840A25TI",
+  "retrieved_at": "2026-12-04T09:25:56+00:00",
+  "sha256": "77235e176739e3b3fc354c9c775fd37e19cd94df8d8f174ebd3bd590e0bc1016",
+  "page_title": "羅文 Roman - 隨著你逐彩虹 (Official Audio)",
+  "candidate_title": "羅文 Roman - 隨著你逐彩虹 (Official Audio)",
+  "candidate_singer": "",
+  "query": "隨著你逐彩虹 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 華星唱片 Capital Artists Official Channel. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (羅文 Roman - 隨著你逐彩虹 (Official Audio) ~ 隨著你逐彩虹)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "華星唱片 Capital Artists Official Channel"
+}

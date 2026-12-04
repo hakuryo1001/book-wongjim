@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0132",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=pBdbylX3i9Q",
+  "retrieved_at": "2026-12-04T09:03:38+00:00",
+  "sha256": "e4dce523e6d0fb9ecd60aa0970d5ce17c2e8720d67d9defe966a23d6154398b2",
+  "page_title": "屈原 1986 昂首向天唱 字幕版 詞黃霑 曲顧嘉煇 唱鄭少秋 (屈原是忠君？還是？)",
+  "candidate_title": "屈原 1986 昂首向天唱 字幕版 詞黃霑 曲顧嘉煇 唱鄭少秋 (屈原是忠君？還是？)",
+  "candidate_singer": "",
+  "query": "昂首向天唱 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 忘了!忘不了. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (屈原 1986 昂首向天唱 字幕版 詞黃霑 曲顧嘉煇 唱鄭少秋 (屈原是忠君？還是？) ~ 昂首向天唱)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "忘了!忘不了"
+}

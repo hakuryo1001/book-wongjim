@@ -1,0 +1,23 @@
+{
+  "song_id": "tv-0002",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/zPPoIN7sD8nGNJRLS+Rdfw==",
+  "retrieved_at": "2026-12-04T08:54:04+00:00",
+  "sha256": "d7dce9c9424a1a2cd54cf9bdc4073003596273bb608581b7183fc3fc0af5318d",
+  "page_title": "惜別",
+  "candidate_title": "惜別",
+  "candidate_singer": "李香琴",
+  "query": "惜別 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (惜別 ~ 惜別)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

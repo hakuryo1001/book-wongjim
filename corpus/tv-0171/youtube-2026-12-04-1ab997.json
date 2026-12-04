@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0171",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=h8HS1MktS7w",
+  "retrieved_at": "2026-12-04T09:05:49+00:00",
+  "sha256": "036145558276415d4abfb67b34e326ba416feb73f05ddc14119844c09d6fe577",
+  "page_title": "鄭少秋 ~ 人群中一笑相逢",
+  "candidate_title": "鄭少秋 ~ 人群中一笑相逢",
+  "candidate_singer": "",
+  "query": "人群中一笑相逢 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: YeeHeiHei. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (鄭少秋 ~ 人群中一笑相逢 ~ 人群中一笑相逢)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "YeeHeiHei"
+}

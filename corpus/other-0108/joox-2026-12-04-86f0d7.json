@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0108",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/8xo6u2dpWZ1u8zT0cIKZvQ==",
+  "retrieved_at": "2026-12-04T09:44:26+00:00",
+  "sha256": "86f0d7cc170e7db46544bfe1742e68e5a7dd5049c04ef96f1d5f041f4ed62757",
+  "page_title": "情話Butterflies",
+  "candidate_title": "情話Butterflies",
+  "candidate_singer": "榮涉",
+  "query": "情話 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (情話Butterflies ~ 情話)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

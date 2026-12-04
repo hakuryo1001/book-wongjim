@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0018",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/NdOw3Ew_7ADrb2lMik_Jng==",
+  "retrieved_at": "2026-12-04T09:30:58+00:00",
+  "sha256": "efdf97791e91439c94be3f9f723cfda47ab61c2fcc28640278f58a387c185646",
+  "page_title": "晴雯撕扇",
+  "candidate_title": "晴雯撕扇",
+  "candidate_singer": "河南省戲曲學校",
+  "query": "晴雯撕扇 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (晴雯撕扇 ~ 晴雯撕扇)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

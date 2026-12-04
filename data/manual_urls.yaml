@@ -1,0 +1,7 @@
+# Hand-checked URLs. Keys are song ids from data/songs.yaml.
+# Example:
+# tv-0002:
+#   - url: https://example.invalid/song
+#     title: 惜別
+#     singer: 華娃
+{}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0164",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/xdJqdiIK6hqFrqITvZo_xw==",
+  "retrieved_at": "2026-12-04T09:35:22+00:00",
+  "sha256": "33ad3bb5e9238b80dc961a48b2d23010a82d429a2f60c4356e9cd6754415bcb3",
+  "page_title": "留香曲 (Live)",
+  "candidate_title": "留香曲 (Live)",
+  "candidate_singer": "鄭少秋",
+  "query": "留香曲 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (留香曲 ~ 留香曲)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

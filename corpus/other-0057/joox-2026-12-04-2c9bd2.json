@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0057",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/5J+_0TAsagp2zxb5tHVYfQ==",
+  "retrieved_at": "2026-12-04T09:42:57+00:00",
+  "sha256": "2c9bd20a01270e49b046e89a95f6c5ac8c8cd087306ba25a0b14f93f298aba9a",
+  "page_title": "小姐宣言 (完整版)",
+  "candidate_title": "小姐宣言 (完整版)",
+  "candidate_singer": "奶油森林",
+  "query": "小姐宣言 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (小姐宣言 ~ 小姐宣言)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0185",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=BiG7XEEA9Ms",
+  "retrieved_at": "2026-12-04T09:06:33+00:00",
+  "sha256": "c29a8c186a16e0a12ee93b77360e4238906b1ddd5e035b278e72c27cf6866bb9",
+  "page_title": "李蕙敏, 丁菲飛 - 霓裳羽衣 (《楊貴妃》插曲)",
+  "candidate_title": "李蕙敏, 丁菲飛 - 霓裳羽衣 (《楊貴妃》插曲)",
+  "candidate_singer": "",
+  "query": "霓裳羽衣 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: MusicBeyondLimits. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (李蕙敏, 丁菲飛 - 霓裳羽衣 (《楊貴妃》插曲) ~ 霓裳羽衣)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "MusicBeyondLimits"
+}

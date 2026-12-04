@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0025",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=dUbuaEkObHw",
+  "retrieved_at": "2026-12-04T09:21:19+00:00",
+  "sha256": "9db668be59a5492c802af78f7d0baafbb0886930c98bf011c84ecba9a181d519",
+  "page_title": "鳳飛飛-不要回頭看 [動態歌詞] Lyrics [高音質] 作詞：黃霑  作曲：顧嘉輝",
+  "candidate_title": "鳳飛飛-不要回頭看 [動態歌詞] Lyrics [高音質] 作詞：黃霑  作曲：顧嘉輝",
+  "candidate_singer": "",
+  "query": "不要回頭看 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 🌙夜空飛行-經典館🌙_MusicChannel. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (鳳飛飛-不要回頭看 [動態歌詞] Lyrics [高音質] 作詞：黃霑 作曲：顧嘉輝 ~ 不要回頭看)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "🌙夜空飛行-經典館🌙_MusicChannel"
+}

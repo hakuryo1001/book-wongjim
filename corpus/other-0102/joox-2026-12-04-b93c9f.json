@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0102",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/oiUwVyK8nvALKwGGVZBY3A==",
+  "retrieved_at": "2026-12-04T09:44:15+00:00",
+  "sha256": "b93c9fb271754116031723ef1e46d96d3c307c29142f0875b50990bade0ade8f",
+  "page_title": "臨別依依 (重製版)",
+  "candidate_title": "臨別依依 (重製版)",
+  "candidate_singer": "黃清元",
+  "query": "臨別依依 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (臨別依依 ~ 臨別依依)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

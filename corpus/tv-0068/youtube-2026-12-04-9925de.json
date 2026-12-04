@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0068",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=7pclvCOfHXk",
+  "retrieved_at": "2026-12-04T08:59:39+00:00",
+  "sha256": "4f3af3aa53aa3ba7aba7a4e86c692ff0bb43616aa96fb590a4a0ae48f63778ba",
+  "page_title": "曾慶瑜 - 長為曙光盼 (電視劇烽火飛花插曲)",
+  "candidate_title": "曾慶瑜 - 長為曙光盼 (電視劇烽火飛花插曲)",
+  "candidate_singer": "",
+  "query": "長為曙光盼 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: timoyueo. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (曾慶瑜 - 長為曙光盼 (電視劇烽火飛花插曲) ~ 長為曙光盼)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "timoyueo"
+}

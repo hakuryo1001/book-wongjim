@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0043",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=rKVY7o1aIfg",
+  "retrieved_at": "2026-12-04T09:22:10+00:00",
+  "sha256": "00cb366f7a47d14c8674c4bdd793458a64227be7d12d9c8c27387a2263dafde8",
+  "page_title": "我是痴情無限丨張偉文丨張偉文唱好女人演唱會",
+  "candidate_title": "我是痴情無限丨張偉文丨張偉文唱好女人演唱會",
+  "candidate_singer": "",
+  "query": "我是痴情無限 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 環星音樂 / 環星娛樂 WSM Music HK. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (我是痴情無限丨張偉文丨張偉文唱好女人演唱會 ~ 我是痴情無限)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "環星音樂 / 環星娛樂 WSM Music HK"
+}

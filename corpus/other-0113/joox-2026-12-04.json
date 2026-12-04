@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0113",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/IxDvLlgVYipPCuBWqiVKyw==",
+  "retrieved_at": "2026-12-04T09:44:35+00:00",
+  "sha256": "4f05ed9e0f1e7eef3a2c354f74734c6632e4c1fe2360a6a150fb44ebe41676bc",
+  "page_title": "點點雨",
+  "candidate_title": "點點雨",
+  "candidate_singer": "吳鶯音",
+  "query": "點點雨 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (點點雨 ~ 點點雨)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0180",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=q0Ff3eIh2es",
+  "retrieved_at": "2026-12-04T09:29:04+00:00",
+  "sha256": "17b5f949336dda90df0e908f67b2ef36e27fc39406e5b30c3edaa1f28f406a85",
+  "page_title": "請星辰",
+  "candidate_title": "請星辰",
+  "candidate_singer": "",
+  "query": "請星辰 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: 傅薇 - Topic. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (請星辰 ~ 請星辰)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "傅薇 - Topic"
+}

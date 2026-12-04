@@ -1,0 +1,23 @@
+{
+  "song_id": "film-0120",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/Wc94OhOmIHwlDIMFrELbIA==",
+  "retrieved_at": "2026-12-04T09:39:52+00:00",
+  "sha256": "2cfa678ade435c00fe92393ab21b497aa99b6e7a34d9851cf42a6d51f8becd67",
+  "page_title": "長路漫漫伴你闖",
+  "candidate_title": "長路漫漫伴你闖",
+  "candidate_singer": "林子祥",
+  "query": "長路漫漫伴你闖 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 93.0,
+  "reasons": [
+    "title 100 (長路漫漫伴你闖 ~ 長路漫漫伴你闖)",
+    "singer match"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

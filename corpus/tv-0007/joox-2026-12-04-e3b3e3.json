@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0007",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/+ixUoSVpaGoyHJAv7QPLyA==",
+  "retrieved_at": "2026-12-04T09:30:39+00:00",
+  "sha256": "e3b3e301cf05a3c79d83efd96434c09563d4f970ecb8c27f775d131525085d84",
+  "page_title": "好想忘記你 (完整版)",
+  "candidate_title": "好想忘記你 (完整版)",
+  "candidate_singer": "梁吉坤",
+  "query": "好想忘記你 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (好想忘記你 ~ 好想忘記你)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

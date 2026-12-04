@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0117",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=FKkPxrpO5zo",
+  "retrieved_at": "2026-12-04T09:17:33+00:00",
+  "sha256": "634ff06b5f221cb139e0cb680d6402487256c444ed1fe850aa280def10d35881",
+  "page_title": "【無出碟(華星)】梅艷芳 - 我有快樂出租 (電影《何日君再來》插曲) (1991)",
+  "candidate_title": "【無出碟(華星)】梅艷芳 - 我有快樂出租 (電影《何日君再來》插曲) (1991)",
+  "candidate_singer": "",
+  "query": "我有快樂出租 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: cantonpopmusic. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (【無出碟(華星)】梅艷芳 - 我有快樂出租 (電影《何日君再來》插曲) (1991) ~ 我有快樂出租)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "cantonpopmusic"
+}

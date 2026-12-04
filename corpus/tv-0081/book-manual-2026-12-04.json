@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0081",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0081",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "8d182a89f468b29487ec1a293e6b27691f15212849bc6b99e9dcacea3ca5c691",
+  "page_title": "倆忘煙水裡",
+  "candidate_title": "倆忘煙水裡",
+  "candidate_singer": "",
+  "query": "倆忘煙水裡",
+  "text": "男:女兒意 英雄痴 吐盡恩義情 深幾許\n女:塞外約 枕畔詩 心中也留 多少醉\n\n男:磊落志 天地心 傾出摯誠 不會悔\n女:獻盡愛 竟是哀 風中化成 唏噓句\n\n男:笑莫笑 悲莫悲 此刻我乘風遠去\n女: 凝 悲 忍 嘆 無 可 奈\n\n男:往日意 今日痴 他朝兩忘煙水裡\n女:從 今 痴 淚 兩忘煙水裡\n☆\n★\n男:磊落志 天地心 傾出摯誠 不會悔\n女:獻盡愛 竟是哀 風中化成 唏噓句\n\n男:笑莫笑 悲莫悲 此刻我乘風遠去\n女: 凝 悲 忍嘆 無 可奈\n\n男:往日意 今日痴 他朝兩忘煙水裡\n女:從 今 痴 淚 兩忘煙水裡\n\n男:往日意 今日痴 他朝兩忘煙水裡\n女:從 今 痴 淚 兩忘煙水裡",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (倆忘煙水裡 ~ 倆忘煙水裡)"
+  ]
+}

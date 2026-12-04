@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0010",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/AZ5z3TZWzn1It2Pkf3xi6A==",
+  "retrieved_at": "2026-12-04T09:30:45+00:00",
+  "sha256": "3817f881c9a4038c7b3c5d267898adaccc1ba9fa5ad9c668d71f35936cf46dc1",
+  "page_title": "情義兩心堅 (無線電視劇 \"神鵰俠侶\" 插曲)",
+  "candidate_title": "情義兩心堅 (無線電視劇 \"神鵰俠侶\" 插曲)",
+  "candidate_singer": "張德蘭",
+  "query": "神鵰俠侶 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (情義兩心堅 (無線電視劇 \"神鵰俠侶\" 插曲) ~ 神鵰俠侶)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

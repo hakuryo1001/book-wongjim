@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0093",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=lG3GEUH28uE",
+  "retrieved_at": "2026-12-04T09:16:13+00:00",
+  "sha256": "c3b6c3db2f625e58c464bdda47ee65cb7221bbf416fbbdb5b29535d7403e3326",
+  "page_title": "情為何物4_惊",
+  "candidate_title": "情為何物4_惊",
+  "candidate_singer": "",
+  "query": "情為何物 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: L.S.Donna Wong. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (情為何物4_惊 ~ 情為何物)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "L.S.Donna Wong"
+}

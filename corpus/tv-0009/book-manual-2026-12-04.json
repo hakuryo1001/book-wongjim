@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0009",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0009",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "01ad4f31db9fc7a0c28e72e8715ac48c8190a8b0546fdb99a7f42086db792a6f",
+  "page_title": "射鵰英雄傳 (誰是大英雄)",
+  "candidate_title": "射鵰英雄傳 (誰是大英雄)",
+  "candidate_singer": "",
+  "query": "射鵰英雄傳",
+  "text": "絕招　好武功　十八掌一出力可降龍\n大顯　威風　男兒到此是不是英雄\n誰是大英雄　（大英雄）\n射雕　彎鐵弓　萬世聲威震南北西東\n偉績　豐功　男兒到此是不是英雄\n誰是大英雄　（大英雄）\n一陽指　蛤蟆功　東邪西毒南帝北丐中神通\n好郭靖　俏黃蓉　誰人究竟是大英雄\n練得堅忍　大勇止干戈永不居功\n義氣衝霄漢　立地頂天是大英雄\n才是大英雄",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (射鵰英雄傳 ~ 射鵰英雄傳)"
+  ]
+}

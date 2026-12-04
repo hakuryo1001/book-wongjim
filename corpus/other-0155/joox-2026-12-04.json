@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0155",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/4xaL6J5t9R+RnKPxDqtF_Q==",
+  "retrieved_at": "2026-12-04T09:45:50+00:00",
+  "sha256": "eaf0c8b7d0c700112435804cc97a2f800968624c3eb9c10718a95e73c66ca043",
+  "page_title": "神奇係我同你",
+  "candidate_title": "神奇係我同你",
+  "candidate_singer": "陳百強",
+  "query": "神奇係我同你 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (神奇係我同你 ~ 神奇係我同你)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

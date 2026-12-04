@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0159",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/vVbfUIN2CRfeIptD_+nw5w==",
+  "retrieved_at": "2026-12-04T09:45:58+00:00",
+  "sha256": "14e20fc9ee742561aa4d4043e6c7a2ee3ae08e9f1907b9b4041f5f135aaa6ab2",
+  "page_title": "青青河畔草 (完整版)",
+  "candidate_title": "青青河畔草 (完整版)",
+  "candidate_singer": "夐",
+  "query": "青青河畔草 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (青青河畔草 ~ 青青河畔草)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

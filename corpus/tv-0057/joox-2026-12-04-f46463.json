@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0057",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/vLZvE+B3y+XS3ezb3HqO1A==",
+  "retrieved_at": "2026-12-04T09:32:06+00:00",
+  "sha256": "f46463c649fe4eb05893d6bf99da643ed170a6e8b7307d07a8380b35aa444368",
+  "page_title": "龍仇鳳血",
+  "candidate_title": "龍仇鳳血",
+  "candidate_singer": "华语群星",
+  "query": "龍仇鳳血 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (龍仇鳳血 ~ 龍仇鳳血)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

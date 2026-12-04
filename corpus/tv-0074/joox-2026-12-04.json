@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0074",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/iw8jHRd93t5uzVwV3Um8LA==",
+  "retrieved_at": "2026-12-04T09:32:36+00:00",
+  "sha256": "038febb2ff25b2ab60751297faf197c3369ac9e14a5d2b7364130bfdb9321757",
+  "page_title": "遊山樂",
+  "candidate_title": "遊山樂",
+  "candidate_singer": "汪明荃",
+  "query": "遊山樂 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (遊山樂 ~ 遊山樂)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

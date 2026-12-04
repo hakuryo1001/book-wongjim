@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0062",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/SS21TulXAWg2yJRXbMY1vw==",
+  "retrieved_at": "2026-12-04T09:43:07+00:00",
+  "sha256": "b387fd128ddc5f9bfc8eb208a5d861550cb472d383400116f5beaba6a7bbb019",
+  "page_title": "世界欠我多",
+  "candidate_title": "世界欠我多",
+  "candidate_singer": "大AL",
+  "query": "世界欠我多 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (世界欠我多 ~ 世界欠我多)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

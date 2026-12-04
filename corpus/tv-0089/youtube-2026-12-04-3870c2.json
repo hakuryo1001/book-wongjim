@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0089",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=bYggsYN7WWo",
+  "retrieved_at": "2026-12-04T09:00:58+00:00",
+  "sha256": "289bafb5d21df0cca1706a81363c8323ccf479f071f3ee8551689e7ad28cca0a",
+  "page_title": "今晚夜 陈洁灵 3 Divas 演唱会 作曲顾嘉辉 作词黄沾",
+  "candidate_title": "今晚夜 陈洁灵 3 Divas 演唱会 作曲顾嘉辉 作词黄沾",
+  "candidate_singer": "",
+  "query": "今晚夜 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: Andy Ng. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (今晚夜 陈洁灵 3 Divas 演唱会 作曲顾嘉辉 作词黄沾 ~ 今晚夜)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Andy Ng"
+}

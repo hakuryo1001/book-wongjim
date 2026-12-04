@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0179",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/6nibWMOE2Oz1rnDb1U1SUw==",
+  "retrieved_at": "2026-12-04T09:35:50+00:00",
+  "sha256": "f573b5088250397884440b3c501ab5a533393b82849a0c32a152d318974bf604",
+  "page_title": "愛你不是渾閒事",
+  "candidate_title": "愛你不是渾閒事",
+  "candidate_singer": "陳松伶",
+  "query": "愛你不是渾閒事 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (愛你不是渾閒事 ~ 愛你不是渾閒事)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

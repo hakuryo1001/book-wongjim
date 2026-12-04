@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0130",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/XroopH2bmCcY3pyLU1cJwg==",
+  "retrieved_at": "2026-12-04T09:34:17+00:00",
+  "sha256": "28327c0b19e9593ea149f27cf95081c5d8868509531521c7ce11be07642d2164",
+  "page_title": "心隨流水遠 (完整版)",
+  "candidate_title": "心隨流水遠 (完整版)",
+  "candidate_singer": "星野漫遊者謙",
+  "query": "心隨流水遠 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (心隨流水遠 ~ 心隨流水遠)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

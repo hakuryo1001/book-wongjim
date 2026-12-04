@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0028",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0028",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "dd054d90f9e3308d9e7e8f085394f9f36a5189dd94ec5334b654bcc5ce5d0a25",
+  "page_title": "倚天屠龍記",
+  "candidate_title": "倚天屠龍記",
+  "candidate_singer": "",
+  "query": "倚天屠龍記",
+  "text": "情義繞心中有幾多重　仇恨又卻是誰所種\n情仇兩不分　愛中偏有恨　恩怨同重\n\n忘情棄愛世上有真英雄　常人只許讓愛恨纏心中\n難忘你恩深　我偏偏有恨　相思難共\n\n情如天　萬里廣闊　仇如海　百般洶湧\n要共對亦難　分也不可　愛恨填胸\n\n迷迷惘惘苦痛有幾千重　愁愁怨怨待那日才可終\n屠龍刀　倚天劍斬不斷　心中迷夢\n屠龍刀　倚天劍斬不斷　心中迷夢\n\n情如天　萬里廣闊　仇如海　百般洶湧\n要共對亦難　分也不可　愛恨填胸\n\n迷迷惘惘苦痛有幾千重　愁愁怨怨待那日才可終\n屠龍刀　倚天劍斬不斷　心中迷夢\n屠龍刀　倚天劍斬不斷　心中迷夢",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (倚天屠龍記 ~ 倚天屠龍記)"
+  ]
+}

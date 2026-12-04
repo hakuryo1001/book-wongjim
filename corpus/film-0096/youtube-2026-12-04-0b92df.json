@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0096",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=WOS7RgwHEi0",
+  "retrieved_at": "2026-12-04T09:16:25+00:00",
+  "sha256": "4d0fd4f4a5d662f6422bc85b5bc048ee373925c2280c60cb4e7eab2852f1f9d3",
+  "page_title": "玫瑰玫瑰我愛你【粵語版】｜對話《玫瑰玫瑰我愛你》｜Cantonese Jazz",
+  "candidate_title": "玫瑰玫瑰我愛你【粵語版】｜對話《玫瑰玫瑰我愛你》｜Cantonese Jazz",
+  "candidate_singer": "",
+  "query": "玫瑰玫瑰我愛你 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: YumiBaby. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (玫瑰玫瑰我愛你【粵語版】｜對話《玫瑰玫瑰我愛你》｜Cantonese Jazz ~ 玫瑰玫瑰我愛你)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "YumiBaby"
+}

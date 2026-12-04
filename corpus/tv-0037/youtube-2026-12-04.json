@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0037",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=v2o9hzDNiA0",
+  "retrieved_at": "2026-12-04T08:57:45+00:00",
+  "sha256": "34002d33a29f3be415b2ce756c9ad1a05316171e2cdacf95c1910a0f90bdae25",
+  "page_title": "開放年代 女人三十.第一版 TVB 1979 詞+曲黃霑 唱沈殿霞",
+  "candidate_title": "開放年代 女人三十.第一版 TVB 1979 詞+曲黃霑 唱沈殿霞",
+  "candidate_singer": "",
+  "query": "女人三十 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 忘了!忘不了. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (開放年代 女人三十.第一版 TVB 1979 詞+曲黃霑 唱沈殿霞 ~ 女人三十)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "忘了!忘不了"
+}

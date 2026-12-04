@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0029",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=194507",
+  "retrieved_at": "2026-12-04T09:48:42+00:00",
+  "sha256": "caea99a751ce9fa959a05d1b7515142b7d07446faa5e125cdbd44c4dc11f8ee8",
+  "page_title": "誓要入刀山",
+  "candidate_title": "誓要入刀山",
+  "candidate_singer": "郑少秋",
+  "query": "誓要入刀山 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (誓要入刀山 ~ 誓要入刀山)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

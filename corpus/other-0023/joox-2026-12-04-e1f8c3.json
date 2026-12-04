@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0023",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/iwhEXtuaaTwIy3XvWaoJiA==",
+  "retrieved_at": "2026-12-04T09:41:59+00:00",
+  "sha256": "e1f8c332a31dda39b02c5e77708cdd6bd390686da8078ed99dd4a99416575d24",
+  "page_title": "懷念著你",
+  "candidate_title": "懷念著你",
+  "candidate_singer": "鄭伊健",
+  "query": "懷念著你 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (懷念著你 ~ 懷念著你)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0092",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/GzzuTKnok7ueCanI8S_shQ==",
+  "retrieved_at": "2026-12-04T09:43:57+00:00",
+  "sha256": "abc20c9660b7a61ee58f86ebe1bf108a4e9b1796166b226766a98a850db0d4d0",
+  "page_title": "緣 (雷鬼版)",
+  "candidate_title": "緣 (雷鬼版)",
+  "candidate_singer": "雷鬼白蘭的",
+  "query": "緣 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (緣 ~ 緣)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

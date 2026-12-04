@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0089",
+  "source": "wikipedia",
+  "kind": "locator",
+  "url": "https://zh.wikipedia.org/wiki/%E4%BB%8A%E6%99%9A%E5%A4%9C",
+  "retrieved_at": "2026-12-04T08:30:46+00:00",
+  "sha256": "d105ee38f22df5be16af8201f8bf5143491263cbb9f0e6abfc83ea901d5d874e",
+  "page_title": "今晚夜",
+  "candidate_title": "今晚夜",
+  "candidate_singer": "",
+  "query": "今晚夜",
+  "text": null,
+  "status_code": 200,
+  "note": "Locator only. The article body was not stored. Wikipedia's Action API is disallowed by robots.txt, so this is an article-title lookup.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (今晚夜 ~ 今晚夜)"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0041",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0041",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "5f484faeeb5aba2fe504ebd5ceecd10bf733dcb71b63ebf12745fb73b54e248f",
+  "page_title": "追憶當日愛",
+  "candidate_title": "追憶當日愛",
+  "candidate_singer": "",
+  "query": "追憶當日愛",
+  "text": "人面全非影不見，花也豔色不再！情緣盡如逝水，剩得心裏百般哀！人面桃花再不相見，枉有萬千感慨！前塵事難望再追，空憶當日愛！每夜夢裏，聲聲在喚！叫盡萬次，亦不回來！身在愛中不知福！以後難覓那癡愛！人面從今永不相見，花再盛開心不再！萬悔千怨淚滿腮，追憶當日愛！每夜夢裏，聲聲再喚！叫盡萬次，亦不回來！身在愛中不知福！以後難覓那癡愛。\n人面從今永不相見，花再盛開心不再！萬悔千怨淚滿腮，追憶當日愛！追憶當日愛。",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (追憶當日愛 ~ 追憶當日愛)"
+  ]
+}

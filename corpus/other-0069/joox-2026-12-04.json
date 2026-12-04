@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0069",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/rxHPsC6hx19ogLqJf9AclQ==",
+  "retrieved_at": "2026-12-04T09:43:19+00:00",
+  "sha256": "58d88457d609a5fcbd63bcf62d471f23adf641c9e0d07c6174c5818a3b42cb82",
+  "page_title": "愛的音訊",
+  "candidate_title": "愛的音訊",
+  "candidate_singer": "關正傑",
+  "query": "愛的音訊 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (愛的音訊 ~ 愛的音訊)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

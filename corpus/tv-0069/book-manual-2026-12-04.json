@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0069",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0069",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "b2e51b2ac8624ae593c95d83a7d68af7b0a8b479b74ecc3ea2eee822ab7d1bda",
+  "page_title": "留下你的夢",
+  "candidate_title": "留下你的夢",
+  "candidate_singer": "",
+  "query": "留下你的夢",
+  "text": "雨在泣　風在嘆　百喚千呼呼你不還\n人已消逝　雲裡消逝　留下我來痴痴盼\n意亦悲　心亦冷　帶淚哭一聲世事難\n難脫苦難　難脫憂患　留下千愁不散\n\n＊　望眼青天不見青　只見淚斑\n　　流淚眼不見你　只見愁無限\n　　帶淚呼　忍淚盼　你亦忍心一去不復還\n　　留下你的夢　和我相共　留下千愁不散　＊",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (留下你的夢 ~ 留下你的夢)"
+  ]
+}

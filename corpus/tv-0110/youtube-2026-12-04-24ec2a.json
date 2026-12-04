@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0110",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=0C2wtPrLrbw",
+  "retrieved_at": "2026-12-04T09:02:18+00:00",
+  "sha256": "1d1312a9be36983e9359fd8b029079108078c098920afee491905af72e5e6f50",
+  "page_title": "梅艷芳【不信愛有罪 1984】(歌詞MV)(1080p)(作曲：林哲司)(填詞：黃霑)(Anita Mui)",
+  "candidate_title": "梅艷芳【不信愛有罪 1984】(歌詞MV)(1080p)(作曲：林哲司)(填詞：黃霑)(Anita Mui)",
+  "candidate_singer": "",
+  "query": "不信愛有罪 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 沿途有你 2. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (梅艷芳【不信愛有罪 1984】(歌詞MV)(1080p)(作曲：林哲司)(填詞：黃霑)(Anita Mui) ~ 不信愛有罪)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "沿途有你 2"
+}

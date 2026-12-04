@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0052",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/mF5cXtelXA3UjrRIV3N6JQ==",
+  "retrieved_at": "2026-12-04T09:42:49+00:00",
+  "sha256": "3bbf48b925bfa38a350b04b9f0ba7dc92660ac3170ca40df00edf35f87edfcc3",
+  "page_title": "未算係錯",
+  "candidate_title": "未算係錯",
+  "candidate_singer": "林子祥",
+  "query": "未算係錯 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (未算係錯 ~ 未算係錯)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

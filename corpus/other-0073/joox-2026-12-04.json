@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0073",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/YxCmynM_BlW4ZduMPf3Lsw==",
+  "retrieved_at": "2026-12-04T09:43:27+00:00",
+  "sha256": "150443011baafbb0c369573d3e9aa3051d40ce44a11e840a6da517ac2c12000e",
+  "page_title": "美夢",
+  "candidate_title": "美夢",
+  "candidate_singer": "葉德嫻",
+  "query": "美夢 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (美夢 ~ 美夢)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

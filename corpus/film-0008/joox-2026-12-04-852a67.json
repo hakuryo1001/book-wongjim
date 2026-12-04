@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0008",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/nEmnbFCRRbP8dAIPOry+og==",
+  "retrieved_at": "2026-12-04T09:36:28+00:00",
+  "sha256": "852a67e8a17a1cbc6e6400feceb496061bc93db25ef906a313dde252c91b5aa4",
+  "page_title": "Fist of Fury (Main Track|Full Length)",
+  "candidate_title": "Fist of Fury (Main Track|Full Length)",
+  "candidate_singer": "Various Artists",
+  "query": "Fist of Fury 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (Fist of Fury ~ Fist of Fury)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

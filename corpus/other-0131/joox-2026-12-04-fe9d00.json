@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0131",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/SqTVcVmBOxcGOTG+u5QlBQ==",
+  "retrieved_at": "2026-12-04T09:45:07+00:00",
+  "sha256": "fe9d00a760e2c6f3c7d1b7f0ca4783b249336aba3f0b431d1062e83db9b1d552",
+  "page_title": "請你留步",
+  "candidate_title": "請你留步",
+  "candidate_singer": "葉麗儀",
+  "query": "請你留步 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (請你留步 ~ 請你留步)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

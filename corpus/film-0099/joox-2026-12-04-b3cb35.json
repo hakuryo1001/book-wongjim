@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0099",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/w6L6iRR+oVrskx_wS2WL1g==",
+  "retrieved_at": "2026-12-04T09:39:14+00:00",
+  "sha256": "b3cb35a39092ed8bf1f2f43d7a10843950508404693c8079fbebb1ebd60f5d6e",
+  "page_title": "滄海一聲笑 (Live)",
+  "candidate_title": "滄海一聲笑 (Live)",
+  "candidate_singer": "黃霑",
+  "query": "滄海一聲笑 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (滄海一聲笑 ~ 滄海一聲笑)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

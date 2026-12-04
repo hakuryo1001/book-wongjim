@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0158",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=xRPdSn5oLmQ",
+  "retrieved_at": "2026-12-04T09:05:04+00:00",
+  "sha256": "6e2af84ad478c13e1075f80243632b61db0cde9fe2f70df22ad488b17c203ccf",
+  "page_title": "關淑怡 - 心箭",
+  "candidate_title": "關淑怡 - 心箭",
+  "candidate_singer": "",
+  "query": "心箭 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: My Music My Life. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (關淑怡 - 心箭 ~ 心箭)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "My Music My Life"
+}

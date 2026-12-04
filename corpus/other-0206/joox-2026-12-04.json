@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0206",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/28XIjGk60foMjbxDzF0Y0g==",
+  "retrieved_at": "2026-12-04T09:47:20+00:00",
+  "sha256": "b2c14fb65c53fe9e301724a21f9c592c47ef581b73c8a05594c75657868cff99",
+  "page_title": "望你",
+  "candidate_title": "望你",
+  "candidate_singer": "黎瑞恩",
+  "query": "望你 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (望你 ~ 望你)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

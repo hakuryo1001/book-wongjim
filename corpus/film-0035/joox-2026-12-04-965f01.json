@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0035",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/Ck_2wzUY84Mu7je7cN9WfA==",
+  "retrieved_at": "2026-12-04T09:37:17+00:00",
+  "sha256": "965f01e7f50eb46f87a9825b62378dd6ae164f8f4f348c37ded58165342f8e9e",
+  "page_title": "不可以逃避 (1989年版)",
+  "candidate_title": "不可以逃避 (1989年版)",
+  "candidate_singer": "譚詠麟",
+  "query": "不可以逃避 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (不可以逃避 ~ 不可以逃避)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

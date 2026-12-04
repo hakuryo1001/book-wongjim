@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0164",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=d-jk7k9qHbE",
+  "retrieved_at": "2026-12-04T09:05:28+00:00",
+  "sha256": "4b2c8f97d26db025ab4a7d5d2b4e745f3d91e13c4c80a0c096c533ae70af9ddd",
+  "page_title": "留香曲 | 鄭少秋 | 粵語 | 高清 | 演唱版本",
+  "candidate_title": "留香曲 | 鄭少秋 | 粵語 | 高清 | 演唱版本",
+  "candidate_singer": "",
+  "query": "留香曲 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 啊比馬工作室  Ahbima Workshop. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (留香曲 ~ 留香曲)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "啊比馬工作室  Ahbima Workshop"
+}

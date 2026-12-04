@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0057",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=W0LD8hCXdw4",
+  "retrieved_at": "2026-12-04T09:14:15+00:00",
+  "sha256": "2c983120bf4ee2dc38f5bc0d4e1f6962006ed00c52dd0d170c164a4e46a31446",
+  "page_title": "1960 年代的夜總會文化 不賭錢、不運動 黃霑只對這兩樣東西有熱情！0年代經典《江山如此多Fun》黃霑自編自導電影《天堂》！鄧光榮做主角，我做律師【摯友名人堂】桂神回憶錄 ~ 黃霑",
+  "candidate_title": "1960 年代的夜總會文化 不賭錢、不運動 黃霑只對這兩樣東西有熱情！0年代經典《江山如此多Fun》黃霑自編自導電影《天堂》！鄧光榮做主角，我做律師【摯友名人堂】桂神回憶錄 ~ 黃霑",
+  "candidate_singer": "",
+  "query": "天堂 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: Peter神【樂與怒】. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (1960 年代的夜總會文化 不賭錢、不運動 黃霑只對這兩樣東西有熱情！0年代經典《江山如此多Fun》黃霑自編自導電影《天堂》！鄧光榮做主角，我做律師【摯友名人堂】桂神回憶錄 ~ 黃霑 ~ 天堂)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Peter神【樂與怒】"
+}

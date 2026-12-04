@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0023",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=-9IBcQdhQ7I",
+  "retrieved_at": "2026-12-04T08:56:53+00:00",
+  "sha256": "e0e2e0a7b58b6fc8fbc195e17521c6ed824f20367b5dee8ff41a383429fde63c",
+  "page_title": "關正傑〈無名英雄〉封面MV｜娛樂唱片",
+  "candidate_title": "關正傑〈無名英雄〉封面MV｜娛樂唱片",
+  "candidate_singer": "",
+  "query": "無名英雄 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: CROWN 娛樂音樂. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (關正傑〈無名英雄〉封面MV｜娛樂唱片 ~ 無名英雄)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "CROWN 娛樂音樂"
+}

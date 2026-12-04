@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0182",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/pDiH7+eMHArt5T8gjkRASg==",
+  "retrieved_at": "2026-12-04T09:46:39+00:00",
+  "sha256": "a06fc59ee437a540d7b7c6710b61956fe074e0fc146f087b2e5e2dceea081cfc",
+  "page_title": "流金歲月",
+  "candidate_title": "流金歲月",
+  "candidate_singer": "梁詠琪",
+  "query": "流金歲月 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (流金歲月 ~ 流金歲月)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

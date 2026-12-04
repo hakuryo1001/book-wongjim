@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0015",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/hIVCxqVYZGHZfKDDdns0Fw==",
+  "retrieved_at": "2026-12-04T09:36:40+00:00",
+  "sha256": "1eae9ea5e6c537e0f2882424b339aea673a2427c20c8de6e3d62d588923fb7d0",
+  "page_title": "齊心就事成/ I Go To Pieces / Lady Lady Lady /   Making It",
+  "candidate_title": "齊心就事成/ I Go To Pieces / Lady Lady Lady /   Making It",
+  "candidate_singer": "溫拿樂隊",
+  "query": "齊心就事成 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (齊心就事成 ~ 齊心就事成)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

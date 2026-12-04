@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0101",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/XXS86Clwb9nt5_DJhrTNzA==",
+  "retrieved_at": "2026-12-04T09:33:25+00:00",
+  "sha256": "9465c11c19ab959d4bb9cae23da15743cbc20e3778c2e7706f96a83f05a3184d",
+  "page_title": "巾幗英雄 (無線電視劇《十三妹》主題曲)",
+  "candidate_title": "巾幗英雄 (無線電視劇《十三妹》主題曲)",
+  "candidate_singer": "葉麗儀",
+  "query": "巾幗英雄 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (巾幗英雄 ~ 巾幗英雄)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

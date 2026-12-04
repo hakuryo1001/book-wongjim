@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0026",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/n8FyI4imEZYi3kcMZ8i+zw==",
+  "retrieved_at": "2026-12-04T09:37:03+00:00",
+  "sha256": "df06382492e8b0279f8ba96461207d7720cfbc3251d2155d4f952f13c3aab4f4",
+  "page_title": "點解手牽手",
+  "candidate_title": "點解手牽手",
+  "candidate_singer": "貝貝",
+  "query": "點解手牽手 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (點解手牽手 ~ 點解手牽手)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0131",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=1442857529",
+  "retrieved_at": "2026-12-04T09:57:08+00:00",
+  "sha256": "eb7a169513d66f57bee79d61d50a0f13a77364223dfe8398af00517c188696ff",
+  "page_title": "心歸何處",
+  "candidate_title": "心歸何處",
+  "candidate_singer": "甄妮",
+  "query": "心歸何處 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (心歸何處 ~ 心歸何處)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

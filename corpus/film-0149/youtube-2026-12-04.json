@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0149",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=2zZvyMqGfWs",
+  "retrieved_at": "2026-12-04T09:19:12+00:00",
+  "sha256": "62bba4715cef39663952484774b19cda1952a9ee49656fdf5853c9a18adf8040",
+  "page_title": "原來是您",
+  "candidate_title": "原來是您",
+  "candidate_singer": "",
+  "query": "原來是您 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: Charlie Young - Topic. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (原來是您 ~ 原來是您)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Charlie Young - Topic"
+}

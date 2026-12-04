@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0192",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/EqlsOX4qfQQ0TYzGJJDdXw==",
+  "retrieved_at": "2026-12-04T09:46:56+00:00",
+  "sha256": "4954f3446b7dd1c1bbcf6e1a2ecc9a0f53eb707c263a088ae70e36afa912c206",
+  "page_title": "陪你過開心一天",
+  "candidate_title": "陪你過開心一天",
+  "candidate_singer": "馬浚偉",
+  "query": "陪你過開心一天 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (陪你過開心一天 ~ 陪你過開心一天)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

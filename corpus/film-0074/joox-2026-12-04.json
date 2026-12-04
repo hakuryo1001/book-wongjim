@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0074",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/kR_3Nz6fXwQShvH0UlzpWQ==",
+  "retrieved_at": "2026-12-04T09:38:29+00:00",
+  "sha256": "770bc43b480b21958383bc1adcccfb020b30c86317cf8d5e5ff2117b940695d2",
+  "page_title": "躲也躲不了",
+  "candidate_title": "躲也躲不了",
+  "candidate_singer": "葉蒨文",
+  "query": "躲也躲不了 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (躲也躲不了 ~ 躲也躲不了)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

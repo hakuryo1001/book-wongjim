@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0188",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/Gbn9D6S1XsTun7Ek4hanxw==",
+  "retrieved_at": "2026-12-04T09:46:49+00:00",
+  "sha256": "6b6699954bbec0123824f703dc620b2c3778ff80792440bb63f46f13a7ffab62",
+  "page_title": "恭喜發財利是來",
+  "candidate_title": "恭喜發財利是來",
+  "candidate_singer": "吳君如",
+  "query": "恭喜發財利是來 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (恭喜發財利是來 ~ 恭喜發財利是來)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

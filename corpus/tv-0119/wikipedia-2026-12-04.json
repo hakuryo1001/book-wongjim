@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0119",
+  "source": "wikipedia",
+  "kind": "locator",
+  "url": "https://zh.wikipedia.org/wiki/%E5%BF%83%E8%AA%9E",
+  "retrieved_at": "2026-12-04T08:32:55+00:00",
+  "sha256": "af76acdc85a5f35e205272eab24386b1f1e335a6f2c5071f4876a5f9ba8ff1f4",
+  "page_title": "心語",
+  "candidate_title": "心語",
+  "candidate_singer": "",
+  "query": "心語",
+  "text": null,
+  "status_code": 200,
+  "note": "Locator only. The article body was not stored. Wikipedia's Action API is disallowed by robots.txt, so this is an article-title lookup.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (心語 ~ 心語)"
+  ]
+}

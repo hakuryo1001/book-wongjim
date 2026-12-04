@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0106",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/sqzi+rGTzbnOVigiWzwZFg==",
+  "retrieved_at": "2026-12-04T09:33:34+00:00",
+  "sha256": "f4de5920c393bf81371a567e6a3190126af23c959159fe12bbd5e114c6cb814c",
+  "page_title": "肯去承擔愛(無線電視劇[射鵰英雄傳之東邪西毒]插曲)",
+  "candidate_title": "肯去承擔愛(無線電視劇[射鵰英雄傳之東邪西毒]插曲)",
+  "candidate_singer": "甄妮",
+  "query": "肯去承擔愛 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (肯去承擔愛 ~ 肯去承擔愛)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

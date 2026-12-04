@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0016",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=OK2Cc37z0Is",
+  "retrieved_at": "2026-12-04T08:56:31+00:00",
+  "sha256": "4541c1a06420c120f9199230241c88625e065f46ffeb194f188741a4c9f6652b",
+  "page_title": "黄子华《黛玉葬花》",
+  "candidate_title": "黄子华《黛玉葬花》",
+  "candidate_singer": "",
+  "query": "黛玉葬花 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: YRDFZ. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (黄子华《黛玉葬花》 ~ 黛玉葬花)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "YRDFZ"
+}

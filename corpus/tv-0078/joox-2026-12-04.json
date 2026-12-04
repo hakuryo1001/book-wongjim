@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0078",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/Bp70fEs4c+d0rkxXFv9IKQ==",
+  "retrieved_at": "2026-12-04T09:32:43+00:00",
+  "sha256": "82d2bb6c68bb18199c4bc03f41b9f1c817d7855c751cc11822617ebd5b3e97b1",
+  "page_title": "快樂自由歌 (完整版)",
+  "candidate_title": "快樂自由歌 (完整版)",
+  "candidate_singer": "深圳趙海燕",
+  "query": "快樂自由歌 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (快樂自由歌 ~ 快樂自由歌)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

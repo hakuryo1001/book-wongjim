@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0110",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=Wo4YkrniFnQ",
+  "retrieved_at": "2026-12-04T09:02:18+00:00",
+  "sha256": "2fcdfa7cb37c897bc54bbd6fd35762b39d349008ee59a240594df5530196e733",
+  "page_title": "梅艷芳 Anita Mui - 不信愛有罪 (Official Audio)",
+  "candidate_title": "梅艷芳 Anita Mui - 不信愛有罪 (Official Audio)",
+  "candidate_singer": "",
+  "query": "不信愛有罪 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 華星唱片 Capital Artists Official Channel. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (梅艷芳 Anita Mui - 不信愛有罪 (Official Audio) ~ 不信愛有罪)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "華星唱片 Capital Artists Official Channel"
+}

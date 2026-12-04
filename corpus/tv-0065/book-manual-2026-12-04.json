@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0065",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0065",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "8a92b2b080b2b271c030d206bcda822165394031a72c17ad39c5ec0f8ac20696",
+  "page_title": "愛在心內暖",
+  "candidate_title": "愛在心內暖",
+  "candidate_singer": "",
+  "query": "愛在心內暖",
+  "text": "合：百花笑　春光展\n男：綠柳飄　青春見\n女：與君共　覓芳華\n合：啊　趁住春日暖\n\n合：兩心印　雙手牽\n女：共並肩　心不變\n男：我此後　萬種情\n合：啊　愛在心內暖\n\n女：人間春到\n男：趁得春色好\n女：好團圓\n男：留下百般愛戀\n女：願你真\n男：心不變\n女：心憐惜\n合：將癡心盡獻\n\n合：你一笑　春光顯\n男：像百花　惹我憐\n女：我心內　萬種情\n合：啊　愛在心內暖\n\n男：人間春到\n女：趁得春色好\n男：好團圓\n女：留下百般愛戀\n男：願你真\n女：心不變\n男：心憐惜\n合：將癡心盡獻\n\n合：啊　愛在心內暖",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (愛在心內暖 ~ 愛在心內暖)"
+  ]
+}

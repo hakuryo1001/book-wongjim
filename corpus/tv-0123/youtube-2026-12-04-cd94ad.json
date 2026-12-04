@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0123",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=HA8MhlPUvT8",
+  "retrieved_at": "2026-12-04T09:03:05+00:00",
+  "sha256": "ee808ee70b27457a359d29cf4a1ecd3f4eaee73eeca82c7038edaca906c5f9b4",
+  "page_title": "鄭少秋( 八陣圖)亞洲電視劇-1985(諸葛亮)主題曲",
+  "candidate_title": "鄭少秋( 八陣圖)亞洲電視劇-1985(諸葛亮)主題曲",
+  "candidate_singer": "",
+  "query": "八陣圖 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: Tiger Keung 制作樂園. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (鄭少秋( 八陣圖)亞洲電視劇-1985(諸葛亮)主題曲 ~ 八陣圖)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Tiger Keung 制作樂園"
+}

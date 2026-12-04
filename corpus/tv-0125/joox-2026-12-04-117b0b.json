@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0125",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/cXCe5ffGSdTm1yBB+3QaLQ==",
+  "retrieved_at": "2026-12-04T09:34:08+00:00",
+  "sha256": "117b0b77386dcc4f2fc68bed503dcc142044afca4900c421190684a03cf85677",
+  "page_title": "留下我美夢 (cover: 甄妮) (完整版)",
+  "candidate_title": "留下我美夢 (cover: 甄妮) (完整版)",
+  "candidate_singer": "羚茵",
+  "query": "留下我美夢 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (留下我美夢 ~ 留下我美夢)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

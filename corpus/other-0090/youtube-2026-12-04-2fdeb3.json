@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0090",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=0e5qd2eaKjQ",
+  "retrieved_at": "2026-12-04T09:24:43+00:00",
+  "sha256": "b1d8bc2f8c931debcecba11247f388ef5ab92e9a98394f67ccaf7f98fd586ffe",
+  "page_title": "金曲重溫: 鄧藹霖 譜一首愛的歌 1981 4K Remastered",
+  "candidate_title": "金曲重溫: 鄧藹霖 譜一首愛的歌 1981 4K Remastered",
+  "candidate_singer": "",
+  "query": "譜一首愛的歌 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: 金曲重溫 Golden songs. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (金曲重溫: 鄧藹霖 譜一首愛的歌 1981 4K Remastered ~ 譜一首愛的歌)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "金曲重溫 Golden songs"
+}

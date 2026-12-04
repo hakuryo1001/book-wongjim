@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0079",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/p3AlvmCBmkzhBSoewNx2LQ==",
+  "retrieved_at": "2026-12-04T09:32:44+00:00",
+  "sha256": "3e897901327ff1d46c8fcc082ac6312e642e0143c16b7f20b01835fa46f48663",
+  "page_title": "富貴榮華",
+  "candidate_title": "富貴榮華",
+  "candidate_singer": "鄭少秋",
+  "query": "富貴榮華 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (富貴榮華 ~ 富貴榮華)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

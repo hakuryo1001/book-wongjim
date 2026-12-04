@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0101",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/T7CXZEMTv5sNBkdV3GsReQ==",
+  "retrieved_at": "2026-12-04T09:39:17+00:00",
+  "sha256": "c47c3e81da853198c4b4d8f3edffd5533ca188cccd8567390a2ecc1d8a49a0ab",
+  "page_title": "人間道",
+  "candidate_title": "人間道",
+  "candidate_singer": "張學友",
+  "query": "人間道 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (人間道 ~ 人間道)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

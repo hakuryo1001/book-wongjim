@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0135",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=KGF9xZ_pCA4",
+  "retrieved_at": "2026-12-04T09:18:30+00:00",
+  "sha256": "1e7da9fbc72d63ee93784c720e177efe1617f64edcee032c9bf3299a970c0ba7",
+  "page_title": "莫呼洛迦 (粵語版插曲)",
+  "candidate_title": "莫呼洛迦 (粵語版插曲)",
+  "candidate_singer": "",
+  "query": "莫呼洛迦 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: Winnie Hsin - Topic. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (莫呼洛迦 ~ 莫呼洛迦)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Winnie Hsin - Topic"
+}

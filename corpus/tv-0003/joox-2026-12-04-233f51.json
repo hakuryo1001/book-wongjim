@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0003",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/Mb_cK8RWMecrLvtjpnFonQ==",
+  "retrieved_at": "2026-12-04T09:30:32+00:00",
+  "sha256": "233f51c4b674863f5bc60304cf2462d7bf987644d0809d49fe29bdb752804725",
+  "page_title": "花含笑 (完整版)",
+  "candidate_title": "花含笑 (完整版)",
+  "candidate_singer": "星星海晴天631",
+  "query": "花含笑 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (花含笑 ~ 花含笑)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

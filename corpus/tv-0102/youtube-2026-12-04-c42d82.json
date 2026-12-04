@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0102",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=l_ovOA8CRpY",
+  "retrieved_at": "2026-12-04T09:01:45+00:00",
+  "sha256": "8915f62bda2dfb134f2515c0511d8763abe4187c6e34051f0c2f20224fc77479",
+  "page_title": "碧海青天 - 關正傑",
+  "candidate_title": "碧海青天 - 關正傑",
+  "candidate_singer": "",
+  "query": "碧海青天 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: rodney2marsh. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (碧海青天 ~ 碧海青天)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "rodney2marsh"
+}

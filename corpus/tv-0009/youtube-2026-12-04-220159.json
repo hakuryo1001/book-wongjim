@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0009",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=dPVLJ9t1WsQ",
+  "retrieved_at": "2026-12-04T08:56:07+00:00",
+  "sha256": "52593b9237fc52beae246fec20b6951b60a815b026f829b675851fe3c19b2645",
+  "page_title": "射鵰英雄傳 1983 甄妮，羅文 合唱特輯（内附歌詞）鐵血丹心；一生有意義；世間始終你好；桃花開",
+  "candidate_title": "射鵰英雄傳 1983 甄妮，羅文 合唱特輯（内附歌詞）鐵血丹心；一生有意義；世間始終你好；桃花開",
+  "candidate_singer": "",
+  "query": "射鵰英雄傳 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (射鵰英雄傳 1983 甄妮，羅文 合唱特輯（内附歌詞）鐵血丹心；一生有意義；世間始終你好；桃花開 ~ 射鵰英雄傳)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

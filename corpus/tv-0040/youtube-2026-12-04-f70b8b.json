@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0040",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=8MC4BCJR6k8",
+  "retrieved_at": "2026-12-04T08:57:58+00:00",
+  "sha256": "f2ddeebd59455a8cbbfd3cb81e20a9a4a21814a225f00012f0de32e16903699b",
+  "page_title": "親情 潘秀瓊版 翡翠劇場 1980  顧嘉煇作曲、黃霑填詞",
+  "candidate_title": "親情 潘秀瓊版 翡翠劇場 1980  顧嘉煇作曲、黃霑填詞",
+  "candidate_singer": "",
+  "query": "親情 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 忘了!忘不了. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (親情 潘秀瓊版 翡翠劇場 1980 顧嘉煇作曲、黃霑填詞 ~ 親情)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "忘了!忘不了"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0101",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/7HOQ+3o0MUQf1DZTfIhPrw==",
+  "retrieved_at": "2026-12-04T09:44:13+00:00",
+  "sha256": "cbe201579ae012e1f9a6fa694488e49a5ba0b29fdb929ce23b4c949a1c87f3d0",
+  "page_title": "七彩世界",
+  "candidate_title": "七彩世界",
+  "candidate_singer": "盧業瑂",
+  "query": "七彩世界 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (七彩世界 ~ 七彩世界)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

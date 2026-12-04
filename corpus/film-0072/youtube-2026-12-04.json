@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0072",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=ckn2WEHRvJY",
+  "retrieved_at": "2026-12-04T09:15:02+00:00",
+  "sha256": "c15f3a79efabb461799ab016316f8781b7ff224bd9f742c73f4ab123b4c72fe6",
+  "page_title": "梅姐義助霑叔 因甄妮辭演 1985電影.歌舞昇平.插曲《別離的無奈》 詞.黃霑 曲.林慕德 唱.梅艷芳",
+  "candidate_title": "梅姐義助霑叔 因甄妮辭演 1985電影.歌舞昇平.插曲《別離的無奈》 詞.黃霑 曲.林慕德 唱.梅艷芳",
+  "candidate_singer": "",
+  "query": "別離的無奈 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 忘了!忘不了. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (梅姐義助霑叔 因甄妮辭演 1985電影.歌舞昇平.插曲《別離的無奈》 詞.黃霑 曲.林慕德 唱.梅艷芳 ~ 別離的無奈)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "忘了!忘不了"
+}

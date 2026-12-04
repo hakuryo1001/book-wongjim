@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0062",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/Jc_nidUVgokazkRSB9pMeA==",
+  "retrieved_at": "2026-12-04T09:38:05+00:00",
+  "sha256": "c48f37fe1c2dfb2e5ae5f45d96292e48248c7a8e2bb845bba8d21083a76c28b4",
+  "page_title": "情(是永願著迷)",
+  "candidate_title": "情(是永願著迷)",
+  "candidate_singer": "譚詠麟",
+  "query": "情 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (情 ~ 情)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

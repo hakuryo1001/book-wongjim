@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0092",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0092",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "3d2509e5b76f85f0a5ea2a776bc191c8de826c5c32c9040ca20e59289a137f8b",
+  "page_title": "勇敢的中國人",
+  "candidate_title": "勇敢的中國人",
+  "candidate_singer": "",
+  "query": "勇敢的中國人",
+  "text": "＊令我錦繡故鄉色變\n令我驕美翠湖含恨\n望向中國國土　此際浩氣在騰\n誓要將我苦難　化為悲憤\n\n做個勇敢中國人\n熱血決拋　抵抗敵人\n我萬眾一心　那懼怕艱辛\n衝開黑暗\n\n做個勇敢中國人\n熱血喚醒中國魂\n我萬眾一心　那懼怕犧牲\n衝開黑暗＊",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (勇敢的中國人 ~ 勇敢的中國人)"
+  ]
+}

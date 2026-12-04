@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0024",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=5277679",
+  "retrieved_at": "2026-12-04T09:53:52+00:00",
+  "sha256": "3d0926b56709f49fc3dc5c9b3b5039943bdecc057a6923395876bd619b790800",
+  "page_title": "今天我非常寂寞",
+  "candidate_title": "今天我非常寂寞",
+  "candidate_singer": "温拿乐队",
+  "query": "今天我滿懷寂寞 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (今天我非常寂寞 ~ 今天我非常寂寞)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

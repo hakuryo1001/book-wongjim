@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0016",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=RBcP9e7P7fc",
+  "retrieved_at": "2026-12-04T09:20:41+00:00",
+  "sha256": "306508a3e80727cf2481d1a04b0a37e76877cfc9205e6412530043fddb6971e6",
+  "page_title": "好彩又到 Sunday : 鄭君綿",
+  "candidate_title": "好彩又到 Sunday : 鄭君綿",
+  "candidate_singer": "",
+  "query": "好彩又到Sunday 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: Brother Wong. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (好彩又到 Sunday : 鄭君綿 ~ 好彩又到Sunday)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Brother Wong"
+}

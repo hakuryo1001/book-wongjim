@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0103",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/ti99vmNlhQL8Ke9ptEH2Fw==",
+  "retrieved_at": "2026-12-04T09:33:28+00:00",
+  "sha256": "f37bc3b4da2ab26c2d763278c09ba232f8ca0f2a137ca64faa1db777f4da1172",
+  "page_title": "織個幽夢",
+  "candidate_title": "織個幽夢",
+  "candidate_singer": "關正傑",
+  "query": "織個幽夢 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (織個幽夢 ~ 織個幽夢)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

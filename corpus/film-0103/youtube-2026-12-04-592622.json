@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0103",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=Jrg5eG344yw",
+  "retrieved_at": "2026-12-04T09:16:53+00:00",
+  "sha256": "812e0605af6cb42b4815539a490b4e0ca760ca8e446b1684a2b4b80ea75597dd",
+  "page_title": "十里平湖si li pin hu双语版V2 China music",
+  "candidate_title": "十里平湖si li pin hu双语版V2 China music",
+  "candidate_singer": "",
+  "query": "十里平湖 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: V2 China movie. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (十里平湖si li pin hu双语版V2 China music ~ 十里平湖)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "V2 China movie"
+}

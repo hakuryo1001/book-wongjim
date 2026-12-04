@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0169",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/Gg8y8Rcs6jP0Js4d8qJd+w==",
+  "retrieved_at": "2026-12-04T09:41:19+00:00",
+  "sha256": "df10f945cde75b18f94cf9d80a76aa4fa3f6f67354a1848fdbe8166c92ab12ea",
+  "page_title": "尖沙咀的日日情人節",
+  "candidate_title": "尖沙咀的日日情人節",
+  "candidate_singer": "龍華欽",
+  "query": "日日情人節 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (尖沙咀的日日情人節 ~ 日日情人節)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

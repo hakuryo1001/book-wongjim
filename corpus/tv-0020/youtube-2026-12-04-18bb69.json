@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0020",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=GL2ksyR41rE",
+  "retrieved_at": "2026-12-04T08:56:42+00:00",
+  "sha256": "01978aa6d6b0bcc2a44c8a277d75837e8a43563bf6ba5f9b6cbde0c648cbc588",
+  "page_title": "羅文 - 星光的加冕    周海媚等歌手演唱「浪淘沙」",
+  "candidate_title": "羅文 - 星光的加冕    周海媚等歌手演唱「浪淘沙」",
+  "candidate_singer": "",
+  "query": "浪淘沙 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: 周海媚 光影留情 Miss you Forever Chow Hoi Mei. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (羅文 - 星光的加冕 周海媚等歌手演唱「浪淘沙」 ~ 浪淘沙)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "周海媚 光影留情 Miss you Forever Chow Hoi Mei"
+}

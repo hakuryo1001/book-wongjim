@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0040",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=uCVbFqJVXQE",
+  "retrieved_at": "2026-12-04T09:13:20+00:00",
+  "sha256": "47a2485c6375017fefb45af69a41eec5f658c8a49083d1370e8fb24c8a8c63ec",
+  "page_title": "湯莉玲【心上的圍牆 1979】(歌詞MV)(1080p)(作曲：顧嘉煇)(填詞：黃霑)電影《牆內牆外》主題曲",
+  "candidate_title": "湯莉玲【心上的圍牆 1979】(歌詞MV)(1080p)(作曲：顧嘉煇)(填詞：黃霑)電影《牆內牆外》主題曲",
+  "candidate_singer": "",
+  "query": "心上的圍牆 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: 沿途有你 2. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (湯莉玲【心上的圍牆 1979】(歌詞MV)(1080p)(作曲：顧嘉煇)(填詞：黃霑)電影《牆內牆外》主題曲 ~ 心上的圍牆)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "沿途有你 2"
+}

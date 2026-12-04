@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0208",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=MtcSEBQkq6k",
+  "retrieved_at": "2026-12-04T09:29:58+00:00",
+  "sha256": "43a5371c8a6dd0189a5ace7b16ad1b6cf24e89341264801c99e925cdc3fa2d09",
+  "page_title": "譚詠麟 Alan Tam - 是這一個家",
+  "candidate_title": "譚詠麟 Alan Tam - 是這一個家",
+  "candidate_singer": "",
+  "query": "是這一個家 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: Nabila Chu 朱比拉. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (譚詠麟 Alan Tam - 是這一個家 ~ 是這一個家)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Nabila Chu 朱比拉"
+}

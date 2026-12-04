@@ -1,0 +1,23 @@
+{
+  "song_id": "tv-0123",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/eb2F60BipX1aetWxK_tYAA==",
+  "retrieved_at": "2026-12-04T09:34:04+00:00",
+  "sha256": "202b7ed30ed49165a731b7c53af6243094a836c828a8a1ab142d966567ad035a",
+  "page_title": "八陣圖 (完整版)",
+  "candidate_title": "八陣圖 (完整版)",
+  "candidate_singer": "吞字怪",
+  "query": "八陣圖 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (八陣圖 ~ 八陣圖)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

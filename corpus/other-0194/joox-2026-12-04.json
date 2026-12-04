@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0194",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/PBnYcp5GuPPfGKCxbnBqug==",
+  "retrieved_at": "2026-12-04T09:47:00+00:00",
+  "sha256": "e5ed867b02111e3badd9dee0f9886d24ef645854b543dd54c5907ea61066690c",
+  "page_title": "讓我做我",
+  "candidate_title": "讓我做我",
+  "candidate_singer": "何家勁",
+  "query": "讓我做我 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (讓我做我 ~ 讓我做我)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

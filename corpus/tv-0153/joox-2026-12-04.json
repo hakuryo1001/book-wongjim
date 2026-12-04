@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0153",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/mtPBkcwKWMGoZVbU4FPERw==",
+  "retrieved_at": "2026-12-04T09:35:00+00:00",
+  "sha256": "171fc6d72fdae66cfc5774fb86896f4b642c0904730d1413a9bfcdd9ebd609a6",
+  "page_title": "人生一切一身擔 (無線電視劇 \"鐵膽樑寬\" 主題曲)",
+  "candidate_title": "人生一切一身擔 (無線電視劇 \"鐵膽樑寬\" 主題曲)",
+  "candidate_singer": "李克勤",
+  "query": "人生一切一身擔 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (人生一切一身擔 ~ 人生一切一身擔)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0155",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/ouvem29OfR0Ql1gbbvJg9w==",
+  "retrieved_at": "2026-12-04T09:35:06+00:00",
+  "sha256": "c6145c01e7d44274830403d25b425ffecbd6141fac40fbef12a603953c0da8ff",
+  "page_title": "浪蕩江山",
+  "candidate_title": "浪蕩江山",
+  "candidate_singer": "鄭少秋",
+  "query": "浪蕩江山 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (浪蕩江山 ~ 浪蕩江山)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

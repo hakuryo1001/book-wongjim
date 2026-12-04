@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0089",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/u3TYu8beTmVmXwY4NgH34w==",
+  "retrieved_at": "2026-12-04T09:33:02+00:00",
+  "sha256": "12a7dabcbadf2091fcb3b510b444e264e321764100bb21c764cecdb7b87ae84b",
+  "page_title": "今晚夜 (Live)",
+  "candidate_title": "今晚夜 (Live)",
+  "candidate_singer": "陳潔靈",
+  "query": "今晚夜 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (今晚夜 ~ 今晚夜)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

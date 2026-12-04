@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0039",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0039",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "97cf14540b554d6deb510cb172beede162f441c7de92653a12d8bdeca4eb2320",
+  "page_title": "上海灘",
+  "candidate_title": "上海灘",
+  "candidate_singer": "",
+  "query": "上海灘",
+  "text": "浪奔 浪流 萬里滔滔江水永不休\n淘盡了 世間事 混作滔滔一片潮流\n是喜 是愁 浪裡分不清歡笑悲憂\n成功 失敗 浪裡看不出有未有\n\n愛你恨你 問君知否 似大江一發不收\n轉千灣 轉千灘 亦未平復此中爭鬥\n又有喜 又有愁 就算分不清歡笑悲憂\n仍願翻 百千浪 在我心中起伏夠\n\n愛你恨你 問君知否 似大江一發不收\n轉千灣 轉千灘 亦未平復此中爭鬥\n又有喜 又有愁 浪裡就算分不清歡笑悲憂\n仍願翻 百千浪 在我心中起伏夠\n仍願翻 百千浪 在我心中起伏夠",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (上海灘 ~ 上海灘)"
+  ]
+}

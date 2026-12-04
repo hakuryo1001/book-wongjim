@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0095",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=cHGslFmkiMs",
+  "retrieved_at": "2026-12-04T09:16:20+00:00",
+  "sha256": "a8f6601a78f7a9dfd78866ca3196b059a7aa335eaa920399451050cffc5e9939",
+  "page_title": "黃霑傳世電影金曲（2）（歌詞字幕按CC）長路漫漫伴你闖– 林子祥；倩女幽魂 – 張國榮；焚心以火 – 葉蒨文；道 – 黃霑",
+  "candidate_title": "黃霑傳世電影金曲（2）（歌詞字幕按CC）長路漫漫伴你闖– 林子祥；倩女幽魂 – 張國榮；焚心以火 – 葉蒨文；道 – 黃霑",
+  "candidate_singer": "",
+  "query": "焚心以火 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 真愛音樂Music-Love-Peace-Joy. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (黃霑傳世電影金曲（2）（歌詞字幕按CC）長路漫漫伴你闖– 林子祥；倩女幽魂 – 張國榮；焚心以火 – 葉蒨文；道 – 黃霑 ~ 焚心以火)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "真愛音樂Music-Love-Peace-Joy"
+}

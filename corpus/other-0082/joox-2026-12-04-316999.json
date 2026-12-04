@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0082",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/oYhWYVgNy08JsqmuamcpnA==",
+  "retrieved_at": "2026-12-04T09:43:42+00:00",
+  "sha256": "3169998761732518c155ad1ea98f1fdbfc22d7d4192b2527a99c76cba0859f65",
+  "page_title": "忘情不願愛",
+  "candidate_title": "忘情不願愛",
+  "candidate_singer": "薰妮",
+  "query": "忘情不願愛 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (忘情不願愛 ~ 忘情不願愛)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

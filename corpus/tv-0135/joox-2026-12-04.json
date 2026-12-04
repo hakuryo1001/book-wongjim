@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0135",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/p04PfKUG5U38jmCA3_Uyyg==",
+  "retrieved_at": "2026-12-04T09:34:25+00:00",
+  "sha256": "905da6ac9637a248f04181b71136382ee16dd84c4c8989345aca984ef6ee838d",
+  "page_title": "少年心",
+  "candidate_title": "少年心",
+  "candidate_singer": "關正傑",
+  "query": "少年心 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (少年心 ~ 少年心)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

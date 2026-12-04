@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0152",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/iiYIPaZa_foUqg4sDu_SjA==",
+  "retrieved_at": "2026-12-04T09:34:58+00:00",
+  "sha256": "b4438970a10694d462852eddbc9dfa7aae1c38aa18b2edeffb85efbd2620aada",
+  "page_title": "絕世絕招 (Single Version)",
+  "candidate_title": "絕世絕招 (Single Version)",
+  "candidate_singer": "張智霖",
+  "query": "絕世絕招 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (絕世絕招 ~ 絕世絕招)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

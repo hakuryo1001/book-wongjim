@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0185",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/EZ6NjwukWZxdiOSvz_NDuw==",
+  "retrieved_at": "2026-12-04T09:36:01+00:00",
+  "sha256": "c69f4e0f2148f3a46a900896f27c4cfb99f82a5174e7f2013076d81e78c2a40f",
+  "page_title": "霓裳羽衣",
+  "candidate_title": "霓裳羽衣",
+  "candidate_singer": "李蕙敏",
+  "query": "霓裳羽衣 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (霓裳羽衣 ~ 霓裳羽衣)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

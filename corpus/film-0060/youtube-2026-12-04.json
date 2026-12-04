@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0060",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=Dcj7w4EhqsI",
+  "retrieved_at": "2026-12-04T09:14:24+00:00",
+  "sha256": "9fd11e4bba7798472bd408fad887ad404bed29330a26495a6323c16f3c2f3047",
+  "page_title": "【無出碟(華星)】呂方 - 酒不醉人自醉 (國) (電影《霹靂情》國語版插曲) (1985)",
+  "candidate_title": "【無出碟(華星)】呂方 - 酒不醉人自醉 (國) (電影《霹靂情》國語版插曲) (1985)",
+  "candidate_singer": "",
+  "query": "酒不醉人自醉 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: CapitalArtistsFAN 華星無出碟歌曲記錄. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (【無出碟(華星)】呂方 - 酒不醉人自醉 (國) (電影《霹靂情》國語版插曲) (1985) ~ 酒不醉人自醉)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "CapitalArtistsFAN 華星無出碟歌曲記錄"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0107",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/+9BD5JRHJOAfaVFNbjiabQ==",
+  "retrieved_at": "2026-12-04T09:44:24+00:00",
+  "sha256": "065f4c3e8fe46492b14a5622951fa983546fc847ce200c06ab3cfda799c675ff",
+  "page_title": "有誰知我此時情",
+  "candidate_title": "有誰知我此時情",
+  "candidate_singer": "鄧麗君",
+  "query": "有誰知我此時情 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (有誰知我此時情 ~ 有誰知我此時情)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

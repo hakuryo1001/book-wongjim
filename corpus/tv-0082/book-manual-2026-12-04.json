@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0082",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0082",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "7b57da982e8b605901124d28cd66227d0d3b9a00d0adf9ec9d0817e5188bb53d",
+  "page_title": "付上千萬倍",
+  "candidate_title": "付上千萬倍",
+  "candidate_singer": "",
+  "query": "付上千萬倍",
+  "text": "為你生也為你死 未怕苦也全不悔\n我此生甘願 呈奉每點愛 繫著同心珮\n為你歡也為你喜 為你悲也無一點悔\n那管百般淚 和著百般愛 誓不忍相背\n\n為得心裡半回蜜 就肯飲千盅苦\n為得你情與義 願付上千千萬倍\n學那春蠶吐心絲 自縛繭追隨君背\n掬盡我生命 來換你的愛 盡此生都不悔\n\n\n為得心裡半回蜜 就肯飲千盅苦\n為得你情與義 願付上千千萬倍\n學那春蠶吐心絲 自縛繭追隨君背\n掬盡我生命 來換你的愛 盡此生都不悔",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (付上千萬倍 ~ 付上千萬倍)"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "song_id": "film-0059",
+  "source": "wikipedia",
+  "kind": "locator",
+  "url": "https://zh.wikipedia.org/wiki/%E5%82%BE%E5%9C%8B%E5%82%BE%E5%9F%8E",
+  "retrieved_at": "2026-12-04T08:47:13+00:00",
+  "sha256": "bc071cfb0ff96bf0f0b6b0b04dc0ed37b5013fc77ac80e6adf483d524f5328f4",
+  "page_title": "傾國傾城",
+  "candidate_title": "傾國傾城",
+  "candidate_singer": "",
+  "query": "傾國傾城",
+  "text": null,
+  "status_code": 200,
+  "note": "Locator only. The article body was not stored. Wikipedia's Action API is disallowed by robots.txt, so this is an article-title lookup.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (傾國傾城 ~ 傾國傾城)"
+  ]
+}

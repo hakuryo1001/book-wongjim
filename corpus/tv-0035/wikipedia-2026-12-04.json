@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0035",
+  "source": "wikipedia",
+  "kind": "locator",
+  "url": "https://zh.wikipedia.org/wiki/%E7%8D%85%E5%AD%90%E5%B1%B1%E4%B8%8B",
+  "retrieved_at": "2026-12-04T08:26:58+00:00",
+  "sha256": "49763f695e25d4be595e17d54acf6ab76f39f0410569492758ecdf0c65c0b0ea",
+  "page_title": "獅子山下",
+  "candidate_title": "獅子山下",
+  "candidate_singer": "",
+  "query": "獅子山下",
+  "text": null,
+  "status_code": 200,
+  "note": "Locator only. The article body was not stored. Wikipedia's Action API is disallowed by robots.txt, so this is an article-title lookup.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (獅子山下 ~ 獅子山下)"
+  ]
+}

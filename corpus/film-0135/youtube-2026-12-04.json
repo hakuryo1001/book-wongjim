@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0135",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=EIDFL0hLJ2Y",
+  "retrieved_at": "2026-12-04T09:18:30+00:00",
+  "sha256": "30c7bb8e035b47f9abe71e0b52aa1794ddd05e15e31a8ef37a8e9af207076753",
+  "page_title": "黄霑.曲+詞 粤語版《莫呼洛迦》(佛教天龍八部之一) 1993 青蛇 插曲 辛曉琪.唱 編曲.雷頌德",
+  "candidate_title": "黄霑.曲+詞 粤語版《莫呼洛迦》(佛教天龍八部之一) 1993 青蛇 插曲 辛曉琪.唱 編曲.雷頌德",
+  "candidate_singer": "",
+  "query": "莫呼洛迦 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 忘了!忘不了. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (黄霑.曲+詞 粤語版《莫呼洛迦》(佛教天龍八部之一) 1993 青蛇 插曲 辛曉琪.唱 編曲.雷頌德 ~ 莫呼洛迦)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "忘了!忘不了"
+}

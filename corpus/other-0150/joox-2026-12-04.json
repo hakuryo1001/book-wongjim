@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0150",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/ZkS5jYFoDSS4w17_qEZyKA==",
+  "retrieved_at": "2026-12-04T09:45:41+00:00",
+  "sha256": "9dc86b58f7923e8ba087dfa2dd42a5326f6b46a7213dabedf206cab03e852d67",
+  "page_title": "心的深秋",
+  "candidate_title": "心的深秋",
+  "candidate_singer": "柳影虹",
+  "query": "心的深秋 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (心的深秋 ~ 心的深秋)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

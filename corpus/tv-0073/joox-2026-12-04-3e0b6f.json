@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0073",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/V9vjBA45kOF1Xfu9Waj2hw==",
+  "retrieved_at": "2026-12-04T09:32:34+00:00",
+  "sha256": "3e0b6f6f48fabafeca0e1241fe79a89bad9875ba9c0aa610f2bcbad4ca5c4ae7",
+  "page_title": "楊門女將 (完整版)",
+  "candidate_title": "楊門女將 (完整版)",
+  "candidate_singer": "刘从敬",
+  "query": "楊門女將 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (楊門女將 ~ 楊門女將)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

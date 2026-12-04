@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0081",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/S5q6FfO_uMP4uXJ_kGXDwA==",
+  "retrieved_at": "2026-12-04T09:43:41+00:00",
+  "sha256": "15e6257f1da3c509ad654bbd310a5545d841cbae864c2408518b04818e1cc8bb",
+  "page_title": "明明是相戀",
+  "candidate_title": "明明是相戀",
+  "candidate_singer": "林韻喬",
+  "query": "明明是 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (明明是相戀 ~ 明明是)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

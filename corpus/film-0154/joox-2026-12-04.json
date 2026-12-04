@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0154",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/9XMWTAnvTrdFihPOBrEsQw==",
+  "retrieved_at": "2026-12-04T09:40:53+00:00",
+  "sha256": "629c94e6f94696a0186403103a4781afc6f98b377ffa20462f89be3d5987303b",
+  "page_title": "粒粒皆辛苦",
+  "candidate_title": "粒粒皆辛苦",
+  "candidate_singer": "農夫",
+  "query": "粒粒皆辛苦 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (粒粒皆辛苦 ~ 粒粒皆辛苦)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

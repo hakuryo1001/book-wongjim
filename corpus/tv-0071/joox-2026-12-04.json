@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0071",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/1Td5pPhP0lbTGe7e_j9kXw==",
+  "retrieved_at": "2026-12-04T09:32:31+00:00",
+  "sha256": "da99c71e273f3eb7888e65293d19807d667718729e1eaebfee9b813c3c548407",
+  "page_title": "未了情",
+  "candidate_title": "未了情",
+  "candidate_singer": "羅文",
+  "query": "未了情 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (未了情 ~ 未了情)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

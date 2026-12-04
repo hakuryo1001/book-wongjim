@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0107",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/e5hn_I+FLdENIMKFwnlcsw==",
+  "retrieved_at": "2026-12-04T09:33:36+00:00",
+  "sha256": "56c26b6feb4fa14caa9b343629942f8bfbd17bbe3b390c379879741fd046d68d",
+  "page_title": "世間始終你好 (無線電視劇[射鵰英雄傳]主題曲)",
+  "candidate_title": "世間始終你好 (無線電視劇[射鵰英雄傳]主題曲)",
+  "candidate_singer": "甄妮",
+  "query": "世間始終你好 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (世間始終你好 ~ 世間始終你好)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

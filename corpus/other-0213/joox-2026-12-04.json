@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0213",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/uKV1l38PMKQqiMC8fdJT4Q==",
+  "retrieved_at": "2026-12-04T09:47:32+00:00",
+  "sha256": "6641d9f062bc7a058a8681657de4135e709e9024fb1a7b09e97527d78921e0a6",
+  "page_title": "握手",
+  "candidate_title": "握手",
+  "candidate_singer": "陳慧嫻",
+  "query": "握手 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (握手 ~ 握手)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

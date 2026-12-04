@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0136",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=7qQqY05U3FE",
+  "retrieved_at": "2026-12-04T09:18:34+00:00",
+  "sha256": "aa6b1eba08c2c27897238aee0d90f40fe746d27af5fd8f1dc3bf8c4c7d13b79e",
+  "page_title": "羅文 - 人生如此",
+  "candidate_title": "羅文 - 人生如此",
+  "candidate_singer": "",
+  "query": "人生如此 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: koalaed1650. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (羅文 - 人生如此 ~ 人生如此)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "koalaed1650"
+}

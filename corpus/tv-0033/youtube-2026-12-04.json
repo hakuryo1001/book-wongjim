@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0033",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=_E_fvcb9s-8",
+  "retrieved_at": "2026-12-04T08:57:29+00:00",
+  "sha256": "b0ce9b2c7949561d1976823223eb6dfe05f0a1af318a9eacf25c6c28b41e6ea6",
+  "page_title": "月光像姐兒 1979 絕代雙驕.插曲 詞.黃霑 曲.顧嘉煇 唱.汪明荃",
+  "candidate_title": "月光像姐兒 1979 絕代雙驕.插曲 詞.黃霑 曲.顧嘉煇 唱.汪明荃",
+  "candidate_singer": "",
+  "query": "月光像姐兒 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 忘了!忘不了. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (月光像姐兒 1979 絕代雙驕.插曲 詞.黃霑 曲.顧嘉煇 唱.汪明荃 ~ 月光像姐兒)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "忘了!忘不了"
+}

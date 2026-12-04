@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0081",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/zBkKhJui51blA6kNrZqcBw==",
+  "retrieved_at": "2026-12-04T09:38:42+00:00",
+  "sha256": "e42af70a6d72f69c674c4084c2c35a91a42f923787435e77fa2c7cea0dcf9b54",
+  "page_title": "黎明不要來",
+  "candidate_title": "黎明不要來",
+  "candidate_singer": "羅文",
+  "query": "黎明不要來 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (黎明不要來 ~ 黎明不要來)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

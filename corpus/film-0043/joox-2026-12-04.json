@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0043",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/W1hbfbNPl399pLenITEyFg==",
+  "retrieved_at": "2026-12-04T09:37:31+00:00",
+  "sha256": "b1dd9ea73d72777a6b865c4836059bf9880b35f91d2191fd8bc0c9480f7b3313",
+  "page_title": "Do Re Me -電影《123》主題曲",
+  "candidate_title": "Do Re Me -電影《123》主題曲",
+  "candidate_singer": "辛尼哥哥",
+  "query": "Do Re Me 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (Do Re Me ~ Do Re Me)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

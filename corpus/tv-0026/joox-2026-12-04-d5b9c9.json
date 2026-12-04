@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0026",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/hzAAr2pP30VALGgO+padDw==",
+  "retrieved_at": "2026-12-04T09:31:12+00:00",
+  "sha256": "d5b9c901624220a6ebeef1cfc443739d8dc129a481645f9ff8566c17c1eb7aba",
+  "page_title": "鱷魚淚",
+  "candidate_title": "鱷魚淚",
+  "candidate_singer": "呂珊",
+  "query": "鱷魚淚 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (鱷魚淚 ~ 鱷魚淚)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

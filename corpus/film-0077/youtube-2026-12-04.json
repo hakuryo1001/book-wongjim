@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0077",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=cYo047rraQw",
+  "retrieved_at": "2026-12-04T09:15:14+00:00",
+  "sha256": "2c51c3116ed954e9d61ca25ea120444b72ee554fc7bed853cd9c78ae25db2ca6",
+  "page_title": "當年情 | 電影《英雄本色》主題曲  | 張國榮 Leslie Cheung | Official Music Video |  曲：顧嘉煇 | 詞：黃霑",
+  "candidate_title": "當年情 | 電影《英雄本色》主題曲  | 張國榮 Leslie Cheung | Official Music Video |  曲：顧嘉煇 | 詞：黃霑",
+  "candidate_singer": "",
+  "query": "當年情 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 華星唱片 Capital Artists Official Channel. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (當年情 ~ 當年情)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "華星唱片 Capital Artists Official Channel"
+}

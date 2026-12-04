@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0109",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/LroHt1EqC6wf2cjPEmJTyw==",
+  "retrieved_at": "2026-12-04T09:44:28+00:00",
+  "sha256": "326c10b266cfe0a4bb3900978d0ae5eaebda2e819d735fca60b0e38a785a7687",
+  "page_title": "遇見舊情人 (港風女聲版)",
+  "candidate_title": "遇見舊情人 (港風女聲版)",
+  "candidate_singer": "嘉欣",
+  "query": "遇見舊情人 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (遇見舊情人 ~ 遇見舊情人)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

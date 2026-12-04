@@ -1,0 +1,23 @@
+{
+  "song_id": "other-0214",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/B1jFTnW9I14IRsSLmEaJrQ==",
+  "retrieved_at": "2026-12-04T09:47:34+00:00",
+  "sha256": "8665833a76b9f1467b963afb23fe6395c0e6299350429702c98efe44508c71c5",
+  "page_title": "我就是你的",
+  "candidate_title": "我就是你的",
+  "candidate_singer": "金元萱",
+  "query": "我就是你的 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (我就是你的 ~ 我就是你的)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0129",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=fEwpF-7SskE",
+  "retrieved_at": "2026-12-04T09:18:09+00:00",
+  "sha256": "aa03553452ad862fa7bbdc76462aeaa73bf47fcbedc862f6e33f398e9275b7d3",
+  "page_title": "《只記今朝笑》呂珊.唱 詞+曲.黃霑 1992 笑傲江湖 東方不敗 演.林青霞 李連傑",
+  "candidate_title": "《只記今朝笑》呂珊.唱 詞+曲.黃霑 1992 笑傲江湖 東方不敗 演.林青霞 李連傑",
+  "candidate_singer": "",
+  "query": "只記今朝笑 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 忘了!忘不了. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (《只記今朝笑》呂珊.唱 詞+曲.黃霑 1992 笑傲江湖 東方不敗 演.林青霞 李連傑 ~ 只記今朝笑)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "忘了!忘不了"
+}

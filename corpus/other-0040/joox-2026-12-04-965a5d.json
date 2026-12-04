@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0040",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/xzlQbK+DOkjd9CqBkeiZvg==",
+  "retrieved_at": "2026-12-04T09:42:28+00:00",
+  "sha256": "965a5d71ad24657690e7afe44eb2dbef612121010606ab0cd8282edc59d65a76",
+  "page_title": "獻盡我深深愛 (cover: 關菊英) (完整版)",
+  "candidate_title": "獻盡我深深愛 (cover: 關菊英) (完整版)",
+  "candidate_singer": "周懷君",
+  "query": "獻盡我深深愛 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (獻盡我深深愛 ~ 獻盡我深深愛)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0030",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=329647",
+  "retrieved_at": "2026-12-04T09:48:46+00:00",
+  "sha256": "f8b8a91f9c2a12277e1ceefa0b8acef5adffff7e53a3aed374e9a2ad3943880e",
+  "page_title": "情未了",
+  "candidate_title": "情未了",
+  "candidate_singer": "周慧敏、黄凯芹",
+  "query": "情未了 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (情未了 ~ 情未了)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

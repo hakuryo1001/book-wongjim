@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0075",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=Oqr9LJDly6Q",
+  "retrieved_at": "2026-12-04T09:23:57+00:00",
+  "sha256": "01ed59734952620c5ecd4bc5a0782092f932b1369987106a3349283393de2a71",
+  "page_title": "橋",
+  "candidate_title": "橋",
+  "candidate_singer": "",
+  "query": "橋 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: Deanie Ip - Topic. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (橋 ~ 橋)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Deanie Ip - Topic"
+}

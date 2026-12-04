@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0081",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/r+pLq5GKWox9qCjUfklJQA==",
+  "retrieved_at": "2026-12-04T09:38:42+00:00",
+  "sha256": "6a3222154a3dd04a43f04287c19af4aa2e8f94f1b49a7c37bc135b9184d2a4ee",
+  "page_title": "黎明不要來",
+  "candidate_title": "黎明不要來",
+  "candidate_singer": "葉蒨文",
+  "query": "黎明不要來 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (黎明不要來 ~ 黎明不要來)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

@@ -1,0 +1,23 @@
+{
+  "song_id": "tv-0081",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/7TfN31gY_Fy3Y_9cTcLZXA==",
+  "retrieved_at": "2026-12-04T09:32:48+00:00",
+  "sha256": "e9088709b6ab1c9a9ccf06a2afedd301c675e86e79aedfdf43a7217526e731b0",
+  "page_title": "倆忘煙水裡",
+  "candidate_title": "倆忘煙水裡",
+  "candidate_singer": "關正傑",
+  "query": "倆忘煙水裡 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 93.0,
+  "reasons": [
+    "title 100 (倆忘煙水裡 ~ 倆忘煙水裡)",
+    "singer match"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

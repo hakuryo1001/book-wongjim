@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0110",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/eN9y9JNmHMdYv0GLV6jZvw==",
+  "retrieved_at": "2026-12-04T09:33:41+00:00",
+  "sha256": "4970197b551216c84544d4734b74a8ee40e89a9d9aaa7e513d3c8a106179a217",
+  "page_title": "不信愛有罪",
+  "candidate_title": "不信愛有罪",
+  "candidate_singer": "楊千嬅",
+  "query": "不信愛有罪 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (不信愛有罪 ~ 不信愛有罪)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

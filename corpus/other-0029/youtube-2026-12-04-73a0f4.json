@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0029",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=7WDrsTaOtKg",
+  "retrieved_at": "2026-12-04T09:21:31+00:00",
+  "sha256": "a42dfc2967f179be361b5c53bf9fa076d4b10c785ecc55693f81ac9f8039545d",
+  "page_title": "煇黃作品《心底的一句話》陳秋霞.唱 顧嘉煇.曲 黃霑.詞 歌1978 演.劉兆銘 鄭大偉 片.1975 群星譜",
+  "candidate_title": "煇黃作品《心底的一句話》陳秋霞.唱 顧嘉煇.曲 黃霑.詞 歌1978 演.劉兆銘 鄭大偉 片.1975 群星譜",
+  "candidate_singer": "",
+  "query": "心底的一句話 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 忘了!忘不了. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (煇黃作品《心底的一句話》陳秋霞.唱 顧嘉煇.曲 黃霑.詞 歌1978 演.劉兆銘 鄭大偉 片.1975 群星譜 ~ 心底的一句話)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "忘了!忘不了"
+}

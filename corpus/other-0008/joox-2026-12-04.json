@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0008",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/j7POw14F0F9smQBV_41_uA==",
+  "retrieved_at": "2026-12-04T09:41:33+00:00",
+  "sha256": "3d744eb592731bc7fb324f476a26308ded66807fd958beb7066ba34005293cae",
+  "page_title": "全心全意愛你",
+  "candidate_title": "全心全意愛你",
+  "candidate_singer": "Andree Son",
+  "query": "全心全意愛你 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (全心全意愛你 ~ 全心全意愛你)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

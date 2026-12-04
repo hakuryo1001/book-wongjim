@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0101",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/4R1zmzvdZWnivwV+kMj9Ow==",
+  "retrieved_at": "2026-12-04T09:33:25+00:00",
+  "sha256": "2e52ec6daa0b96851c98d772d36e87139a4816133b458e86a69b82ec03b659ad",
+  "page_title": "巾幗英雄",
+  "candidate_title": "巾幗英雄",
+  "candidate_singer": "不惑再出發",
+  "query": "巾幗英雄 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (巾幗英雄 ~ 巾幗英雄)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

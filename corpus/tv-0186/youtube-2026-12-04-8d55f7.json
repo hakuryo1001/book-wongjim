@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0186",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=EWB45u2-Pz0",
+  "retrieved_at": "2026-12-04T09:06:37+00:00",
+  "sha256": "a056a8db44009ef1627d4fdaaa9e22793b7004ed625055729ec7cf9f132123b6",
+  "page_title": "清平調 - 丁菲飛",
+  "candidate_title": "清平調 - 丁菲飛",
+  "candidate_singer": "",
+  "query": "清平調 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: Cantonesian. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (清平調 ~ 清平調)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Cantonesian"
+}

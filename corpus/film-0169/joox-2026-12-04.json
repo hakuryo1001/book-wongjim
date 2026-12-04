@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0169",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/9lTk1nhpBgsjRh2zG7JvQA==",
+  "retrieved_at": "2026-12-04T09:41:19+00:00",
+  "sha256": "f0e3f55fdd2a289e320ac5f329c83e967aff1538689295aa70e5cd9a14cd6a8f",
+  "page_title": "日日情人節",
+  "candidate_title": "日日情人節",
+  "candidate_singer": "华语群星",
+  "query": "日日情人節 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (日日情人節 ~ 日日情人節)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0124",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/z4JsnfPSe0d2qnQ6kvVNsg==",
+  "retrieved_at": "2026-12-04T09:44:55+00:00",
+  "sha256": "11def019cb5e84f54b2edb2928cfcd6d8480488b5863c24c47c0cf7a7eebdcfd",
+  "page_title": "有你喜歡我",
+  "candidate_title": "有你喜歡我",
+  "candidate_singer": "盧冠廷",
+  "query": "有你喜歡我 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (有你喜歡我 ~ 有你喜歡我)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0022",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/baGOtoaGKyQZJu7kRZUynA==",
+  "retrieved_at": "2026-12-04T09:31:05+00:00",
+  "sha256": "ab299ef7d6e1f3fd3f02efe97379215a169ae7eb1bc7a01be2f8d4cecd3fb476",
+  "page_title": "家變",
+  "candidate_title": "家變",
+  "candidate_singer": "張小英",
+  "query": "家變 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (家變 ~ 家變)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

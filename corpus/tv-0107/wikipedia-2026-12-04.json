@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0107",
+  "source": "wikipedia",
+  "kind": "locator",
+  "url": "https://zh.wikipedia.org/wiki/%E4%B8%96%E9%96%93%E5%A7%8B%E7%B5%82%E4%BD%A0%E5%A5%BD",
+  "retrieved_at": "2026-12-04T08:32:04+00:00",
+  "sha256": "859714096082ce2ff8250a9a4ae8b3cf375428b601ac2fd4804f97bced0020b7",
+  "page_title": "世間始終你好",
+  "candidate_title": "世間始終你好",
+  "candidate_singer": "",
+  "query": "世間始終你好",
+  "text": null,
+  "status_code": 200,
+  "note": "Locator only. The article body was not stored. Wikipedia's Action API is disallowed by robots.txt, so this is an article-title lookup.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (世間始終你好 ~ 世間始終你好)"
+  ]
+}

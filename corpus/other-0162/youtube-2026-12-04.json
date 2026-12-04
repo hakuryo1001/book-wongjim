@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0162",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=YtUSZZ7f6t4",
+  "retrieved_at": "2026-12-04T09:28:16+00:00",
+  "sha256": "b342df0378391ebfa494312dce7e82c4db09b7ba46f9717168ebb5e645d7b477",
+  "page_title": "民主歌聲獻中華 甄妮 請把槍桿子放下 003/139",
+  "candidate_title": "民主歌聲獻中華 甄妮 請把槍桿子放下 003/139",
+  "candidate_singer": "",
+  "query": "請把槍桿子放下 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 89concertchina. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (民主歌聲獻中華 甄妮 請把槍桿子放下 003/139 ~ 請把槍桿子放下)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "89concertchina"
+}

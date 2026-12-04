@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0103",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=rBBUegXXsrA",
+  "retrieved_at": "2026-12-04T09:01:48+00:00",
+  "sha256": "e2e3418e92deaff6d4a240c9a56ef5d2ad4706c1826e62c8f9484a277ad9fb37",
+  "page_title": "織個幽夢 (無綫電視劇《賴布衣》插曲)",
+  "candidate_title": "織個幽夢 (無綫電視劇《賴布衣》插曲)",
+  "candidate_singer": "",
+  "query": "織個幽夢 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: Michael Kwan - Topic. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (織個幽夢 ~ 織個幽夢)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Michael Kwan - Topic"
+}

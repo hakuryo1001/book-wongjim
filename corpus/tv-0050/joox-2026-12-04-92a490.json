@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0050",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/uKynOOu4InxSD+96ZpQ7ew==",
+  "retrieved_at": "2026-12-04T09:31:53+00:00",
+  "sha256": "92a490acb88b9175dbfaad760e5f3160b0b51d6332e69fda85f2b0adbf8724bf",
+  "page_title": "萬般情 (無線電視劇[上海灘續集]主題曲)",
+  "candidate_title": "萬般情 (無線電視劇[上海灘續集]主題曲)",
+  "candidate_singer": "葉麗儀",
+  "query": "萬般情 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (萬般情 ~ 萬般情)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

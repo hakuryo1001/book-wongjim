@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0001",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=fB8GYkd9Ji4",
+  "retrieved_at": "2026-12-04T09:20:02+00:00",
+  "sha256": "00c401788a98110f4a77ee39b5dcbbba7e231601395141f85b482e1cbe26fd63",
+  "page_title": "《友誼萬歲》1960，黃霑初作詞（國語），呂紅、陳均能合唱",
+  "candidate_title": "《友誼萬歲》1960，黃霑初作詞（國語），呂紅、陳均能合唱",
+  "candidate_singer": "",
+  "query": "友誼萬歲 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: Wong Chi Wah黃志華. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (《友誼萬歲》1960，黃霑初作詞（國語），呂紅、陳均能合唱 ~ 友誼萬歲)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Wong Chi Wah黃志華"
+}

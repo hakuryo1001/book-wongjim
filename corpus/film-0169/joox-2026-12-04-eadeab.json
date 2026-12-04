@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0169",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/ggVU3WdXASXytrf888Xutg==",
+  "retrieved_at": "2026-12-04T09:41:19+00:00",
+  "sha256": "eadeabb7ec8257471f53d03bff0d8cfeeb2013fbe667b1256052518546290c6c",
+  "page_title": "第96集_日日情人節",
+  "candidate_title": "第96集_日日情人節",
+  "candidate_singer": "鶯聲柳煙",
+  "query": "日日情人節 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (第96集_日日情人節 ~ 日日情人節)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

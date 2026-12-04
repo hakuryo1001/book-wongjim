@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0036",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/EBBST_tkYmxNAG86V3kVqA==",
+  "retrieved_at": "2026-12-04T09:31:29+00:00",
+  "sha256": "7019046ec0e2b4b77b407dbe31e19f0b072d7e205eb0ef7b06c9da70bb30fb8a",
+  "page_title": "楚留香 (cover: 鄭少秋) (完整版)",
+  "candidate_title": "楚留香 (cover: 鄭少秋) (完整版)",
+  "candidate_singer": "賢視聽",
+  "query": "楚留香 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (楚留香 ~ 楚留香)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

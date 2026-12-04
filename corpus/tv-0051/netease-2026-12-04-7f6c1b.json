@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0051",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=95796",
+  "retrieved_at": "2026-12-04T09:49:20+00:00",
+  "sha256": "ed1754f00007356bce2c0ce9de0588bb92f0277973bd49aa37845b41d7546d75",
+  "page_title": "勇往直前",
+  "candidate_title": "勇往直前",
+  "candidate_singer": "胡伟立",
+  "query": "勇往直前 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (勇往直前 ~ 勇往直前)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

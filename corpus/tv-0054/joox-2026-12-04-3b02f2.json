@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0054",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/EgFMBzsDPLjMGS7Im__vlQ==",
+  "retrieved_at": "2026-12-04T09:32:00+00:00",
+  "sha256": "3b02f2fc978e2a7cb5c61f7dbbbae6640a372cd8d156de7586f51f61b92d4e75",
+  "page_title": "情枷愛鎖",
+  "candidate_title": "情枷愛鎖",
+  "candidate_singer": "海岬",
+  "query": "情枷愛鎖 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (情枷愛鎖 ~ 情枷愛鎖)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

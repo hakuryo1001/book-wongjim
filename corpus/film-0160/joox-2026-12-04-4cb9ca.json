@@ -1,0 +1,23 @@
+{
+  "song_id": "film-0160",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/j3wgz3h3a40imuFaAq4d0Q==",
+  "retrieved_at": "2026-12-04T09:41:04+00:00",
+  "sha256": "4cb9ca3aa9dcf618ed6be22e5fa98a206b27976652db4262c1b1fbe282f7dcd4",
+  "page_title": "最愛上海灘",
+  "candidate_title": "最愛上海灘",
+  "candidate_singer": "劉錫明",
+  "query": "最愛上海灘 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (最愛上海灘 ~ 最愛上海灘)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

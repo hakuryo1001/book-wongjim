@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0070",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/sx+fnjqpve0GP_9G9mquCg==",
+  "retrieved_at": "2026-12-04T09:32:29+00:00",
+  "sha256": "65c1cb92d404ce637ada3de44af9db22d93aafab77db32142d662e3c32a64bbd",
+  "page_title": "凱旋歌",
+  "candidate_title": "凱旋歌",
+  "candidate_singer": "周璇",
+  "query": "凱旋歌 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (凱旋歌 ~ 凱旋歌)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

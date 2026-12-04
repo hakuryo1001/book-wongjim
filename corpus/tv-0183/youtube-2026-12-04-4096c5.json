@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0183",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=_1oXSiLttF0",
+  "retrieved_at": "2026-12-04T09:06:26+00:00",
+  "sha256": "90372d4667b545b9c38693a11ea4aff8befda72a87f6377475b6fec233fae465",
+  "page_title": "男兒再不負深情(楊貴妃主題曲)主唱李蕙敏",
+  "candidate_title": "男兒再不負深情(楊貴妃主題曲)主唱李蕙敏",
+  "candidate_singer": "",
+  "query": "男兒再不負深情 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: lung gor. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (男兒再不負深情 ~ 男兒再不負深情)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "lung gor"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0030",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/BzJLkeZ1m2Vuho6RwWgfVg==",
+  "retrieved_at": "2026-12-04T09:37:10+00:00",
+  "sha256": "d881a7d14854169e78752180d43cdf7a3dcfde4637891ec67d22b3df6e181874",
+  "page_title": "美好新世界",
+  "candidate_title": "美好新世界",
+  "candidate_singer": "猴子音悅",
+  "query": "美好新世界 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (美好新世界 ~ 美好新世界)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

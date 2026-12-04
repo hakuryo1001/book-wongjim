@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0019",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=Fd9R59dqW0I",
+  "retrieved_at": "2026-12-04T08:56:38+00:00",
+  "sha256": "bc0c09fd2a9c54ae37e5805b25081b27e91fabf0eb2887ab02090f47943cba22",
+  "page_title": "關正傑【碧血劍 1977】(歌詞MV)(1080p)(作曲：吳大江/黃霑)(填詞：黃霑)佳藝電視劇《碧血劍》主題曲",
+  "candidate_title": "關正傑【碧血劍 1977】(歌詞MV)(1080p)(作曲：吳大江/黃霑)(填詞：黃霑)佳藝電視劇《碧血劍》主題曲",
+  "candidate_singer": "",
+  "query": "碧血劍 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 沿途有你 2. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (關正傑【碧血劍 1977】(歌詞MV)(1080p)(作曲：吳大江/黃霑)(填詞：黃霑)佳藝電視劇《碧血劍》主題曲 ~ 碧血劍)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "沿途有你 2"
+}

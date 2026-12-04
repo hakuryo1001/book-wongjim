@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0059",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=27LENm9WcOQ",
+  "retrieved_at": "2026-12-04T09:23:01+00:00",
+  "sha256": "c60310dabb8b51088c305d43ed246fdd62042fee61781eb2dece0f78e8b24a91",
+  "page_title": "21-10-2022 蔡楓華情心永記演唱會 - 煙外曉雲輕 & 得失寸心知,KEN還講解這首歌來源,顧家輝作曲,黃霑填詞.",
+  "candidate_title": "21-10-2022 蔡楓華情心永記演唱會 - 煙外曉雲輕 & 得失寸心知,KEN還講解這首歌來源,顧家輝作曲,黃霑填詞.",
+  "candidate_singer": "",
+  "query": "得失寸心知 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: 체리CHERRY WONG. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (21-10-2022 蔡楓華情心永記演唱會 - 煙外曉雲輕 & 得失寸心知,KEN還講解這首歌來源,顧家輝作曲,黃霑填詞. ~ 得失寸心知)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "체리CHERRY WONG"
+}

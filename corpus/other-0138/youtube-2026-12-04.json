@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0138",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=LPtL7HnrjdQ",
+  "retrieved_at": "2026-12-04T09:27:04+00:00",
+  "sha256": "891db7d1386961b3553cd476bc654797e5b79ab761075580d484be325d88f3ba",
+  "page_title": "羅文【中國夢 1983】(歌詞MV)(1080p)(作曲：趙文海)(填詞：黃霑)(Roman Tam)",
+  "candidate_title": "羅文【中國夢 1983】(歌詞MV)(1080p)(作曲：趙文海)(填詞：黃霑)(Roman Tam)",
+  "candidate_singer": "",
+  "query": "中國夢 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 沿途有你 2. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (羅文【中國夢 1983】(歌詞MV)(1080p)(作曲：趙文海)(填詞：黃霑)(Roman Tam) ~ 中國夢)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "沿途有你 2"
+}

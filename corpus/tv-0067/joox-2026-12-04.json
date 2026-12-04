@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0067",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/0q8Ib3QonnKYa44qrGwE9g==",
+  "retrieved_at": "2026-12-04T09:32:24+00:00",
+  "sha256": "315820d87b272005d24ac57e690cc13b341acab677db58e8bdc00eed0f4b816b",
+  "page_title": "烽火飛花",
+  "candidate_title": "烽火飛花",
+  "candidate_singer": "鄭少秋",
+  "query": "烽火飛花 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (烽火飛花 ~ 烽火飛花)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0036",
+  "source": "wikipedia",
+  "kind": "locator",
+  "url": "https://zh.wikipedia.org/wiki/%E6%A5%9A%E7%95%99%E9%A6%99",
+  "retrieved_at": "2026-12-04T08:27:02+00:00",
+  "sha256": "6b2b2069611181680488380866787a767fb5cade96bcd4cd2bd44901a3918d3f",
+  "page_title": "楚留香",
+  "candidate_title": "楚留香",
+  "candidate_singer": "",
+  "query": "楚留香",
+  "text": null,
+  "status_code": 200,
+  "note": "Locator only. The article body was not stored. Wikipedia's Action API is disallowed by robots.txt, so this is an article-title lookup.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (楚留香 ~ 楚留香)"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0024",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=Y7Bongb-x7M",
+  "retrieved_at": "2026-12-04T09:21:14+00:00",
+  "sha256": "5e3a539bea9e5b97f914ef1f71af50448a461fdf33171efb6d61ad31d1659673",
+  "page_title": "黃霑.曲+詞 小飛俠  Peter Pan《飛來探你地》1976 香港版主題曲 唱.蔡麗貞",
+  "candidate_title": "黃霑.曲+詞 小飛俠  Peter Pan《飛來探你地》1976 香港版主題曲 唱.蔡麗貞",
+  "candidate_singer": "",
+  "query": "小飛俠 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 忘了!忘不了. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (黃霑.曲+詞 小飛俠 Peter Pan《飛來探你地》1976 香港版主題曲 唱.蔡麗貞 ~ 小飛俠)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "忘了!忘不了"
+}

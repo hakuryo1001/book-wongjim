@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0113",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/Vc15mpmBtHirg3Qo7Rc1Ag==",
+  "retrieved_at": "2026-12-04T09:44:35+00:00",
+  "sha256": "f04e9f8aa8ead1c36d86bd720058772ad60e6922b03f02a5cf43fbfe809f76a7",
+  "page_title": "點點雨 (完整版)",
+  "candidate_title": "點點雨 (完整版)",
+  "candidate_singer": "刘弈画",
+  "query": "點點雨 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (點點雨 ~ 點點雨)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

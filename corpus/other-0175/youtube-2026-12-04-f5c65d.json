@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0175",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=DE6b5g_iLss",
+  "retrieved_at": "2026-12-04T09:28:52+00:00",
+  "sha256": "2b34bfd5422634495cb7da8d073333c7e6e596f8d94ff7aa626115a36e36eae4",
+  "page_title": "R3  忘憂草 (獨唱版 粵語) 快三  09082014",
+  "candidate_title": "R3  忘憂草 (獨唱版 粵語) 快三  09082014",
+  "candidate_singer": "",
+  "query": "忘憂草 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: bicycle3671. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (R3 忘憂草 (獨唱版 粵語) 快三 09082014 ~ 忘憂草)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "bicycle3671"
+}

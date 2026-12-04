@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0030",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/tk0k_jUmAWjAz4iLn0czUw==",
+  "retrieved_at": "2026-12-04T09:37:10+00:00",
+  "sha256": "0bb04c4a77a9de68438f126454ae4cca8f5494c61a615fcfddad396e85c20012",
+  "page_title": "美好新世界",
+  "candidate_title": "美好新世界",
+  "candidate_singer": "閉關中的魔法師",
+  "query": "美好新世界 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (美好新世界 ~ 美好新世界)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

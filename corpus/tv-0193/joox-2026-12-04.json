@@ -1,0 +1,23 @@
+{
+  "song_id": "tv-0193",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/koLr1m2tds_oj5XFv6dnpw==",
+  "retrieved_at": "2026-12-04T09:36:15+00:00",
+  "sha256": "480fcb4a61c0b391e451f0b733508f71df802de96201a86eb09e6d36ebb31697",
+  "page_title": "真愛是苦味(卡通片神鵰俠侶主題曲)",
+  "candidate_title": "真愛是苦味(卡通片神鵰俠侶主題曲)",
+  "candidate_singer": "劉德華",
+  "query": "真愛是苦味 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 93.0,
+  "reasons": [
+    "title 100 (真愛是苦味 ~ 真愛是苦味)",
+    "singer match"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

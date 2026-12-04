@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0118",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/edeLOYlgeMz5TQsL0HqR5A==",
+  "retrieved_at": "2026-12-04T09:33:54+00:00",
+  "sha256": "02b162b4539dde9fb0b2476a5e57c0363f8aec7e15e3cb8bf48e0dad59c9fad7",
+  "page_title": "雪山飛狐 (Live)",
+  "candidate_title": "雪山飛狐 (Live)",
+  "candidate_singer": "關菊英",
+  "query": "雪山飛狐 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (雪山飛狐 ~ 雪山飛狐)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

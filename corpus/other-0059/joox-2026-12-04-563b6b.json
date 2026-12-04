@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0059",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/OdT9Lj4j1C7Ce7HDI3lt6g==",
+  "retrieved_at": "2026-12-04T09:43:02+00:00",
+  "sha256": "563b6b477a3491d7d36940ba1eb2f3abbff6669f264be0d10603d95b5bc15210",
+  "page_title": "得失寸心知",
+  "candidate_title": "得失寸心知",
+  "candidate_singer": "彤貝璽",
+  "query": "得失寸心知 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (得失寸心知 ~ 得失寸心知)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

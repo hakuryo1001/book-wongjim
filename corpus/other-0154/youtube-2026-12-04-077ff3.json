@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0154",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=lOtxHuVyRw4",
+  "retrieved_at": "2026-12-04T09:27:52+00:00",
+  "sha256": "b182e5ba2bcd96937de0449107b66dde5ea46518f9249ef9603f88b7e20cac31",
+  "page_title": "我鍾意地球 (1987) - 唱：張德蘭、王渭蘭",
+  "candidate_title": "我鍾意地球 (1987) - 唱：張德蘭、王渭蘭",
+  "candidate_singer": "",
+  "query": "我鍾意地球 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 老孩子兒歌網 - 歌曲. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (我鍾意地球 ~ 我鍾意地球)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "老孩子兒歌網 - 歌曲"
+}

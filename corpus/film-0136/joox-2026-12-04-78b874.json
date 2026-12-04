@@ -1,0 +1,23 @@
+{
+  "song_id": "film-0136",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/+84xoid7if7UPFsORA4kzg==",
+  "retrieved_at": "2026-12-04T09:40:20+00:00",
+  "sha256": "78b874935ddff4feeb6d6c9df13281384b4966104954e8a946d5d0a184828c72",
+  "page_title": "人生如此",
+  "candidate_title": "人生如此",
+  "candidate_singer": "羅文",
+  "query": "人生如此 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (人生如此 ~ 人生如此)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

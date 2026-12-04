@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0130",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=d2fWSqPCS0k",
+  "retrieved_at": "2026-12-04T09:18:13+00:00",
+  "sha256": "2ac05de27187b635e5b949b3aeccf10a423d83f46cefcb744459ef315de6a4c9",
+  "page_title": "【OST/配樂】TVB《96笑傲江湖》[天地醉] 作者：黃霑《东方不败》P111",
+  "candidate_title": "【OST/配樂】TVB《96笑傲江湖》[天地醉] 作者：黃霑《东方不败》P111",
+  "candidate_singer": "",
+  "query": "天地醉 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: Leysin’s bgm world. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (【OST/配樂】TVB《96笑傲江湖》[天地醉] 作者：黃霑《东方不败》P111 ~ 天地醉)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Leysin’s bgm world"
+}

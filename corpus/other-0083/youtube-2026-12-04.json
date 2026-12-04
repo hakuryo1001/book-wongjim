@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0083",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=kfGyXakv9jE",
+  "retrieved_at": "2026-12-04T09:24:21+00:00",
+  "sha256": "9f8963ce6169e0ab04c163fadc96599e806a72fa8427eee3ccf79ca3238a1454",
+  "page_title": "惆悵舊歡如夢",
+  "candidate_title": "惆悵舊歡如夢",
+  "candidate_singer": "",
+  "query": "惆悵舊歡如夢 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: Annabelle Louie 雷安娜. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (惆悵舊歡如夢 ~ 惆悵舊歡如夢)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Annabelle Louie 雷安娜"
+}

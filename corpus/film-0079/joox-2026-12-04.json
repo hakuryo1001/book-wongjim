@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0079",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/qLdcf3i37fGs6Fs7Yxu3Tg==",
+  "retrieved_at": "2026-12-04T09:38:39+00:00",
+  "sha256": "55820f7a833d958f93c2c4de281aa9cc9da79f494c5cdce18952c82b3a7731e2",
+  "page_title": "倩女幽魂",
+  "candidate_title": "倩女幽魂",
+  "candidate_singer": "張國榮",
+  "query": "倩女幽魂 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (倩女幽魂 ~ 倩女幽魂)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

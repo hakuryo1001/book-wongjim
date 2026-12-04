@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0161",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/kr35YQgk60TKo8ol8dTyng==",
+  "retrieved_at": "2026-12-04T09:41:05+00:00",
+  "sha256": "726bae0ecf5eee2809ab28b24e45920db503bc54fe5db4eb149ca6528d98b28a",
+  "page_title": "親親桃花",
+  "candidate_title": "親親桃花",
+  "candidate_singer": "陳琪",
+  "query": "親親桃花 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (親親桃花 ~ 親親桃花)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

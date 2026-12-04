@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0192",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=exUTOK6ZNIM",
+  "retrieved_at": "2026-12-04T09:06:50+00:00",
+  "sha256": "4c8249be649e21db575d56864339297dbbccf362ad758c3cd06e7d09adbf3370",
+  "page_title": "馬浚偉 Steven Ma - 美麗緣份 主題曲音樂",
+  "candidate_title": "馬浚偉 Steven Ma - 美麗緣份 主題曲音樂",
+  "candidate_singer": "",
+  "query": "美麗緣份 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: Sing Chi Zhang. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (馬浚偉 Steven Ma - 美麗緣份 主題曲音樂 ~ 美麗緣份)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Sing Chi Zhang"
+}

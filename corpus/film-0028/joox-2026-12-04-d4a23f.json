@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0028",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/1IVbaz6GeWScXIXWd3VQwQ==",
+  "retrieved_at": "2026-12-04T09:37:07+00:00",
+  "sha256": "d4a23ffc6df24a503b2a4772a1c70fc5b9dd5df3e4a22bd82ff1a0a5ce231378",
+  "page_title": "Hello Dolly+問我",
+  "candidate_title": "Hello Dolly+問我",
+  "candidate_singer": "黃霑",
+  "query": "問我 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (Hello Dolly+問我 ~ 問我)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

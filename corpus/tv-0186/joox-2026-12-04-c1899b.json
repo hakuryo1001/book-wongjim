@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0186",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/9h_KBsK4yqDiA+QD22_19g==",
+  "retrieved_at": "2026-12-04T09:36:02+00:00",
+  "sha256": "c1899be9dd0b4434d5180a5cc40591de9031ce390199061f1968d4174bc8db16",
+  "page_title": "清平調 (獨唱版)",
+  "candidate_title": "清平調 (獨唱版)",
+  "candidate_singer": "王菲",
+  "query": "清平調 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (清平調 ~ 清平調)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

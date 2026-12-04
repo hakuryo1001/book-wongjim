@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0028",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=6CiKpEynlCk",
+  "retrieved_at": "2026-12-04T09:12:38+00:00",
+  "sha256": "1c8548f0d02889dd3489ad4b38ba7c4fc87e8f12e0c58398f383566117f0ab32",
+  "page_title": "陳麗斯【問我 1976】(歌詞MV)(HD)(作曲：黎小田)(填詞：黃霑)電影《跳灰》插曲",
+  "candidate_title": "陳麗斯【問我 1976】(歌詞MV)(HD)(作曲：黎小田)(填詞：黃霑)電影《跳灰》插曲",
+  "candidate_singer": "",
+  "query": "問我 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 沿途有你 2. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (陳麗斯【問我 1976】(歌詞MV)(HD)(作曲：黎小田)(填詞：黃霑)電影《跳灰》插曲 ~ 問我)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "沿途有你 2"
+}

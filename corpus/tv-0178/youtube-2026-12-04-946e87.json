@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0178",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=rht5KzK31gM",
+  "retrieved_at": "2026-12-04T09:06:10+00:00",
+  "sha256": "a1614d29694b4a6e69217d5f0a1f82c53ff02010906d6eaa746535e4601c65aa",
+  "page_title": "布袋和尚电视剧主题曲（笑喇笑喇笑一笑）",
+  "candidate_title": "布袋和尚电视剧主题曲（笑喇笑喇笑一笑）",
+  "candidate_singer": "",
+  "query": "笑喇笑喇笑一笑 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: Speedy Video Carlsberg Movie . Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (布袋和尚电视剧主题曲（笑喇笑喇笑一笑） ~ 笑喇笑喇笑一笑)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Speedy Video Carlsberg Movie "
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0146",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=RfbciMAR7jk",
+  "retrieved_at": "2026-12-04T09:04:25+00:00",
+  "sha256": "efe198eb9a36a8d2a5fca8d48bab97fec9892b0a53ca2ed7aedb267d43c27c2e",
+  "page_title": "[TV•POP] 做人做到底•羅文《歡樂今宵》之「少年卡拉OK夏日擂台戰'93」1993.07.09",
+  "candidate_title": "[TV•POP] 做人做到底•羅文《歡樂今宵》之「少年卡拉OK夏日擂台戰'93」1993.07.09",
+  "candidate_singer": "",
+  "query": "做人做到底 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: T Lai. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 ([TV•POP] 做人做到底•羅文《歡樂今宵》之「少年卡拉OK夏日擂台戰'93」1993.07.09 ~ 做人做到底)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "T Lai"
+}

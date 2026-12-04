@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0002",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/yDvm3orjaoWOuS+NaNU14w==",
+  "retrieved_at": "2026-12-04T09:41:23+00:00",
+  "sha256": "42b262113eeb18ecf19c48baac9e0c51dff4dac5b6990c8b3afc6bc11f7e1dc5",
+  "page_title": "我要你忘了我",
+  "candidate_title": "我要你忘了我",
+  "candidate_singer": "吳君麗",
+  "query": "我要你忘了我 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (我要你忘了我 ~ 我要你忘了我)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

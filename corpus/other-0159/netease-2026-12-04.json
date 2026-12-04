@@ -1,0 +1,23 @@
+{
+  "song_id": "other-0159",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=1927408525",
+  "retrieved_at": "2026-12-04T10:02:57+00:00",
+  "sha256": "a929415cefd7293432a263de679565d78ba28a5ffa58b14d0934a3840986f442",
+  "page_title": "青青河畔草",
+  "candidate_title": "青青河畔草",
+  "candidate_singer": "李碧华",
+  "query": "青青河畔草 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (青青河畔草 ~ 青青河畔草)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0005",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/W31Jdw3aQbqwQIgCJaW_+A==",
+  "retrieved_at": "2026-12-04T09:30:36+00:00",
+  "sha256": "c668f23dca2b53198b50707cf0934e70fbc0bb6651c9985f4897d1d626c0106d",
+  "page_title": "長相思",
+  "candidate_title": "長相思",
+  "candidate_singer": "郁可唯",
+  "query": "長相思 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (長相思 ~ 長相思)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0086",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=Q_FS47Yrez8",
+  "retrieved_at": "2026-12-04T09:00:44+00:00",
+  "sha256": "d7fa2b4673943b8d76258838977a41e6fda068c7182a9541ecf68ecd948f31d7",
+  "page_title": "葉振棠【當我人去後 1981】(歌詞MV)(HD)(作曲：顧嘉煇)(填詞：黃霑)電視劇《飛越十八層》插曲(Johnny Ip)",
+  "candidate_title": "葉振棠【當我人去後 1981】(歌詞MV)(HD)(作曲：顧嘉煇)(填詞：黃霑)電視劇《飛越十八層》插曲(Johnny Ip)",
+  "candidate_singer": "",
+  "query": "當我人去後 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 沿途有你 2. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (葉振棠【當我人去後 1981】(歌詞MV)(HD)(作曲：顧嘉煇)(填詞：黃霑)電視劇《飛越十八層》插曲(Johnny Ip) ~ 當我人去後)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "沿途有你 2"
+}

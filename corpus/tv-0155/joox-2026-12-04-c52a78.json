@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0155",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/02oymcLrQgKJ7cteUQkBZQ==",
+  "retrieved_at": "2026-12-04T09:35:06+00:00",
+  "sha256": "c52a781668dc486b80891eb1c5efc400a0673b5b60a0fc9137e93243d2926339",
+  "page_title": "浪蕩江山 (cover: 鄭少秋) (完整版)",
+  "candidate_title": "浪蕩江山 (cover: 鄭少秋) (完整版)",
+  "candidate_singer": "日明",
+  "query": "浪蕩江山 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (浪蕩江山 ~ 浪蕩江山)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0101",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/D8FHJ3YzWDu7c3JTOHO_7w==",
+  "retrieved_at": "2026-12-04T09:33:25+00:00",
+  "sha256": "c11808ff1e5af2e800320b06308bee9d4c870910e9c23580209f6efb6a0118d1",
+  "page_title": "巾幗英雄",
+  "candidate_title": "巾幗英雄",
+  "candidate_singer": "Verner Fahey",
+  "query": "巾幗英雄 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (巾幗英雄 ~ 巾幗英雄)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

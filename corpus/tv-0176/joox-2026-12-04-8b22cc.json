@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0176",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/Tx00KfLzgImjAbFUt2+ljg==",
+  "retrieved_at": "2026-12-04T09:35:45+00:00",
+  "sha256": "8b22cc9a97ca4c23e8bbc982c6cf9244e0d5930d52b204bd7d082e9f2b4c971a",
+  "page_title": "頭頂一片天",
+  "candidate_title": "頭頂一片天",
+  "candidate_singer": "胡廣波",
+  "query": "頭頂一片天 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (頭頂一片天 ~ 頭頂一片天)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

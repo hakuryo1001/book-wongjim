@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0107",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=rtTbgb2_grs",
+  "retrieved_at": "2026-12-04T09:02:04+00:00",
+  "sha256": "055248f5b353aa194bb96d26388ca45d823737d4fb83d55b86b04f95e899541b",
+  "page_title": "甄妮  羅文 -  世間始終你好 (1998) Live",
+  "candidate_title": "甄妮  羅文 -  世間始終你好 (1998) Live",
+  "candidate_singer": "",
+  "query": "世間始終你好 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (甄妮 羅文 - 世間始終你好 (1998) Live ~ 世間始終你好)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

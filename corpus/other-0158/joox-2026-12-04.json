@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0158",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/AA0EQwQdE3axALJUpYpXaQ==",
+  "retrieved_at": "2026-12-04T09:45:56+00:00",
+  "sha256": "13ab722a9dcf0586634f8b90528067a41070f01177a5123bb9b8b9efce691f3e",
+  "page_title": "同心攜手 (Live)",
+  "candidate_title": "同心攜手 (Live)",
+  "candidate_singer": "長辰一葉",
+  "query": "同心攜手 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (同心攜手 ~ 同心攜手)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

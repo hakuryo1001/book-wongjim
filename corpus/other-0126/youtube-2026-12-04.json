@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0126",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=fCgFGOFTbmw",
+  "retrieved_at": "2026-12-04T09:26:26+00:00",
+  "sha256": "24eba551f5646ad3de01997fbd3473d6843f26ec3d85ba9ae5d62406d686d287",
+  "page_title": "金曲重溫: 陳潔靈  逝 水 1984 4K",
+  "candidate_title": "金曲重溫: 陳潔靈  逝 水 1984 4K",
+  "candidate_singer": "",
+  "query": "逝水 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: 金曲重溫 Golden songs. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (金曲重溫: 陳潔靈 逝 水 1984 4K ~ 逝水)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "金曲重溫 Golden songs"
+}

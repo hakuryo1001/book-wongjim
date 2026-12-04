@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0004",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/dRFsg3ow2A2TZrn1MUlM1w==",
+  "retrieved_at": "2026-12-04T09:30:34+00:00",
+  "sha256": "913f14a4b1ad43e791bd8e849be5eb10be16a716c8f5b3763f2dcf8fbe52ee73",
+  "page_title": "思君",
+  "candidate_title": "思君",
+  "candidate_singer": "良良木",
+  "query": "思君 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (思君 ~ 思君)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

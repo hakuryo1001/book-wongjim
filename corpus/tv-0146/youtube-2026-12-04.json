@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0146",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=4QonIKJtYfQ",
+  "retrieved_at": "2026-12-04T09:04:25+00:00",
+  "sha256": "80fa9cb5647a6d45f507c30f37b744b1cf529ec323018c6abd4847446471817c",
+  "page_title": "羅文 - 做人做到底 Live｜歡樂今宵 少年卡拉OK夏日擂台戰93 1993",
+  "candidate_title": "羅文 - 做人做到底 Live｜歡樂今宵 少年卡拉OK夏日擂台戰93 1993",
+  "candidate_singer": "",
+  "query": "做人做到底 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 羅文多面睇 Roman's Versatility. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (羅文 - 做人做到底 Live｜歡樂今宵 少年卡拉OK夏日擂台戰93 1993 ~ 做人做到底)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "羅文多面睇 Roman's Versatility"
+}

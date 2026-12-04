@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0164",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=H8EPFQZm45U",
+  "retrieved_at": "2026-12-04T09:05:28+00:00",
+  "sha256": "e8c4713975e02994aed978033b9b6a07ee43a9f75466dbef11e072315f119997",
+  "page_title": "鄭少秋〈留香曲〉MV｜娛樂唱片",
+  "candidate_title": "鄭少秋〈留香曲〉MV｜娛樂唱片",
+  "candidate_singer": "",
+  "query": "留香曲 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: CROWN 娛樂音樂. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (鄭少秋〈留香曲〉MV｜娛樂唱片 ~ 留香曲)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "CROWN 娛樂音樂"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0014",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=WUjiJeQ-fYY",
+  "retrieved_at": "2026-12-04T09:07:27+00:00",
+  "sha256": "0ea8174a3696c460c4e9ecd0c5f6a998752469f36c74e6d5241784339684e5e4",
+  "page_title": "彭健新丨玩吓啦丨至尊金曲聲雅廊Encore演唱會",
+  "candidate_title": "彭健新丨玩吓啦丨至尊金曲聲雅廊Encore演唱會",
+  "candidate_singer": "",
+  "query": "玩吓啦 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 環星音樂 / 環星娛樂 WSM Music HK. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (彭健新丨玩吓啦丨至尊金曲聲雅廊Encore演唱會 ~ 玩吓啦)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "環星音樂 / 環星娛樂 WSM Music HK"
+}

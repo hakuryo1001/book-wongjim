@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0027",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0027",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "f855431ce0abebd6819bb399a33ddeeda2464c1b2fa67cd88460b216e385518d",
+  "page_title": "強人",
+  "candidate_title": "強人",
+  "candidate_singer": "",
+  "query": "強人",
+  "text": "是與非 如何分對錯 恨與哀 誰人解因果\n敵友之間紛爭 難為彼我 恨愛可有界線 同是分不清楚\n看世間 成敗轉眼就過 弱者 強人都犧牲多\n莫記此中得失 不記恨愛相纏 只記共你當年 曾經相識過",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (強人 ~ 強人)"
+  ]
+}

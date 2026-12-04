@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0008",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/WgPj264+ATZyK2CWWOaAiQ==",
+  "retrieved_at": "2026-12-04T09:36:28+00:00",
+  "sha256": "7c0f719709ac7462d06dd692e3290d34683c47e89540425599a396aa12cee855",
+  "page_title": "Fist Of Fury",
+  "candidate_title": "Fist Of Fury",
+  "candidate_singer": "Inquisitive",
+  "query": "Fist of Fury 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (Fist Of Fury ~ Fist of Fury)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

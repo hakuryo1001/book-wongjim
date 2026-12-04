@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0030",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=1D64GRa4-Qo",
+  "retrieved_at": "2026-12-04T08:57:20+00:00",
+  "sha256": "97e71276923fb7dc9696b20ffdb9ab528e1acb0ca52bb3c815720421345ac1a5",
+  "page_title": "鄭少秋〈情未了〉MV｜娛樂唱片",
+  "candidate_title": "鄭少秋〈情未了〉MV｜娛樂唱片",
+  "candidate_singer": "",
+  "query": "情未了 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: CROWN 娛樂音樂. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (鄭少秋〈情未了〉MV｜娛樂唱片 ~ 情未了)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "CROWN 娛樂音樂"
+}

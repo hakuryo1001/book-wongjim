@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0058",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=hEVx8moMv_A",
+  "retrieved_at": "2026-12-04T08:58:59+00:00",
+  "sha256": "46ad154862aede7a2f4f8bebb41643bc7f8541b123f219bbef4ccbdfe70b9a3d",
+  "page_title": "1980 衝擊 詞黃霑 曲顧嘉煇 唱甄妮 (發哥失蹤唔做鴨 華仔頂上變男一 看下文) 美國舞男帶紅李察基爾 TVB跟風拍香港舞男",
+  "candidate_title": "1980 衝擊 詞黃霑 曲顧嘉煇 唱甄妮 (發哥失蹤唔做鴨 華仔頂上變男一 看下文) 美國舞男帶紅李察基爾 TVB跟風拍香港舞男",
+  "candidate_singer": "",
+  "query": "衝擊 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 忘了!忘不了. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (1980 衝擊 詞黃霑 曲顧嘉煇 唱甄妮 (發哥失蹤唔做鴨 華仔頂上變男一 看下文) 美國舞男帶紅李察基爾 TVB跟風拍香港舞男 ~ 衝擊)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "忘了!忘不了"
+}

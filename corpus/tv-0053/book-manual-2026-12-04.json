@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0053",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0053",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "dc4f70e855b1cf9b26a9d9b98ff2988f57e42347d3470e819dc3ef489b17dab9",
+  "page_title": "用愛將心偷",
+  "candidate_title": "用愛將心偷",
+  "candidate_singer": "",
+  "query": "用愛將心偷",
+  "text": "情場中幾多高手\n用愛將心去偷\n就像你 偷得癡情 剩我一世憂\n用欺 也用騙 用幾多好計謀\n盜得芳心 然後置諸腦後\n為什麼 忍心如許\n用愛添我憂 剩下我 痴痴淚流\n未解心裡憂 伴著種種苦共甜\n為君一生去守",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (用愛將心偷 ~ 用愛將心偷)"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0088",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/BDL7tqJ8DBaw1Ovp1y8b9g==",
+  "retrieved_at": "2026-12-04T09:38:54+00:00",
+  "sha256": "3da103c286ca25847d1a8fb11e70911f2de23de1408add46581398c7e81d6dea",
+  "page_title": "猛龍過江 (Live)",
+  "candidate_title": "猛龍過江 (Live)",
+  "candidate_singer": "黃耀明",
+  "query": "過江 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (猛龍過江 (Live) ~ 過江)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

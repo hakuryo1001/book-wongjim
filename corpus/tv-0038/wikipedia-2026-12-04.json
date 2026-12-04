@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0038",
+  "source": "wikipedia",
+  "kind": "locator",
+  "url": "https://zh.wikipedia.org/wiki/%E9%A2%A8%E9%9B%B2",
+  "retrieved_at": "2026-12-04T08:27:10+00:00",
+  "sha256": "9adbaea20818e11f59d32a2de0291e903a7e62ea311facf1f9ee4d8d52c2ac74",
+  "page_title": "風雲",
+  "candidate_title": "風雲",
+  "candidate_singer": "",
+  "query": "風雲",
+  "text": null,
+  "status_code": 200,
+  "note": "Locator only. The article body was not stored. Wikipedia's Action API is disallowed by robots.txt, so this is an article-title lookup.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (風雲 ~ 風雲)"
+  ]
+}

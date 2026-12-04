@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0081",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=gB1vTC1LZG8",
+  "retrieved_at": "2026-12-04T09:24:16+00:00",
+  "sha256": "4080436e6fe76c339ebb700b6f40eef9b8a85f91a4d79b079ec3bb1bbfe0034d",
+  "page_title": "王愛明 - 明明是",
+  "candidate_title": "王愛明 - 明明是",
+  "candidate_singer": "",
+  "query": "明明是 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: 黑膠物語. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (王愛明 - 明明是 ~ 明明是)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "黑膠物語"
+}

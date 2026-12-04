@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0071",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=zjTwqIlPUg8",
+  "retrieved_at": "2026-12-04T08:59:49+00:00",
+  "sha256": "eabdda5ade6531f86e2053b21ad21e468c4abe33a7ac0309fc80f71b3fa78e11",
+  "page_title": "1981 TVB碧血黃花 主題曲 未了情 詞黃霑 曲顧嘉煇 唱羅文",
+  "candidate_title": "1981 TVB碧血黃花 主題曲 未了情 詞黃霑 曲顧嘉煇 唱羅文",
+  "candidate_singer": "",
+  "query": "未了情 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 忘了!忘不了. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (1981 TVB碧血黃花 主題曲 未了情 詞黃霑 曲顧嘉煇 唱羅文 ~ 未了情)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "忘了!忘不了"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0064",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=FY8782O8F3Y",
+  "retrieved_at": "2026-12-04T09:14:36+00:00",
+  "sha256": "a304742d15ea3374f66b3fceb218cb53b0b4617ce2363ebc2ef6b0b8ebbda142",
+  "page_title": "[OT Lab] #01：東方的威風 (プロジェクト A) - 成龍 (Jackie Chan) / Our Timemachine Extra",
+  "candidate_title": "[OT Lab] #01：東方的威風 (プロジェクト A) - 成龍 (Jackie Chan) / Our Timemachine Extra",
+  "candidate_singer": "",
+  "query": "東方的威風 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: Our Timemachine. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 ([OT Lab] #01：東方的威風 (プロジェクト A) - 成龍 (Jackie Chan) / Our Timemachine Extra ~ 東方的威風)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Our Timemachine"
+}

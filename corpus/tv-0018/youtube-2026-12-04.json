@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0018",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=3STCjIPVdAM",
+  "retrieved_at": "2026-12-04T08:56:34+00:00",
+  "sha256": "a1bf6bd47c9e826e2c13d5337b28d4e7cfe63e0cff29e34ab2d1813e90b6909c",
+  "page_title": "【章回小說選讀：《紅樓夢》晴雯撕扇與補裘】專訪 中壢高中國文老師 黃承達｜美的世界 2025.11.12",
+  "candidate_title": "【章回小說選讀：《紅樓夢》晴雯撕扇與補裘】專訪 中壢高中國文老師 黃承達｜美的世界 2025.11.12",
+  "candidate_singer": "",
+  "query": "晴雯撕扇 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 中廣流行網 i like radio. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (【章回小說選讀：《紅樓夢》晴雯撕扇與補裘】專訪 中壢高中國文老師 黃承達｜美的世界 2025.11.12 ~ 晴雯撕扇)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "中廣流行網 i like radio"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0073",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/bFmNuT4PK1s4cPm5YBF60w==",
+  "retrieved_at": "2026-12-04T09:32:34+00:00",
+  "sha256": "9245980855499e223204be6587baf22287eb9497d074ad826f1384528b7c4121",
+  "page_title": "楊門女將",
+  "candidate_title": "楊門女將",
+  "candidate_singer": "汪明荃",
+  "query": "楊門女將 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (楊門女將 ~ 楊門女將)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0155",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=X57Aqatg-6o",
+  "retrieved_at": "2026-12-04T09:04:53+00:00",
+  "sha256": "e76f789b756cb1cacc2679382531553e1c7d9171faee288a073d05be82184639",
+  "page_title": "浪蕩江山   鄭少秋〈歌手演唱版〉",
+  "candidate_title": "浪蕩江山   鄭少秋〈歌手演唱版〉",
+  "candidate_singer": "",
+  "query": "浪蕩江山 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: KaraOK4Ever. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (浪蕩江山 鄭少秋〈歌手演唱版〉 ~ 浪蕩江山)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "KaraOK4Ever"
+}

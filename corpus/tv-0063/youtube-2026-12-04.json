@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0063",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=HuYJbsuVnjE",
+  "retrieved_at": "2026-12-04T08:59:18+00:00",
+  "sha256": "51933ebd546c4e7faaeae4c1618e1c9e8edae21bc7e04e7eb40e1872a5b37841",
+  "page_title": "鄭少秋 飲勝 流氓皇帝插曲 詞黃霑 曲顧嘉煇",
+  "candidate_title": "鄭少秋 飲勝 流氓皇帝插曲 詞黃霑 曲顧嘉煇",
+  "candidate_singer": "",
+  "query": "飲勝 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 忘了!忘不了. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (鄭少秋 飲勝 流氓皇帝插曲 詞黃霑 曲顧嘉煇 ~ 飲勝)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "忘了!忘不了"
+}

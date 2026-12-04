@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0203",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/8DaI8ZCW1lbWroZ3Rcgcwg==",
+  "retrieved_at": "2026-12-04T09:47:15+00:00",
+  "sha256": "a37a319d16ac44b5a423187ef26d0e9a56f76e8248a935036487edea6a1f6c04",
+  "page_title": "謎 (名探偵コナン)",
+  "candidate_title": "謎 (名探偵コナン)",
+  "candidate_singer": "Ryoko Inagaki",
+  "query": "謎 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (謎 ~ 謎)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0035",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/657CUkmclC3G7XGm1ivJvQ==",
+  "retrieved_at": "2026-12-04T09:42:20+00:00",
+  "sha256": "8457e6dc8f9f6dbf5eddc461a268b8b4c913f0d087dec2135ec7e7611d596419",
+  "page_title": "睇開啲啦",
+  "candidate_title": "睇開啲啦",
+  "candidate_singer": "鄭錦昌",
+  "query": "睇開啲啦 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (睇開啲啦 ~ 睇開啲啦)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

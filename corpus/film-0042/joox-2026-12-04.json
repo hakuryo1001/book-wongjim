@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0042",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/QA7ns7Avj6i3a79iy8SwHA==",
+  "retrieved_at": "2026-12-04T09:37:29+00:00",
+  "sha256": "6e50cbb916a7775335f21d20a0eb5869999082363efd4cc34a28a3a8207c18a0",
+  "page_title": "英雄無淚",
+  "candidate_title": "英雄無淚",
+  "candidate_singer": "裴一飛",
+  "query": "英雄無淚 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (英雄無淚 ~ 英雄無淚)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

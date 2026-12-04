@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0041",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/MDTopFx9GrerBWUMJpIvfw==",
+  "retrieved_at": "2026-12-04T09:42:30+00:00",
+  "sha256": "056e08dc8c759f133a8d7a486c1268c320b62222667558876f8098817acc9f5e",
+  "page_title": "為什麼",
+  "candidate_title": "為什麼",
+  "candidate_singer": "盧業瑂",
+  "query": "為什麼 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (為什麼 ~ 為什麼)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

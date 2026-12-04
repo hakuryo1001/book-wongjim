@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0138",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=O6yNrKHy5no",
+  "retrieved_at": "2026-12-04T09:04:00+00:00",
+  "sha256": "c9800cc2b87d5a9da4ae6a52cff2ab3ad06b8c2dd14da339f7a1fc6da3a42465",
+  "page_title": "呂方 - 情在昨日 (Sing-along)",
+  "candidate_title": "呂方 - 情在昨日 (Sing-along)",
+  "candidate_singer": "",
+  "query": "情在昨日 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: Sing Along. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (呂方 - 情在昨日 (Sing-along) ~ 情在昨日)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Sing Along"
+}

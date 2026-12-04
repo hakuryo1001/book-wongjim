@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0001",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=fIuvH7f2OoQ",
+  "retrieved_at": "2026-12-04T08:54:00+00:00",
+  "sha256": "4df6dab3c534d75b9cefe67c3fb809017813663c99855aad5ffc434e5886b359",
+  "page_title": "麗的電視 尤雅 黛綠年華 (字幕版) 作曲:吳廼瓏 作詞;黃霑",
+  "candidate_title": "麗的電視 尤雅 黛綠年華 (字幕版) 作曲:吳廼瓏 作詞;黃霑",
+  "candidate_singer": "",
+  "query": "黛綠年華 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: Long Summer. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (麗的電視 尤雅 黛綠年華 (字幕版) 作曲:吳廼瓏 作詞;黃霑 ~ 黛綠年華)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Long Summer"
+}

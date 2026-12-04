@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0005",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/WexuNxOOee2Pm4C4hKHogQ==",
+  "retrieved_at": "2026-12-04T09:41:28+00:00",
+  "sha256": "5ed0ebdf9d45350301cfb3ba445e5781de2582a466fad37fa4de64aba375d82f",
+  "page_title": "MEDLEY : 一水隔天涯 / 愛你三百六十年",
+  "candidate_title": "MEDLEY : 一水隔天涯 / 愛你三百六十年",
+  "candidate_singer": "許冠傑",
+  "query": "愛你三百六十年 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (MEDLEY : 一水隔天涯 / 愛你三百六十年 ~ 愛你三百六十年)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

@@ -1,0 +1,23 @@
+{
+  "song_id": "tv-0002",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/NOWp7qiQa4ErwMUJs08wtQ==",
+  "retrieved_at": "2026-12-04T08:54:04+00:00",
+  "sha256": "ae0868cc9d63aa509bf05d052e33676eeec77e2182bc71721adedb775f316685",
+  "page_title": "惜別 (完整版)",
+  "candidate_title": "惜別 (完整版)",
+  "candidate_singer": "鄧麗君",
+  "query": "惜別 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (惜別 ~ 惜別)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

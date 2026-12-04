@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0166",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=TX3uu9PI3hQ",
+  "retrieved_at": "2026-12-04T09:05:32+00:00",
+  "sha256": "b94b9f123f6da08093f8f1fcb94a0ba181eee4337270d7ef8cf18f9f6e3e7727",
+  "page_title": "真情細說 (無綫「歡樂今宵」電視劇「真情」主題曲)",
+  "candidate_title": "真情細說 (無綫「歡樂今宵」電視劇「真情」主題曲)",
+  "candidate_singer": "",
+  "query": "真情細說 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: 李樂詩 - Topic. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (真情細說 ~ 真情細說)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "李樂詩 - Topic"
+}

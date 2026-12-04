@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0027",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/oEXcWoekp04iVoCCIVTt8w==",
+  "retrieved_at": "2026-12-04T09:42:08+00:00",
+  "sha256": "2b2551ad0faa816f21215fb9c0f2ac8a9de3997cbe95742df4f16774632e4e7c",
+  "page_title": "三個願望",
+  "candidate_title": "三個願望",
+  "candidate_singer": "梁文音",
+  "query": "三個願望 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (三個願望 ~ 三個願望)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

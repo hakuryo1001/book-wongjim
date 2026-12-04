@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0071",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/mbCTq9RHiAHeD0PS5x12Ug==",
+  "retrieved_at": "2026-12-04T09:43:23+00:00",
+  "sha256": "58f0fb12c4512bae6af9a79d1f714430b93c79acfbf663e38f26cf2655f8cb6f",
+  "page_title": "星塵 (Live)",
+  "candidate_title": "星塵 (Live)",
+  "candidate_singer": "雷安娜",
+  "query": "星塵 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (星塵 ~ 星塵)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

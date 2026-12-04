@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0032",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0032",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "5094857e75799db8ffa0eaaadc2adf1e6626268914a564ca08037f0ae3751615",
+  "page_title": "天虹",
+  "candidate_title": "天虹",
+  "candidate_singer": "",
+  "query": "天虹",
+  "text": "萬紫千紅　人世萬千癡癡情濃\n耀眼金黃　塵俗時刻苦苦追蹤\n那青與藍　原來是塵世種種抑鬱\n大千色相　幻化彩虹　浮現那天空中\n見到天虹　雲際現出光彩重重\n令我忽然　明白人生的匆匆\n瞬息光華　凝滿萬般千般艷麗\n大千色相　艷似天虹\n還是會消失影蹤\n輕風吹過 就見天虹\n影蹤被風送\n\n大千色相　艷似天虹\n還是會消失影蹤\n輕風吹過　就見天虹\n影蹤被風送",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (天虹 ~ 天虹)"
+  ]
+}

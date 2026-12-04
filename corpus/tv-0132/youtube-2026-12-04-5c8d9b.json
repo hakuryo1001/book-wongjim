@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0132",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=QS09faErafM",
+  "retrieved_at": "2026-12-04T09:03:38+00:00",
+  "sha256": "7025ec9e93217e9ca7e3103d47347f43e85309c0982662a9ab87d456f2be0a51",
+  "page_title": "昂 首 向 天 唱 (鄭少秋-屈原主題曲)",
+  "candidate_title": "昂 首 向 天 唱 (鄭少秋-屈原主題曲)",
+  "candidate_singer": "",
+  "query": "昂首向天唱 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: ejay5683. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (昂 首 向 天 唱 ~ 昂首向天唱)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "ejay5683"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0102",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/r6qoybkCyPFZIlHcWe42Mg==",
+  "retrieved_at": "2026-12-04T09:33:26+00:00",
+  "sha256": "5079af9270a2c9a4ebfd8ace04f8e1e31ff79a21c760e9783766b2e0b40ba46c",
+  "page_title": "碧海青天",
+  "candidate_title": "碧海青天",
+  "candidate_singer": "鳳飛飛",
+  "query": "碧海青天 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (碧海青天 ~ 碧海青天)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

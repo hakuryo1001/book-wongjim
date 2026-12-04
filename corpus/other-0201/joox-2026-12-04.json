@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0201",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/op7Pe4vta7weDzU5PBUuVw==",
+  "retrieved_at": "2026-12-04T09:47:13+00:00",
+  "sha256": "42a2078cd6db14566dc6095de2c93b4d90ff6688d3cb7d8f7ad7e21f3c0cbbbb",
+  "page_title": "真心多愛幾天",
+  "candidate_title": "真心多愛幾天",
+  "candidate_singer": "鄭秀文",
+  "query": "真心多愛幾天 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (真心多愛幾天 ~ 真心多愛幾天)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

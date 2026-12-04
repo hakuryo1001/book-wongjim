@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0115",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=J1Mo2HfVPOY",
+  "retrieved_at": "2026-12-04T09:02:37+00:00",
+  "sha256": "3d8f1398f46709e557fec56f5fb8521468be2bf5d35080541843480a580c2291",
+  "page_title": "鮑翠薇 今天開心笑 決戰玄武門",
+  "candidate_title": "鮑翠薇 今天開心笑 決戰玄武門",
+  "candidate_singer": "",
+  "query": "今天開心笑 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: tomoyo262. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (鮑翠薇 今天開心笑 決戰玄武門 ~ 今天開心笑)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "tomoyo262"
+}

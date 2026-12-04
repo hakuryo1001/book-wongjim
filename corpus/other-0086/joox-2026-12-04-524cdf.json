@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0086",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/9ErOVLRxnQmyqUxgV8+Jfw==",
+  "retrieved_at": "2026-12-04T09:43:47+00:00",
+  "sha256": "524cdf35c39cb665159bd5f44224066f66294ddb01b0aac095749e0f343ba89e",
+  "page_title": "牡丹",
+  "candidate_title": "牡丹",
+  "candidate_singer": "羅文",
+  "query": "牡丹 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (牡丹 ~ 牡丹)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

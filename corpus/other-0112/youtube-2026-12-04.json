@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0112",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=Y3ZzJy_AcFI",
+  "retrieved_at": "2026-12-04T09:25:46+00:00",
+  "sha256": "97b8e09e55e15d4c3b645bf908bbc378f5236e1e4946989cbb2304008baeffe4",
+  "page_title": "讓春風過去",
+  "candidate_title": "讓春風過去",
+  "candidate_singer": "",
+  "query": "讓春風過去 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: Deanie Ip - Topic. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (讓春風過去 ~ 讓春風過去)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Deanie Ip - Topic"
+}

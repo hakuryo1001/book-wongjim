@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0090",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/ndG657iqXDJwj_KPT7HEDQ==",
+  "retrieved_at": "2026-12-04T09:33:04+00:00",
+  "sha256": "908f409e9f9f07009e7bcb4dd901a74921339c44e915c9623d1e4e3814c2b943",
+  "page_title": "少女心",
+  "candidate_title": "少女心",
+  "candidate_singer": "蔡妙甜",
+  "query": "少女心 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (少女心 ~ 少女心)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

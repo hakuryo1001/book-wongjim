@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0011",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0011",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "8dac85ba09acf68f570020dcb42f085e92436f49c517c2ce41e087e79cc6659a",
+  "page_title": "相愛不相聚",
+  "candidate_title": "相愛不相聚",
+  "candidate_singer": "",
+  "query": "相愛不相聚",
+  "text": "春花謝 苦相思\n難忘你的恩義\n夢到幽谷絕嶺\n雙雙訴心事\n\n休相問 別了幾多載\n難尋你所在\n就算天荒地老\n心中永等待\n\n憶花下 相偎倚\n為何蝶去花似淚\n恨那春歸蝶去\n相愛不相聚",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (相愛不相聚 ~ 相愛不相聚)"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0115",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/q4hGu7eUVK8fhuF5x7VrkA==",
+  "retrieved_at": "2026-12-04T09:33:49+00:00",
+  "sha256": "92ebe4940520be63030d82769c600dc6455e37bb8f4ed4b1932754faccd105e6",
+  "page_title": "今天開心笑 (cover: 鮑翠薇) (完整版)",
+  "candidate_title": "今天開心笑 (cover: 鮑翠薇) (完整版)",
+  "candidate_singer": "落紅倚秋",
+  "query": "今天開心笑 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (今天開心笑 ~ 今天開心笑)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

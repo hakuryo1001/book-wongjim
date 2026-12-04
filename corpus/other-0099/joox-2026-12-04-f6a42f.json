@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0099",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/YgDLJcO1VX06_FCC7rGV4g==",
+  "retrieved_at": "2026-12-04T09:44:09+00:00",
+  "sha256": "f6a42fe49d03c27f8639bc3d2972290f010fc0d7a658839633ec40b2809ec16c",
+  "page_title": "傾訴 (cover: 陳百強) (完整版)",
+  "candidate_title": "傾訴 (cover: 陳百強) (完整版)",
+  "candidate_singer": "流暢",
+  "query": "傾訴 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (傾訴 ~ 傾訴)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

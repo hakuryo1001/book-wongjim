@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0106",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=ghJTlk1js3c",
+  "retrieved_at": "2026-12-04T09:02:00+00:00",
+  "sha256": "058d71072796a69002514acecd8abbb9b960b4163dfe0e721f83412f8c6f7513",
+  "page_title": "肯去承擔愛 (無綫電視劇「射鵰英雄傳之東邪西毒」插曲)",
+  "candidate_title": "肯去承擔愛 (無綫電視劇「射鵰英雄傳之東邪西毒」插曲)",
+  "candidate_singer": "",
+  "query": "肯去承擔愛 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: Zhen Ni - Topic. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (肯去承擔愛 ~ 肯去承擔愛)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Zhen Ni - Topic"
+}

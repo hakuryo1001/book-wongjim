@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0044",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/IYpLipy0Z43xFOdmotZQyQ==",
+  "retrieved_at": "2026-12-04T09:42:35+00:00",
+  "sha256": "c4e1572dfd475ac30923b9cb0f174172f9c307eb3900d21c01356445a2095d96",
+  "page_title": "快樂是痛苦開始",
+  "candidate_title": "快樂是痛苦開始",
+  "candidate_singer": "張德蘭",
+  "query": "快樂是痛苦開始 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (快樂是痛苦開始 ~ 快樂是痛苦開始)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

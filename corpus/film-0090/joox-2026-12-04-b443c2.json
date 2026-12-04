@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0090",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/b9hLUNKo5+w298GNAlVlUg==",
+  "retrieved_at": "2026-12-04T09:38:58+00:00",
+  "sha256": "b443c2c9f25c13949e2e4d56de3ef2f6878026f2225a9ab4c02fc46868351f08",
+  "page_title": "大丈夫日記",
+  "candidate_title": "大丈夫日記",
+  "candidate_singer": "周潤發",
+  "query": "大丈夫日記 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (大丈夫日記 ~ 大丈夫日記)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

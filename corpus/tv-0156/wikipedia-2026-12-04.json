@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0156",
+  "source": "wikipedia",
+  "kind": "locator",
+  "url": "https://zh.wikipedia.org/wiki/%E6%A2%85%E8%8A%B1%E7%83%99",
+  "retrieved_at": "2026-12-04T08:35:33+00:00",
+  "sha256": "be810e05a26cffa511acf63bce3f8fe3729d0f5cb6e38d6559928fe9124ea713",
+  "page_title": "梅花烙",
+  "candidate_title": "梅花烙",
+  "candidate_singer": "",
+  "query": "梅花烙",
+  "text": null,
+  "status_code": 200,
+  "note": "Locator only. The article body was not stored. Wikipedia's Action API is disallowed by robots.txt, so this is an article-title lookup.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (梅花烙 ~ 梅花烙)"
+  ]
+}

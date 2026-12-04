@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0068",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/Lmc3zYrnafp8QdTWwBit3Q==",
+  "retrieved_at": "2026-12-04T09:43:17+00:00",
+  "sha256": "915abf922cf199ed4cdece3c0599a7376c9b248c399d744a6f5702493bf7667e",
+  "page_title": "心裡有個謎",
+  "candidate_title": "心裡有個謎",
+  "candidate_singer": "羅文",
+  "query": "心裡有個謎 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (心裡有個謎 ~ 心裡有個謎)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

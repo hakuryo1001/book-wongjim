@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0177",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/5b+yA5VZKhqqwrw8GXS41A==",
+  "retrieved_at": "2026-12-04T09:46:30+00:00",
+  "sha256": "32d5c1ee506a5f389cd17ea63309d06f7d738ae2d3e6a0f7f5ef514dc9aa1c2e",
+  "page_title": "串串牽掛",
+  "candidate_title": "串串牽掛",
+  "candidate_singer": "鳳飛飛",
+  "query": "串串牽掛 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (串串牽掛 ~ 串串牽掛)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

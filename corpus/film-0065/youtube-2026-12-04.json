@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0065",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=Mmxk2Vr5uDE",
+  "retrieved_at": "2026-12-04T09:14:41+00:00",
+  "sha256": "f04472bc607d32e853983f9282c98c4cce2f98eff27741b0c3fafb786db6863d",
+  "page_title": "《為你鍾情》I Do I Do - 張國榮金曲音樂劇《為你鍾情》插曲 [Official MV] Cafe I Do - The Musical 香港音樂劇節2026 MusicalCon黃劍文葉巧琳",
+  "candidate_title": "《為你鍾情》I Do I Do - 張國榮金曲音樂劇《為你鍾情》插曲 [Official MV] Cafe I Do - The Musical 香港音樂劇節2026 MusicalCon黃劍文葉巧琳",
+  "candidate_singer": "",
+  "query": "為你鍾情 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: MQ Musical Theatre. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (《為你鍾情》I Do I Do - 張國榮金曲音樂劇《為你鍾情》插曲 [Official MV] Cafe I Do - The Musical 香港音樂劇節2026 MusicalCon黃劍文葉巧琳 ~ 為你鍾情)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "MQ Musical Theatre"
+}

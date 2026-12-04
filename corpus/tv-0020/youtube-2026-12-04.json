@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0020",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=-1vYjQ3MW0g",
+  "retrieved_at": "2026-12-04T08:56:42+00:00",
+  "sha256": "983bfc638e6374df23c154c49bf8c4b6e1a21da10d060af12b7eac4cc97fe0bc",
+  "page_title": "浪淘沙 - 羅文與1991年金曲最有前途新人",
+  "candidate_title": "浪淘沙 - 羅文與1991年金曲最有前途新人",
+  "candidate_singer": "",
+  "query": "浪淘沙 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: rodney2marsh. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (浪淘沙 ~ 浪淘沙)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "rodney2marsh"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0039",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/3vwrIweiOB+SnXBv1RPMFg==",
+  "retrieved_at": "2026-12-04T09:37:24+00:00",
+  "sha256": "b27c4cb45a9b54efe384d5e4d70bab64eed1820f59bae55aa75f7a817b260ba5",
+  "page_title": "老虎　魚蝦蟹 電影《林阿珍－老虎　魚蝦蟹》主題曲",
+  "candidate_title": "老虎　魚蝦蟹 電影《林阿珍－老虎　魚蝦蟹》主題曲",
+  "candidate_singer": "李韻明",
+  "query": "老虎魚蝦蟹 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (老虎 魚蝦蟹 電影《林阿珍－老虎 魚蝦蟹》主題曲 ~ 老虎魚蝦蟹)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

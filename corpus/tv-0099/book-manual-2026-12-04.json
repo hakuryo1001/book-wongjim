@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0099",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0099",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "4c1633e0371daf87766715026ec44ef5c92a6b1b58d87c456146f6192ef271e6",
+  "page_title": "愛定你一個",
+  "candidate_title": "愛定你一個",
+  "candidate_singer": "",
+  "query": "愛定你一個",
+  "text": "樂韻裡　心聲飄過　在吐露愛的經過\n甜美意　快樂事　想你聽清楚\n\n字句裡　聲聲的愛　是我愉快的廣播\n夢裡意　變實事　今生可以不枉過\n\n百萬人　只肯去愛你一個\n千個夢　通通關於你未算多\n\n為你作　心聲廣播　願你靜聽痴痴的我\n為了你　我誓願　以後愛定你一個\n\n樂韻裡　心聲飄過　在吐露愛的經過\n甜美意　快樂事　想你聽清楚\n\n字句裡　聲聲的愛　是我愉快的廣播\n夢裡意　變實事　今生可以不枉過\n\n百萬人　只肯去愛你一個\n千個夢　通通關於你未算多\n\n為你作　心聲廣播　願你靜聽痴痴的我\n為了你　我誓願　以後愛定你一個",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (愛定你一個 ~ 愛定你一個)"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0118",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=zvmILin9Fwo",
+  "retrieved_at": "2026-12-04T09:02:46+00:00",
+  "sha256": "32aa682319494b83293ef8fe35e00e996eb143b5d20418eff562b329f001bcf0",
+  "page_title": "1985 《雪山飛狐》詞黃霑 曲顧家煇 唱關菊英 & 呂方",
+  "candidate_title": "1985 《雪山飛狐》詞黃霑 曲顧家煇 唱關菊英 & 呂方",
+  "candidate_singer": "",
+  "query": "雪山飛狐 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 忘了!忘不了. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (1985 《雪山飛狐》詞黃霑 曲顧家煇 唱關菊英 & 呂方 ~ 雪山飛狐)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "忘了!忘不了"
+}

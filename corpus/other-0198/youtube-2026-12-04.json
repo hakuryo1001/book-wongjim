@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0198",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=BzWneaVdDsU",
+  "retrieved_at": "2026-12-04T09:29:37+00:00",
+  "sha256": "8cf8656e2b7051f86e4c01e1128e57bf956287c1411ab33e89f15fc10e360ae6",
+  "page_title": "鄭秀文 願意不願意（1995）Cover of \"Bolero\"  by Maurice Ravel (1928)",
+  "candidate_title": "鄭秀文 願意不願意（1995）Cover of \"Bolero\"  by Maurice Ravel (1928)",
+  "candidate_singer": "",
+  "query": "願意不願意 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: Victor Wong. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (鄭秀文 願意不願意（1995）Cover of \"Bolero\" by Maurice Ravel (1928) ~ 願意不願意)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Victor Wong"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0089",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=PFCRYX6tLSA",
+  "retrieved_at": "2026-12-04T09:24:38+00:00",
+  "sha256": "85a749a37e4c4472071935e3f50a692921bcf9366684ce41eac05f4c5b198305",
+  "page_title": "金曲重溫: 杜麗莎 仍然記得嗰一次 1981 4K Remastered",
+  "candidate_title": "金曲重溫: 杜麗莎 仍然記得嗰一次 1981 4K Remastered",
+  "candidate_singer": "",
+  "query": "仍然記得嗰一次 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: 金曲重溫 Golden songs. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (金曲重溫: 杜麗莎 仍然記得嗰一次 1981 4K Remastered ~ 仍然記得嗰一次)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "金曲重溫 Golden songs"
+}

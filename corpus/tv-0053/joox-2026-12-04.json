@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0053",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/4CCDNeSoK4DayzbV9ob_FQ==",
+  "retrieved_at": "2026-12-04T09:31:59+00:00",
+  "sha256": "00617e917688150da4d8d82d975cf892cd5f11024d429cccf43aeb914684d054",
+  "page_title": "用愛將心偷",
+  "candidate_title": "用愛將心偷",
+  "candidate_singer": "华语群星",
+  "query": "用愛將心偷 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (用愛將心偷 ~ 用愛將心偷)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

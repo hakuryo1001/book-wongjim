@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0060",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=L_dprmRWReE",
+  "retrieved_at": "2026-12-04T09:23:04+00:00",
+  "sha256": "5d2f1a584c81fe1ecdc9d6967f4344638d39ac1a8217c107b6cddfe7375125c8",
+  "page_title": "黃霑少年得意，天賦激情甚得年青人愛戴，領導時尚流行；天生激情難自禁，然非薄情人，「舊夢不須記」是其戀愛觀的獨白（68）。",
+  "candidate_title": "黃霑少年得意，天賦激情甚得年青人愛戴，領導時尚流行；天生激情難自禁，然非薄情人，「舊夢不須記」是其戀愛觀的獨白（68）。",
+  "candidate_singer": "",
+  "query": "年青人 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: David david.xuzhiyuan. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (黃霑少年得意，天賦激情甚得年青人愛戴，領導時尚流行；天生激情難自禁，然非薄情人，「舊夢不須記」是其戀愛觀的獨白（68）。 ~ 年青人)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "David david.xuzhiyuan"
+}

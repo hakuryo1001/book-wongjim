@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0041",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=9WRLTpIDpxw",
+  "retrieved_at": "2026-12-04T08:58:02+00:00",
+  "sha256": "9531aa8e1b1d691d35b64aad4ad6271321382c0519a6c5ab59b5416a08b6642c",
+  "page_title": "汪明荃〈追憶當日愛〉封面MV｜娛樂唱片",
+  "candidate_title": "汪明荃〈追憶當日愛〉封面MV｜娛樂唱片",
+  "candidate_singer": "",
+  "query": "追憶當日愛 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: CROWN 娛樂音樂. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (汪明荃〈追憶當日愛〉封面MV｜娛樂唱片 ~ 追憶當日愛)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "CROWN 娛樂音樂"
+}

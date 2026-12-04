@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0065",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/PaYvtPGFo5rV273MJaK8rA==",
+  "retrieved_at": "2026-12-04T09:32:21+00:00",
+  "sha256": "9b94009f039d7d1af5d4b22ae972bc5056d2a7264b78cde279ae5f16b134cf76",
+  "page_title": "愛在心內暖",
+  "candidate_title": "愛在心內暖",
+  "candidate_singer": "汪明荃",
+  "query": "愛在心內暖 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (愛在心內暖 ~ 愛在心內暖)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

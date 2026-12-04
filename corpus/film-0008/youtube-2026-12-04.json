@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0008",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=DtBGSA_0nok",
+  "retrieved_at": "2026-12-04T09:07:08+00:00",
+  "sha256": "a3a2020e3d15c7ba41e01cbb76bbfe9f086368371e0e4143dabac39c575a9c98",
+  "page_title": "[Trailer] 精武門 (Fist Of Fury) - Restored Version",
+  "candidate_title": "[Trailer] 精武門 (Fist Of Fury) - Restored Version",
+  "candidate_singer": "",
+  "query": "Fist of Fury 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: Fortune Star Media Limited. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 ([Trailer] 精武門 (Fist Of Fury) - Restored Version ~ Fist of Fury)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Fortune Star Media Limited"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0087",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/0vbbPiYRyaYDSyIw5q0yGA==",
+  "retrieved_at": "2026-12-04T09:43:49+00:00",
+  "sha256": "31b50160a2c8b3bea5b0175f91d37b85f46bb644cb85355f6b5aa1cc354f1134",
+  "page_title": "曇花",
+  "candidate_title": "曇花",
+  "candidate_singer": "Lili Forest 木子",
+  "query": "曇花 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (曇花 ~ 曇花)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

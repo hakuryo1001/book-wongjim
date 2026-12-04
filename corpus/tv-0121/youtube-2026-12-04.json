@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0121",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=EOTOiMlhexw",
+  "retrieved_at": "2026-12-04T09:02:58+00:00",
+  "sha256": "140fff78461da1a81c40ba3a4fd0edf67e0e90f1cde0383788fc9bc62bfc410d",
+  "page_title": "關正傑 柔情似水 1985",
+  "candidate_title": "關正傑 柔情似水 1985",
+  "candidate_singer": "",
+  "query": "柔情似水 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: shiraruhi. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (關正傑 柔情似水 1985 ~ 柔情似水)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "shiraruhi"
+}

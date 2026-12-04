@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0082",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/FABqy2kP1_6BPslIAFUCqw==",
+  "retrieved_at": "2026-12-04T09:43:42+00:00",
+  "sha256": "c233a185db1f141b1d177e12c8d8794d6c6bcd8272b0757b08dfe7cb8d8eae1e",
+  "page_title": "忘情不願愛",
+  "candidate_title": "忘情不願愛",
+  "candidate_singer": "Fanny Wang",
+  "query": "忘情不願愛 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (忘情不願愛 ~ 忘情不願愛)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

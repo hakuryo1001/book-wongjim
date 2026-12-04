@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0063",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=3N6hkI00mqA",
+  "retrieved_at": "2026-12-04T08:59:18+00:00",
+  "sha256": "8f4bd8d1020b1565b5a13c855dae254f4a8f33e5847fcaa7a6c27c9325d7691a",
+  "page_title": "鄭少秋〈飲勝〉｜動態歌詞MV",
+  "candidate_title": "鄭少秋〈飲勝〉｜動態歌詞MV",
+  "candidate_singer": "",
+  "query": "飲勝 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: CROWN 娛樂音樂. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (鄭少秋〈飲勝〉｜動態歌詞MV ~ 飲勝)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "CROWN 娛樂音樂"
+}

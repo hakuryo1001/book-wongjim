@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0077",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=KsvD6l9PnIE",
+  "retrieved_at": "2026-12-04T09:24:03+00:00",
+  "sha256": "ba1b17d60071f44c952a91b691e6cca6bd3c4fe3e758dfbd4342e148f63f2b52",
+  "page_title": "葉德嫻【就是為你為你 1982】(歌詞MV)(1080p)(作曲/填詞：黃霑)(Deanie Ip)",
+  "candidate_title": "葉德嫻【就是為你為你 1982】(歌詞MV)(1080p)(作曲/填詞：黃霑)(Deanie Ip)",
+  "candidate_singer": "",
+  "query": "就是為你為你 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 沿途有你 2. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (葉德嫻【就是為你為你 1982】(歌詞MV)(1080p)(作曲/填詞：黃霑)(Deanie Ip) ~ 就是為你為你)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "沿途有你 2"
+}

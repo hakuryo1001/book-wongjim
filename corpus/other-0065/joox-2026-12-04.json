@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0065",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/i7xutlOq9pq9YiK8vFXp+w==",
+  "retrieved_at": "2026-12-04T09:43:12+00:00",
+  "sha256": "40d6b3642f4434a68ae036c0922a40d9ece4ab8cbc77119bce6ca2689960a299",
+  "page_title": "痴心再會期",
+  "candidate_title": "痴心再會期",
+  "candidate_singer": "雷安娜",
+  "query": "痴心再會期 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (痴心再會期 ~ 痴心再會期)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0054",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=qdXtKSVyfxY",
+  "retrieved_at": "2026-12-04T09:14:07+00:00",
+  "sha256": "8d50ee45acf5500f2dba21738e5bac6c7b2cddef7bf333d1f746a1682bd5ab01",
+  "page_title": "梅艷芳【魔術師 1984】(歌詞MV)(1080p)(作曲/填詞：黃霑)(Anita Mui)電影《大小不良》主題曲",
+  "candidate_title": "梅艷芳【魔術師 1984】(歌詞MV)(1080p)(作曲/填詞：黃霑)(Anita Mui)電影《大小不良》主題曲",
+  "candidate_singer": "",
+  "query": "魔術師 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 沿途有你 2. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (梅艷芳【魔術師 1984】(歌詞MV)(1080p)(作曲/填詞：黃霑)(Anita Mui)電影《大小不良》主題曲 ~ 魔術師)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "沿途有你 2"
+}

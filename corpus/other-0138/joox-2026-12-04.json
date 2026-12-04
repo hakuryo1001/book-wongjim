@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0138",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/AquzjJ4Bw0LOdAf25nSVUA==",
+  "retrieved_at": "2026-12-04T09:45:19+00:00",
+  "sha256": "39489bbfaebaef09bb57e3ed5b2279fcc304b554e522c367ce80c44f499592c4",
+  "page_title": "中國夢",
+  "candidate_title": "中國夢",
+  "candidate_singer": "羅文",
+  "query": "中國夢 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (中國夢 ~ 中國夢)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

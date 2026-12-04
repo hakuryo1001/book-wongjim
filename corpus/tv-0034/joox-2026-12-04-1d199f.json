@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0034",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/3qt9k2rQlZuayxf1yRlBxw==",
+  "retrieved_at": "2026-12-04T09:31:26+00:00",
+  "sha256": "1d199fd1e56f60ab160caec8fb1f5eedbd2d51c967fcf09573946faf57b1b2b3",
+  "page_title": "抉擇 (Live)",
+  "candidate_title": "抉擇 (Live)",
+  "candidate_singer": "林子祥",
+  "query": "抉擇 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (抉擇 ~ 抉擇)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

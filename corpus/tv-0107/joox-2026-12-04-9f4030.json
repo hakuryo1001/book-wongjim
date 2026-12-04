@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0107",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/VtxjYlhUbiypJiqwGCfqKg==",
+  "retrieved_at": "2026-12-04T09:33:36+00:00",
+  "sha256": "9f4030351b052616e20b7a083218a00b973d4171fa258ca6f44a5fa993566845",
+  "page_title": "世間始終你好 (港風女聲版)",
+  "candidate_title": "世間始終你好 (港風女聲版)",
+  "candidate_singer": "嘉欣",
+  "query": "世間始終你好 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (世間始終你好 ~ 世間始終你好)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

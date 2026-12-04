@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0049",
+  "source": "wikipedia",
+  "kind": "locator",
+  "url": "https://zh.wikipedia.org/wiki/%E8%BC%AA%E6%B5%81%E5%82%B3",
+  "retrieved_at": "2026-12-04T08:27:57+00:00",
+  "sha256": "7199a40ac986922906ed8d2012d987a09efa9255a2d142a9267c7de31964185d",
+  "page_title": "輪流傳",
+  "candidate_title": "輪流傳",
+  "candidate_singer": "",
+  "query": "輪流傳",
+  "text": null,
+  "status_code": 200,
+  "note": "Locator only. The article body was not stored. Wikipedia's Action API is disallowed by robots.txt, so this is an article-title lookup.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (輪流傳 ~ 輪流傳)"
+  ]
+}

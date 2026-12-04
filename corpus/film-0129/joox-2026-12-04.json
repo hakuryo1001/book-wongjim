@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0129",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/17T8K3g+xPb7s0iCa8t3hg==",
+  "retrieved_at": "2026-12-04T09:40:08+00:00",
+  "sha256": "448ca326e578576a35fc928ff9db1c7291ad9e42b19a7e309156140c08e84006",
+  "page_title": "只記今朝笑(快樂得不得了)(賀歲童唱版)[東方不敗之風雲再起]",
+  "candidate_title": "只記今朝笑(快樂得不得了)(賀歲童唱版)[東方不敗之風雲再起]",
+  "candidate_singer": "黃霑",
+  "query": "只記今朝笑 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (只記今朝笑 ~ 只記今朝笑)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0100",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=FhrI0jUTOIM",
+  "retrieved_at": "2026-12-04T09:01:37+00:00",
+  "sha256": "c7957c5819a9d3a8331116ff30b12168a8e3d51e2c246b275b9ea6a552e48289",
+  "page_title": "甄妮(為你做夢)電視劇《播音人》插曲~伴奏",
+  "candidate_title": "甄妮(為你做夢)電視劇《播音人》插曲~伴奏",
+  "candidate_singer": "",
+  "query": "為你做夢 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: Tiger Keung 制作樂園. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (甄妮(為你做夢)電視劇《播音人》插曲~伴奏 ~ 為你做夢)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Tiger Keung 制作樂園"
+}

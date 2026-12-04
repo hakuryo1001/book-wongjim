@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0142",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=3O-m67esmI8",
+  "retrieved_at": "2026-12-04T09:04:10+00:00",
+  "sha256": "32a007ec08aaddfbac91ee8bef8b76d9c6c4202f8ed0865854cb7f323eae2629",
+  "page_title": "【無出碟(金音符)】甄妮 - 交上知心友 (ATV電視劇《鴻運迫人來》主題曲) (1990)",
+  "candidate_title": "【無出碟(金音符)】甄妮 - 交上知心友 (ATV電視劇《鴻運迫人來》主題曲) (1990)",
+  "candidate_singer": "",
+  "query": "交上知心友 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (【無出碟(金音符)】甄妮 - 交上知心友 (ATV電視劇《鴻運迫人來》主題曲) (1990) ~ 交上知心友)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

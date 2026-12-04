@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0066",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=pN3GCJfbmLo",
+  "retrieved_at": "2026-12-04T08:59:31+00:00",
+  "sha256": "16dc637b2b25752ab92a6631de40dc586de15e194869727c5b6662a090563c1f",
+  "page_title": "金曲重溫: 汪明荃 四 季 情 1981 4K Remastered",
+  "candidate_title": "金曲重溫: 汪明荃 四 季 情 1981 4K Remastered",
+  "candidate_singer": "",
+  "query": "四季情 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: 金曲重溫 Golden songs. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (金曲重溫: 汪明荃 四 季 情 1981 4K Remastered ~ 四季情)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "金曲重溫 Golden songs"
+}

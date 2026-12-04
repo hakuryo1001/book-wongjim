@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0008",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/hutvpHJHeTbAPYJ0E5qR+w==",
+  "retrieved_at": "2026-12-04T09:41:33+00:00",
+  "sha256": "9d428fe469a6498efc130b8202d781c7eec82058df00168df2fc436c6f482f90",
+  "page_title": "全心全意愛你 (完整版)",
+  "candidate_title": "全心全意愛你 (完整版)",
+  "candidate_singer": "戴蓮",
+  "query": "全心全意愛你 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (全心全意愛你 ~ 全心全意愛你)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

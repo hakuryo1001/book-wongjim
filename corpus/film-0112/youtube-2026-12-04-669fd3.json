@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0112",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=0UQ1QkL8xBE",
+  "retrieved_at": "2026-12-04T09:17:14+00:00",
+  "sha256": "bc96aa0f68e2ecadeb3b6a93b3da37f398ff5bfdbd77d3f562010ffc9482f2e3",
+  "page_title": "黃霑訪問李莉莉談狐狸精托世丨狐狸精上身胸口有狐狸眼印記丨阿伯殺手是非多揾李慧敏分析前世丨花弗新世界 黃霑 曾華倩",
+  "candidate_title": "黃霑訪問李莉莉談狐狸精托世丨狐狸精上身胸口有狐狸眼印記丨阿伯殺手是非多揾李慧敏分析前世丨花弗新世界 黃霑 曾華倩",
+  "candidate_singer": "",
+  "query": "狐狸精 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: HK E News. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (黃霑訪問李莉莉談狐狸精托世丨狐狸精上身胸口有狐狸眼印記丨阿伯殺手是非多揾李慧敏分析前世丨花弗新世界 黃霑 曾華倩 ~ 狐狸精)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "HK E News"
+}

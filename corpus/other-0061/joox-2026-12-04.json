@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0061",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/LrtbmqGDsmpcR8c2oyGZ0w==",
+  "retrieved_at": "2026-12-04T09:43:05+00:00",
+  "sha256": "9e35fef6843c9c2c7979a4c9a39c1f640b8013bc12dce771fb219391294b5060",
+  "page_title": "我想同你在一起2015",
+  "candidate_title": "我想同你在一起2015",
+  "candidate_singer": "MOUNTWEEK",
+  "query": "同你在一起 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (我想同你在一起2015 ~ 同你在一起)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

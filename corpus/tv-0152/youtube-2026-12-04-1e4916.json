@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0152",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=DJpD1_cN4sU",
+  "retrieved_at": "2026-12-04T09:04:43+00:00",
+  "sha256": "5f6b700a54944288c0c80db09c9a46099fbaab8a58cdc2a6fdf716d9602a4267",
+  "page_title": "絕世絕招",
+  "candidate_title": "絕世絕招",
+  "candidate_singer": "",
+  "query": "絕世絕招 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: Chi Lam Cheung - Topic. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (絕世絕招 ~ 絕世絕招)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Chi Lam Cheung - Topic"
+}

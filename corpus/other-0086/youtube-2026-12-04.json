@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0086",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=WmO9ugGvnmc",
+  "retrieved_at": "2026-12-04T09:24:28+00:00",
+  "sha256": "f2f9c0b33d53e9a3025aaee07b0feac6c3a26733a496565908fd4039696dbc29",
+  "page_title": "牡丹 羅文 1981",
+  "candidate_title": "牡丹 羅文 1981",
+  "candidate_singer": "",
+  "query": "牡丹 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: K Tsoi. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (牡丹 羅文 1981 ~ 牡丹)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "K Tsoi"
+}

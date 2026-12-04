@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0087",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=zGujUB8UavY",
+  "retrieved_at": "2026-12-04T09:15:54+00:00",
+  "sha256": "26de6380eb03f972162bf03eecf387d5362b8b79ac34dbc896edf1b68d17c80c",
+  "page_title": "梅艷芳 ANITA MUI – 熱溶你與我 [電影《城市戰爭》主題曲] (Original Version) 3:40 | HD-Audio",
+  "candidate_title": "梅艷芳 ANITA MUI – 熱溶你與我 [電影《城市戰爭》主題曲] (Original Version) 3:40 | HD-Audio",
+  "candidate_singer": "",
+  "query": "熱溶你與我 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: @ANITA_DANNY_LESLIE. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (梅艷芳 ANITA MUI – 熱溶你與我 [電影《城市戰爭》主題曲] (Original Version) 3:40 | HD-Audio ~ 熱溶你與我)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "@ANITA_DANNY_LESLIE"
+}

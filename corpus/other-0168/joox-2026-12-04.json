@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0168",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/VeFueIix7Ftmh5OInsxkfA==",
+  "retrieved_at": "2026-12-04T09:46:13+00:00",
+  "sha256": "3cf092c125a083d4f135619e27a6cdf4aea9f8bf9542c31c0ab6ca87b98a88f7",
+  "page_title": "祝你聖誕快樂",
+  "candidate_title": "祝你聖誕快樂",
+  "candidate_singer": "Lynne Music Project",
+  "query": "祝你聖誕快樂 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (祝你聖誕快樂 ~ 祝你聖誕快樂)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

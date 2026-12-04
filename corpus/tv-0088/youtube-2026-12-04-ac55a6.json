@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0088",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=wujnmLMYzu4",
+  "retrieved_at": "2026-12-04T09:00:54+00:00",
+  "sha256": "53ea8516100bfea3c68507662c2269361dfc2acef69b74e137da75f12f76ca1c",
+  "page_title": "陳潔靈【星夜星塵 1982】(歌詞MV)(1080p)(作曲：顧嘉煇)(填詞：黃霑)電視劇《星塵》主題曲",
+  "candidate_title": "陳潔靈【星夜星塵 1982】(歌詞MV)(1080p)(作曲：顧嘉煇)(填詞：黃霑)電視劇《星塵》主題曲",
+  "candidate_singer": "",
+  "query": "星夜星塵 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 沿途有你 2. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (陳潔靈【星夜星塵 1982】(歌詞MV)(1080p)(作曲：顧嘉煇)(填詞：黃霑)電視劇《星塵》主題曲 ~ 星夜星塵)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "沿途有你 2"
+}

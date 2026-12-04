@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0004",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/3HwS+hDZpIpJ+uTmK6N79Q==",
+  "retrieved_at": "2026-12-04T09:41:26+00:00",
+  "sha256": "590e705136e4267aa4a6193f6e86a3915c254ad67aa58fee373689e5cf330856",
+  "page_title": "Tears of love",
+  "candidate_title": "Tears of love",
+  "candidate_singer": "R. Manrow",
+  "query": "Tears Of Love 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (Tears of love ~ Tears Of Love)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0175",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=ohhZEflw8C8",
+  "retrieved_at": "2026-12-04T09:28:52+00:00",
+  "sha256": "2a998952d935e747fdf3ff180a31ad1783500f6fa514b3376d5f5c7daa2c7316",
+  "page_title": "羅文 忘憂草 黄霑作品 最被忽略的一首 RomanTam Daylily",
+  "candidate_title": "羅文 忘憂草 黄霑作品 最被忽略的一首 RomanTam Daylily",
+  "candidate_singer": "",
+  "query": "忘憂草 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 真愛珍藏羅文 Love Roman Music. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (羅文 忘憂草 黄霑作品 最被忽略的一首 RomanTam Daylily ~ 忘憂草)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "真愛珍藏羅文 Love Roman Music"
+}

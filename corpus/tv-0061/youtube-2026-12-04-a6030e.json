@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0061",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=hAwvRt53r5I",
+  "retrieved_at": "2026-12-04T08:59:10+00:00",
+  "sha256": "512abc0ca6ff39df2c247a428137aa5259d35a0f7e4311a183c491db611ad77d",
+  "page_title": "金曲重溫: 鄭少秋 難忍別離淚 1980 4K Remastered",
+  "candidate_title": "金曲重溫: 鄭少秋 難忍別離淚 1980 4K Remastered",
+  "candidate_singer": "",
+  "query": "難忍別離淚 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: 金曲重溫 Golden songs. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (金曲重溫: 鄭少秋 難忍別離淚 1980 4K Remastered ~ 難忍別離淚)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "金曲重溫 Golden songs"
+}

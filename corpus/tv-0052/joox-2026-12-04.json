@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0052",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/4a_gJLkcEKY+8EvIyYf4Tw==",
+  "retrieved_at": "2026-12-04T09:31:57+00:00",
+  "sha256": "cb5e81c3b30a943baad0357cf189780a64f2d7eaa2ddbb4d99e577e7a4f84541",
+  "page_title": "女中豪傑",
+  "candidate_title": "女中豪傑",
+  "candidate_singer": "葉麗儀",
+  "query": "女中豪傑 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (女中豪傑 ~ 女中豪傑)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

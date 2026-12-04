@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0130",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/1EJd8FUbFGUo1e9CAtUnQg==",
+  "retrieved_at": "2026-12-04T09:34:17+00:00",
+  "sha256": "46b44c92ca52b16391805062c06537f57d47a5198391a1846400c477b101c58b",
+  "page_title": "心隨流水遠 (Single Version)",
+  "candidate_title": "心隨流水遠 (Single Version)",
+  "candidate_singer": "梁朝偉",
+  "query": "心隨流水遠 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (心隨流水遠 ~ 心隨流水遠)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

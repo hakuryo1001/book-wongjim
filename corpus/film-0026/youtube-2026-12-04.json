@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0026",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=6nsESlnFOCg",
+  "retrieved_at": "2026-12-04T09:12:29+00:00",
+  "sha256": "e2bab497bf7dccae2f78fa3eee59379b2c040db83624b684a4ba268ebb1b6343",
+  "page_title": "陳秋霞【點解手牽手 1975】(歌詞MV)(1080p)(作曲/填詞：黃霑)電影《大家樂》插曲(Chelsia Chan)",
+  "candidate_title": "陳秋霞【點解手牽手 1975】(歌詞MV)(1080p)(作曲/填詞：黃霑)電影《大家樂》插曲(Chelsia Chan)",
+  "candidate_singer": "",
+  "query": "點解手牽手 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 沿途有你 2. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (陳秋霞【點解手牽手 1975】(歌詞MV)(1080p)(作曲/填詞：黃霑)電影《大家樂》插曲(Chelsia Chan) ~ 點解手牽手)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "沿途有你 2"
+}

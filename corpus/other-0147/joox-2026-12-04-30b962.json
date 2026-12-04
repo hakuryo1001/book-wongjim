@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0147",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/PtwnOlWV4glr+LmO8WSEiw==",
+  "retrieved_at": "2026-12-04T09:45:36+00:00",
+  "sha256": "30b962319d0a299779de1bfd81ca70f9095468fe919d9c8dc4c2aea5f0c7c8f8",
+  "page_title": "留住昨天 (cover: 張國榮)",
+  "candidate_title": "留住昨天 (cover: 張國榮)",
+  "candidate_singer": "棒真是棒",
+  "query": "留住昨天 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (留住昨天 ~ 留住昨天)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

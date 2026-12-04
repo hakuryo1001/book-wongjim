@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0063",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/cphYQJmstKKo2AXn8Qc+Ng==",
+  "retrieved_at": "2026-12-04T09:43:09+00:00",
+  "sha256": "aa535c75a76ab3496bd311abfbc4244d1417d16f7a87891d0594a4d9993bdc90",
+  "page_title": "忘記他",
+  "candidate_title": "忘記他",
+  "candidate_singer": "鄧麗君",
+  "query": "忘記他 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (忘記他 ~ 忘記他)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

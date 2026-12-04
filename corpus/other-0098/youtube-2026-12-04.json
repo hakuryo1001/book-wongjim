@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0098",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=nOXA58Rltlk",
+  "retrieved_at": "2026-12-04T09:25:02+00:00",
+  "sha256": "ee93e4883f2a37d12af2870a9bf8ab2158ef90f1da48e8c1ad5b20424c783a3b",
+  "page_title": "蔡國權【童年 1982】(歌詞MV)(1080p)(作曲：羅大佑)(填詞：黃霑)",
+  "candidate_title": "蔡國權【童年 1982】(歌詞MV)(1080p)(作曲：羅大佑)(填詞：黃霑)",
+  "candidate_singer": "",
+  "query": "童年 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: 沿途有你 2. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (蔡國權【童年 1982】(歌詞MV)(1080p)(作曲：羅大佑)(填詞：黃霑) ~ 童年)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "沿途有你 2"
+}

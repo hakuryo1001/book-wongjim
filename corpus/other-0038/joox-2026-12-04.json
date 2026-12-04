@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0038",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/DS8Cph76OsVSKj6lYWhB6w==",
+  "retrieved_at": "2026-12-04T09:42:25+00:00",
+  "sha256": "7c83e592f230fe9f91d37f5d9231cd748af3518100e8845c6c3ddbeeb18cb17b",
+  "page_title": "愛你一生",
+  "candidate_title": "愛你一生",
+  "candidate_singer": "許冠英",
+  "query": "愛你一生 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (愛你一生 ~ 愛你一生)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

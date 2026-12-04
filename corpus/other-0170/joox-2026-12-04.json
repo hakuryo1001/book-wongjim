@@ -1,0 +1,23 @@
+{
+  "song_id": "other-0170",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/PAi0BqBpV7OrQhatlFYbTw==",
+  "retrieved_at": "2026-12-04T09:46:17+00:00",
+  "sha256": "9cd65155f21ac4fbff2223ea11dddabab30deaae00f8daabc3aafd88f2cd467e",
+  "page_title": "紅燭淚﹙國﹚ (Live)",
+  "candidate_title": "紅燭淚﹙國﹚ (Live)",
+  "candidate_singer": "張偉文",
+  "query": "紅燭淚 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (紅燭淚﹙國﹚ (Live) ~ 紅燭淚)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

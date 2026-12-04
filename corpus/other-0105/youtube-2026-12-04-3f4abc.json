@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0105",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=34MfR2mXwXo",
+  "retrieved_at": "2026-12-04T09:25:26+00:00",
+  "sha256": "a6c3c44d346c063f5c267af3b288dfbf36d1ecc92453b8ac3a015309cb6a9a08",
+  "page_title": "珍 珠 淚 / 陳美齡(Agnes Chan/アグネス・チャン)",
+  "candidate_title": "珍 珠 淚 / 陳美齡(Agnes Chan/アグネス・チャン)",
+  "candidate_singer": "",
+  "query": "珍珠淚 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: CHAN CHAN. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (珍 珠 淚 ~ 珍珠淚)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "CHAN CHAN"
+}

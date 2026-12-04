@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0081",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/zI2aC59sK8OicDAD4Xio5w==",
+  "retrieved_at": "2026-12-04T09:43:41+00:00",
+  "sha256": "596e80d0a83036c0411cc1f02fc22ccf22a04e67d196f40dad0d5e525767b98f",
+  "page_title": "示弱 (明明是你犯錯)｜明明是你犯錯 道歉的卻是我｜滄桑男聲 (男聲版)",
+  "candidate_title": "示弱 (明明是你犯錯)｜明明是你犯錯 道歉的卻是我｜滄桑男聲 (男聲版)",
+  "candidate_singer": "BOBO TONE",
+  "query": "明明是 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (示弱 (明明是你犯錯)｜明明是你犯錯 道歉的卻是我｜滄桑男聲 (男聲版) ~ 明明是)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

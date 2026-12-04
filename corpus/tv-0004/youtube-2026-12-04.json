@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0004",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=qczngfvrMQE",
+  "retrieved_at": "2026-12-04T08:55:50+00:00",
+  "sha256": "d94180d717df8387a36f221df72d79cfd1a77e3cdc07f912c76ab40dff3ed6ea",
+  "page_title": "思君 1976 唱.華娃 詞.曹雪芹+黄霑 曲.劉雪庵 原曲.紅豆詞  片.77佳視.紅樓夢  (劉雪庵 被共產黨毁掉的音樂大師 音樂創作於1943年)",
+  "candidate_title": "思君 1976 唱.華娃 詞.曹雪芹+黄霑 曲.劉雪庵 原曲.紅豆詞  片.77佳視.紅樓夢  (劉雪庵 被共產黨毁掉的音樂大師 音樂創作於1943年)",
+  "candidate_singer": "",
+  "query": "思君 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 忘了!忘不了. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (思君 1976 唱.華娃 詞.曹雪芹+黄霑 曲.劉雪庵 原曲.紅豆詞 片.77佳視.紅樓夢 (劉雪庵 被共產黨毁掉的音樂大師 音樂創作於1943年) ~ 思君)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "忘了!忘不了"
+}

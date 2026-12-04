@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0026",
+  "source": "wikipedia",
+  "kind": "locator",
+  "url": "https://zh.wikipedia.org/wiki/%E9%B1%B7%E9%AD%9A%E6%B7%9A",
+  "retrieved_at": "2026-12-04T08:26:19+00:00",
+  "sha256": "cfa6f661174064a21e9f5711a817e218ba7923c808f912613348ecf1e934c75a",
+  "page_title": "鱷魚淚",
+  "candidate_title": "鱷魚淚",
+  "candidate_singer": "",
+  "query": "鱷魚淚",
+  "text": null,
+  "status_code": 200,
+  "note": "Locator only. The article body was not stored. Wikipedia's Action API is disallowed by robots.txt, so this is an article-title lookup.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (鱷魚淚 ~ 鱷魚淚)"
+  ]
+}

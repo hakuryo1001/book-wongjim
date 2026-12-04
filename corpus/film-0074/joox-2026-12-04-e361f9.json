@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0074",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/13NZkA0apr+RPobGrdOfNA==",
+  "retrieved_at": "2026-12-04T09:38:29+00:00",
+  "sha256": "e361f9d5f03c6a6c3256d9c2855a300efb2e5a210e8e59318d44409e0de693ad",
+  "page_title": "躲也躲不了 (國)",
+  "candidate_title": "躲也躲不了 (國)",
+  "candidate_singer": "呂珊",
+  "query": "躲也躲不了 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (躲也躲不了 ~ 躲也躲不了)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

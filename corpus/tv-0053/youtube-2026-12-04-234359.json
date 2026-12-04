@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0053",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=3bw2w2T4Fbs",
+  "retrieved_at": "2026-12-04T08:58:45+00:00",
+  "sha256": "ea3747901f048c48a9f6118f416259c0ae482436ac8715f38695503419328d16",
+  "page_title": "Liza Wang 用愛將心偷  KTV Live - 汪明荃 - 用爱将心偷",
+  "candidate_title": "Liza Wang 用愛將心偷  KTV Live - 汪明荃 - 用爱将心偷",
+  "candidate_singer": "",
+  "query": "用愛將心偷 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: ironqqq. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (Liza Wang 用愛將心偷 KTV Live - 汪明荃 - 用爱将心偷 ~ 用愛將心偷)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "ironqqq"
+}

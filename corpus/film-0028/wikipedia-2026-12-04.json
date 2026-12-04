@@ -1,0 +1,20 @@
+{
+  "song_id": "film-0028",
+  "source": "wikipedia",
+  "kind": "locator",
+  "url": "https://zh.wikipedia.org/wiki/%E5%95%8F%E6%88%91",
+  "retrieved_at": "2026-12-04T08:46:18+00:00",
+  "sha256": "dc459a772bea656bed1225ab315f60c2caced7b90761f3be11aec24d97455291",
+  "page_title": "問我",
+  "candidate_title": "問我",
+  "candidate_singer": "",
+  "query": "問我",
+  "text": null,
+  "status_code": 200,
+  "note": "Locator only. The article body was not stored. Wikipedia's Action API is disallowed by robots.txt, so this is an article-title lookup.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (問我 ~ 問我)"
+  ]
+}

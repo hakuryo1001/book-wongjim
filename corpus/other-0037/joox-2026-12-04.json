@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0037",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/60j24rh_yzX4VEqzAAfkog==",
+  "retrieved_at": "2026-12-04T09:42:23+00:00",
+  "sha256": "e282bb12ddc919f9dc5be27498616ee56768c5a77a7e692bc3fb110f782f47ed",
+  "page_title": "發你個財財",
+  "candidate_title": "發你個財財",
+  "candidate_singer": "大AL",
+  "query": "發你個財財 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (發你個財財 ~ 發你個財財)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0035",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=kKWA3aOjsXg",
+  "retrieved_at": "2026-12-04T08:57:37+00:00",
+  "sha256": "e57194da93d50deb96694a1dedd36e4ef9c614e128b90777e2f2ed2cdd690930",
+  "page_title": "羅文【獅子山下 1979】(歌詞MV)(1080p)(作曲：顧嘉煇)(填詞：黃霑) 香港電台電視劇《獅子山下》主題曲",
+  "candidate_title": "羅文【獅子山下 1979】(歌詞MV)(1080p)(作曲：顧嘉煇)(填詞：黃霑) 香港電台電視劇《獅子山下》主題曲",
+  "candidate_singer": "",
+  "query": "獅子山下 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 沿途有你 2. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (羅文【獅子山下 1979】(歌詞MV)(1080p)(作曲：顧嘉煇)(填詞：黃霑) 香港電台電視劇《獅子山下》主題曲 ~ 獅子山下)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "沿途有你 2"
+}

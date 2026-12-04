@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0196",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/och5BxPBWhOrSGA+YEAXqQ==",
+  "retrieved_at": "2026-12-04T09:47:04+00:00",
+  "sha256": "ba71216e4938a903408a8ae5a43d8dc32b619f38e57232e31327d1eb727daa7d",
+  "page_title": "只有這地球",
+  "candidate_title": "只有這地球",
+  "candidate_singer": "程琳",
+  "query": "只有這地球 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (只有這地球 ~ 只有這地球)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

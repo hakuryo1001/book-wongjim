@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0159",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=FQmdLlQt134",
+  "retrieved_at": "2026-12-04T09:19:37+00:00",
+  "sha256": "ecb4c889f495b9b82bf47c7334548b2a1e73ab30d171e2bc8933c5ff77a480b5",
+  "page_title": "關淑怡 - 請你入綺夢 [1995] (fan video)",
+  "candidate_title": "關淑怡 - 請你入綺夢 [1995] (fan video)",
+  "candidate_singer": "",
+  "query": "請你入綺夢 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: cantopopulist. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (關淑怡 - 請你入綺夢 [1995] (fan video) ~ 請你入綺夢)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "cantopopulist"
+}

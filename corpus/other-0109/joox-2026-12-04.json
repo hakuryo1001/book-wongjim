@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0109",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/+6xPCO8ARKCa+8ijo4vqOg==",
+  "retrieved_at": "2026-12-04T09:44:28+00:00",
+  "sha256": "998e21f89226e125b586fccff0391615b2ad145f2c82d38375b4a6c5d746bea6",
+  "page_title": "遇見舊情人",
+  "candidate_title": "遇見舊情人",
+  "candidate_singer": "鄧麗君",
+  "query": "遇見舊情人 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (遇見舊情人 ~ 遇見舊情人)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

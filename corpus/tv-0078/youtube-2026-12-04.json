@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0078",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=GqhYoZokL7E",
+  "retrieved_at": "2026-12-04T09:00:10+00:00",
+  "sha256": "d687c9bf35014741b9349bd2d3523b27b057e11fad3d3917e490554cbf1ff9f9",
+  "page_title": "鍾鎮濤 - 快樂自由歌 (廣東歌)",
+  "candidate_title": "鍾鎮濤 - 快樂自由歌 (廣東歌)",
+  "candidate_singer": "",
+  "query": "快樂自由歌 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: Tony Juang. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (鍾鎮濤 - 快樂自由歌 (廣東歌) ~ 快樂自由歌)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Tony Juang"
+}

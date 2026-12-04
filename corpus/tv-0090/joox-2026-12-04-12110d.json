@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0090",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/a8s8Sdr2zD6+ki43mGvUVg==",
+  "retrieved_at": "2026-12-04T09:33:04+00:00",
+  "sha256": "12110d0b7bd2be4eb21bd0864330e0a5c67be367ad1e567484ffcc124108bcb3",
+  "page_title": "少女心 (《郎歸晚》電視連續劇插曲)",
+  "candidate_title": "少女心 (《郎歸晚》電視連續劇插曲)",
+  "candidate_singer": "黃紅英",
+  "query": "少女心 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (少女心 ~ 少女心)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

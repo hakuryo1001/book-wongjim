@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0163",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/uJWVCrQL7JpE1ccOm3T+7g==",
+  "retrieved_at": "2026-12-04T09:46:05+00:00",
+  "sha256": "2ab092f2ed9ebc2dca617ccbe04a91df5643f5aa2514a376d68b4a723c699a68",
+  "page_title": "又到聖誕",
+  "candidate_title": "又到聖誕",
+  "candidate_singer": "艾粒",
+  "query": "又到聖誕 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (又到聖誕 ~ 又到聖誕)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

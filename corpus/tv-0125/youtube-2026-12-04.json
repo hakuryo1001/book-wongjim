@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0125",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=UihL81foHZE",
+  "retrieved_at": "2026-12-04T09:03:10+00:00",
+  "sha256": "c4cc761832f65124b8f35644965f5aae57deb3b79eb70baf6d60f653db247bb0",
+  "page_title": "留下我美夢 1986TVB陸小鳳之鳳舞九天主題曲 詞黃霑 曲顧嘉煇 唱甄妮",
+  "candidate_title": "留下我美夢 1986TVB陸小鳳之鳳舞九天主題曲 詞黃霑 曲顧嘉煇 唱甄妮",
+  "candidate_singer": "",
+  "query": "留下我美夢 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 忘了!忘不了. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (留下我美夢 1986TVB陸小鳳之鳳舞九天主題曲 詞黃霑 曲顧嘉煇 唱甄妮 ~ 留下我美夢)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "忘了!忘不了"
+}

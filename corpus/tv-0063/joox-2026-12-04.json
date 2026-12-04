@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0063",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/7kerzo8qvHQUz1O_EpYzJw==",
+  "retrieved_at": "2026-12-04T09:32:17+00:00",
+  "sha256": "cbd0eb7b9e208730ad881813d841beb740287bb230fe6310671c4b79189dfa0f",
+  "page_title": "飲勝",
+  "candidate_title": "飲勝",
+  "candidate_singer": "鄭少秋",
+  "query": "飲勝 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (飲勝 ~ 飲勝)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0136",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/04y3TFLE60QWJ0a2pd29Gw==",
+  "retrieved_at": "2026-12-04T09:34:27+00:00",
+  "sha256": "2de26f8ee5bf3e2d1a552b4b01a177764767018d0f8a445b61ba25d3c19a02d2",
+  "page_title": "傻人有傻夢 (完整版)",
+  "candidate_title": "傻人有傻夢 (完整版)",
+  "candidate_singer": "週週都快樂",
+  "query": "傻夢 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (傻人有傻夢 (完整版) ~ 傻夢)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0114",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=BjWq1_wqdn0",
+  "retrieved_at": "2026-12-04T09:02:33+00:00",
+  "sha256": "348ef31db6f74cc909512862ca204a27a48266d88a8ed209dfda16b9641b2c5a",
+  "page_title": "鮑翠薇 決戰玄武門 不見我淚流",
+  "candidate_title": "鮑翠薇 決戰玄武門 不見我淚流",
+  "candidate_singer": "",
+  "query": "不見我淚流 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: tomoyo262. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (鮑翠薇 決戰玄武門 不見我淚流 ~ 不見我淚流)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "tomoyo262"
+}

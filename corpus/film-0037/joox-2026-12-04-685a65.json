@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0037",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/A7SAa0IG9XzljJVzRb83QA==",
+  "retrieved_at": "2026-12-04T09:37:20+00:00",
+  "sha256": "685a659f4feafc07c992c3fbbc8be46518ce1cff4f481e8515138123047c56a1",
+  "page_title": "等爸爸 (完整版)",
+  "candidate_title": "等爸爸 (完整版)",
+  "candidate_singer": "宇呈",
+  "query": "等爸爸 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (等爸爸 ~ 等爸爸)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

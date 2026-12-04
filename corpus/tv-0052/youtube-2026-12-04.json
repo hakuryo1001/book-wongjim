@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0052",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=q_AK1YUuOMU",
+  "retrieved_at": "2026-12-04T08:58:41+00:00",
+  "sha256": "8ab3f61d4ba8119ab5120aed279379afbd6f0130b7cbb428d88a26a1cc137476",
+  "page_title": "金曲重溫: 葉麗儀 女中英豪,女中豪傑 1980 4K Remastered",
+  "candidate_title": "金曲重溫: 葉麗儀 女中英豪,女中豪傑 1980 4K Remastered",
+  "candidate_singer": "",
+  "query": "女中豪傑 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: 金曲重溫 Golden songs. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (金曲重溫: 葉麗儀 女中英豪,女中豪傑 1980 4K Remastered ~ 女中豪傑)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "金曲重溫 Golden songs"
+}

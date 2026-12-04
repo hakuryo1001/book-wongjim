@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0014",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=b8jn8uUC2LA",
+  "retrieved_at": "2026-12-04T08:56:24+00:00",
+  "sha256": "f472bf3ee4198d7df41ff34d771c4d2b821ef0449e4e523d5f12a8eb3e8955bf",
+  "page_title": "經典歌曲歌詞 - (關正傑)近代豪俠傳 大刀王五",
+  "candidate_title": "經典歌曲歌詞 - (關正傑)近代豪俠傳 大刀王五",
+  "candidate_singer": "",
+  "query": "近代豪俠傳 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: HKG greatfamine. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (經典歌曲歌詞 - (關正傑)近代豪俠傳 大刀王五 ~ 近代豪俠傳)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "HKG greatfamine"
+}

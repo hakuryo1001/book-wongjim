@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0057",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=OKZ9ZWmL5gQ",
+  "retrieved_at": "2026-12-04T08:58:55+00:00",
+  "sha256": "644bcd4cca098e065a6a819a719570257a08759aaa53de424e4b32255f4041bc",
+  "page_title": "龍仇鳳血 (1980) 鄭少秋",
+  "candidate_title": "龍仇鳳血 (1980) 鄭少秋",
+  "candidate_singer": "",
+  "query": "龍仇鳳血 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (龍仇鳳血 ~ 龍仇鳳血)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

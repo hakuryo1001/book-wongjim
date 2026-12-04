@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0038",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=2Q5vlJPn6rg",
+  "retrieved_at": "2026-12-04T09:21:57+00:00",
+  "sha256": "6e1efabbd4c3bc0637ef7dc7208cd8c2663b48890d75ddaa769f0c57818a17bd",
+  "page_title": "汪明荃【愛你一生不夠多 1980】(歌詞MV)(1080p)(作曲：顧嘉煇)(填詞：黃霑)電視劇《京華春夢》插曲(Liza Wang)",
+  "candidate_title": "汪明荃【愛你一生不夠多 1980】(歌詞MV)(1080p)(作曲：顧嘉煇)(填詞：黃霑)電視劇《京華春夢》插曲(Liza Wang)",
+  "candidate_singer": "",
+  "query": "愛你一生 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 沿途有你 2. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (汪明荃【愛你一生不夠多 1980】(歌詞MV)(1080p)(作曲：顧嘉煇)(填詞：黃霑)電視劇《京華春夢》插曲(Liza Wang) ~ 愛你一生)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "沿途有你 2"
+}

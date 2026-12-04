@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0103",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=31721557",
+  "retrieved_at": "2026-12-04T09:56:14+00:00",
+  "sha256": "5d3d07845f9c2708c9b167aec900e2cc41f087054849fa2b2af647fa7c6ca6bb",
+  "page_title": "十里平湖(插曲)",
+  "candidate_title": "十里平湖(插曲)",
+  "candidate_singer": "黄霑",
+  "query": "十里平湖 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (十里平湖 ~ 十里平湖)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

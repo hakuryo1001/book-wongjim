@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0024",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=dKQyE9knlo4",
+  "retrieved_at": "2026-12-04T08:56:59+00:00",
+  "sha256": "87636ff554b5ba4a793b7010f8489f07259670539b881af951648dd06ee41bf6",
+  "page_title": "大亨 徐小鳳 1977 翡翠劇場 曲顧嘉煇 詞黄霑",
+  "candidate_title": "大亨 徐小鳳 1977 翡翠劇場 曲顧嘉煇 詞黄霑",
+  "candidate_singer": "",
+  "query": "大亨 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 忘了!忘不了. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (大亨 徐小鳳 1977 翡翠劇場 曲顧嘉煇 詞黄霑 ~ 大亨)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "忘了!忘不了"
+}

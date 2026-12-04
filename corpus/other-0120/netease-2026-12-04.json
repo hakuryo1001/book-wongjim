@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0120",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=195373",
+  "retrieved_at": "2026-12-04T10:01:46+00:00",
+  "sha256": "42f5515779f0ba0b540e8b16e70a0e6eb89c58b915d2cdea519cf516b976de3b",
+  "page_title": "我的中國心",
+  "candidate_title": "我的中國心",
+  "candidate_singer": "张明敏",
+  "query": "我的中國心 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (我的中國心 ~ 我的中國心)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0053",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/h21poXbm1nsvatGeOqbeXA==",
+  "retrieved_at": "2026-12-04T09:31:59+00:00",
+  "sha256": "8473085369a094c24d292c0fa78b8be327047c52462921866842938106cf9465",
+  "page_title": "用愛將心偷",
+  "candidate_title": "用愛將心偷",
+  "candidate_singer": "汪明荃",
+  "query": "用愛將心偷 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (用愛將心偷 ~ 用愛將心偷)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

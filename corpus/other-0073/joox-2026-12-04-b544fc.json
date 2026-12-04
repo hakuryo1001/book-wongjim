@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0073",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/W3YtLsAs4uyrnU6oz8AP6g==",
+  "retrieved_at": "2026-12-04T09:43:27+00:00",
+  "sha256": "b544fcb5c50ad0a3213c9642efb0365e29304564aed8c60f24e5ec494054f3c3",
+  "page_title": "美夢",
+  "candidate_title": "美夢",
+  "candidate_singer": "A1 TRIP",
+  "query": "美夢 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (美夢 ~ 美夢)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

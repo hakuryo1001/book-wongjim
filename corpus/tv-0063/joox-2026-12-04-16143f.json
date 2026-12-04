@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0063",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/QanC+XFG1dO7Z5xoirLpTQ==",
+  "retrieved_at": "2026-12-04T09:32:17+00:00",
+  "sha256": "16143f923138dae6bbca524549da45d9afd78c0e702a94cc560dcf9d49fc147d",
+  "page_title": "飲勝",
+  "candidate_title": "飲勝",
+  "candidate_singer": "許冠傑",
+  "query": "飲勝 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (飲勝 ~ 飲勝)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

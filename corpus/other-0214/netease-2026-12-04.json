@@ -1,0 +1,23 @@
+{
+  "song_id": "other-0214",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=3449061065",
+  "retrieved_at": "2026-12-04T10:04:27+00:00",
+  "sha256": "6ad824e7fd19fc40424cad50109390aba4954764834895602f0c23cc5a02a2f4",
+  "page_title": "我就是你的卓玛",
+  "candidate_title": "我就是你的卓玛",
+  "candidate_singer": "果粒泡泡",
+  "query": "我就是你的 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (我就是你的卓玛 ~ 我就是你的)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

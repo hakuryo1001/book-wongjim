@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0058",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0058",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "c65b2c47e9aad27bbab6ca7bbbccba069eeccd2f12e6b8753eac8e4e1fb66e3c",
+  "page_title": "衝擊",
+  "candidate_title": "衝擊",
+  "candidate_singer": "",
+  "query": "衝擊",
+  "text": "明明是對偏偏變錯\n明明是愛偏要躲\n人世為什麼多衝擊　翻出痛楚\n\n明明恨你偏偏愛你\n明明受創不去躲\n矛盾長在心中衝擊　天天苦了我\n\n最怕是　千千情　會惹起　千千禍\n任是繽紛愛夢　都變恨仇\n化做情淚向風墮\n\n何日俗世衝擊變熱愛\n何日恨怨不再多\n情侶幸福相知心　不分你我",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (衝擊 ~ 衝擊)"
+  ]
+}

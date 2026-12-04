@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0061",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/oAyJhyjYMYS2tr8PGmZFcA==",
+  "retrieved_at": "2026-12-04T09:38:03+00:00",
+  "sha256": "c00827551f76e1a535c41c3f857819f356674140ce8953dedb6fd2bcfff6164d",
+  "page_title": "請你等等我",
+  "candidate_title": "請你等等我",
+  "candidate_singer": "餘超穎",
+  "query": "請你等等我 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (請你等等我 ~ 請你等等我)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

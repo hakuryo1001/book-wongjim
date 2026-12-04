@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0027",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/Q0lLjPzGK05BHVHYQtnBSw==",
+  "retrieved_at": "2026-12-04T09:42:08+00:00",
+  "sha256": "ec9bfa52c44457a7d9e318b80b38282a914afe42565ae6f88955bc9c8d06887f",
+  "page_title": "三個願望",
+  "candidate_title": "三個願望",
+  "candidate_singer": "林子祥",
+  "query": "三個願望 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (三個願望 ~ 三個願望)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

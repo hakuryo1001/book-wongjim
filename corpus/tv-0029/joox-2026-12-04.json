@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0029",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/C3PTACX5wgWRiebrT99wzg==",
+  "retrieved_at": "2026-12-04T09:31:17+00:00",
+  "sha256": "a8a7f67cc0bc6373a0c6022ef493263f7c1b66f99abe73220fc4121807738d27",
+  "page_title": "誓要入刀山",
+  "candidate_title": "誓要入刀山",
+  "candidate_singer": "鄭少秋",
+  "query": "誓要入刀山 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (誓要入刀山 ~ 誓要入刀山)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0010",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=YkxF4vmlWE0",
+  "retrieved_at": "2026-12-04T08:56:11+00:00",
+  "sha256": "2d771acfedaedd52d40b6d18c721965ef9ae4cb1edb97e53fce559050bdfcd84",
+  "page_title": "神鵰俠侶 1976 完整版 佳藝電視劇 詞 : 劉杰‧曲 : 劉杰 (黄霑) 吳大江編樂  唱 : 關正傑、韋秀嫻、麥韻  演 羅樂霖 李通明 鄭裕玲",
+  "candidate_title": "神鵰俠侶 1976 完整版 佳藝電視劇 詞 : 劉杰‧曲 : 劉杰 (黄霑) 吳大江編樂  唱 : 關正傑、韋秀嫻、麥韻  演 羅樂霖 李通明 鄭裕玲",
+  "candidate_singer": "",
+  "query": "神鵰俠侶 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 忘了!忘不了. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (神鵰俠侶 1976 完整版 佳藝電視劇 詞 : 劉杰‧曲 : 劉杰 (黄霑) 吳大江編樂 唱 : 關正傑、韋秀嫻、麥韻 演 羅樂霖 李通明 鄭裕玲 ~ 神鵰俠侶)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "忘了!忘不了"
+}

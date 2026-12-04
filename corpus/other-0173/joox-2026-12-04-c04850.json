@@ -1,0 +1,23 @@
+{
+  "song_id": "other-0173",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/3UubnW5PH41N0s224fYQvA==",
+  "retrieved_at": "2026-12-04T09:46:22+00:00",
+  "sha256": "c04850d197b322cda0a7a641f5c03276e934cfc7b4c833fc74515e67ff8d078b",
+  "page_title": "遲來的愛 (新版)",
+  "candidate_title": "遲來的愛 (新版)",
+  "candidate_singer": "金潤吉",
+  "query": "遲來的愛 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (遲來的愛 ~ 遲來的愛)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

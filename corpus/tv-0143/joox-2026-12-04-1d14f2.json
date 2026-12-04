@@ -1,0 +1,23 @@
+{
+  "song_id": "tv-0143",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/RV6CJ_gP3jqyCad2QQQTcw==",
+  "retrieved_at": "2026-12-04T09:34:39+00:00",
+  "sha256": "1d14f2d089bfb50e7c7fd106a1ed07ec430103cdd825dff30f8c429552224948",
+  "page_title": "還有明天 (cover: 鄺美雲) (完整版)",
+  "candidate_title": "還有明天 (cover: 鄺美雲) (完整版)",
+  "candidate_singer": "粵韻妙妙",
+  "query": "還有明天 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (還有明天 ~ 還有明天)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

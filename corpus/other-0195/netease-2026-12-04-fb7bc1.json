@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0195",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=520568187",
+  "retrieved_at": "2026-12-04T10:03:56+00:00",
+  "sha256": "163a36d32de8e1755f8e83ff3973b0a375a03c95a8fd21199418a97dfc98f3bc",
+  "page_title": "回家 (萨克斯独奏)",
+  "candidate_title": "回家 (萨克斯独奏)",
+  "candidate_singer": "范圣琦",
+  "query": "回家 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (回家 ~ 回家)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

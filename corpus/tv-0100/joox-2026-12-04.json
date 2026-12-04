@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0100",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/r8eZDBJSUVU8eewXJKqbhg==",
+  "retrieved_at": "2026-12-04T09:33:23+00:00",
+  "sha256": "bc26fd13d1c003ba10e4d10bba29a4dbd8f02968170a6e6408208dfda3ce8277",
+  "page_title": "為你做夢",
+  "candidate_title": "為你做夢",
+  "candidate_singer": "甄妮",
+  "query": "為你做夢 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (為你做夢 ~ 為你做夢)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

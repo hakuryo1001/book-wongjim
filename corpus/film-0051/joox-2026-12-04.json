@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0051",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/w_70wPfJ8BowBciuQamcZA==",
+  "retrieved_at": "2026-12-04T09:37:45+00:00",
+  "sha256": "2a88423c1b1fb8b0104afb22b2844176f90365c9969260778a33252dfd666ab9",
+  "page_title": "過河田雞",
+  "candidate_title": "過河田雞",
+  "candidate_singer": "蔣慶龍",
+  "query": "過河田雞 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (過河田雞 ~ 過河田雞)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

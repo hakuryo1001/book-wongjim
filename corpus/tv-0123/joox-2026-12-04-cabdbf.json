@@ -1,0 +1,23 @@
+{
+  "song_id": "tv-0123",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/txUXDdrgsr+FFnUXVyyeaQ==",
+  "retrieved_at": "2026-12-04T09:34:04+00:00",
+  "sha256": "cabdbfc07c8f94b0207548ac159f2e775732fbbe3e41094652b9a7ca49775ffa",
+  "page_title": "八陣圖",
+  "candidate_title": "八陣圖",
+  "candidate_singer": "华语群星",
+  "query": "八陣圖 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (八陣圖 ~ 八陣圖)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

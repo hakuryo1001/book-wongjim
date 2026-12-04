@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0010",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=p_uXLo2vwLc",
+  "retrieved_at": "2026-12-04T09:07:15+00:00",
+  "sha256": "d1302e5f3b5cc9d5b48bbcb486337c82db4df250ff0977c6822fd7a8ffac4075",
+  "page_title": "黃曉君『可知道什麼是悲傷』官方歌詞版 | Official Lyric Video",
+  "candidate_title": "黃曉君『可知道什麼是悲傷』官方歌詞版 | Official Lyric Video",
+  "candidate_singer": "",
+  "query": "可知道什麼是悲傷 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: 黃曉君 Huang Xiao Jun  |  快樂機構官方頻道 and Hong Yong Music 豐榮音樂. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (黃曉君『可知道什麼是悲傷』官方歌詞版 | Official Lyric Video ~ 可知道什麼是悲傷)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "黃曉君 Huang Xiao Jun  |  快樂機構官方頻道 and Hong Yong Music 豐榮音樂"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0091",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/f7d3V9y5gPpDafqrg50FBw==",
+  "retrieved_at": "2026-12-04T09:43:56+00:00",
+  "sha256": "f2f4bacea255276d1f379e3d437e92a073ec2b976062746d28ed49f45eade056",
+  "page_title": "心中的石像",
+  "candidate_title": "心中的石像",
+  "candidate_singer": "甄妮",
+  "query": "心中的石像 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (心中的石像 ~ 心中的石像)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

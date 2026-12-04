@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0028",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=FVYpU8E0SoU",
+  "retrieved_at": "2026-12-04T09:12:38+00:00",
+  "sha256": "d9d2fba9a8d08b99f51c80b278d754549dab54516d66d624cbc972279d9034ce",
+  "page_title": "黄霑 - 問我 Live (2003.11 丽花皇宫演唱会)",
+  "candidate_title": "黄霑 - 問我 Live (2003.11 丽花皇宫演唱会)",
+  "candidate_singer": "",
+  "query": "問我 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: Connecting the Dots. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (黄霑 - 問我 Live (2003.11 丽花皇宫演唱会) ~ 問我)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Connecting the Dots"
+}

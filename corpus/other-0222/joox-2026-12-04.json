@@ -1,0 +1,23 @@
+{
+  "song_id": "other-0222",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/1PcHf0VssGe+TWR8z6tGTg==",
+  "retrieved_at": "2026-12-04T09:47:48+00:00",
+  "sha256": "2b867072bd2d4e8830e04b9582e4de3bb082cbf1174851a41f878bff40de8075",
+  "page_title": "Blessing (Album Version)",
+  "candidate_title": "Blessing (Album Version)",
+  "candidate_singer": "張敬軒",
+  "query": "Blessing 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 93.0,
+  "reasons": [
+    "title 100 (Blessing ~ Blessing)",
+    "singer match"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

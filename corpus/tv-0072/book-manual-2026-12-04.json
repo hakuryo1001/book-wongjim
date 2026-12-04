@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0072",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0072",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "cad8ffc2a3f5b79071e3a8ae000a38a283415d47414242c7c1bdb8fdc2ba192f",
+  "page_title": "寰宇心聲",
+  "candidate_title": "寰宇心聲",
+  "candidate_singer": "",
+  "query": "寰宇心聲",
+  "text": "人生寶貴是愛情 情深可抵性命\n誰知道千思萬愛 為自由就看輕\n人生寶貴是性命 人都想百年齡\n人生即使百載萬歲 為自由就看輕\n平等自由 寰宇心聲\n為理想我肯拚命 愛情拋 碧血傾\n誰知道我是最重情 而且珍惜生命\n但一切不管多重要 為自由就看輕\n平等自由 寰宇心聲\n為理想我肯拚命 愛情拋 碧血傾\n誰知道我是最重情 而且珍惜生命\n但一切不管多重要 為自由就看輕\n但一切不管多重要 為自由就看輕",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (寰宇心聲 ~ 寰宇心聲)"
+  ]
+}

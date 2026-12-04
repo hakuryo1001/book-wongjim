@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0066",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=JlEcoqE1gmk",
+  "retrieved_at": "2026-12-04T08:59:31+00:00",
+  "sha256": "800979d618116cc4f55289b7718fc997cd86ea7efddd2eee6f42824c06a9e762",
+  "page_title": "黃霑愛情觀 1981 四季情 詞黃霑 曲顧嘉煇 唱汪明荃 想看 有字幕MV 請到下面連結",
+  "candidate_title": "黃霑愛情觀 1981 四季情 詞黃霑 曲顧嘉煇 唱汪明荃 想看 有字幕MV 請到下面連結",
+  "candidate_singer": "",
+  "query": "四季情 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 忘了!忘不了. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (黃霑愛情觀 1981 四季情 詞黃霑 曲顧嘉煇 唱汪明荃 想看 有字幕MV 請到下面連結 ~ 四季情)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "忘了!忘不了"
+}

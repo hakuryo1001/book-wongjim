@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0041",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=NO502QFFzWc",
+  "retrieved_at": "2026-12-04T08:58:02+00:00",
+  "sha256": "a466f2ae2c0cacf4eddab8da52f690f3c2fbcefbb82aea4c5f7b9db211416e62",
+  "page_title": "手機版《追憶當日愛》京華春夢 插曲 詞黃霑 曲.顧嘉煇 唱 汪明荃 1980 (要開 手機全屏幕 大電視觀看 畫面變細)",
+  "candidate_title": "手機版《追憶當日愛》京華春夢 插曲 詞黃霑 曲.顧嘉煇 唱 汪明荃 1980 (要開 手機全屏幕 大電視觀看 畫面變細)",
+  "candidate_singer": "",
+  "query": "追憶當日愛 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 忘了!忘不了. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (手機版《追憶當日愛》京華春夢 插曲 詞黃霑 曲.顧嘉煇 唱 汪明荃 1980 (要開 手機全屏幕 大電視觀看 畫面變細) ~ 追憶當日愛)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "忘了!忘不了"
+}

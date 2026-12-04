@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0042",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/gpRW+TUCbg2tFiTHzb1Pjg==",
+  "retrieved_at": "2026-12-04T09:37:29+00:00",
+  "sha256": "7e3f4a8d1ca932f1d386d294315895424e9d6a2bbc045670d7fd6ca5247792b4",
+  "page_title": "英雄無淚 (完整版)",
+  "candidate_title": "英雄無淚 (完整版)",
+  "candidate_singer": "時影穿梭",
+  "query": "英雄無淚 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (英雄無淚 ~ 英雄無淚)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

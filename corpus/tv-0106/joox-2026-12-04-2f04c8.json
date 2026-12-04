@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0106",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/LQ_0hqKu+CosBN1_xw5gFg==",
+  "retrieved_at": "2026-12-04T09:33:34+00:00",
+  "sha256": "2f04c82df9a97cd6caad59239149ed470b1dcd1a904c08476950a9ba965a1e84",
+  "page_title": "肯去承擔愛",
+  "candidate_title": "肯去承擔愛",
+  "candidate_singer": "李思思",
+  "query": "肯去承擔愛 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (肯去承擔愛 ~ 肯去承擔愛)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

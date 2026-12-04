@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0069",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=noMVOBuFpEQ",
+  "retrieved_at": "2026-12-04T09:23:35+00:00",
+  "sha256": "33f634010f6b9bf38272518e9470070b7a32739b9bfb47258ebfff2cb69ff8b4",
+  "page_title": "愛的音訊 - 關正傑",
+  "candidate_title": "愛的音訊 - 關正傑",
+  "candidate_singer": "",
+  "query": "愛的音訊 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: T F N. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (愛的音訊 ~ 愛的音訊)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "T F N"
+}

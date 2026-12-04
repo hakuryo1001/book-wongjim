@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0051",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=2116074488",
+  "retrieved_at": "2026-12-04T09:49:20+00:00",
+  "sha256": "25ae7b5c6f44016341273fb3e9bfa320e61d46bca7bbb9166d5ad3e1e9436152",
+  "page_title": "勇往直前",
+  "candidate_title": "勇往直前",
+  "candidate_singer": "洪辰",
+  "query": "勇往直前 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (勇往直前 ~ 勇往直前)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

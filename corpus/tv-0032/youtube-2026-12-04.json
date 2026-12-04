@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0032",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=l7tpYxbR5oM",
+  "retrieved_at": "2026-12-04T08:57:26+00:00",
+  "sha256": "a8d66edb6b437539e558487696880fd68fd32e17caffa4409644da25c279648c",
+  "page_title": "天虹.字幕版 1979 翡翠劇場 詞黃霑 曲顧嘉煇 唱汪明荃",
+  "candidate_title": "天虹.字幕版 1979 翡翠劇場 詞黃霑 曲顧嘉煇 唱汪明荃",
+  "candidate_singer": "",
+  "query": "天虹 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 忘了!忘不了. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (天虹.字幕版 1979 翡翠劇場 詞黃霑 曲顧嘉煇 唱汪明荃 ~ 天虹)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "忘了!忘不了"
+}

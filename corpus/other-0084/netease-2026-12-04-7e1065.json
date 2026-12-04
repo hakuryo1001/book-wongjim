@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0084",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=2065926839",
+  "retrieved_at": "2026-12-04T10:00:48+00:00",
+  "sha256": "436d66e1634e3f921b7b91a48980f389582927b2e3eea67ed35548f9895fbc92",
+  "page_title": "我想 (remix) (LIVE版)",
+  "candidate_title": "我想 (remix) (LIVE版)",
+  "candidate_singer": "法老",
+  "query": "我想 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (我想 ~ 我想)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

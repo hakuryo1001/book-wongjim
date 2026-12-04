@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0063",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=1gJMeO8TN0M",
+  "retrieved_at": "2026-12-04T09:23:11+00:00",
+  "sha256": "54c2e3f77923be3b4bd616bcc4b3137be946ff1bdbf994dbbb3d8566e0c4cecb",
+  "page_title": "關淑怡梦幻翻唱《忘記他》 （原唱：鄧麗君）被媒体和曲作者黄霑高度评价的翻唱。",
+  "candidate_title": "關淑怡梦幻翻唱《忘記他》 （原唱：鄧麗君）被媒体和曲作者黄霑高度评价的翻唱。",
+  "candidate_singer": "",
+  "query": "忘記他 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: 流水小乔人家Lotusstream. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (關淑怡梦幻翻唱《忘記他》 （原唱：鄧麗君）被媒体和曲作者黄霑高度评价的翻唱。 ~ 忘記他)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "流水小乔人家Lotusstream"
+}

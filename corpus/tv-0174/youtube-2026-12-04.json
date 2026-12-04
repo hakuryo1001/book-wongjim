@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0174",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=LaaQAGLZS5Y",
+  "retrieved_at": "2026-12-04T09:05:58+00:00",
+  "sha256": "bd8683784dd9491615c2060d32ace4c2a8c685dc42e897f53f2b58ec5fffa98e",
+  "page_title": "【無出碟(EMI)】伍詠薇 - 圓月下你來依我 (TVB電視劇《圓月彎刀》插曲) (1996/97)",
+  "candidate_title": "【無出碟(EMI)】伍詠薇 - 圓月下你來依我 (TVB電視劇《圓月彎刀》插曲) (1996/97)",
+  "candidate_singer": "",
+  "query": "圓月下你來依我 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: cantonpopmusic. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (【無出碟(EMI)】伍詠薇 - 圓月下你來依我 (TVB電視劇《圓月彎刀》插曲) (1996/97) ~ 圓月下你來依我)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "cantonpopmusic"
+}

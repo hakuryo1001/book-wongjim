@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0158",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/be_8Xe3E7gWFQuxmaSww8g==",
+  "retrieved_at": "2026-12-04T09:45:56+00:00",
+  "sha256": "daa8dd9fe22c6bace7f3e1c93063b690372e678915cc4a2816cb7386a6a2c6a9",
+  "page_title": "共進自信活力 - Win攜手 - 同心攜手騰飛",
+  "candidate_title": "共進自信活力 - Win攜手 - 同心攜手騰飛",
+  "candidate_singer": "ANFISA MUSIC",
+  "query": "同心攜手 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (共進自信活力 - Win攜手 - 同心攜手騰飛 ~ 同心攜手)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

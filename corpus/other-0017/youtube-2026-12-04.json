@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0017",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=BcIG2Byf3FE",
+  "retrieved_at": "2026-12-04T09:20:45+00:00",
+  "sha256": "01629f1cdabeb567f41678c8b3e3686b266cbfb7270f51d41b2f7b19ba900b09",
+  "page_title": "黃霑〈笑哈哈〉封面MV｜娛樂唱片",
+  "candidate_title": "黃霑〈笑哈哈〉封面MV｜娛樂唱片",
+  "candidate_singer": "",
+  "query": "笑哈哈 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: CROWN 娛樂音樂. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (黃霑〈笑哈哈〉封面MV｜娛樂唱片 ~ 笑哈哈)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "CROWN 娛樂音樂"
+}

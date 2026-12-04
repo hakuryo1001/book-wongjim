@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0010",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/zOw8U8zTtklXCMq81VAeOw==",
+  "retrieved_at": "2026-12-04T09:36:32+00:00",
+  "sha256": "a278a7794c94e0e051f7ca3032c96a03a5f92e3fc3505beac9a14a4c7cac4762",
+  "page_title": "可知道什麼是悲傷 (修復版)",
+  "candidate_title": "可知道什麼是悲傷 (修復版)",
+  "candidate_singer": "黃曉君",
+  "query": "可知道什麼是悲傷 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (可知道什麼是悲傷 ~ 可知道什麼是悲傷)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

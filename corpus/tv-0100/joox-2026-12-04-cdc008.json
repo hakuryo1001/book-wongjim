@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0100",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/4vTr_2z76aems5FbwlHSaA==",
+  "retrieved_at": "2026-12-04T09:33:23+00:00",
+  "sha256": "cdc008b61bebfa76738b497b9c09e4e35e4548ae092b313c3cc6a3386ebc45f5",
+  "page_title": "為你做夢 (cover: 甄妮) (完整版)",
+  "candidate_title": "為你做夢 (cover: 甄妮) (完整版)",
+  "candidate_singer": "李博",
+  "query": "為你做夢 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (為你做夢 ~ 為你做夢)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0100",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/lTji+9jCeXLsdAq37wvnUg==",
+  "retrieved_at": "2026-12-04T09:39:15+00:00",
+  "sha256": "3572716ba3e3be2521cbfe638dac7e61838f44a8c859823468f3d8fbefe7ec59",
+  "page_title": "蒲公英之歌 (Live)",
+  "candidate_title": "蒲公英之歌 (Live)",
+  "candidate_singer": "大張老師",
+  "query": "蒲公英之歌 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (蒲公英之歌 ~ 蒲公英之歌)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

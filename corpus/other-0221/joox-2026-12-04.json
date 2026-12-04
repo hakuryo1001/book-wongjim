@@ -1,0 +1,23 @@
+{
+  "song_id": "other-0221",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/BmblpbXq4nISWULrchuOTw==",
+  "retrieved_at": "2026-12-04T09:47:46+00:00",
+  "sha256": "4be42ff874ae6a98ddd9bd3f2963e3a601a5ae0d5da0ced0f2373ec1c55ee50f",
+  "page_title": "情常在（粵語） (完整版)",
+  "candidate_title": "情常在（粵語） (完整版)",
+  "candidate_singer": "包啓寧",
+  "query": "情常在 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (情常在 ~ 情常在)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

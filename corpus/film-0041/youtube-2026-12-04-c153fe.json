@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0041",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=KGsbwm9M3KI",
+  "retrieved_at": "2026-12-04T09:13:24+00:00",
+  "sha256": "981e80343b126bbb8c2dff7abeaa5689ad7d348caef2067ad736e822f5825e4f",
+  "page_title": "名劍風流 1979 曲顧嘉煇 詞鄧偉雄 唱羅文",
+  "candidate_title": "名劍風流 1979 曲顧嘉煇 詞鄧偉雄 唱羅文",
+  "candidate_singer": "",
+  "query": "名劍 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 忘了!忘不了. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (名劍風流 1979 曲顧嘉煇 詞鄧偉雄 唱羅文 ~ 名劍)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "忘了!忘不了"
+}

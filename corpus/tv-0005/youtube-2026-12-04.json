@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0005",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=ulEhpe8nLEQ",
+  "retrieved_at": "2026-12-04T08:55:54+00:00",
+  "sha256": "d919d9e4bfd110ce75a491894563e796b5e60bbd26b42309390fa00896d99d4a",
+  "page_title": "長相思 詞.李煜 曲.于粦 唱.任劍輝(黄霑.和唱) 1968 仙鳳鳴電影.李後主.插曲 詞帝心聲 任姐最懂 粤語發聲 彰顯原韻",
+  "candidate_title": "長相思 詞.李煜 曲.于粦 唱.任劍輝(黄霑.和唱) 1968 仙鳳鳴電影.李後主.插曲 詞帝心聲 任姐最懂 粤語發聲 彰顯原韻",
+  "candidate_singer": "",
+  "query": "長相思 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 忘了!忘不了. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (長相思 詞.李煜 曲.于粦 唱.任劍輝(黄霑.和唱) 1968 仙鳳鳴電影.李後主.插曲 詞帝心聲 任姐最懂 粤語發聲 彰顯原韻 ~ 長相思)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "忘了!忘不了"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0018",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/dn5tel4X5DIaSM2fjlXuow==",
+  "retrieved_at": "2026-12-04T09:41:50+00:00",
+  "sha256": "40c3650881cd28225ade244898312767a92facf8f6606ad5c1e527648ea62099",
+  "page_title": "特別有型 (Live)",
+  "candidate_title": "特別有型 (Live)",
+  "candidate_singer": "李龍基",
+  "query": "特別有型 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (特別有型 ~ 特別有型)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

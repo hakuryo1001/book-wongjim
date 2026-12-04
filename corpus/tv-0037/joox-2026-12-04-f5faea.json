@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0037",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/Y8S5jXJ9Z3EkOmWxL6dmTQ==",
+  "retrieved_at": "2026-12-04T09:31:31+00:00",
+  "sha256": "f5faea18c96011c218500d174954c7b33a11b706e3d9cb6bc9c429f2a4d76497",
+  "page_title": "女人三十",
+  "candidate_title": "女人三十",
+  "candidate_singer": "沈殿霞",
+  "query": "女人三十 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (女人三十 ~ 女人三十)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

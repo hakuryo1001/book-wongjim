@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0035",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/WTYAhv87pw_OpbmaNx+pdw==",
+  "retrieved_at": "2026-12-04T09:37:17+00:00",
+  "sha256": "0af785a9648914c0759a9992c3ffbcd75f220d98f72b0c2816015b1f07b534cc",
+  "page_title": "不可以逃避 (黑膠版)",
+  "candidate_title": "不可以逃避 (黑膠版)",
+  "candidate_singer": "譚詠麟",
+  "query": "不可以逃避 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (不可以逃避 ~ 不可以逃避)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

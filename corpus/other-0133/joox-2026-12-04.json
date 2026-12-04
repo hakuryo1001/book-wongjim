@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0133",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/rqfR4pmzIgPSm+hLSQMWKQ==",
+  "retrieved_at": "2026-12-04T09:45:11+00:00",
+  "sha256": "3400a1b3cbef9f2c251d1b4167001e4737c7375b63608d322149a79304bc3e2c",
+  "page_title": "暗留一點愛",
+  "candidate_title": "暗留一點愛",
+  "candidate_singer": "徐小鳳",
+  "query": "暗留一點愛 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (暗留一點愛 ~ 暗留一點愛)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

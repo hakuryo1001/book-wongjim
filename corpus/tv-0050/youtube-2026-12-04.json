@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0050",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=Zfjmi7iPD4k",
+  "retrieved_at": "2026-12-04T08:58:34+00:00",
+  "sha256": "63d90784b9132a8015489b3e3e01053cfd72ce93a5de658dfbb7a81bffa777b1",
+  "page_title": "葉麗儀 Frances Yip - 《萬般情》Lyrics MV",
+  "candidate_title": "葉麗儀 Frances Yip - 《萬般情》Lyrics MV",
+  "candidate_singer": "",
+  "query": "萬般情 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: WOW Music 維高文化. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (葉麗儀 Frances Yip - 《萬般情》Lyrics MV ~ 萬般情)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "WOW Music 維高文化"
+}

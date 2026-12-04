@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0015",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/TVYjZovlX0ET0FyKLaXMLw==",
+  "retrieved_at": "2026-12-04T09:36:40+00:00",
+  "sha256": "bfbf654441cdc0e1f9b7d9519d978499086f2fac1e2c9b4f4991e061149f58e1",
+  "page_title": "齊心就事成",
+  "candidate_title": "齊心就事成",
+  "candidate_singer": "溫拿樂隊",
+  "query": "齊心就事成 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (齊心就事成 ~ 齊心就事成)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

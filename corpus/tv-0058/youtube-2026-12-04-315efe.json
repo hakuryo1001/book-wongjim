@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0058",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=Jf_xJO_7Wlg",
+  "retrieved_at": "2026-12-04T08:58:59+00:00",
+  "sha256": "c303e4c462c391f978d57eb0a3478172b761661a760eb5df4e883f0ef3e5cd4b",
+  "page_title": "甄妮 - 衝擊 (Sing-along)",
+  "candidate_title": "甄妮 - 衝擊 (Sing-along)",
+  "candidate_singer": "",
+  "query": "衝擊 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: Sing Along. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (甄妮 - 衝擊 (Sing-along) ~ 衝擊)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Sing Along"
+}

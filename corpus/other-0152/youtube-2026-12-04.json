@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0152",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=6jRdB2eyyJo",
+  "retrieved_at": "2026-12-04T09:27:47+00:00",
+  "sha256": "ca26dade86bb96e9465b51eb4426bbca29530af6acb0bf6ac71f49c63b7d0b7b",
+  "page_title": "1980's - 香江組曲 - 這是我家 - 1986",
+  "candidate_title": "1980's - 香江組曲 - 這是我家 - 1986",
+  "candidate_singer": "",
+  "query": "這是我家 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: Samkie. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (1980's - 香江組曲 - 這是我家 - 1986 ~ 這是我家)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Samkie"
+}

@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0029",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0029",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "46b5fe65d4e24243225de406239dd63735e08d7bd8791eefbcc86d58497faa7f",
+  "page_title": "誓要入刀山",
+  "candidate_title": "誓要入刀山",
+  "candidate_singer": "",
+  "query": "誓要入刀山",
+  "text": "誓要去　入刀山　浩氣壯　過千關\n豪情無限　男兒傲氣　地獄也獨來獨往返\n存心一闖虎豹穴今朝去幾時還\n奈何難盡歡千日醉　此刻相對恨晚\n\n願與你　盡一杯　聚與散　記心間\n毋忘情義　長存浩氣　日後再相知未晚\n存心一闖虎豹穴今朝去幾時還\n奈何難盡歡千日醉　此刻相對恨晚\n\n願與你　盡一杯　聚與散　記心間\n毋忘情義　長存浩氣　日後再相知未晚\n豪情無限　男兒傲氣　日後再相知未晚",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (誓要入刀山 ~ 誓要入刀山)"
+  ]
+}

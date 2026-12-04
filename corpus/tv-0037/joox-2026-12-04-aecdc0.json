@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0037",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/LXbuNi8lU84xa_hcTow8Gw==",
+  "retrieved_at": "2026-12-04T09:31:31+00:00",
+  "sha256": "aecdc08093ad6334f622946588a9185104f12eb58b5bfe3c84d21d687199dec7",
+  "page_title": "女人三十（女聲版） (完整版)",
+  "candidate_title": "女人三十（女聲版） (完整版)",
+  "candidate_singer": "曹越红",
+  "query": "女人三十 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (女人三十 ~ 女人三十)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

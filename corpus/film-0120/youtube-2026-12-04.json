@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0120",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=wmZv2Y4Dtp8",
+  "retrieved_at": "2026-12-04T09:17:45+00:00",
+  "sha256": "a97b21ea2102a10ce2dbe7bcaba4389488731cf89493f6ff2fff8c05fb061453",
+  "page_title": "📽長路漫漫伴你闖 (粵)【林子祥 George Lam】OST (Movic Edit Ver.) MV",
+  "candidate_title": "📽長路漫漫伴你闖 (粵)【林子祥 George Lam】OST (Movic Edit Ver.) MV",
+  "candidate_singer": "",
+  "query": "長路漫漫伴你闖 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: Digital learning. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (📽長路漫漫伴你闖 (粵)【林子祥 George Lam】OST (Movic Edit Ver.) MV ~ 長路漫漫伴你闖)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Digital learning"
+}

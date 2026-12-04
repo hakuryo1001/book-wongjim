@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0043",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/uj5J3b7pfMvzK2NP5Qfmcg==",
+  "retrieved_at": "2026-12-04T09:31:41+00:00",
+  "sha256": "7fa3f71372d184c8a83f7852dd0ddc679f23dd51ed747d65a6ab0a4b712652ed",
+  "page_title": "撲蝶",
+  "candidate_title": "撲蝶",
+  "candidate_singer": "胡慧萍",
+  "query": "撲蝶 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (撲蝶 ~ 撲蝶)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

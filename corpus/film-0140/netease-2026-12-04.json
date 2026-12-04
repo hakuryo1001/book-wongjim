@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0140",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=31721580",
+  "retrieved_at": "2026-12-04T09:57:30+00:00",
+  "sha256": "cd36c71afe0dd6fdb1461cac079ca6297066a854708f26437852caef2f37d1a1",
+  "page_title": "迷",
+  "candidate_title": "迷",
+  "candidate_singer": "黄霑",
+  "query": "迷 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (迷 ~ 迷)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

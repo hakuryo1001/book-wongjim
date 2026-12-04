@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0092",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/dtHOPtKwa5pOnU_iGmaG6g==",
+  "retrieved_at": "2026-12-04T09:33:08+00:00",
+  "sha256": "cd4c5b7db4aefc570c6fa4a77b07795803f7a894cd10d3f60ef770dd00106c26",
+  "page_title": "勇敢的中國人",
+  "candidate_title": "勇敢的中國人",
+  "candidate_singer": "汪明荃",
+  "query": "勇敢的中國人 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (勇敢的中國人 ~ 勇敢的中國人)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

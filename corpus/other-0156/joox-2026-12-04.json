@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0156",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/mMcHFRAgVHnK2fD0D9NOhA==",
+  "retrieved_at": "2026-12-04T09:45:52+00:00",
+  "sha256": "bc5b7d1513cb14b032566682a7bfc76759da784b04c65a60b46e92a7d9834f71",
+  "page_title": "我常有一個夢",
+  "candidate_title": "我常有一個夢",
+  "candidate_singer": "程琳",
+  "query": "我常有一個夢 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (我常有一個夢 ~ 我常有一個夢)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0071",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=25707140",
+  "retrieved_at": "2026-12-04T09:49:51+00:00",
+  "sha256": "f49131b43523a77424cba0f29779644b0d382366111dc3ee8904d55b20c33695",
+  "page_title": "未了情",
+  "candidate_title": "未了情",
+  "candidate_singer": "莫文蔚",
+  "query": "未了情 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (未了情 ~ 未了情)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

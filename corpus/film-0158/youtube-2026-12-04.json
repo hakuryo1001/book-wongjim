@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0158",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=BAHWYh0RY3s",
+  "retrieved_at": "2026-12-04T09:19:33+00:00",
+  "sha256": "05112d1765b749587496d1e72951f87219fdde1c16d861c7b2a0df8e2cfbeaa0",
+  "page_title": "開心去面對 (電影《仙樂飄飄》插曲) (1995) - 唱：陳慧琳 - 無綫兒歌 MV",
+  "candidate_title": "開心去面對 (電影《仙樂飄飄》插曲) (1995) - 唱：陳慧琳 - 無綫兒歌 MV",
+  "candidate_singer": "",
+  "query": "開心去面對 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 老孩子兒歌網 - 真人版 MV. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (開心去面對 ~ 開心去面對)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "老孩子兒歌網 - 真人版 MV"
+}

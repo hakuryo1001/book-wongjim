@@ -1,0 +1,23 @@
+{
+  "song_id": "tv-0081",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/lO6bjMfPWtkRJRYUj7LPRw==",
+  "retrieved_at": "2026-12-04T09:32:48+00:00",
+  "sha256": "c5de5fa7d9fa4f389f2895c371dcad15cc1c2073cad6f69b7fa3173d1ea88cb4",
+  "page_title": "倆忘煙水裡 (電視劇\"天龍八部之六脈神劍\"插曲)",
+  "candidate_title": "倆忘煙水裡 (電視劇\"天龍八部之六脈神劍\"插曲)",
+  "candidate_singer": "關正傑",
+  "query": "倆忘煙水裡 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 93.0,
+  "reasons": [
+    "title 100 (倆忘煙水裡 ~ 倆忘煙水裡)",
+    "singer match"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

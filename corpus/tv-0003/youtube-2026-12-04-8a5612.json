@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0003",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=l_N4H3JGT8I",
+  "retrieved_at": "2026-12-04T08:55:46+00:00",
+  "sha256": "462cf4d31b3c86149cce0875a6ca67b0526d7b97c97a3c683124c5def4fff280",
+  "page_title": "華娃〈花含笑〉封面MV｜娛樂唱片",
+  "candidate_title": "華娃〈花含笑〉封面MV｜娛樂唱片",
+  "candidate_singer": "",
+  "query": "花含笑 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: CROWN 娛樂音樂. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (華娃〈花含笑〉封面MV｜娛樂唱片 ~ 花含笑)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "CROWN 娛樂音樂"
+}

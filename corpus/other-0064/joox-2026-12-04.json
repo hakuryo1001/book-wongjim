@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0064",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/jZkIofTmwVT68axwisEqsQ==",
+  "retrieved_at": "2026-12-04T09:43:11+00:00",
+  "sha256": "5fb9bbaebe6215861b98f3b93a1949796f5bf58e175c4b00c648205ab555e54e",
+  "page_title": "我心裡邊",
+  "candidate_title": "我心裡邊",
+  "candidate_singer": "鄧麗君",
+  "query": "我心裡邊 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (我心裡邊 ~ 我心裡邊)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

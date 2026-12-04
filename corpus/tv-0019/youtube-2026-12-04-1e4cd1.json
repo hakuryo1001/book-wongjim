@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0019",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=QHBrDP3EtC4",
+  "retrieved_at": "2026-12-04T08:56:38+00:00",
+  "sha256": "06d387a588d3baaf90bef0642a1ef0bee529db4a5d481ba2bf491c6036ce5bd6",
+  "page_title": "碧血劍 1977年 作曲：吳大江、黃霑作詞：黃霑主唱：關正傑",
+  "candidate_title": "碧血劍 1977年 作曲：吳大江、黃霑作詞：黃霑主唱：關正傑",
+  "candidate_singer": "",
+  "query": "碧血劍 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: Long Summer. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (碧血劍 1977年 作曲：吳大江、黃霑作詞：黃霑主唱：關正傑 ~ 碧血劍)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Long Summer"
+}

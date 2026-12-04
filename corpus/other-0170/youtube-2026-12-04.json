@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0170",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=BS9o09_Z3NY",
+  "retrieved_at": "2026-12-04T09:28:32+00:00",
+  "sha256": "9ae898bd35b40ba9331effa0fdbe8ecb2b10f08c9528311c90cc99bd1453be51",
+  "page_title": "「新紅燭淚」│八十年代由│黃霑│先生為│紅線女│女仕全新填詞的版本20250509上傳│中年聲音唱好歌│",
+  "candidate_title": "「新紅燭淚」│八十年代由│黃霑│先生為│紅線女│女仕全新填詞的版本20250509上傳│中年聲音唱好歌│",
+  "candidate_singer": "",
+  "query": "紅燭淚 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: 羅獅虎. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (「新紅燭淚」│八十年代由│黃霑│先生為│紅線女│女仕全新填詞的版本20250509上傳│中年聲音唱好歌│ ~ 紅燭淚)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "羅獅虎"
+}

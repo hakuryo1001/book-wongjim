@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0082",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/bIYE6C5P3AHlv78hWsl9Ew==",
+  "retrieved_at": "2026-12-04T09:32:49+00:00",
+  "sha256": "9d12a8059c4dd22d45174a7d364261fd9e7490caa37115982333e1974f6b9c7f",
+  "page_title": "付上千萬倍",
+  "candidate_title": "付上千萬倍",
+  "candidate_singer": "李思思",
+  "query": "付上千萬倍 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (付上千萬倍 ~ 付上千萬倍)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0172",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=N6-QcLFjWiw",
+  "retrieved_at": "2026-12-04T09:05:51+00:00",
+  "sha256": "08446c3b89ce03daa616319eb784cdaebd50090b739164cf031297c483474003",
+  "page_title": "【無出碟(娛樂)】袁文杰 - 為了每天三餐 (ATV電視劇《着數一族》主題曲) (1997)",
+  "candidate_title": "【無出碟(娛樂)】袁文杰 - 為了每天三餐 (ATV電視劇《着數一族》主題曲) (1997)",
+  "candidate_singer": "",
+  "query": "為了每天三餐 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: cantonpopmusic. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (【無出碟(娛樂)】袁文杰 - 為了每天三餐 (ATV電視劇《着數一族》主題曲) (1997) ~ 為了每天三餐)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "cantonpopmusic"
+}

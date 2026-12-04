@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0107",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/Alv6WCsvs790DF6LpVvsmw==",
+  "retrieved_at": "2026-12-04T09:33:36+00:00",
+  "sha256": "164b3fff49eab5a1e672bff9898b3a2a4c8f979da25f353e9776c10c26458f7c",
+  "page_title": "世間始終你好 (Live)",
+  "candidate_title": "世間始終你好 (Live)",
+  "candidate_singer": "林子祥",
+  "query": "世間始終你好 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (世間始終你好 ~ 世間始終你好)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

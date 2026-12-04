@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0008",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/PSsf5t5t8ZprdXj4dhHK6w==",
+  "retrieved_at": "2026-12-04T09:30:41+00:00",
+  "sha256": "aa5347cd444e442312d0c974f927cf7564269b60c650b0d91fea83d7569b1421",
+  "page_title": "隋唐風雲",
+  "candidate_title": "隋唐風雲",
+  "candidate_singer": "大AL",
+  "query": "隋唐風雲 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (隋唐風雲 ~ 隋唐風雲)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

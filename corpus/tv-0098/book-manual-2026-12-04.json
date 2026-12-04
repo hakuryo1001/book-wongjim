@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0098",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0098",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "0147e94516bb6e834b802f8586f5d537cd4660fcde98a5dacaa3bac8a4842eca",
+  "page_title": "胸懷大志",
+  "candidate_title": "胸懷大志",
+  "candidate_singer": "",
+  "query": "胸懷大志",
+  "text": "胸襟早懷大志　身軀慣捱磨煉\n立心去追求理想　尋覓美善\n真知激揚熱血　堅忍化為強健\n為所愛傾盡寸心　將一切奉獻\n\n完全無懼畏障礙　不弄權不欺騙\n\n揮出我身朝氣　拼發雷和電\n盡力盡責去做 天天對盡挑戰\n衝鋒奮身不顧　我一馬搶先\n\n一生擔承恨愛　一生不愧於天\n讓真理光耀我心　不肯有變 *",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (胸懷大志 ~ 胸懷大志)"
+  ]
+}

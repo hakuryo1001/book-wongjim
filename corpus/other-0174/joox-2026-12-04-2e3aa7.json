@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0174",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/iGPWJi4CRJBi7YYRbHOd0A==",
+  "retrieved_at": "2026-12-04T09:46:24+00:00",
+  "sha256": "2e3aa7bf7d8b6c5598d2e7e423c33d842fc4649e2deb8f1300a0f4c65cc3179a",
+  "page_title": "回憶 (完整版)",
+  "candidate_title": "回憶 (完整版)",
+  "candidate_singer": "haocd",
+  "query": "回憶 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (回憶 ~ 回憶)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

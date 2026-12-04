@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0142",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/mM6ZJe+hN0Ht5eu_nfA52w==",
+  "retrieved_at": "2026-12-04T09:40:31+00:00",
+  "sha256": "87a8ff24fab8481f25e5140c1ed2bdea99c1f465033449a95333f0cf3e4f5fc8",
+  "page_title": "我 Love 你 (cover: 張學友) (完整版)",
+  "candidate_title": "我 Love 你 (cover: 張學友) (完整版)",
+  "candidate_singer": "VivianChang",
+  "query": "我Love你 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (我 Love 你 ~ 我Love你)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

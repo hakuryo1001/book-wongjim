@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0147",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=-yIAkfXpNs4",
+  "retrieved_at": "2026-12-04T09:04:29+00:00",
+  "sha256": "49182c8e64afe8932d09686f84bfcf2c6c97f77314c90f416368e01eae28c0e3",
+  "page_title": "温兆伦（Deric Wan）—— 《投入生命》",
+  "candidate_title": "温兆伦（Deric Wan）—— 《投入生命》",
+  "candidate_singer": "",
+  "query": "投入生命 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: Dawn Yee. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (温兆伦（Deric Wan）—— 《投入生命》 ~ 投入生命)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Dawn Yee"
+}

@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0015",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0015",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "612e58e8d1403d105754269c96f6b9145c3ca577dd832353e274a9935bf48412",
+  "page_title": "紅樓夢中我和你",
+  "candidate_title": "紅樓夢中我和你",
+  "candidate_singer": "",
+  "query": "紅樓夢中我和你",
+  "text": "夢也辛酸夢也荒唐\n你我夢裡滋味\n願我不失願你莫忘\n此中那纏綿意\n夢裡悲歡夢裡苦甜\n你會明其中味\n\n為你痴痴夢裡情懷\n點點也是誠摯\n寶黛凝淚血\n是你和我的悲\n紅樓夢中那寶黛盟\n喜中有我和你\n\n莫失莫忘\n你我夢裡滋味\n莫拋開\n更莫棄莫離\n此中你我情意",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (紅樓夢中我和你 ~ 紅樓夢中我和你)"
+  ]
+}

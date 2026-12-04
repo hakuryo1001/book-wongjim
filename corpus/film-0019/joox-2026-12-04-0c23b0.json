@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0019",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/v1sHwilDfzjSChC32hXWLQ==",
+  "retrieved_at": "2026-12-04T09:36:49+00:00",
+  "sha256": "0c23b00d02d9cd70325018433938b30ecca892f8fc6905723e95b775c4467c39",
+  "page_title": "好學為福",
+  "candidate_title": "好學為福",
+  "candidate_singer": "溫拿樂隊",
+  "query": "好學為福 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (好學為福 ~ 好學為福)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

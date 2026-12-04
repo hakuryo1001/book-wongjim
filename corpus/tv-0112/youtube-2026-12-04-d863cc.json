@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0112",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=WcNzCctGbL8",
+  "retrieved_at": "2026-12-04T09:02:25+00:00",
+  "sha256": "a68d55aad5fdb511c94fe47ffca40baafb0ebd7a04eb2717795aacf53cd252fc",
+  "page_title": "羅文 Roman Tam & 李國祥 - 同途萬里人 Live｜第八屆新秀歌唱大賽 1989",
+  "candidate_title": "羅文 Roman Tam & 李國祥 - 同途萬里人 Live｜第八屆新秀歌唱大賽 1989",
+  "candidate_singer": "",
+  "query": "同途萬里人 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 羅文多面睇 Roman's Versatility. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (羅文 Roman Tam & 李國祥 - 同途萬里人 Live｜第八屆新秀歌唱大賽 1989 ~ 同途萬里人)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "羅文多面睇 Roman's Versatility"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0028",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=6hpiPRZSKRE",
+  "retrieved_at": "2026-12-04T08:57:12+00:00",
+  "sha256": "d1c9ac7df129666c455c1da14b3811036f6792de04d5344aeb8b89f1fa59829c",
+  "page_title": "鄭少秋【倚天屠龍記 1978】(歌詞MV)(HD)(作曲：顧嘉煇)(填詞：黃霑)無線《倚天屠龍記》主題曲(Adam Cheng)",
+  "candidate_title": "鄭少秋【倚天屠龍記 1978】(歌詞MV)(HD)(作曲：顧嘉煇)(填詞：黃霑)無線《倚天屠龍記》主題曲(Adam Cheng)",
+  "candidate_singer": "",
+  "query": "倚天屠龍記 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 沿途有你 2. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (鄭少秋【倚天屠龍記 1978】(歌詞MV)(HD)(作曲：顧嘉煇)(填詞：黃霑)無線《倚天屠龍記》主題曲(Adam Cheng) ~ 倚天屠龍記)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "沿途有你 2"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0035",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=Q-VwV4tZkpg",
+  "retrieved_at": "2026-12-04T08:57:37+00:00",
+  "sha256": "1158eb53878ec68698ffc9601183b417ab7bc2216d84f42edb5981ed428c9150",
+  "page_title": "黄霑~獅子山下演唱會2003",
+  "candidate_title": "黄霑~獅子山下演唱會2003",
+  "candidate_singer": "",
+  "query": "獅子山下 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: 甄想天地. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (黄霑~獅子山下演唱會2003 ~ 獅子山下)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "甄想天地"
+}

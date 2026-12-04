@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0016",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0016",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "2d8bc7c8608a4c3314b01ae6a6bdf2d79f8fd3da7926c8b17d8ad202357b3b97",
+  "page_title": "黛玉葬花",
+  "candidate_title": "黛玉葬花",
+  "candidate_singer": "",
+  "query": "黛玉葬花",
+  "text": "落花滿天又滿煙\n 花樹分離惜別時\n 春花今謝明還發\n 他日誰來愛花癡\n 落花滿天淚滿煙\n 花謝香沉春盡時\n 今朝花謝儂來葬\n 他日誰人葬花癡\n 儂今葬花人笑癡\n 他年葬儂知是誰\n 一朝春盡紅顏老\n 花落人亡兩不知\n 一朝春盡殘紅碎\n 知是紅顏老死時",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (黛玉葬花 ~ 黛玉葬花)"
+  ]
+}

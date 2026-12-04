@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0130",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/ZOCuLNGBgZbQ5LMwiMIblw==",
+  "retrieved_at": "2026-12-04T09:40:10+00:00",
+  "sha256": "5677bfde27635cac1f2c2f0bf6f56ef5992b2218feef7a8a3c5b2c61b9a5a975",
+  "page_title": "天地醉 (完整版)",
+  "candidate_title": "天地醉 (完整版)",
+  "candidate_singer": "小信鴿",
+  "query": "天地醉 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (天地醉 ~ 天地醉)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

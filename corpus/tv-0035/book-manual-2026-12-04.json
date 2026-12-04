@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0035",
+  "source": "book-manual",
+  "kind": "text",
+  "url": "manuscript:tv-0035",
+  "retrieved_at": "2026-12-04T08:20:28+00:00",
+  "sha256": "318ace0609fcffbf18bb90172337097e6ab40e6b3dbd29dc23f4e6a64c75adcc",
+  "page_title": "獅子山下",
+  "candidate_title": "獅子山下",
+  "candidate_singer": "",
+  "query": "獅子山下",
+  "text": "人生中有歡喜 難免亦常有淚 我地大家在獅子山下相遇上 總算是歡笑多於唏噓\n人生不免崎嶇 難以絕無掛慮 既是同舟在獅子山下且共濟 拋棄區分求共對\n\n放開彼此心中矛盾 理想一起去追 同舟人 誓相隨 無畏更無懼\n同處海角天邊 攜手踏平崎嶇 我地大家用艱辛努力寫下那 不朽香江名句",
+  "status_code": null,
+  "note": "Text already in the project manuscript. Not fetched from the web.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (獅子山下 ~ 獅子山下)"
+  ]
+}

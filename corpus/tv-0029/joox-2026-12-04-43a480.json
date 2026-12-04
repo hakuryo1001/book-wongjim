@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0029",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/dkDCLE6irfqYcQ0Mvuz7TA==",
+  "retrieved_at": "2026-12-04T09:31:17+00:00",
+  "sha256": "43a480d8cf9abdcb8272e192a662416258cb4761bcd8c01e257a11ed6360a403",
+  "page_title": "誓要入刀山 - \"掃毒\" 電影歌曲",
+  "candidate_title": "誓要入刀山 - \"掃毒\" 電影歌曲",
+  "candidate_singer": "RubberBand",
+  "query": "誓要入刀山 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (誓要入刀山 ~ 誓要入刀山)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

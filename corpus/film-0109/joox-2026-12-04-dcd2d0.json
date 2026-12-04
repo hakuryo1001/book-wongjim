@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0109",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/bv7Ve4aTDKoejSJfUrooEQ==",
+  "retrieved_at": "2026-12-04T09:39:31+00:00",
+  "sha256": "dcd2d0962c5d3a62c22dc85ee40d0784dd6986b2e509cc39ff1343a0b8466805",
+  "page_title": "夕陽醉了",
+  "candidate_title": "夕陽醉了",
+  "candidate_singer": "張學友",
+  "query": "醉了 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (夕陽醉了 ~ 醉了)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

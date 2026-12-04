@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0042",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/pKWTUiZd0tUg48eNECUJsg==",
+  "retrieved_at": "2026-12-04T09:42:32+00:00",
+  "sha256": "0b5738adc0c1603c4b14076948651d7eb72119505e405a2a9f26b665a89f30ac",
+  "page_title": "我想和你虛度光陰",
+  "candidate_title": "我想和你虛度光陰",
+  "candidate_singer": "Cloud 雲浩影",
+  "query": "我想 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (我想和你虛度光陰 ~ 我想)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}

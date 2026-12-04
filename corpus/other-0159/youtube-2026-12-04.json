@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0159",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=mhfIbw39oXI",
+  "retrieved_at": "2026-12-04T09:28:08+00:00",
+  "sha256": "470413d2dbc543141073dce0ee7f96bc29d5e5c674327d91bc337eacdb492cae",
+  "page_title": "青青河畔草",
+  "candidate_title": "青青河畔草",
+  "candidate_singer": "",
+  "query": "青青河畔草 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: 李碧華 - Topic. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (青青河畔草 ~ 青青河畔草)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "李碧華 - Topic"
+}

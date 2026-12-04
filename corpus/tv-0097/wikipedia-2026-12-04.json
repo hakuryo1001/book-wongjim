@@ -1,0 +1,20 @@
+{
+  "song_id": "tv-0097",
+  "source": "wikipedia",
+  "kind": "locator",
+  "url": "https://zh.wikipedia.org/wiki/%E5%BF%83%E5%82%B5",
+  "retrieved_at": "2026-12-04T08:31:21+00:00",
+  "sha256": "04d0591dfab10eff606e76ff7ea25ad665b51625ef6bed71b76d958bb7886754",
+  "page_title": "心債",
+  "candidate_title": "心債",
+  "candidate_singer": "",
+  "query": "心債",
+  "text": null,
+  "status_code": 200,
+  "note": "Locator only. The article body was not stored. Wikipedia's Action API is disallowed by robots.txt, so this is an article-title lookup.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (心債 ~ 心債)"
+  ]
+}

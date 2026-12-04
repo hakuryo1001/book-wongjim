@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0045",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=QscrRwaRmqw",
+  "retrieved_at": "2026-12-04T09:22:17+00:00",
+  "sha256": "4e5cafeff5fddc4f045f124b25fad05cff98a202f16bb5964fd653890bfbd399",
+  "page_title": "讓兒童來近我主   -頌恩357-",
+  "candidate_title": "讓兒童來近我主   -頌恩357-",
+  "candidate_singer": "",
+  "query": "讓兒童來近我主 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: yes. Channel: chikhong LAU. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (讓兒童來近我主 ~ 讓兒童來近我主)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "chikhong LAU"
+}

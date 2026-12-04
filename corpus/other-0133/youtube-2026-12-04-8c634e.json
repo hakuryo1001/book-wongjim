@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0133",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=INyWIf1WNtA",
+  "retrieved_at": "2026-12-04T09:26:44+00:00",
+  "sha256": "a9c0e98563dddb940cca41b2110bb3353d8f1114a81cd913d83057762de06fab",
+  "page_title": "徐小鳳 - 暗留一點愛 (Sing-along)",
+  "candidate_title": "徐小鳳 - 暗留一點愛 (Sing-along)",
+  "candidate_singer": "",
+  "query": "暗留一點愛 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "description_looks_like_lyrics: no. Channel: Sing Along. Description text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (徐小鳳 - 暗留一點愛 (Sing-along) ~ 暗留一點愛)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Sing Along"
+}

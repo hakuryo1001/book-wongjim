@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0129",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/fdz5pOYmBfeig9ZN0hDE0g==",
+  "retrieved_at": "2026-12-04T09:40:08+00:00",
+  "sha256": "0e586ab8de5fce40caec4b69477eeead94feef1e46b84e439865bf2029d5c1cf",
+  "page_title": "只記今朝笑",
+  "candidate_title": "只記今朝笑",
+  "candidate_singer": "呂珊",
+  "query": "只記今朝笑 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "JOOX search hit. Lyric text was not stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (只記今朝笑 ~ 只記今朝笑)"
+  ],
+  "description_looks_like_lyrics": null,
+  "channel": ""
+}
