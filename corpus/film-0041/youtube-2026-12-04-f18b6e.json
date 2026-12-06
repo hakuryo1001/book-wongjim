@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0041",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=39UacAXkNPc",
+  "retrieved_at": "2026-12-04T15:08:41+00:00",
+  "sha256": "fab2a8e4b89602826f02590daabfbadd1a9b3c47e06ee097e74f64b57024dcf4",
+  "page_title": "鄭少秋 名劍  (電影《名劍》主題曲) - Theme from \"The Sword\"  1980",
+  "candidate_title": "鄭少秋 名劍  (電影《名劍》主題曲) - Theme from \"The Sword\"  1980",
+  "candidate_singer": "",
+  "query": "名劍 黃霑",
+  "text": "名劍  (電影《名劍》主題曲)\nTheme from \"The Sword\"  by Adam Cheng\n曲：顧嘉輝\n詞：黃霑\n演唱者：  鄭少秋\n情不了，往日留千種愛，\n忘不掉，此際剩百聲哀。\n名劍上刻有萬般牽掛，愛恨長困英雄，最是無可奈。\n潮千尺，美夢隨浪不再，\n愁千丈，寶劍亦劈不開。\n湖海逝，衝去萬般恩怨，卻剩名劍英雄深深情意在。\n潮千尺，美夢隨浪不再，\n愁千丈，寶劍亦劈不開。\n湖海逝，衝去萬般恩怨，卻剩名劍英雄深深情意在。\n1979/1980",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (鄭少秋 名劍 (電影《名劍》主題曲) - Theme from \"The Sword\" 1980 ~ 名劍)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Nuage555"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0036",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=okvilNsCAhY",
+  "retrieved_at": "2026-12-04T15:08:34+00:00",
+  "sha256": "dc4466906571ffa0d69dfd335403685222bb30722778b608ff16d330883315d1",
+  "page_title": "林亞珍 -- 2／2（插曲）蕭芳芳.wmv",
+  "candidate_title": "林亞珍 -- 2／2（插曲）蕭芳芳.wmv",
+  "candidate_singer": "",
+  "query": "林亞珍 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: AM7320.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (林亞珍 ~ 林亞珍)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "AM7320"
+}

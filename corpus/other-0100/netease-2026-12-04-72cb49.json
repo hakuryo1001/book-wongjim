@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0100",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=472435973",
+  "retrieved_at": "2026-12-04T15:06:19+00:00",
+  "sha256": "e37b688f9fa950330e6e9e4a89d6d1c5280f074a3743d7830a8a747faf1e08b2",
+  "page_title": "年少",
+  "candidate_title": "年少",
+  "candidate_singer": "许飞",
+  "query": "年少 黃霑",
+  "text": "作词 : 胡小健\n作曲 : 罗俊霖\n生活的单调 成长的烦恼\n填满了记忆的些许无聊\n弹吉他的风潮 写诗歌的浪潮\n不过是心血来潮半途而废的爱好\n初恋的心跳 初吻的味道\n都是些泛黄的学生情调\n青春期的预告 叛逆期的低潮\n异性相吸多关照意见不和唱反调\n时间随着单车逃跑\n毕业纪念照\n许多的脸 傻傻笑 静悄悄\n谁的暗号迎风奔跑\n转眼不见掉\n夜空的烟火 划过了 我的年少",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (年少 ~ 年少)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

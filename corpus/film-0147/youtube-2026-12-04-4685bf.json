@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0147",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=9qgGc0Cm0N8",
+  "retrieved_at": "2026-12-04T15:10:20+00:00",
+  "sha256": "b01e98edfbb4ab804f1e426e9587f1cd0dcf463651056d9def5600595c51be6a",
+  "page_title": "《養生彈》梁祝",
+  "candidate_title": "《養生彈》梁祝",
+  "candidate_singer": "",
+  "query": "梁祝 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (《養生彈》梁祝 ~ 梁祝)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "rockie cheung"
+}

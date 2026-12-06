@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0024",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=dmp5X39gm5E",
+  "retrieved_at": "2026-12-04T15:08:33+00:00",
+  "sha256": "1bf2eaba0d2181836ccf58e34f6cfa59846ef3c581e968dd262d72f12b260d4e",
+  "page_title": "The Wynners - 今天我非常寂寞",
+  "candidate_title": "The Wynners - 今天我非常寂寞",
+  "candidate_singer": "",
+  "query": "今天我滿懷寂寞 黃霑",
+  "text": "818 031-4 The Wynners『溫拿 74-83 精選』(SF-1623 齊飛卡帶版)\n1983年 PolyGram 發行\n1987年 齊飛唱片代理發行\n作詞：黃沾\n作曲：黃沾\n今天我滿懷寂寞 今天我滿懷空虛\n在我心裡萬千鬱結 孤寂苦苦相追\n驅不散心頭寂寞 趕不去心內空虛\n難理心緒難解心中結 苦悶似影長隨\n昔日相聚歡笑 共對無掛無慮\n他朝一旦別去 哪日重回再聚\n空有衷情萬丈 空有關懷千句\n無語相看無聲相對 今日我心裡有淚\n此際有千重寂寞 此際有千層空虛\n無法譴去 無邊苦痛\n今日我心裡有淚",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (The Wynners - 今天我非常寂寞 ~ 今天我非常寂寞)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Tony Juang"
+}

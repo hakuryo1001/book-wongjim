@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0046",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=rFboa9VsWbI",
+  "retrieved_at": "2026-12-04T14:53:39+00:00",
+  "sha256": "e9247bd76d881f742c771b02e0cc43401a5726b99975f2799073cbd0932e144d",
+  "page_title": "汪明荃〈愛你一生不夠多〉封面MV｜娛樂唱片",
+  "candidate_title": "汪明荃〈愛你一生不夠多〉封面MV｜娛樂唱片",
+  "candidate_singer": "",
+  "query": "愛你一生不夠多 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (汪明荃〈愛你一生不夠多〉封面MV｜娛樂唱片 ~ 愛你一生不夠多)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "CROWN 娛樂音樂"
+}

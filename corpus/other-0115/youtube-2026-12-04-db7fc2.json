@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0115",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=y5agg-zDdS0",
+  "retrieved_at": "2026-12-04T15:12:02+00:00",
+  "sha256": "db7fc2c91d68c136b9318e447d096e083cd7c5df79d4355363e5962f4254942f",
+  "page_title": "梅艷芳 ANITA MUI – 珍珠指環的約誓 (Original Version) 3:33 | HD-Audio",
+  "candidate_title": "梅艷芳 ANITA MUI – 珍珠指環的約誓 (Original Version) 3:33 | HD-Audio",
+  "candidate_singer": "",
+  "query": "珍珠指環的約誓 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: @ANITA_DANNY_LESLIE.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (梅艷芳 ANITA MUI – 珍珠指環的約誓 (Original Version) 3:33 | HD-Audio ~ 珍珠指環的約誓)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "@ANITA_DANNY_LESLIE"
+}

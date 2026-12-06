@@ -1,23 +1,23 @@
 {
   "song_id": "tv-0161",
   "source": "joox",
-  "kind": "locator",
+  "kind": "text",
   "url": "https://www.joox.com/hk/single/NkxJY7XOV2NUgAkeweE1PA==",
-  "retrieved_at": "2026-12-04T09:35:17+00:00",
-  "sha256": "ff3d1d48c80bbbc98819b5c79fa4713872d0307deccb3e9fc1b292ea8391ad6b",
+  "retrieved_at": "2026-12-04T15:06:11+00:00",
+  "sha256": "3a36e27bed3b70f0b5b74e4ac6201ed5e86a5c43fb49930433a35b0359bc029e",
   "page_title": "無悔愛你一生 (cover: 李樂詩)",
   "candidate_title": "無悔愛你一生 (cover: 李樂詩)",
   "candidate_singer": "潘家丞",
   "query": "無悔愛你一生 黃霑",
-  "text": null,
-  "status_code": null,
-  "note": "JOOX search hit. Lyric text was not stored.",
+  "text": "無悔愛你一生 (cover: 李樂詩) 歌詞\n無悔愛你一生 - 李樂詩\n詞：黃霑\n曲：顧家輝\n笑聲笑聲滿載溫馨\n快樂發心內\n我心我心情如醉\n親親心中愛\n每一次都滿載溫馨\n暖入我體內\n每一次都情濃似醉\n快感永不變改\n明白有愛有家在\n承受冷暖也心開\n無論塌下半邊天\n都不變改\n從未有變過一日\n無悔愛你一生\n無悔奉上一生精彩\n笑聲笑聲滿載溫馨\n快樂發心內\n我心我心情如醉\n親親心中愛\n每一次都滿載溫馨\n暖入我體內\n每一次都情濃似醉\n快感永不變改\n明白有愛有家在\n承受冷暖也心開\n無論塌下半邊天\n都不變改\n從未有變過一日\n無悔愛你一生\n無悔奉上一生精彩\n從未有變過一日\n無悔愛你一生\n無悔奉上一生精彩\n未經許可,不得翻唱或使用",
+  "status_code": 200,
+  "note": "Lyric text stored.",
   "error": "",
   "score": 78.0,
   "reasons": [
     "title 100 (無悔愛你一生 ~ 無悔愛你一生)",
     "singer differs"
   ],
-  "description_looks_like_lyrics": null,
+  "description_looks_like_lyrics": true,
   "channel": ""
 }

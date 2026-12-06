@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0213",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=95128",
+  "retrieved_at": "2026-12-04T15:06:32+00:00",
+  "sha256": "672fcdce4e530a3ef603e02de1177803b3b6eee7f237dd9fabe9a3bca3982c39",
+  "page_title": "握握手 好吗",
+  "candidate_title": "握握手 好吗",
+  "candidate_singer": "黄品源",
+  "query": "握手 黃霑",
+  "text": "作词 : 许常德\n作曲 : 吴旭文\n分手　并不表示不能够做朋友　是吧\n分手　至少还有记忆能占有　是吗\n在分手的时候　总有一个人比较难过\n但也不必太担忧\n不必太担忧我　太担忧我\n握握手　好吗\n这不代表不代表不代表不代表着什么\n只是想有个想有个想有个温暖的结果\n握握手　好吗\n寂寞对我它对我它对我它对我来说\n不是最痛苦的折磨\n啊.......\nMusic",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (握握手 好吗 ~ 握手)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

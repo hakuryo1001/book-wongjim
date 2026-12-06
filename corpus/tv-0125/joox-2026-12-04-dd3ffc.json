@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0125",
+  "source": "joox",
+  "kind": "text",
+  "url": "https://www.joox.com/hk/single/ZrZM44gnR5A9VHS9US+w5g==",
+  "retrieved_at": "2026-12-04T15:06:01+00:00",
+  "sha256": "4e9c1515243d4ef9fa1e9b0479bddb45942ebd08931446bcdc01aab877d9e71d",
+  "page_title": "留下我美夢",
+  "candidate_title": "留下我美夢",
+  "candidate_singer": "林葉",
+  "query": "留下我美夢 黃霑",
+  "text": "留下我美夢 歌詞\n留下我美夢-林葉\n作詞：黃霑\n作曲：顧嘉輝\n迎清風\n萬里沖天鳳\n翱翔歡笑中\n人間君子\n共我心相知\n帶我追美夢\n伴他高飛就有朝氣\n人向太陽衝\n共他一起沒有悲痛\n輕飄飄我浴春風\n人間的猛虎\n俗世火中鳳\n鋤強一笑中\n彈指之間\n助我闖千關\n帶我追美夢\n啊英雄\n請你陪我追美夢\n啊英雄\n請你留下我美夢\n迎清風\n萬里沖天鳳\n翱翔歡笑中\n人間君子\n共我心相知\n帶我追美夢\n伴他高飛就有朝氣\n人向太陽衝\n共他一起沒有悲痛\n輕飄飄我浴春風\n人間的猛虎\n俗世火中鳳\n鋤強一笑中\n彈指之間\n助我闖千關\n帶我追美夢\n啊英雄\n請你陪我追美夢\n啊英雄\n請你留下我美夢\n請你留下我美夢",
+  "status_code": 200,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (留下我美夢 ~ 留下我美夢)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

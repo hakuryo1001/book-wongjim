@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0114",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=kxpQO8NBakY",
+  "retrieved_at": "2026-12-04T15:09:44+00:00",
+  "sha256": "50ea3c7caedb38eaf96648f38b73a7d54e15ac81d3042d164476f9ee62c9fc46",
+  "page_title": "梅艷芳【何日 1993】(歌詞MV)(作曲：倫永亮)(填詞：黃霑)電影《何日君再來》主題曲(Anita Mui)",
+  "candidate_title": "梅艷芳【何日 1993】(歌詞MV)(作曲：倫永亮)(填詞：黃霑)電影《何日君再來》主題曲(Anita Mui)",
+  "candidate_singer": "",
+  "query": "何日 黃霑",
+  "text": "演唱：梅艷芳(Anita Mui)\n作曲：倫永亮\n填詞：黃 霑\n電影《何日君再來》主題曲\n寒風吹送雪花 隨歌聲飄飛\n投入白茫夜裡 在心中喚碎\n浮起千串記憶 和那次的你\n何日在何日 問何日君再來\n可知呀可知何日\n你輕輕再吻乾從前淚\n用你甜蜜呀 一一依你我盟誓\n問何日再共一次醉\n漫天千片雪花 隨心思飄起\n人在寂寥夜裡 輕輕問句\n誰可以告知 重演那一次\n何日在何日 問何日君再來\n可知呀可知何日\n我再可以與君重聚\n若再重會啊 一一供你我回味\n是迷是愛是癡醉\n若再重會啊 一一供你我回味\n是迷是愛是癡醉",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (梅艷芳【何日 1993】(歌詞MV)(作曲：倫永亮)(填詞：黃霑)電影《何日君再來》主題曲(Anita Mui) ~ 何日)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "沿途有你 2"
+}

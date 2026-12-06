@@ -3,20 +3,20 @@
   "source": "youtube",
   "kind": "locator",
   "url": "https://www.youtube.com/watch?v=uqPDE9asxbI",
-  "retrieved_at": "2026-12-04T09:13:01+00:00",
-  "sha256": "40ccee4ebd8f89d8faa6ed9780512fdc81239f331dd4903bff1384b446abdc24",
+  "retrieved_at": "2026-12-04T15:08:32+00:00",
+  "sha256": "b52e8a09a0ec4ba78efe3ead8afd3218f9bb04f4ad8e956e50329b8e36d8386a",
   "page_title": "J Music ｜高音質享受｜溫拿樂隊《 不可以逃避 》 改編經典情懷不變｜溫拿｜溫拿樂隊",
   "candidate_title": "J Music ｜高音質享受｜溫拿樂隊《 不可以逃避 》 改編經典情懷不變｜溫拿｜溫拿樂隊",
   "candidate_singer": "",
   "query": "不可以逃避 黃霑",
   "text": null,
   "status_code": null,
-  "note": "description_looks_like_lyrics: yes. Channel: TVB  綜藝 . Description text was not stored.",
+  "note": "Description fetched. Channel: TVB  綜藝 .",
   "error": "",
   "score": 78.0,
   "reasons": [
     "title 99 (J Music ｜高音質享受｜溫拿樂隊《 不可以逃避 》 改編經典情懷不變｜溫拿｜溫拿樂隊 ~ 不可以逃避)"
   ],
-  "description_looks_like_lyrics": true,
+  "description_looks_like_lyrics": false,
   "channel": "TVB  綜藝 "
 }

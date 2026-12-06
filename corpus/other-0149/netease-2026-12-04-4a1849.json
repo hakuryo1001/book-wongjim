@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0149",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=318403",
+  "retrieved_at": "2026-12-04T15:06:28+00:00",
+  "sha256": "bd6eb700e842044b9828674ef084dcb52f8d72f7ebc52d4277c1dac4dfc0fecc",
+  "page_title": "珍重(Live)",
+  "candidate_title": "珍重(Live)",
+  "candidate_singer": "叶蒨文",
+  "query": "珍重 黃霑",
+  "text": "作词 : 潘伟源\n作曲 : 王文清\n珍重 (Live) - 叶倩文\n词：潘伟源\n曲：王文清\n突然地沉默了的空气\n停在途上令人又再回望你\n沾湿双眼渐红\n难藏依恋及痛悲\n多年情不知怎说起\n在何地仍然是关心你\n无尽长夜为陪伴我怀念你\n它方天气渐凉\n前途或有白雪飞\n假如能不想别离你\n不肯不可不忍不舍失去你\n盼望世事总可有转机\n牵手握手分手挥手讲再见\n纵在两地一生也等你\n不肯不可不忍不舍失去你\n盼望世事总可有转机\n牵手握手分手挥手讲再见\n纵在两地一生也等你\n不肯不可不忍不舍失去你\n盼望世事总可有转机\n牵手握手分手挥手讲再见\n纵在两地一生也等你\n纵在两地一生也等你",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (珍重 ~ 珍重)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

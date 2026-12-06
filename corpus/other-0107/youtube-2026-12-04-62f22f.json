@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0107",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=VMRGH6Ssm6w",
+  "retrieved_at": "2026-12-04T15:12:05+00:00",
+  "sha256": "1690253e94d3244d09c54fa4e9e2a8282c56218e725917ddcf8706f6ca71b146",
+  "page_title": "有誰知我此時情",
+  "candidate_title": "有誰知我此時情",
+  "candidate_singer": "",
+  "query": "有誰知我此時情 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (有誰知我此時情 ~ 有誰知我此時情)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "劉美君 Prudence Liew"
+}

@@ -1,22 +1,22 @@
 {
   "song_id": "tv-0170",
   "source": "joox",
-  "kind": "locator",
+  "kind": "text",
   "url": "https://www.joox.com/hk/single/0ETV6jHXiu+nEaHQEixpfA==",
-  "retrieved_at": "2026-12-04T09:35:33+00:00",
-  "sha256": "6e5d6a19891766764615d5c06075ba14ea934804fc6916962711df63921b2062",
+  "retrieved_at": "2026-12-04T15:06:12+00:00",
+  "sha256": "8176bc48e6bf1ad4abfb39e7a880154197f2edd0e43068d5667e2ae230c65a9e",
   "page_title": "問江山",
   "candidate_title": "問江山",
   "candidate_singer": "月甫",
   "query": "問江山 黃霑",
-  "text": null,
-  "status_code": null,
-  "note": "JOOX search hit. Lyric text was not stored.",
+  "text": "問江山 歌詞\n殘陽斜掛舊城頭，江聲浩蕩向東流\n草樹荒煙埋古道，無人識得舊時丘\n我攜一身風雨來，憑欄望斷幾度秋\n遠山如聚如兵陣，蒼茫不語自悠悠\n問江山何處覓英雄，烽火散作晚霞紅\n金戈鐵馬入夢來，夢醒只剩滿帆風\n壯志寫在千山外，白首不敢忘初衷\n一腔熱血涼復熱，猶向天邊嘯長空\n當年旌旗卷胡沙，少年橫槊立霜華\n而今拍遍欄杆冷，掌聲落盡月西斜\n多少心事付流水，流水不改舊浪花\n青史幾行名與姓，都隨雁字落天涯\n問江山何處覓英雄，烽火散作晚霞紅\n金戈鐵馬入夢來，夢醒只剩滿帆風\n壯志寫在千山外，白首不敢忘初衷\n一腔熱血涼復熱，猶向天邊嘯長空\n鬢已星星心未休，仍作當年萬里遊\n若得生還沙場上，老骨也堪撐一舟\n不問功名歸何處，只留風骨立潮頭\n天地蒼茫我獨立，笑對斜陽不肯休",
+  "status_code": 200,
+  "note": "Lyric text stored.",
   "error": "",
   "score": 78.0,
   "reasons": [
     "title 100 (問江山 ~ 問江山)"
   ],
-  "description_looks_like_lyrics": null,
+  "description_looks_like_lyrics": true,
   "channel": ""
 }

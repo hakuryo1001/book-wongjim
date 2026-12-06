@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0133",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=u3QEhVD75mw",
+  "retrieved_at": "2026-12-04T15:09:52+00:00",
+  "sha256": "233e9b9849e83b670df5d1a0da14ad9a8d7ab2999b6214720818bda44f22fb47",
+  "page_title": "喃嘸阿彌陀佛 - 譚炳文 李香琴 [HD]",
+  "candidate_title": "喃嘸阿彌陀佛 - 譚炳文 李香琴 [HD]",
+  "candidate_singer": "",
+  "query": "喃嘸阿彌陀佛 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (喃嘸阿彌陀佛 ~ 喃嘸阿彌陀佛)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

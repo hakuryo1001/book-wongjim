@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0146",
+  "source": "jgospel",
+  "kind": "text",
+  "url": "https://www.jgospel.net/c/2/20817/292/3986/%E6%A2%85%E8%89%B7%E8%8A%B3-%E5%95%8F%E4%B8%80%E5%95%8F%E4%BD%A0.aspx",
+  "retrieved_at": "2026-12-04T18:35:50+00:00",
+  "sha256": "f84d9adb579e56abb43a29dd14c9aca1f2603c26670982cee3ca16ea6b0eb0d6",
+  "page_title": "問一問你",
+  "candidate_title": "問一問你",
+  "candidate_singer": "梅艷芳",
+  "query": "問一問你",
+  "text": "作詞：黃霑\n作曲：王正宇\n編曲：Dick Law\n問一問你　何以無奈　是否在你心坎中癡心不再\n問一問你　何以人在　是否覺得身軀可代憐愛\n你最後還是去　莫再逗留耐　不必理可應該\n莫憐我在痛苦　願你衝開障礙　昂然別去不生感慨\n願今後你忘記無奈　莫管在昨天我的癡情愛\nRepeat Once\n莫管在昨天我的癡情愛",
+  "status_code": 200,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (問一問你 ~ 問一問你)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0145",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=UPoVcgJxcJc",
+  "retrieved_at": "2026-12-04T15:10:09+00:00",
+  "sha256": "bc481c9ba04de8f4558fce9acaf20df745390c9945a8bf30e7681601bd007a37",
+  "page_title": "黃霑 浪蕩江湖《黃飛鴻之鐵雞鬥蜈蚣主題曲》",
+  "candidate_title": "黃霑 浪蕩江湖《黃飛鴻之鐵雞鬥蜈蚣主題曲》",
+  "candidate_singer": "",
+  "query": "浪蕩江湖 黃霑",
+  "text": "蕩浪蕩到江湖\n翻出世界世界萬千浪\n自然自愛，\n勤練我功夫\n笑聲激發自強，\n我獨自創出千世業\n畫出我的少年狂\n一生自由自主心中噴出千尺光\n發憤,圖強\n，飛身向上\n自發自愛，\n自己找理想\n自決自豪萬里路，\n發出最大能量\n向太陽光",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (黃霑 浪蕩江湖《黃飛鴻之鐵雞鬥蜈蚣主題曲》 ~ 浪蕩江湖)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "搭哩"
+}

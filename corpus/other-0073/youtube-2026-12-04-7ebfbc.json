@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0073",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=XsjYcEzjE84",
+  "retrieved_at": "2026-12-04T15:11:29+00:00",
+  "sha256": "7ebfbcc0a4ae5698f617679cb12d1a30f9011dea2c3206841b2866ac6c38a790",
+  "page_title": "葉德嫻 - 美夢",
+  "candidate_title": "葉德嫻 - 美夢",
+  "candidate_singer": "",
+  "query": "美夢 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: Jordy HK.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (葉德嫻 - 美夢 ~ 美夢)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Jordy HK"
+}

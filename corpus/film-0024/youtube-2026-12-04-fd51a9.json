@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0024",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=lcVJPZ9dR_o",
+  "retrieved_at": "2026-12-04T15:08:33+00:00",
+  "sha256": "90c772dfe1a88b4cd4649924441b5ef80ca4e90d6966084132af6497eec9506b",
+  "page_title": "今天我非常寂寞",
+  "candidate_title": "今天我非常寂寞",
+  "candidate_singer": "",
+  "query": "今天我滿懷寂寞 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (今天我非常寂寞 ~ 今天我非常寂寞)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Priscilla Chan 陳慧嫻"
+}

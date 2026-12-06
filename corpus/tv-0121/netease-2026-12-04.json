@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0121",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=332664",
+  "retrieved_at": "2026-12-04T15:05:41+00:00",
+  "sha256": "75b548b69d19129fbe00650cb456a7c02318b59d1db17016885c1964f7f12aad",
+  "page_title": "柔情似水",
+  "candidate_title": "柔情似水",
+  "candidate_singer": "赵聪",
+  "query": "柔情似水 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (柔情似水 ~ 柔情似水)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

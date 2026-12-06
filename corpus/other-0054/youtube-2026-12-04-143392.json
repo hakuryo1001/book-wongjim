@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0054",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=eA-4NjGWgAo",
+  "retrieved_at": "2026-12-04T15:11:10+00:00",
+  "sha256": "1efd05e8e56d46f027f406af64e809f26760b45e8e577752083d4843af6aa9df",
+  "page_title": "譚詠麟 - 愛到你發狂 [1980-01-03]",
+  "candidate_title": "譚詠麟 - 愛到你發狂 [1980-01-03]",
+  "candidate_singer": "",
+  "query": "愛到你發狂 黃霑",
+  "text": "譚詠麟 - 愛到你發狂 [1980-01-03]\n收錄於大碟： 愛到你發狂\n原曲： My Sharona - The Knack\n作曲： Berton Averre / Doug Fieger\n填詞： 黃霑\n監製： 關維麟\n語言： 粵語\n歌詞：\n我愛你 愛到發狂 發哂狂\n我愛你 愛你 愛你 My Sharona\n我愛到我快發狂 實發狂\n我愛你愛你愛你 My Sharona\n我愛到發狂 要發狂\n我愛我要愛到你發了狂\n發哂狂 要你愛你要你\nMy My My Yai Yai Woo\nMy My My My My Sharona",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (譚詠麟 - 愛到你發狂 [1980-01-03] ~ 愛到你發狂)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "樂天樂天"
+}

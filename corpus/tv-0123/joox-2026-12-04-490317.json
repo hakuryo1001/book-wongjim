@@ -1,0 +1,23 @@
+{
+  "song_id": "tv-0123",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/rU35NLUUeHA13v5guSMNWA==",
+  "retrieved_at": "2026-12-04T15:06:00+00:00",
+  "sha256": "490317167499bd847f8f662201ebc10b3dd095b4c3f7dc2a2d8792cabb613aef",
+  "page_title": "八陣圖（杜甫）",
+  "candidate_title": "八陣圖（杜甫）",
+  "candidate_singer": "看到黎明",
+  "query": "八陣圖 黃霑",
+  "text": null,
+  "status_code": 200,
+  "note": "Single page fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (八陣圖 ~ 八陣圖)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

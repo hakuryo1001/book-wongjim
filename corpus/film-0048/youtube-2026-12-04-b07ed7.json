@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0048",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=GB48XZydQWo",
+  "retrieved_at": "2026-12-04T15:08:57+00:00",
+  "sha256": "fa18c03dd26033984b88ab13aeffe5199a538986bf37cc1a15dadd4c2001aabb",
+  "page_title": "福星高照",
+  "candidate_title": "福星高照",
+  "candidate_singer": "",
+  "query": "福星高照 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (福星高照 ~ 福星高照)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Nick Chung 钟盛忠"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0002",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=KmH56l3T2Dk",
+  "retrieved_at": "2026-12-04T15:10:43+00:00",
+  "sha256": "7600fcf6afeb2ee91a0c3fd58c076cc4a2e329f23678de3e02fddf8356cbb338",
+  "page_title": "我要你忘了我 - 陳芬蘭",
+  "candidate_title": "我要你忘了我 - 陳芬蘭",
+  "candidate_singer": "",
+  "query": "我要你忘了我 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: DreamShanghai .",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (我要你忘了我 ~ 我要你忘了我)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "DreamShanghai "
+}

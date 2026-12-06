@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0098",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=2034429942",
+  "retrieved_at": "2026-12-04T15:06:20+00:00",
+  "sha256": "3edb36b6baa128ab11a5504e05704a22da35e30781cc69f044173dfac6078ccb",
+  "page_title": "童年",
+  "candidate_title": "童年",
+  "candidate_singer": "水禹",
+  "query": "童年 黃霑",
+  "text": "作词:恨醉\n作曲:陈亦洺\n作词:恨醉\n作曲:陈亦洺\n翻唱：水禹\n梧桐外梧桐正睡午觉\n风吹过惺忪地晃树梢\n沙沙地梦话被当问好\n知了擦擦汗就歇脚\n眼看飞田象吞吃掉翻山炮\n爷爷哎呀呀大声叫\n阿婆推着车转街角轱辘轧石道\n爷爷买她块定胜糕举棋再过招\n电视唱黄梅调天仙配与黄鹂鸟\n偏知了荒腔走板跟着叫\n天井下爱晒肚皮的猫\n说一生一件事最烦恼\n路过画丁老头的墙角\n是否要打招呼喵喵\n知了偶尔也把故乡慢慢聊\n白马弄堂知不知道——\n那里茉莉花开得早\n扑鼻香到闹\n红豆沙一碗糖一勺甜得胜一笑\n孩子们穿巷道\n自行车被吓到叫\n一切的美好\n手拉手疯跑\n阿婆散着步转街角闻到茉莉好\n爷爷吃掉了定胜糕骑车穿巷道\n不相识的年少\n不过来不及遇到\n等遇到\n我们手拉手疯跑",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (童年 ~ 童年)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

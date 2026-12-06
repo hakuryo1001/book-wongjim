@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0077",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=KsvD6l9PnIE",
+  "retrieved_at": "2026-12-04T15:11:28+00:00",
+  "sha256": "a8046ed3de937ba2dab06d3c4237d5b4fe94e3be1c54f83db79101993d15c29f",
+  "page_title": "葉德嫻【就是為你為你 1982】(歌詞MV)(1080p)(作曲/填詞：黃霑)(Deanie Ip)",
+  "candidate_title": "葉德嫻【就是為你為你 1982】(歌詞MV)(1080p)(作曲/填詞：黃霑)(Deanie Ip)",
+  "candidate_singer": "",
+  "query": "就是為你為你 黃霑",
+  "text": "演唱：葉德嫻(Deanie Ip)\n作曲：黃霑\n填詞：黃霑\n獻盡一切 一切\n就是為你 為你\n呈奉我 整個人\n全未 退避\n獻盡心內 我一切\n樣樣為你 為你\n投入這 一個晚上\n全心 為你\n你不要眉頭皺起\n不必激親 自己\n我與你 相見是緣\n且共對喜揚眉\n我地今夜 笑多笑\n樣樣就 更加美\n人在這 一個晚上\n存心 就你\n今晚全為我的你!\n一心全為我的你!\n我\n愛\n你!",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (葉德嫻【就是為你為你 1982】(歌詞MV)(1080p)(作曲/填詞：黃霑)(Deanie Ip) ~ 就是為你為你)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "沿途有你 2"
+}

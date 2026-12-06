@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0145",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=cVz-T2g2Qo0",
+  "retrieved_at": "2026-12-04T15:12:18+00:00",
+  "sha256": "4371e852108e528d18ab96b9d837a1f07d67fac335baf8dd2ec5de24df54cd20",
+  "page_title": "梅艷芳【人在風裡 1985】(歌詞MV)(1080p)(作曲：黎小田)(填詞：黃霑)(Anita Mui)",
+  "candidate_title": "梅艷芳【人在風裡 1985】(歌詞MV)(1080p)(作曲：黎小田)(填詞：黃霑)(Anita Mui)",
+  "candidate_singer": "",
+  "query": "人在風裡 黃霑",
+  "text": "演唱：梅艷芳(Anita Mui)\n作曲：黎小田\n填詞：黃霑\n編曲：黎小田\n人在風裡　未有夢心先醉  迷茫夜風\n吹不散驅不去　我心裡那些唏噓\n人在風裡　未有淚心先碎  迷茫迷惘\n好似千愁結　緊織千千結  纏繞我未去\n細問此生　幾許錯對　惡夢甜夢幾許\n是我非我　笑多哭多　有多少歡趣\n人在風裡　讓眼淚飄心裡  讓我沉醉\n在風中在風裡　再追向美夢去\n在風中在風裡　再追向美夢去",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (梅艷芳【人在風裡 1985】(歌詞MV)(1080p)(作曲：黎小田)(填詞：黃霑)(Anita Mui) ~ 人在風裡)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "沿途有你 2"
+}

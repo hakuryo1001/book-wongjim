@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0135",
+  "source": "joox",
+  "kind": "text",
+  "url": "https://www.joox.com/hk/single/p04PfKUG5U38jmCA3_Uyyg==",
+  "retrieved_at": "2026-12-04T15:06:02+00:00",
+  "sha256": "6a83ecfddd24bbbcf8a4f790d84ac1ded92391901a439f002acb02f37f866ca9",
+  "page_title": "少年心",
+  "candidate_title": "少年心",
+  "candidate_singer": "關正傑",
+  "query": "少年心 黃霑",
+  "text": "少年心 歌詞\n少年心 (《大明群英》電視劇插曲) - 關正傑/雷安娜\n詞：顧嘉煇\n曲：黃霑\n好山河\n八千里路\n風雲變色\n好青年\n沖霄志\n天下無敵\n為家啊\n為國啊\n共創新人新領域啊\n盡心我要\n盡意盡我心意\n大家傾盡全力\n讓劍伴我挑戰罪惡\n拯庶民\n豐功偉績\n願天下顆顆少年心\n同達到目的\n好山河\n八千里路\n風雲變色\n好青年\n沖霄志\n天下無敵\n為家啊\n為國啊\n共創新人新領域啊\n盡心我要\n盡意盡我心意\n大家傾盡全力\n讓劍伴我挑戰罪惡\n拯庶民\n豐功偉績\n願天下顆顆少年心\n同達到目的",
+  "status_code": 200,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (少年心 ~ 少年心)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0206",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=3381729761",
+  "retrieved_at": "2026-12-04T15:06:32+00:00",
+  "sha256": "73bf25555a4cc132741eb61d1da18954f7c0e5c44b0710aa3e4ca737849ff109",
+  "page_title": "望你",
+  "candidate_title": "望你",
+  "candidate_singer": "众干人等ERZI",
+  "query": "望你 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (望你 ~ 望你)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

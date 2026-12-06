@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0098",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=qkOp-uGWvTU",
+  "retrieved_at": "2026-12-04T15:11:53+00:00",
+  "sha256": "4d66a6c670ab5b970b4a9e2b1e07b5489e88b50bccfe06c4d7e3bb8197d8b78e",
+  "page_title": "《童年》蔡國權演唱，黃霑作詞、羅大佑作曲。",
+  "candidate_title": "《童年》蔡國權演唱，黃霑作詞、羅大佑作曲。",
+  "candidate_singer": "",
+  "query": "童年 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: jinlong chen.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (《童年》蔡國權演唱，黃霑作詞、羅大佑作曲。 ~ 童年)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "jinlong chen"
+}

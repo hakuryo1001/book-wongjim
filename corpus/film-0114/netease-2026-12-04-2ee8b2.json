@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0114",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=5263956",
+  "retrieved_at": "2026-12-04T15:06:00+00:00",
+  "sha256": "30ab7c49c152c240c06ce6d6a3bb63c77baf61d1aa20dd0ba3e798afb2bf7e23",
+  "page_title": "何日再相见",
+  "candidate_title": "何日再相见",
+  "candidate_singer": "张德兰",
+  "query": "何日 黃霑",
+  "text": "作曲 : 顾嘉煇\n谁令我心多变迁\n谁共此生心相牵\n情义永坚持 遗憾亦可填\n未怕此情易断\n谁令我心苦恼添\n前事往影相交煎\n谁惧怕深情 常留在心田\n恨爱相缠莫辨\n緣份也真倒顛\n承受几番考验\n无论哪朝生死別\n心里情 似火焰\n谁令我心多挂牵\n唯望有朝会再见\n何事世间情 情恨永相连\n未怕此情易断\n緣份也真倒顛\n承受几番考验\n无论哪朝生死別\n心里情 似火焰\n谁令我心多挂牵\n唯望有朝会再见\n何事世间情 情恨永相连\n未怕此情易断",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (何日再相见 ~ 何日)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0173",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=TLFzRpz-to8",
+  "retrieved_at": "2026-12-04T15:12:48+00:00",
+  "sha256": "b83c76968781480d82d060a77a64f0f8650eca186eeaded3f0725fbd8c28a1c8",
+  "page_title": "《 遲來的愛 》｜不是不愛，而是明白得太晚了……一首唱哭多少人的歌",
+  "candidate_title": "《 遲來的愛 》｜不是不愛，而是明白得太晚了……一首唱哭多少人的歌",
+  "candidate_singer": "",
+  "query": "遲來的愛 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (《 遲來的愛 》｜不是不愛，而是明白得太晚了……一首唱哭多少人的歌 ~ 遲來的愛)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": " jo-music"
+}

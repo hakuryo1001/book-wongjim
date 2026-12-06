@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0155",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=1717253",
+  "retrieved_at": "2026-12-04T15:06:06+00:00",
+  "sha256": "bdd6ce513ff69331404197363b8f45fca5cd9c36724f4372f254a128fc35dcb9",
+  "page_title": "Long Ago",
+  "candidate_title": "Long Ago",
+  "candidate_singer": "Michael Hoppé、Martin Tillman、Tim Wheater",
+  "query": "好似舊時Long Ago 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 62.0,
+  "reasons": [
+    "title 95 (Long Ago ~ 好似舊時Long Ago)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0098",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=ERMHjKMFxrE",
+  "retrieved_at": "2026-12-04T15:09:33+00:00",
+  "sha256": "79c7c2541917efa9fe6772e864fe0406ba9c930dabf52ca6a9020b6ec8404321",
+  "page_title": "Love theme from \"CASINO RAIDERS\" (1989) 至尊無上 Romeo Diaz x Jim Wong Cover",
+  "candidate_title": "Love theme from \"CASINO RAIDERS\" (1989) 至尊無上 Romeo Diaz x Jim Wong Cover",
+  "candidate_singer": "",
+  "query": "至尊無上 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (Love theme from \"CASINO RAIDERS\" (1989) 至尊無上 Romeo Diaz x Jim Wong Cover ~ 至尊無上)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Pianoandwhisky | 80's & 90's Music Covers"
+}

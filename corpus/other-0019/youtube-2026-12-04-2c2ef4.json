@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0019",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=3BgkyLz7-QU",
+  "retrieved_at": "2026-12-04T15:10:45+00:00",
+  "sha256": "514080705e1823e102c7a0fd2091fb66308b94803a5edae17953dc78375c2571",
+  "page_title": "[TV•POP] 世界真細小•《歡樂今宵》群星 1984.04.04 LIVE",
+  "candidate_title": "[TV•POP] 世界真細小•《歡樂今宵》群星 1984.04.04 LIVE",
+  "candidate_singer": "",
+  "query": "世界真細小 黃霑",
+  "text": "\"TV•POP\"系列為您送上昔日電視台播放過的各類音樂和流行曲。\n片段輯錄自TVB綜藝節目《歡樂今宵》(1984.04.04)\n演出:盧大偉/曾慶瑜/盧海鵬/余綺霞/廖安麗/程思俊/王凱筠/羅浩楷/廖偉雄/莊文清/梁韻蕊/寇鴻萍/曾敏詩……等\n「鬼才」黃霑生前為香港歌壇寫過無數經典，在香港成長的兒童無人不曉的《世界真細小》，也是出自霑叔手筆。\n創作於1970年代中，是他和當時的情人林燕妮合辦公司所接下的項目其中一首歌，推出後受到大人和小朋友歡迎，成為經典之作，流芳百世。\n1984年兒童節晚上，《歡樂今宵》藝員與一眾小嘉賓演唱《世界真細小》代替《晚安曲》，在一片溫馨氣氛中落幕。\n《世界真細小》(1975)\n原唱:群 星\n曲:Richard Sherman/Robert Sherman\n詞:黃 霑\n唱:《歡樂今宵》群星",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 ([TV•POP] 世界真細小•《歡樂今宵》群星 1984.04.04 LIVE ~ 世界真細小)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "T Lai"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0130",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=KjKclxIItEM",
+  "retrieved_at": "2026-12-04T15:01:11+00:00",
+  "sha256": "7af5374c4cc8e1f0762141a1d2015d34dd7939c0ac86d302a11b2b9661b4bb52",
+  "page_title": "梁朝偉 Tony Leung & 梅艷芳 Anita Mui | 心隨流水遠 Heart Drifting With The Flow【動態歌詞】",
+  "candidate_title": "梁朝偉 Tony Leung & 梅艷芳 Anita Mui | 心隨流水遠 Heart Drifting With The Flow【動態歌詞】",
+  "candidate_singer": "",
+  "query": "心隨流水遠 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (梁朝偉 Tony Leung & 梅艷芳 Anita Mui | 心隨流水遠 Heart Drifting With The Flow【動態歌詞】 ~ 心隨流水遠)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Gakie Channel"
+}

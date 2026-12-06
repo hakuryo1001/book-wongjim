@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0043",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=yfVW6aYxrL8",
+  "retrieved_at": "2026-12-04T14:53:26+00:00",
+  "sha256": "630c1afb5cf2d8394d906299854984f81b839ce64744de2ce53418830f485e4b",
+  "page_title": "撲蝶 汪明荃 翻唱Janet",
+  "candidate_title": "撲蝶 汪明荃 翻唱Janet",
+  "candidate_singer": "",
+  "query": "撲蝶 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (撲蝶 汪明荃 翻唱Janet ~ 撲蝶)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "singsingsong"
+}

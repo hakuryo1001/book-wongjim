@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0077",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=1477598228",
+  "retrieved_at": "2026-12-04T15:05:54+00:00",
+  "sha256": "3fe69ae6f2026444236681b6fe84ec031fc3f080ca40419c97dfc343c1aeada5",
+  "page_title": "當年情",
+  "candidate_title": "當年情",
+  "candidate_singer": "群星",
+  "query": "當年情 黃霑",
+  "text": "作词 : 黃霑\n作曲 : 顧嘉煇\n轻轻 笑声  在为我送温暖\n你为我  注 入快乐 强电\n轻轻 说声  漫长路 快要走过\n终于  走到明媚 晴天\n声声欢呼 跃起\n像红日发放金箭\n我伴你  往 日笑面 重现\n轻轻 叫声  共抬望眼看高空\n终于  青 天优美为你 献\n拥着你  当初温馨再涌 现\n心 里边  童年稚气梦未污染\n今日 我  与你又试 肩并肩\n当年情  此刻 是添 上新鲜\n一 望你 眼里 温馨已通电\n心里边  从前梦一点 未改变\n今日 我  与你又试 肩并肩\n当年情  再度添 上新鲜\n欢呼跃起  象 红日 发放金箭\n我伴你  往 日笑面 重现\n轻轻 叫声  共抬望 眼看高空\n终于  青天优美为你献\n拥 着你  当初温馨再涌 现\n心 里边  童年稚气梦未污染\n今日 我  与你又试 肩并肩\n当年情  此刻是添上 新鲜\n一 望你  眼里温馨已通电\n心 里边  从前梦一点 未改变\n今日 我  与你又试 肩并肩\n当年情  再度添 上新鲜",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (當年情 ~ 當年情)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

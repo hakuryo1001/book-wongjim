@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "title": "心随你动",
+    "url": "https://music.163.com/song?id=2051809413",
+    "singer": "王紫凝",
+    "fingerprint": "6d4859b9f5068b22fb7043e0cbc7ac67bae3edb5b859e1569c8ed35447cfca1a"
+  },
+  {
+    "title": "夏沙",
+    "url": "https://music.163.com/song?id=3377398664",
+    "singer": "半卷云舒",
+    "fingerprint": "bf05759b3b1a453db6459133c72ba6010c25f12a40217bcba6210801d332c9c8"
+  },
+  {
+    "title": "夏日沙滩",
+    "url": "https://music.163.com/song?id=3377398452",
+    "singer": "半卷云舒",
+    "fingerprint": "74fa499dabd1e679bd1fd5b007889f40f8dd5bf9ebbb8e1829e7515eba970bd8"
+  }
+]

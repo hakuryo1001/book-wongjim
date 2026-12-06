@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0109",
+  "source": "joox",
+  "kind": "text",
+  "url": "https://www.joox.com/hk/single/ps272tv5GWuXq6fXfuKxPA==",
+  "retrieved_at": "2026-12-04T15:05:52+00:00",
+  "sha256": "898356da95914924e1e653933aaf53987d27f7e900ba9743cd43f0e3908d9b82",
+  "page_title": "交出我的心",
+  "candidate_title": "交出我的心",
+  "candidate_singer": "黃璉",
+  "query": "交出我的心 黃霑",
+  "text": "交出我的心 歌詞\n交出我的心 - 黃璉\n詞：黃霑\n曲：顧嘉輝\n交出我的心\n來交出我的心\n我願來奉獻心中的真\n我願投入去\n全個投入去\n苦難與君同分\n交出我一生\n憑一顆愛心\n交付每分誠懇\n我願來做個\n求我能做個不折不扣的真女人\n全面去愛\n讓深心的興奮\n發出清芬去撫慰\n去接近\n讓我的心為你換來無比深思\n傾出我的心\n全傾出我的心\n我願呈現每一份歡欣\n愛在燃亮我\n求愛燃亮我\n不怕讓愛火焚身\n傾出我此生\n憑一片真心\n將美麗與君平分\n我願陪著你\n求你能讓我\n一世努力做滿一百分",
+  "status_code": 200,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (交出我的心 ~ 交出我的心)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

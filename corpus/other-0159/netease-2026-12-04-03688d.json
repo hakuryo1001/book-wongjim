@@ -1,0 +1,23 @@
+{
+  "song_id": "other-0159",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=1997152168",
+  "retrieved_at": "2026-12-04T15:06:27+00:00",
+  "sha256": "c7f2b95dbe1c14a96ccb066bc6c0bb64426049d85ba043e227115ebe15c10f2b",
+  "page_title": "青青河畔草",
+  "candidate_title": "青青河畔草",
+  "candidate_singer": "严梵",
+  "query": "青青河畔草 黃霑",
+  "text": "作词 : 严梵\n作曲 : 严梵\n编曲 : Ken Deng 肯邓\n制作人 : Ken Deng 肯邓\n制作公司 : 形上娱乐有限公司 Metaphysics Co./Ltd.\n监制 : 叶亨骥 Hendrix Yeh\n鼓 : 陈王晧 Sunsays\n贝斯 : Ken Deng 肯邓\n木吉他 : 许丞皓 Oler\n和声 : 严梵 Fan Yen/Oler/Ken Deng 肯邓\n长号 : 林庭扬 Brandon Lin\n录音 : 徐振程 Jason Hsu\n混音 : 徐振程 Jason Hsu/Andy Baker\n母带后期 : Brian Elgin\n我沿着青草地走\n沿着美丽的河流\n像人生一场梦要陪你走\n不知道要等多久\n我不是一个人走\n至少有你陪着我走\n我不知道要说多少才够\n说我爱你\n白云点缀着蓝天\n就像你在我身边\n不管你到哪我永远都在\n因为我爱你\n想你陪着我一起走这青青草地\n无忧无虑走过\n不如我们一起享受微风徐徐\n开心的有彼此陪伴\n想你陪着我一起顺着这美丽的河流\n不必担心之后\n不如我们一起享受青青草地\n安心的知道我们都在\n白云点缀着蓝天\n就像你在我身边\n不管你到哪我永远都在\n因为我爱你\n想你陪着我一起走这青青草地\n无忧无虑走过\n不如我们一起享受微风徐徐\n开心的有彼此陪伴\n想你陪着我一起顺着这美丽的河流\n不必担心之后\n不如我们一起享受青青草地\n安心的知道我们都在\n都在",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (青青河畔草 ~ 青青河畔草)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

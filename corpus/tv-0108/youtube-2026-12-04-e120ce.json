@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0108",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=zHBmjsbR84A",
+  "retrieved_at": "2026-12-04T15:06:18+00:00",
+  "sha256": "e961ce69b8db5182e2dc45705c05f2cca5f2659a89a4526589f0209199344fb7",
+  "page_title": "《千愁記舊情》譚輝智",
+  "candidate_title": "《千愁記舊情》譚輝智",
+  "candidate_singer": "",
+  "query": "千愁記舊情 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (《千愁記舊情》譚輝智 ~ 千愁記舊情)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Enjoy Life 享受人生"
+}

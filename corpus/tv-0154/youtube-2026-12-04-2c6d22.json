@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0154",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=bMNLxQvVtFM",
+  "retrieved_at": "2026-12-04T15:07:25+00:00",
+  "sha256": "2c6d222628c152e83a148171b9533d14373f35518dc8b00e18a1ac97c6716bce",
+  "page_title": "笑看風雲   鄭少秋 Adam Cheng",
+  "candidate_title": "笑看風雲   鄭少秋 Adam Cheng",
+  "candidate_singer": "",
+  "query": "笑看風雲 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: Super Star.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (笑看風雲 鄭少秋 Adam Cheng ~ 笑看風雲)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Super Star"
+}

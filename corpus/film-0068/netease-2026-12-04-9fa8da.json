@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0068",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=28240645",
+  "retrieved_at": "2026-12-04T15:05:53+00:00",
+  "sha256": "4e42f68330774f389132c4fa1fb46bc50c420465a64575120e7e492eb7ff1a59",
+  "page_title": "英雄故事 (Ver.Training Day)",
+  "candidate_title": "英雄故事 (Ver.Training Day)",
+  "candidate_singer": "悠木碧",
+  "query": "英雄故事 黃霑",
+  "text": "作词 : 黄霑\n作曲 : 黎小田\n编曲：岩橋星実 (Elements Garden)\n凭自我 硬汉子 拼出一生痴\n流汗血 尽赤心 追寻大意义\n生命作赌注 留下了英雄故事\n忧患见骨气 昂步顾盼似醒狮\n冲前去 全部得失只有寸心痴\n跨步上 云上我要去写名字\n凭傲气 自我写 我一生的诗\n情共爱 泪与痴 真诚是意义\n生命豁出去 留下了惊人快事\n英雄有骨气 雄视世界似醒狮\n冲前去 全部得失只有寸心知\n跨步上 云上我要去飞\n冲前去 全部得失只有寸心知\n跨步上 云上我要去飞\n跨步上 人要作顶天汉子\n冲前去 全部得失只有寸心知\n跨步上 人要作顶天汉子",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (英雄故事 ~ 英雄故事)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0118",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=y2Z3nUwI3g0",
+  "retrieved_at": "2026-12-04T14:58:32+00:00",
+  "sha256": "f67682628f583079e2a2d87c810eb1b9df2eba6effb72afa9e1fdec2016042fa",
+  "page_title": "1977佳視雪山飛狐衛子雲",
+  "candidate_title": "1977佳視雪山飛狐衛子雲",
+  "candidate_singer": "",
+  "query": "雪山飛狐 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: TEH CHENG HSU.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (1977佳視雪山飛狐衛子雲 ~ 雪山飛狐)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "TEH CHENG HSU"
+}

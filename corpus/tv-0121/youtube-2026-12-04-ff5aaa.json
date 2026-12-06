@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0121",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=0ElRaGDlOoY",
+  "retrieved_at": "2026-12-04T14:59:01+00:00",
+  "sha256": "ff5aaae90a8c6f31fe6131dce70452431d05cbe7e2bbdf7d4a1df544df78dec9",
+  "page_title": "黃耀明(柔情似水)原唱：關正傑",
+  "candidate_title": "黃耀明(柔情似水)原唱：關正傑",
+  "candidate_singer": "",
+  "query": "柔情似水 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: Tiger Keung 制作樂園.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (黃耀明(柔情似水)原唱：關正傑 ~ 柔情似水)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Tiger Keung 制作樂園"
+}

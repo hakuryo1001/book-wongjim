@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0008",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=450553147",
+  "retrieved_at": "2026-12-04T15:05:47+00:00",
+  "sha256": "b9fc35ecf8f21a05bf26908d2e8b7c1a8d8a1a69ee6059e2d239e6fabf843210",
+  "page_title": "Fist Of Fury (End Titles)",
+  "candidate_title": "Fist Of Fury (End Titles)",
+  "candidate_singer": "顾嘉煇",
+  "query": "Fist of Fury 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (Fist Of Fury ~ Fist of Fury)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

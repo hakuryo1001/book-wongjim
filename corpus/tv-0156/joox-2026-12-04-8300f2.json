@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0156",
+  "source": "joox",
+  "kind": "text",
+  "url": "https://www.joox.com/hk/single/EB3mhQrox3fFjkkRWQmgfw==",
+  "retrieved_at": "2026-12-04T15:06:09+00:00",
+  "sha256": "fe04ab8a028a0b9cbb6b39aa578a35d975a5d3c891efe46e193a31747d2c2dbb",
+  "page_title": "梅花烙",
+  "candidate_title": "梅花烙",
+  "candidate_singer": "葉蒨文",
+  "query": "梅花烙 黃霑",
+  "text": "梅花烙 歌詞\n梅花烙 - 葉蒨文 (Sally Yeh)/鍾鎮濤 (Kenny Bee)\n詞：黃霑\n曲：陳志遠\n葉：梅花深處 笑語欣欣\n鍾：桃腮香裏 最醉人\n葉：無厭地相看 望盡你千望\n鍾：望一生 看盡這一生\n葉：梅花花影裏 吻吻親親\n鍾：情癡癡一抱 已像永恆\n葉：無悔又不厭 用盡我感受\n鍾：蕩進繽紛 烙下梅花印\n葉：溫馨與激情的愛\n鍾：深深刻骨銘心 鑽進心坎\n葉：是漫天花雨\n鍾：用青春鑄下烙印\n葉：梅花深處 笑語欣欣\n鍾：桃腮香裏 最醉人\n葉：無厭地相看 望盡你千望\n鍾：望一生 看盡這一生\n葉：梅花花影裏 吻吻親親\n鍾：情癡癡一抱 已像永恆\n葉：無悔又不厭 用盡我感受\n鍾：蕩進繽紛 烙下梅花印\n葉：溫馨與激情的愛\n鍾：深深刻骨銘心 鑽進心坎\n葉：是漫天花雨\n鍾：用青春鑄下烙印\n用青春鑄下烙印",
+  "status_code": 200,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (梅花烙 ~ 梅花烙)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0106",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=o9zZCN0tNoM",
+  "retrieved_at": "2026-12-04T14:54:11+00:00",
+  "sha256": "bc8cd708c9b83c811066a2dd069da5300f5f9cbbf0b6f9d7defd77f17946870d",
+  "page_title": "甄妮【肯去承擔愛 1983】(歌詞MV)(HD)(作曲：顧嘉煇)(填詞：黃霑)無綫《射鵰英雄傳之東邪西毒》插曲",
+  "candidate_title": "甄妮【肯去承擔愛 1983】(歌詞MV)(HD)(作曲：顧嘉煇)(填詞：黃霑)無綫《射鵰英雄傳之東邪西毒》插曲",
+  "candidate_singer": "",
+  "query": "肯去承擔愛 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: 沿途有你 2.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (甄妮【肯去承擔愛 1983】(歌詞MV)(HD)(作曲：顧嘉煇)(填詞：黃霑)無綫《射鵰英雄傳之東邪西毒》插曲 ~ 肯去承擔愛)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "沿途有你 2"
+}

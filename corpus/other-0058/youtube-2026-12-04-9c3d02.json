@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0058",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=YPGcdyWfqsI",
+  "retrieved_at": "2026-12-04T15:11:20+00:00",
+  "sha256": "9c3d02727688885d8434e642f2f77156e39f58ef6de22f063c78d32127c72ea3",
+  "page_title": "祝福你",
+  "candidate_title": "祝福你",
+  "candidate_singer": "",
+  "query": "祝福你 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: Zhen Ni - Topic.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (祝福你 ~ 祝福你)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Zhen Ni - Topic"
+}

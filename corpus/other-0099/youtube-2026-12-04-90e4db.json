@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0099",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=C2bBDdvU5k4",
+  "retrieved_at": "2026-12-04T15:11:48+00:00",
+  "sha256": "8e0e23336fab59784716149d6cc24313e6e5e09bccb7770d595399c7c82d3814",
+  "page_title": "吳秀珠   聽我傾訴",
+  "candidate_title": "吳秀珠   聽我傾訴",
+  "candidate_singer": "",
+  "query": "傾訴 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (吳秀珠 聽我傾訴 ~ 傾訴)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "李仕成"
+}

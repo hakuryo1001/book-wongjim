@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0107",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=LI8N494aM48",
+  "retrieved_at": "2026-12-04T15:12:05+00:00",
+  "sha256": "4ea028cc9e3e3d05bdb49eb7e2dbd22594f4e1061a33940f4095fd051374bfec",
+  "page_title": "劉美君 有誰知我此時情（1990）國語原唱：鄧麗君",
+  "candidate_title": "劉美君 有誰知我此時情（1990）國語原唱：鄧麗君",
+  "candidate_singer": "",
+  "query": "有誰知我此時情 黃霑",
+  "text": "玉慘花愁出鳳城 蓮花樓下柳青青\n樽前一唱陽關曲 別個人人第五程\n尋好夢　夢難成 有誰知我此時情\n忱前淚共階前雨 隔過窗兒滴到明\n大碟：赤裸感覺 (1990)\n原唱：鄧麗君（國語）\n作曲：黃霑\n宋詞：聶勝瓊\n編曲：顧嘉煇",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (劉美君 有誰知我此時情（1990）國語原唱：鄧麗君 ~ 有誰知我此時情)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Victor Wong"
+}

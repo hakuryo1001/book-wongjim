@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0013",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=1388178028",
+  "retrieved_at": "2026-12-04T15:06:11+00:00",
+  "sha256": "d5950701cb8f185758afd5e2190785588672a7c7861659e446d83168537cd29e",
+  "page_title": "The Time Has Come",
+  "candidate_title": "The Time Has Come",
+  "candidate_singer": "Clarx、Matthew Crash",
+  "query": "The time has come for me to go 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 62.0,
+  "reasons": [
+    "title 95 (The Time Has Come ~ The time has come for me to go)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

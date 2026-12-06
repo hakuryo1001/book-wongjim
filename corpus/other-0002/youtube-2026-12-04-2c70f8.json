@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0002",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=N9UMAX9WrBc",
+  "retrieved_at": "2026-12-04T15:10:43+00:00",
+  "sha256": "2c70f8a602f60a799d96004ea416d189bee7e9b1c6610e28a6072d09e0792451",
+  "page_title": "我 要 你 忘 了 我... 黃鶯鶯 TRACY Huang",
+  "candidate_title": "我 要 你 忘 了 我... 黃鶯鶯 TRACY Huang",
+  "candidate_singer": "",
+  "query": "我要你忘了我 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: Luis Goh.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (我 要 你 忘 了 我... 黃鶯鶯 TRACY Huang ~ 我要你忘了我)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Luis Goh"
+}

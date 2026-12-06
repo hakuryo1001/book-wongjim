@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0058",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=LpfeiZfLCMA",
+  "retrieved_at": "2026-12-04T15:11:20+00:00",
+  "sha256": "ff38b422d8a2b0d86ae480d78adca7047041ec4ed2b0257a7a15132f8f076a8e",
+  "page_title": "祝福你",
+  "candidate_title": "祝福你",
+  "candidate_singer": "",
+  "query": "祝福你 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: Release - Topic.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (祝福你 ~ 祝福你)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Release - Topic"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0071",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=7mfsrcROpRE",
+  "retrieved_at": "2026-12-04T15:11:35+00:00",
+  "sha256": "0f3cf1f839fa516983bff197abff0fa5e534282eed971ba94ad0a54d19841278",
+  "page_title": "星夜星塵 陳潔靈",
+  "candidate_title": "星夜星塵 陳潔靈",
+  "candidate_singer": "",
+  "query": "星塵 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: Jim Fat.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (星夜星塵 陳潔靈 ~ 星塵)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Jim Fat"
+}

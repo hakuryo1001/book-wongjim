@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0147",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=2160286719",
+  "retrieved_at": "2026-12-04T15:05:44+00:00",
+  "sha256": "5c8ea7495e8ba6dbc24104d9ee625d79c5699aadbf01f30c194209945c4e57d7",
+  "page_title": "投入生命",
+  "candidate_title": "投入生命",
+  "candidate_singer": "黄强",
+  "query": "投入生命 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (投入生命 ~ 投入生命)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0120",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=ic0qftZe3fw",
+  "retrieved_at": "2026-12-04T14:58:47+00:00",
+  "sha256": "69deafefb156ebe47cac43bfb13e0ce493ee3d78df906d327a1241ce99fa8ccf",
+  "page_title": "【MV】關正傑 大步上青雲",
+  "candidate_title": "【MV】關正傑 大步上青雲",
+  "candidate_singer": "",
+  "query": "大步上青雲 黃霑",
+  "text": "「六指琴魔」主題曲\n作曲： 顧嘉輝\n作詞： 黃霑\n主唱： 關正傑",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (【MV】關正傑 大步上青雲 ~ 大步上青雲)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "shiraruhi"
+}

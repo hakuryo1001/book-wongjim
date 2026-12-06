@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0095",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=R061cDq1GOg",
+  "retrieved_at": "2026-12-04T15:09:40+00:00",
+  "sha256": "6e82a2773866554e9afee2f16e89ff3e9ae7073dc8f91ff42001c586c149acc1",
+  "page_title": "焚心以火",
+  "candidate_title": "焚心以火",
+  "candidate_singer": "",
+  "query": "焚心以火 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (焚心以火 ~ 焚心以火)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "James Wong - Topic"
+}

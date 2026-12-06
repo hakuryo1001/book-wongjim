@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0113",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=X9buJ7IVtpc",
+  "retrieved_at": "2026-12-04T15:09:40+00:00",
+  "sha256": "0780738b6e71381c43102f868fbd445f9b5fa037ca975a0e9bea35e7336a838a",
+  "page_title": "心焰",
+  "candidate_title": "心焰",
+  "candidate_singer": "",
+  "query": "心焰 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (心焰 ~ 心焰)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Yolinda Yan - Topic"
+}

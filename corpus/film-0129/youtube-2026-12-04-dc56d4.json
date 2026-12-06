@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0129",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=VLKKcBwtDmI",
+  "retrieved_at": "2026-12-04T15:09:59+00:00",
+  "sha256": "83c843d01980bf95dee89d4ca85a4230dd6a879cd784000993527f90b9219a9c",
+  "page_title": "只記今朝笑 (快樂得不得了) 賀歲童唱版",
+  "candidate_title": "只記今朝笑 (快樂得不得了) 賀歲童唱版",
+  "candidate_singer": "",
+  "query": "只記今朝笑 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (只記今朝笑 ~ 只記今朝笑)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Release - Topic"
+}

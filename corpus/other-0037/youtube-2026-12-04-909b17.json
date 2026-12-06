@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0037",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=VXQmIQEqjuY",
+  "retrieved_at": "2026-12-04T15:10:58+00:00",
+  "sha256": "70a3b91244acfb8aaa960fa9fc387e7cabb7b8ce0386172bd6f797829e68f9f8",
+  "page_title": "發你個財財 (Live)",
+  "candidate_title": "發你個財財 (Live)",
+  "candidate_singer": "",
+  "query": "發你個財財 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (發你個財財 ~ 發你個財財)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Release - Topic"
+}

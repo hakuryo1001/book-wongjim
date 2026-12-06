@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0157",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=Wul6EshIXj8",
+  "retrieved_at": "2026-12-04T15:07:23+00:00",
+  "sha256": "c15643f9e1b0a157c890529d4b666b2c47dd06e689290341b4f50a9fd548aa13",
+  "page_title": "梅花三弄之紅塵故事   王傑〈歌手演唱版〉",
+  "candidate_title": "梅花三弄之紅塵故事   王傑〈歌手演唱版〉",
+  "candidate_singer": "",
+  "query": "梅花三弄之紅塵故事 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: KaraOK4Ever.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (梅花三弄之紅塵故事 王傑〈歌手演唱版〉 ~ 梅花三弄之紅塵故事)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "KaraOK4Ever"
+}

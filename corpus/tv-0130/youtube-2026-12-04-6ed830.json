@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0130",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=80nndHm-V3o",
+  "retrieved_at": "2026-12-04T15:01:06+00:00",
+  "sha256": "d2f56b3befbac63e878cf472497a70e63a788cf2cb742e2d07a85144ada297bb",
+  "page_title": "梅艷芳/梁朝偉 - 心隨流水遠( 1986倚天屠龍記插曲 )",
+  "candidate_title": "梅艷芳/梁朝偉 - 心隨流水遠( 1986倚天屠龍記插曲 )",
+  "candidate_singer": "",
+  "query": "心隨流水遠 黃霑",
+  "text": "男:風雲一轉\n女:心隨流水飄遠\n男:我隨緣碧波上\n合:讓心浪輕卷\n男:因緣思怨\n女:都隨湖海飄遠\n男:我隨漁舟一葉\n合:和自在結緣\n男:望海鳥高飛 青風在耳邊轉\n勸泛舟去覓你我自由\n合:遂我心頭願\n合:江湖恩怨\n都",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (梅艷芳/梁朝偉 - 心隨流水遠( 1986倚天屠龍記插曲 ) ~ 心隨流水遠)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "The Music City"
+}

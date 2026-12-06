@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0098",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=AkGTCkIaQZg",
+  "retrieved_at": "2026-12-04T15:11:53+00:00",
+  "sha256": "59356dcda53f8d9ccd7370341ad7112986584b1a4400500bf2838511a89a2b9a",
+  "page_title": "童年 | 關正傑 + 何國禧 | 粵語 | 高清 | 演唱版本",
+  "candidate_title": "童年 | 關正傑 + 何國禧 | 粵語 | 高清 | 演唱版本",
+  "candidate_singer": "",
+  "query": "童年 黃霑",
+  "text": "童年\n主唱:關正傑/何國禧\n作曲:羅大佑\n作詞:黃霑\n..匆匆的當天太快已消逝,童年時就如此飄過..\nBackground video by MS Creations and 關正傑, downloaded from https://www.youtube.com/watch?v=msgn6gDWOF8 and https://www.facebook.com/permalink.php?id=134457296622706&story_fbid=703883213013442",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (童年 ~ 童年)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "啊比馬工作室  Ahbima Workshop"
+}

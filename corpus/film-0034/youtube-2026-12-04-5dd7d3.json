@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0034",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=c8M5hbU6WU4",
+  "retrieved_at": "2026-12-04T15:08:28+00:00",
+  "sha256": "17e47c7878a8a49836c539b5dae02efb59f31ad43da640a794166ade73d1172d",
+  "page_title": "死亡遊戲│Bruce Lee │李小龍│填詞國雄??│黃霑??│鄭國江??│作曲:顧嘉煇│中年聲音唱好歌│",
+  "candidate_title": "死亡遊戲│Bruce Lee │李小龍│填詞國雄??│黃霑??│鄭國江??│作曲:顧嘉煇│中年聲音唱好歌│",
+  "candidate_singer": "",
+  "query": "死亡遊戲 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (死亡遊戲│Bruce Lee │李小龍│填詞國雄??│黃霑??│鄭國江??│作曲:顧嘉煇│中年聲音唱好歌│ ~ 死亡遊戲)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "羅獅虎"
+}

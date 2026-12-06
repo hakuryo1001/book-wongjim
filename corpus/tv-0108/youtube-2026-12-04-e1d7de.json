@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0108",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=nV60EuA5JUg",
+  "retrieved_at": "2026-12-04T14:54:55+00:00",
+  "sha256": "6ad2aed4fedb6aa2ea3865ab86e64ce90f75949992eb976046d1df033d56f745",
+  "page_title": "羅文【千愁記舊情 1983】(歌詞MV)(HD)(作曲：顧嘉煇)(填詞：黃霑)無綫《射鵰英雄傳之華山論劍》插曲",
+  "candidate_title": "羅文【千愁記舊情 1983】(歌詞MV)(HD)(作曲：顧嘉煇)(填詞：黃霑)無綫《射鵰英雄傳之華山論劍》插曲",
+  "candidate_singer": "",
+  "query": "千愁記舊情 黃霑",
+  "text": "\"1983射鵰英雄傳之華山論劍\"插曲\n演唱：羅文(Roman Tam)\n作曲：顧嘉煇\n填詞：黃霑\n編曲：顧嘉煇",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (羅文【千愁記舊情 1983】(歌詞MV)(HD)(作曲：顧嘉煇)(填詞：黃霑)無綫《射鵰英雄傳之華山論劍》插曲 ~ 千愁記舊情)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "沿途有你 2"
+}

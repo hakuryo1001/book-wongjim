@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0024",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=193641",
+  "retrieved_at": "2026-12-04T15:05:55+00:00",
+  "sha256": "f00b8eb58dc2c2be58b9011928eb452cf82b6f9e7bc53a1d59e6bc0cd34cad30",
+  "page_title": "今天我非常寂寞(Video)(电影《大家乐》插曲)",
+  "candidate_title": "今天我非常寂寞(Video)(电影《大家乐》插曲)",
+  "candidate_singer": "钟镇涛",
+  "query": "今天我滿懷寂寞 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (今天我非常寂寞 ~ 今天我非常寂寞)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0024",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=Eys8MEEUhPY",
+  "retrieved_at": "2026-12-04T15:08:33+00:00",
+  "sha256": "3db96ccc87beebd58b75091e1481beb938b5c9c9f7cda2669e322dac2cfebbc5",
+  "page_title": "今天我非常寂寞(1987)",
+  "candidate_title": "今天我非常寂寞(1987)",
+  "candidate_singer": "",
+  "query": "今天我滿懷寂寞 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (今天我非常寂寞 ~ 今天我非常寂寞)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Kenny Bee - Topic"
+}

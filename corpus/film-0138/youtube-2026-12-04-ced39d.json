@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0138",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=B-3nAkqPfEw",
+  "retrieved_at": "2026-12-04T15:10:08+00:00",
+  "sha256": "ff9c0e4e2c29ff288c17315d29ff732287eae02bfe4966a37f7af8d0ef7f2330",
+  "page_title": "留戀 : T&C  二人組  合唱  (Sing-along Arts Asso.T&C)",
+  "candidate_title": "留戀 : T&C  二人組  合唱  (Sing-along Arts Asso.T&C)",
+  "candidate_singer": "",
+  "query": "留戀 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (留戀 : T&C 二人組 合唱 (Sing-along Arts Asso.T&C) ~ 留戀)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Singalong Tony"
+}

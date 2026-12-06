@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0204",
+  "source": "jgospel",
+  "kind": "text",
+  "url": "https://www.jgospel.net/c/2/25026/292/3986/%E9%99%B3%E6%85%A7%E7%90%B3-%E6%84%9F%E8%A6%BA%E6%98%AF%E5%A4%9A%E9%BA%BC%E7%9A%84%E7%BE%8E.aspx",
+  "retrieved_at": "2026-12-04T18:35:51+00:00",
+  "sha256": "c460f3051033103af921e5d3680b0814ba1b3cc83936960e56ca75eb184c192c",
+  "page_title": "感覺是多麼的美",
+  "candidate_title": "感覺是多麼的美",
+  "candidate_singer": "陳慧琳",
+  "query": "感覺是多麼的美",
+  "text": "作詞：黃霑\n作曲：雷頌德\n編曲：雷頌德\n無盡青山綠水　感覺是多麼的美\n結他聲音在山水中飛\n做個流浪的夢　隨著浪蕩的風\n留一番忘不了的回味\n來一杯風箱的酒　採一支冰雪的梅\n寫下一首深情的詩\n用普通的幾句話　傳不普通的愛\n表達我說不盡的情意\n哎　這個感覺是多麼美\n噢　這個感覺是多麼美\n無盡秋風春雨　感覺是多麼的美\n彈著結他歌聲唱起\n彈著流浪的歌　獻上浪灑的我\n留下千山萬水的宗跡\n來杯醉人的酒　遙祝迷人的你\n寫下從沒寫過的詩\n用普通的幾句話　傳不普通的愛\n表達我說不盡的情意\n哎　這個感覺是多麼美\n噢　這個感覺是多麼美",
+  "status_code": 200,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (感覺是多麼的美 ~ 感覺是多麼的美)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

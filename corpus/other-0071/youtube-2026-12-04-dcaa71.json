@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0071",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=eLi6Z4KV6Cs",
+  "retrieved_at": "2026-12-04T15:11:35+00:00",
+  "sha256": "c711249312e9c3a4236f0a8b4d461143d6a95b5588fbed093f23862925449744",
+  "page_title": "星塵",
+  "candidate_title": "星塵",
+  "candidate_singer": "",
+  "query": "星塵 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (星塵 ~ 星塵)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Deanie Ip - Topic"
+}

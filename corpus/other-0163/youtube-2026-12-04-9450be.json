@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0163",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=FKlMXG_io74",
+  "retrieved_at": "2026-12-04T15:12:33+00:00",
+  "sha256": "f29423f33257ac78331897842ed0e9810a458bed8c15dfc5d02e129af2c805c1",
+  "page_title": "又到聖誕(with vocal)",
+  "candidate_title": "又到聖誕(with vocal)",
+  "candidate_singer": "",
+  "query": "又到聖誕 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (又到聖誕 ~ 又到聖誕)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "KATIE TSANG"
+}

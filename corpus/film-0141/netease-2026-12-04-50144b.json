@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0141",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=1432871514",
+  "retrieved_at": "2026-12-04T15:06:04+00:00",
+  "sha256": "50144b305c07ce667b6357d6c2aeb77304016c5030589b94b9757189351d108c",
+  "page_title": "黄霑-男儿当自强-青春心-沧海一声笑-龙门客栈（piano李东 remix）",
+  "candidate_title": "黄霑-男儿当自强-青春心-沧海一声笑-龙门客栈（piano李东 remix）",
+  "candidate_singer": "李东",
+  "query": "青春心 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (黄霑-男儿当自强-青春心-沧海一声笑-龙门客栈（piano李东 remix） ~ 青春心)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

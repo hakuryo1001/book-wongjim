@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0125",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=6aXF3ICfzNU",
+  "retrieved_at": "2026-12-04T14:59:37+00:00",
+  "sha256": "cfcb415e89f2321ae8ad46650324e61783e5be83d0e7e9059ba84f79cb9fc04c",
+  "page_title": "甄妮(留下我美夢)",
+  "candidate_title": "甄妮(留下我美夢)",
+  "candidate_singer": "",
+  "query": "留下我美夢 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: Tiger Keung 制作樂園.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (甄妮(留下我美夢) ~ 留下我美夢)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Tiger Keung 制作樂園"
+}

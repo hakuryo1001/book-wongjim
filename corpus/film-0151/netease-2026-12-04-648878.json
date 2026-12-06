@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0151",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=193903",
+  "retrieved_at": "2026-12-04T15:06:05+00:00",
+  "sha256": "ea13336b15210a3ff7ae2eab11b190f916784c80f9e9abbbeee2692dcebe06ea",
+  "page_title": "垓下歌",
+  "candidate_title": "垓下歌",
+  "candidate_singer": "郑少秋",
+  "query": "垓下歌 黃霑",
+  "text": "~music~\n力拔山兮气盖世\n时不利兮骓不逝\n骓不逝兮可奈何\n虞兮虞兮\n奈若何......\n~music~\n~琵琶独奏~\nend",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (垓下歌 ~ 垓下歌)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

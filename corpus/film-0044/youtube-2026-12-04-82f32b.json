@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0044",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=CI4ZQqagBZA",
+  "retrieved_at": "2026-12-04T15:08:48+00:00",
+  "sha256": "69174cba6985bbcd2944d7800c3445b2fcfceb4bd0055293fa184fc34d404304",
+  "page_title": "雷安娜丨舊夢不須記丨唱家班「二十年一聚」演唱會",
+  "candidate_title": "雷安娜丨舊夢不須記丨唱家班「二十年一聚」演唱會",
+  "candidate_singer": "",
+  "query": "舊夢不須記 黃霑",
+  "text": "舊夢不須記\n舊夢不須記　逝去種種昨日經已死\n從前人渺　隨夢境失掉   莫憶風裡淚流怨別離\n*舊事也不須記　事過境遷以後不再提起\n從前情愛　何用多等待   萬千恩怨讓我盡還你\n此後人生漫漫長路　自尋路向天際分飛\n他日與君倘有未了緣　始終都會海角重遇你\n因此舊夢不須記   亦不必苦與悲　緣來緣去\n前事的喜與淚　在今天裡讓我盡還你*\n(重唱 *)",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (雷安娜丨舊夢不須記丨唱家班「二十年一聚」演唱會 ~ 舊夢不須記)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "環星音樂 / 環星娛樂 WSM Music HK"
+}

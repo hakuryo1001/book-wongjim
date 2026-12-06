@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0059",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=1hdGSIdMAS4",
+  "retrieved_at": "2026-12-04T15:11:12+00:00",
+  "sha256": "a0c9976388dcfd44f414f01964a0ad3df0e42aefb5eee6824aaf7e1c772f5647",
+  "page_title": "蔡楓華 得失寸心知（香港電台廣播劇＂記者馮日記＂主題曲）",
+  "candidate_title": "蔡楓華 得失寸心知（香港電台廣播劇＂記者馮日記＂主題曲）",
+  "candidate_singer": "",
+  "query": "得失寸心知 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (蔡楓華 得失寸心知（香港電台廣播劇＂記者馮日記＂主題曲） ~ 得失寸心知)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "舊歌分享 + 日語教學"
+}

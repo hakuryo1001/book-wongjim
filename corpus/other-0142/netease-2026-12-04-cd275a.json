@@ -1,0 +1,23 @@
+{
+  "song_id": "other-0142",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=2756366612",
+  "retrieved_at": "2026-12-04T15:06:25+00:00",
+  "sha256": "4e846fbd36df00b0206e7fad4cc970997ee95657b151c968399d7f2a0f1ec5c9",
+  "page_title": "普通人",
+  "candidate_title": "普通人",
+  "candidate_singer": "向小羊",
+  "query": "普通人 黃霑",
+  "text": "作词 : 向小羊\n作曲 : 向小羊\n编曲 : 向小羊\n只是灯光没照亮的我们\n演着一场无声的剧本\n以为故事主角另有其人\n在别人的世界里沉沦\n听见风中的回声\n看见眼底的星辰\n听见时间的齿轮\n看见自己的掌纹\n何必相信谁写好的剧本\n我命运的起与落有我的掌纹\n何必扮演那沉默的路人\n我是我世界里唯一的主人\n只是灯光没照亮的我们\n也曾是光芒或一阵灰尘\n以为仰望庙宇才能虔诚\n却在人潮中丢掉了灵魂\n听见风中的回声\n看见眼底的星辰\n听见时间的齿轮\n看见自己的掌纹\n何必相信谁写好的剧本\n我命运的起与落有我的掌纹\n何必扮演那沉默的路人\n我是我世界里唯一的主人\n何必相信谁写好的剧本\n我命运的起与落有我的掌纹\n何必扮演那沉默的路人\n我是我世界里唯一的主人\n何必相信谁写好的剧本",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (普通人 ~ 普通人)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

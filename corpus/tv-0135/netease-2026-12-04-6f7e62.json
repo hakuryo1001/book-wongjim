@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0135",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=28458338",
+  "retrieved_at": "2026-12-04T15:05:43+00:00",
+  "sha256": "41ad628e87554b510f28b336d740cf54f49ff13bd6e405227e88ec106a7b12e3",
+  "page_title": "少年心(合唱)",
+  "candidate_title": "少年心(合唱)",
+  "candidate_singer": "群星",
+  "query": "少年心 黃霑",
+  "text": "作曲 : 黄怡\n扬一场远远的风送我\n少年的梦如穹苍一帆\n自来且自去 不带一抹尘泥\n万水千山 尽映我心底\n画一面远方风景送我\n少年的眸总向往天空\n难解功名利 天地我自任性\n愿拿青春 换尽世间寂寞\n解不开 少年的情\n聚散岂能随心\n浮世情仇悲欢离合\n我泣我飘零\n唱一曲澎湃的歌送我\n少年的心如波涛汹涌\n几番风雪雨 是非随云散去\n岂愿羁绊 在红尘小爱里",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (少年心 ~ 少年心)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

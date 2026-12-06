@@ -1,22 +1,22 @@
 {
   "song_id": "tv-0109",
   "source": "joox",
-  "kind": "locator",
+  "kind": "text",
   "url": "https://www.joox.com/hk/single/L23hL_VUNvPdUEqvZknkug==",
-  "retrieved_at": "2026-12-04T09:33:39+00:00",
-  "sha256": "46f3c79eee25dbbbd0df0c3de3fab6aa3d88397d41c28413117f7a2f85a153a4",
+  "retrieved_at": "2026-12-04T15:05:49+00:00",
+  "sha256": "cbe9263f6e24b7b8f4f2528688ff610725f9fdc53881deae1c2b5374518c45eb",
   "page_title": "交出我的心",
   "candidate_title": "交出我的心",
   "candidate_singer": "呂珊",
   "query": "交出我的心 黃霑",
-  "text": null,
-  "status_code": null,
-  "note": "JOOX search hit. Lyric text was not stored.",
+  "text": "交出我的心 歌詞\n交出我的心 - 呂珊\n詞：黃霑\n曲：顧嘉煇\n交出我的心 來交出我的心\n我願來奉獻心中的真\n我願投入去 全個投入去\n不顧後果前因\n交出我一生 憑一顆愛心\n交付每分誠懇\n我願來做個 求我能做個\n不折不扣的真女人\n全面去愛 讓深心的興奮\n發出清芳 去撫慰去接近\n讓我的心 為你換來無比深恩\n傾出我的心 全傾出我的心\n我願呈奉每一分歡欣\n愛在燃亮我 求愛燃亮我\n不怕讓愛火焚身\n傾出我此生 憑一片真心\n將美麗與君平分\n我願陪着你 求你能讓我\n一世努力做滿一百分\n全面去愛\n讓深心的興奮\n發出清芳\n去撫慰去接近\n讓我的心\n為你換來無比深恩\n交出我的心 全傾出我的心\n我願呈奉每一分歡欣\n愛在燃亮我\n求愛然亮我\n不怕讓愛火焚身\n傾出我此生\n憑一片真心\n將美麗與君平分\n我願陪着你\n求你能讓我\n一世努力做滿一百分",
+  "status_code": 200,
+  "note": "Lyric text stored.",
   "error": "",
   "score": 78.0,
   "reasons": [
     "title 100 (交出我的心 ~ 交出我的心)"
   ],
-  "description_looks_like_lyrics": null,
+  "description_looks_like_lyrics": true,
   "channel": ""
 }

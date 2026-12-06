@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0121",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=5269108",
+  "retrieved_at": "2026-12-04T15:05:42+00:00",
+  "sha256": "7db9803dfb2b87d229d727f21f8f597561e5ce736fb16f414d03f183fdf2210b",
+  "page_title": "柔情似水",
+  "candidate_title": "柔情似水",
+  "candidate_singer": "孙悦",
+  "query": "柔情似水 黃霑",
+  "text": "柔情似水 教人沉醉\n梦里是谁 醒来是谁\n不用再掩饰心中的爱恨是非\n相思是酒 浸透哀愁\n何时开始 何时结束\n别让我独自在夜里为你而哭\n不再对谁把心事倾诉\n就算我曾经深深陷入\n长长来路 为爱付出\n所以我爱过就已经满足\n若是再面对爱的大海\n若是爱排山倒海袭来\n就此躲开 就此放开\n让我从此不再为谁而徘徊\n让我从此不再为谁而更改\n柔情似水 教人沉醉\n何时开始 何时结束\n别让我独自在夜里为你\n为你而哭",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (柔情似水 ~ 柔情似水)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

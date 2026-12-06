@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0045",
+  "source": "jgospel",
+  "kind": "text",
+  "url": "https://www.jgospel.net/c/1/24309/292/3986/%E8%A8%B1%E5%86%A0%E5%82%91-%E6%88%91%E5%95%8F.aspx",
+  "retrieved_at": "2026-12-04T17:50:07+00:00",
+  "sha256": "a8dff96fe1fb809e47ab869882d23b0d42e812e866292ea7618093132b4b57d3",
+  "page_title": "我問",
+  "candidate_title": "我問",
+  "candidate_singer": "許冠傑",
+  "query": "我問",
+  "text": "作詞：黃霑\n作曲：馮添枝\n我問，點會從前咁天真，不追名利，\n不染紅塵，相信美夢可變真，\n我問，點會從前咁可親，不知懷恨，\n不結仇人，相信個個係好人。\n究竟誰使我改變，令我消失了本真，\n再沒有傻氣，再沒有純潔，決定遺忘可愛的心，\n如何再變番好似同舊陣時，除盡俗氣俗韻。",
+  "status_code": 200,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (我問 ~ 我問)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

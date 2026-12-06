@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0056",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=n2ktXTXaCl8",
+  "retrieved_at": "2026-12-04T15:09:04+00:00",
+  "sha256": "7e763cd99ba692f89cbd90fee24ff38803740205c07d32a7788ca33c5e1a0526",
+  "page_title": "晚風 (國)ⓒ【葉蒨文 Sally Yeh】「上海之夜 Shanghai Blues」〖Trailer〗(1984) (Movieclips Ver.) 電影主題歌 MV",
+  "candidate_title": "晚風 (國)ⓒ【葉蒨文 Sally Yeh】「上海之夜 Shanghai Blues」〖Trailer〗(1984) (Movieclips Ver.) 電影主題歌 MV",
+  "candidate_singer": "",
+  "query": "晚風 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: Digital learning.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (晚風 ~ 晚風)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Digital learning"
+}

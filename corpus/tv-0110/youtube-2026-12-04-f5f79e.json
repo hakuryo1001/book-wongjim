@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0110",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=eVsXb7Pu4oQ",
+  "retrieved_at": "2026-12-04T14:56:09+00:00",
+  "sha256": "f5f79e7bd5bc6331355482cd8b527412b44ba86bbe0a9d96a097d3fb804a7409",
+  "page_title": "梅艷芳 ~ 不信愛有罪【Anita Classic Moment Live 2003】",
+  "candidate_title": "梅艷芳 ~ 不信愛有罪【Anita Classic Moment Live 2003】",
+  "candidate_singer": "",
+  "query": "不信愛有罪 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: 637 TWS.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (梅艷芳 ~ 不信愛有罪【Anita Classic Moment Live 2003】 ~ 不信愛有罪)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "637 TWS"
+}

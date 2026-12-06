@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0001",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=fB8GYkd9Ji4",
+  "retrieved_at": "2026-12-04T15:10:27+00:00",
+  "sha256": "4f28ac462e9cc1c7816ab501418f00c941993cd36fa87159cdc40706cc6636c6",
+  "page_title": "《友誼萬歲》1960，黃霑初作詞（國語），呂紅、陳均能合唱",
+  "candidate_title": "《友誼萬歲》1960，黃霑初作詞（國語），呂紅、陳均能合唱",
+  "candidate_singer": "",
+  "query": "友誼萬歲 黃霑",
+  "text": "南聲唱片公司於1960年推出了一張立體聲國語歌曲唱片，唱片編號是NSK-2，唱片標題是《友誼萬歲》。\n這闋標題歌曲，現在看來，是別饒意義，\n因為，這是黃霑初次為唱片作（國語）詞，\n而合唱這闋歌曲的，亦是罕見的組合，由剛出道一兩年的陳均能跟前輩級的呂紅合唱。\n關於這闋《友誼萬歲》的創作年份，《保育黃霑》中的一冊《黃霑看黃霑1941-1976》內的第三章開始處（第113頁）有記述：「1960年，第一次寫歌詞，是為呂紅製作的唱片寫了八首國語歌詞，包括《友誼萬歲》。」\n在網上的「黃霑．故事：深水埗的天空1949-1960」，\n則有如下的記述：\n//歌詞用字行文他已忘得一乾二淨，他只記得：\n「1960年，開始了寫詞生涯。那次，居然一口氣寫了八首。每首酬勞四十大元。這個價錢，在一毛錢就可以由深水埗坐巴士到九龍城的年代，真叫人狂喜!」 //\n此段文字的網址連結如下：\nhttps://www.hkmemory.org/jameswong/text/index.php?p=home&catId=499&photoNo=0\n☆\n☆\n☆",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (《友誼萬歲》1960，黃霑初作詞（國語），呂紅、陳均能合唱 ~ 友誼萬歲)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Wong Chi Wah黃志華"
+}

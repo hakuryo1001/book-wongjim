@@ -3,14 +3,180 @@
     "title": "珍重",
     "url": "https://music.163.com/song?id=1319704339",
     "singer": "叶蒨文",
-    "description_looks_like_lyrics": true,
-    "fingerprint": "4f8660316e03ee29b8f6c66c07a2d63cbd27c9f340e2eda46a668e59969b6a01"
+    "fingerprint": "0c84afce233d6176858c3bf63414024a95a9e6c16a41630ad48492981a17a287"
   },
   {
     "title": "珍重",
     "url": "https://music.163.com/song?id=406089320",
     "singer": "叶蒨文",
-    "description_looks_like_lyrics": true,
-    "fingerprint": "7b7ceb0247200c6548ca7528eff1b88b3f73296243f87fcab75e8f0dea1968a3"
+    "fingerprint": "82cfc4ea9980ae5212663b175c1baa4ed5c628bd8bc091956842a8386f1bbb09"
+  },
+  {
+    "title": "傲气傲笑万重浪",
+    "url": "https://music.163.com/song?id=92608",
+    "singer": "黄霑",
+    "fingerprint": "c2f47d5aa618091219544589c31cba619c4be6869bd9eff209b3ccf3e269c624"
+  },
+  {
+    "title": "珍重 (Live)",
+    "url": "https://music.163.com/song?id=1962788567",
+    "singer": "叶蒨文、杨千嬅",
+    "fingerprint": "fe222727980ab61f7b24795c5dea96461d279fa1e117f574b6a9c9122e7c23ea"
+  },
+  {
+    "title": "流水浮灯",
+    "url": "https://music.163.com/song?id=92630",
+    "singer": "黄霑",
+    "fingerprint": "f4c4a71894b7174686af5468b007bdaef368d193e8d8c9621eb558e41f27694e"
+  },
+  {
+    "title": "珍重",
+    "url": "https://music.163.com/song?id=406226571",
+    "singer": "叶蒨文",
+    "fingerprint": "04a21ba27983e8a5ddd7f3c872504d0dae65785b129724705ddef342fef1a851"
+  },
+  {
+    "title": "英姿飒爽犹酣战",
+    "url": "https://music.163.com/song?id=92606",
+    "singer": "黄霑",
+    "fingerprint": "755d894aa9f6ff88ea252a624251c47685952373eff5fb71a58bff9ecef531ce"
+  },
+  {
+    "title": "思情",
+    "url": "https://music.163.com/song?id=92625",
+    "singer": "黄霑",
+    "fingerprint": "d85ca560bcd3b500013a3c7ae3000e05155c9d91c4e055499b6e7d36fc61f05a"
+  },
+  {
+    "title": "佛光初现",
+    "url": "https://music.163.com/song?id=31721578",
+    "singer": "黄霑",
+    "fingerprint": "b07b1f11c1b7c1160c69f81be12f7b95a20b3052886c9fd38f6839d406988ea0"
+  },
+  {
+    "title": "珍重",
+    "url": "https://music.163.com/song?id=423118609",
+    "singer": "叶蒨文",
+    "fingerprint": "7cf4088ed3343bd4d81fbe2efcfb446bc007df3e4b890d4eeca62c8d2337c2bd"
+  },
+  {
+    "title": "珍重",
+    "url": "https://music.163.com/song?id=4871701",
+    "singer": "谭咏麟",
+    "fingerprint": "53683b1c2b808a96a9773ed9af3b05e7144003c2ce6c2897696d15a9f0818f1c"
+  },
+  {
+    "title": "索命梵音",
+    "url": "https://music.163.com/song?id=31721558",
+    "singer": "黄霑",
+    "fingerprint": "839452767daec6228867d570c554be2f5bef1f406d10b87eebe644d7d23fab79"
+  },
+  {
+    "title": "道(粤语版)",
+    "url": "https://music.163.com/song?id=31721538",
+    "singer": "黄霑",
+    "fingerprint": "a7b315aa08917a68a64892b7a35946584d01057f9881395edf4e77d36a1a0db7"
+  },
+  {
+    "title": "珍重",
+    "url": "https://music.163.com/song?id=400161340",
+    "singer": "叶蒨文",
+    "fingerprint": "bc36b76466446ceb517559f82e908f595c8592c0873f1dd346887986bf9e75a1"
+  },
+  {
+    "title": "十里平湖(电影版)",
+    "url": "https://music.163.com/song?id=31721568",
+    "singer": "黄霑",
+    "fingerprint": "3b432bf9e2e15ccbeee1de80b2df2149245efc406141e153e9765ad13d1f54c6"
+  },
+  {
+    "title": "道(国语版)",
+    "url": "https://music.163.com/song?id=31721535",
+    "singer": "黄霑",
+    "fingerprint": "14f5e0c3413e044b4ce79d2be29344232615c5dc0ee3f2de69d8d0dd9316c2a6"
+  },
+  {
+    "title": "此恨绵绵",
+    "url": "https://music.163.com/song?id=92638",
+    "singer": "黄霑",
+    "fingerprint": "e3ab8c6afef9a38b719f65191daa9868237af7b4ae2d53589b7055cae8d785eb"
+  },
+  {
+    "title": "倩",
+    "url": "https://music.163.com/song?id=31721531",
+    "singer": "黄霑",
+    "fingerprint": "22d39bb9282074a0103ea0040a4fecfeb5f886197a4c3c3c6ca84be3177e8263"
+  },
+  {
+    "title": "初遇",
+    "url": "https://music.163.com/song?id=92629",
+    "singer": "黄霑",
+    "fingerprint": "0b8cc1347953cd270abdbd6bec7e8252e1965f27141704e8fd1dac8ee1ca2c34"
+  },
+  {
+    "title": "十里平湖霜满天",
+    "url": "https://music.163.com/song?id=31721545",
+    "singer": "黄霑",
+    "fingerprint": "45af5bf2deec0a1041b3064ee09f0cbe19d9d516f596aa6b6eaae3701d1f1e4c"
+  },
+  {
+    "title": "珍重",
+    "url": "https://music.163.com/song?id=318527",
+    "singer": "叶蒨文",
+    "fingerprint": "c0520deb22e8eb1e1e18d1e70ebb95208ad12e5853d31335577e7bfc91e6c9a5"
+  },
+  {
+    "title": "雨夜.兰若寺",
+    "url": "https://music.163.com/song?id=31721584",
+    "singer": "黄霑",
+    "fingerprint": "b05352ec72113b98b70d47a76b4b44b6aa6f39f198017babab9553168e6f5a3e"
+  },
+  {
+    "title": "识情",
+    "url": "https://music.163.com/song?id=92633",
+    "singer": "黄霑",
+    "fingerprint": "d550ea3fb9f70a549319196b34b5498974808e30f93d9a848bab1d16191f0c1d"
+  },
+  {
+    "title": "珍重(Live)",
+    "url": "https://music.163.com/song?id=318403",
+    "singer": "叶蒨文",
+    "fingerprint": "4a1849b46d15865734bef2f7d8bb1dfa8fd005fcda45c1d22fa736bcefdfab27"
+  },
+  {
+    "title": "珍重",
+    "url": "https://music.163.com/song?id=5284050",
+    "singer": "叶蒨文",
+    "fingerprint": "2cbdb2d52a5f39f62320d72dc9b5d5bec996cfd8f2452951aeb68ff6da9a8d55"
+  },
+  {
+    "title": "珍重(Live)",
+    "url": "https://music.163.com/song?id=153371",
+    "singer": "谭咏麟",
+    "fingerprint": "bd7de9604580297451d20b5ecd69e981bcd96d5ac778040aa544e679e913607c"
+  },
+  {
+    "title": "珍重",
+    "url": "https://music.163.com/song?id=2072319885",
+    "singer": "泪鑫",
+    "fingerprint": "8d047c21b13db3e0571d26fcb89e4ccbc1dfb09e892c783cd147657b14a89655"
+  },
+  {
+    "title": "十里平湖(插曲)",
+    "url": "https://music.163.com/song?id=31721557",
+    "singer": "黄霑",
+    "fingerprint": "ad203e5479ab7ff297b05d159ae17829c359ebff4a51f3b72bedea01a6cc50c5"
+  },
+  {
+    "title": "抓一个温馨晚上(插曲)",
+    "url": "https://music.163.com/song?id=31721563",
+    "singer": "黄霑",
+    "fingerprint": "ad0e5e74c79466e066f118882ce204899fe09fde032d5af1f7635c20da0582c8"
+  },
+  {
+    "title": "珍重",
+    "url": "https://music.163.com/song?id=422978006",
+    "singer": "叶蒨文",
+    "fingerprint": "7e0461d7436f839c5a7d648e94ff96ebdbb459005721622ecd41e320735fe882"
   }
 ]

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0107",
+  "source": "joox",
+  "kind": "text",
+  "url": "https://www.joox.com/hk/single/zkG+WWtZ1k+WNcxAW37JLQ==",
+  "retrieved_at": "2026-12-04T15:05:50+00:00",
+  "sha256": "501d769c43cb187bee3fbb5952148a9fb0d069601f3f13f420d6f55c0f09356a",
+  "page_title": "世間始終你好 (Live)",
+  "candidate_title": "世間始終你好 (Live)",
+  "candidate_singer": "林子祥",
+  "query": "世間始終你好 黃霑",
+  "text": "世間始終你好 (Live) 歌詞\n問世間是否此山最高\n或者另有高處比天高\n在世間自有山比此山更高\n但愛心找不到比你好\n愛更高\n千百樣好\n論武功俗世中不知邊個高\n或者絕招同途異路\n但我知論愛心找不到更好\n待我心世間始終你好\n一山還比一山高\n真愛有如天高愛更高\n千百樣好\n論武功俗世中不知邊個高\n或者絕招同途異路\n但我知論愛心找不到更好\n待我心世間始終你好\n待我心世間始終你好",
+  "status_code": 200,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (世間始終你好 ~ 世間始終你好)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

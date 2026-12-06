@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0130",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=MlL5EhM9cn4",
+  "retrieved_at": "2026-12-04T15:09:56+00:00",
+  "sha256": "8d90a305605bae2ca60f472ad4c854475df81854dcff1aba453dd075b999de7b",
+  "page_title": "林青霞 – 天地醉",
+  "candidate_title": "林青霞 – 天地醉",
+  "candidate_singer": "",
+  "query": "天地醉 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: 零時框.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (林青霞 – 天地醉 ~ 天地醉)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "零時框"
+}

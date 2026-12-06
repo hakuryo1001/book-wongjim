@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0152",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=0A27n1BsewE",
+  "retrieved_at": "2026-12-04T15:07:34+00:00",
+  "sha256": "deb48de84962bd89362c4c684700935d7518a1403b1a27f7a9231e1d8b363e97",
+  "page_title": "Song Ngữ | Tuyệt Thế Tuyệt Chiêu - 絕世絕招 | Anh Hùng Xạ Điêu 1994 | DJBIAI",
+  "candidate_title": "Song Ngữ | Tuyệt Thế Tuyệt Chiêu - 絕世絕招 | Anh Hùng Xạ Điêu 1994 | DJBIAI",
+  "candidate_singer": "",
+  "query": "絕世絕招 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: DJBIAI.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (Song Ngữ | Tuyệt Thế Tuyệt Chiêu - 絕世絕招 | Anh Hùng Xạ Điêu 1994 | DJBIAI ~ 絕世絕招)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "DJBIAI"
+}

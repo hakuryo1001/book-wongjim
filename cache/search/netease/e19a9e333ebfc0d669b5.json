@@ -1,9 +1,182 @@
 [
   {
+    "title": "凡人歌（《碧海情天》主题曲）",
+    "url": "https://music.163.com/song?id=3452003164",
+    "singer": "李宗盛",
+    "fingerprint": "1444e84d333e921d8368795225b554b642025470ec649c7c394b88893f0a2490"
+  },
+  {
+    "title": "思情",
+    "url": "https://music.163.com/song?id=92625",
+    "singer": "黄霑",
+    "fingerprint": "d85ca560bcd3b500013a3c7ae3000e05155c9d91c4e055499b6e7d36fc61f05a"
+  },
+  {
+    "title": "傲气傲笑万重浪",
+    "url": "https://music.163.com/song?id=92608",
+    "singer": "黄霑",
+    "fingerprint": "c2f47d5aa618091219544589c31cba619c4be6869bd9eff209b3ccf3e269c624"
+  },
+  {
+    "title": "流水浮灯",
+    "url": "https://music.163.com/song?id=92630",
+    "singer": "黄霑",
+    "fingerprint": "f4c4a71894b7174686af5468b007bdaef368d193e8d8c9621eb558e41f27694e"
+  },
+  {
+    "title": "英姿飒爽犹酣战",
+    "url": "https://music.163.com/song?id=92606",
+    "singer": "黄霑",
+    "fingerprint": "755d894aa9f6ff88ea252a624251c47685952373eff5fb71a58bff9ecef531ce"
+  },
+  {
     "title": "碧海情天",
     "url": "https://music.163.com/song?id=4878599",
     "singer": "万芳",
-    "description_looks_like_lyrics": true,
-    "fingerprint": "72484b152f021f96fbbf652bc205ee54cc615216be9d309278da228e55d30bc4"
+    "fingerprint": "d483b0117defa16220770e852967f087233c18893a6b59999d9713e238b960b9"
+  },
+  {
+    "title": "佛光初现",
+    "url": "https://music.163.com/song?id=31721578",
+    "singer": "黄霑",
+    "fingerprint": "b07b1f11c1b7c1160c69f81be12f7b95a20b3052886c9fd38f6839d406988ea0"
+  },
+  {
+    "title": "索命梵音",
+    "url": "https://music.163.com/song?id=31721558",
+    "singer": "黄霑",
+    "fingerprint": "839452767daec6228867d570c554be2f5bef1f406d10b87eebe644d7d23fab79"
+  },
+  {
+    "title": "道(粤语版)",
+    "url": "https://music.163.com/song?id=31721538",
+    "singer": "黄霑",
+    "fingerprint": "a7b315aa08917a68a64892b7a35946584d01057f9881395edf4e77d36a1a0db7"
+  },
+  {
+    "title": "识情",
+    "url": "https://music.163.com/song?id=92633",
+    "singer": "黄霑",
+    "fingerprint": "d550ea3fb9f70a549319196b34b5498974808e30f93d9a848bab1d16191f0c1d"
+  },
+  {
+    "title": "十里平湖(电影版)",
+    "url": "https://music.163.com/song?id=31721568",
+    "singer": "黄霑",
+    "fingerprint": "3b432bf9e2e15ccbeee1de80b2df2149245efc406141e153e9765ad13d1f54c6"
+  },
+  {
+    "title": "道(国语版)",
+    "url": "https://music.163.com/song?id=31721535",
+    "singer": "黄霑",
+    "fingerprint": "14f5e0c3413e044b4ce79d2be29344232615c5dc0ee3f2de69d8d0dd9316c2a6"
+  },
+  {
+    "title": "此恨绵绵",
+    "url": "https://music.163.com/song?id=92638",
+    "singer": "黄霑",
+    "fingerprint": "e3ab8c6afef9a38b719f65191daa9868237af7b4ae2d53589b7055cae8d785eb"
+  },
+  {
+    "title": "倩",
+    "url": "https://music.163.com/song?id=31721531",
+    "singer": "黄霑",
+    "fingerprint": "22d39bb9282074a0103ea0040a4fecfeb5f886197a4c3c3c6ca84be3177e8263"
+  },
+  {
+    "title": "十里平湖霜满天",
+    "url": "https://music.163.com/song?id=31721545",
+    "singer": "黄霑",
+    "fingerprint": "45af5bf2deec0a1041b3064ee09f0cbe19d9d516f596aa6b6eaae3701d1f1e4c"
+  },
+  {
+    "title": "初遇",
+    "url": "https://music.163.com/song?id=92629",
+    "singer": "黄霑",
+    "fingerprint": "0b8cc1347953cd270abdbd6bec7e8252e1965f27141704e8fd1dac8ee1ca2c34"
+  },
+  {
+    "title": "雨夜.兰若寺",
+    "url": "https://music.163.com/song?id=31721584",
+    "singer": "黄霑",
+    "fingerprint": "b05352ec72113b98b70d47a76b4b44b6aa6f39f198017babab9553168e6f5a3e"
+  },
+  {
+    "title": "碧海情天",
+    "url": "https://music.163.com/song?id=298582",
+    "singer": "万芳",
+    "fingerprint": "777e400086266d5d89218e4b30a6c239db12e25c26d3360274ee97b8cd89718a"
+  },
+  {
+    "title": "十里平湖(插曲)",
+    "url": "https://music.163.com/song?id=31721557",
+    "singer": "黄霑",
+    "fingerprint": "ad203e5479ab7ff297b05d159ae17829c359ebff4a51f3b72bedea01a6cc50c5"
+  },
+  {
+    "title": "抓一个温馨晚上(插曲)",
+    "url": "https://music.163.com/song?id=31721563",
+    "singer": "黄霑",
+    "fingerprint": "ad0e5e74c79466e066f118882ce204899fe09fde032d5af1f7635c20da0582c8"
+  },
+  {
+    "title": "迷",
+    "url": "https://music.163.com/song?id=31721580",
+    "singer": "黄霑",
+    "fingerprint": "4845d6231b5f772bdcf949e9cdd833d267a06bbe7d9f7ded618d4ef6e0379b95"
+  },
+  {
+    "title": "碧海情天",
+    "url": "https://music.163.com/song?id=27591638",
+    "singer": "万芳",
+    "fingerprint": "51f36155e1b07ca650b9e994187b421204ae5626a57688664d8f63ffbe5f1c64"
+  },
+  {
+    "title": "劫后余生",
+    "url": "https://music.163.com/song?id=31721572",
+    "singer": "黄霑",
+    "fingerprint": "5ca2c8653c1791b60443033c97d5902831b8fa04ecb86e07640932af2c313d94"
+  },
+  {
+    "title": "卷轴",
+    "url": "https://music.163.com/song?id=31721552",
+    "singer": "黄霑",
+    "fingerprint": "694b6c529c2871661562135a7a40cdb786e0ff4414afa8b1a9727fc3a1f966ec"
+  },
+  {
+    "title": "碧海情天",
+    "url": "https://music.163.com/song?id=176804",
+    "singer": "殷正洋",
+    "fingerprint": "45b0e9227c270105aafbffec84714b7a42722ff0cfc11923ee70e45fdcffebf5"
+  },
+  {
+    "title": "碧海情天",
+    "url": "https://music.163.com/song?id=1897968818",
+    "singer": "万芳",
+    "fingerprint": "1dc4dc06de6441002757a68729de7ec175c5f5e535bea9d5d7fd629b0dd7de6a"
+  },
+  {
+    "title": "碧海情天",
+    "url": "https://music.163.com/song?id=297914",
+    "singer": "万芳",
+    "fingerprint": "2753dd23ca5e603e8066153e5f6193053fc0f7a148971bc4b3bc999d9027600e"
+  },
+  {
+    "title": "碧海情天",
+    "url": "https://music.163.com/song?id=5237855",
+    "singer": "万芳",
+    "fingerprint": "ebccb6fe7158eaa54d43493c4136844fdd82304df66f6bedf8bdd4ab9a5517a2"
+  },
+  {
+    "title": "凡人歌（《碧海情天》电视剧主题曲）",
+    "url": "https://music.163.com/song?id=3457800982",
+    "singer": "高胜美",
+    "fingerprint": "7cf7ac3613e67a44aa0e1a3e838c60114b061e361dd9846443310ecc21c47ddf"
+  },
+  {
+    "title": "碧海情天",
+    "url": "https://music.163.com/song?id=298427",
+    "singer": "万芳",
+    "fingerprint": "75a8cd5dcf9d447d27b445378d74d6942701335a9d09d98912ddaecedf3e4d23"
   }
 ]

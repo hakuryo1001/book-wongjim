@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0008",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=1429392786",
+  "retrieved_at": "2026-12-04T15:05:47+00:00",
+  "sha256": "2072446fb4843164e4a43094e7450ee8819e2757bf9ff5c81084a6920221598e",
+  "page_title": "Fist of Fury (Another Version)",
+  "candidate_title": "Fist of Fury (Another Version)",
+  "candidate_singer": "顾嘉煇",
+  "query": "Fist of Fury 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (Fist of Fury ~ Fist of Fury)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

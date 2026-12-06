@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0120",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=_RiVGTek5Ck",
+  "retrieved_at": "2026-12-04T15:12:09+00:00",
+  "sha256": "1c2a3ad56b0d488abe3f0f784fa307d97b31aac32333f08f43cd383965622f7b",
+  "page_title": "黃霑     我的中國心",
+  "candidate_title": "黃霑     我的中國心",
+  "candidate_singer": "",
+  "query": "我的中國心 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: 笑点低的矛盾淑女.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (黃霑 我的中國心 ~ 我的中國心)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "笑点低的矛盾淑女"
+}

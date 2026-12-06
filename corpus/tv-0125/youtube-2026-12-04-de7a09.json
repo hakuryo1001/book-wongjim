@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0125",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=tDxzxzDznqM",
+  "retrieved_at": "2026-12-04T14:59:43+00:00",
+  "sha256": "484780d66d07bdc60427acb3957d0e30d6c63382420d129951a6b82fc545852f",
+  "page_title": "謝采妘 - 留下我美夢 - [Original Music Audio]",
+  "candidate_title": "謝采妘 - 留下我美夢 - [Original Music Audio]",
+  "candidate_singer": "",
+  "query": "留下我美夢 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (謝采妘 - 留下我美夢 - [Original Music Audio] ~ 留下我美夢)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Hong Yong Music 豐榮音樂"
+}

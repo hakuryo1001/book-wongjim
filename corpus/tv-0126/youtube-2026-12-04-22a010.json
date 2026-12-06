@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0126",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=zBAF1WJw_AM",
+  "retrieved_at": "2026-12-04T15:06:59+00:00",
+  "sha256": "22a010353e744399408ad8d7acea3b06addbc401ea8eb207770b8449fac59cfd",
+  "page_title": "甄妮 Jenny Tseng -- a3 風裡不回顧",
+  "candidate_title": "甄妮 Jenny Tseng -- a3 風裡不回顧",
+  "candidate_singer": "",
+  "query": "風裡不回顧 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: Pairote Lohakul.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (甄妮 Jenny Tseng -- a3 風裡不回顧 ~ 風裡不回顧)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Pairote Lohakul"
+}

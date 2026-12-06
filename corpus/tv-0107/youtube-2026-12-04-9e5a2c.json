@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0107",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=dtQVIcN0p2k",
+  "retrieved_at": "2026-12-04T14:54:42+00:00",
+  "sha256": "c0f404de2002666847066d2914a358d0617ce4bed273008440f6f7f3a1bac273",
+  "page_title": "世間始終你好 (電影《美人魚》宣傳曲)",
+  "candidate_title": "世間始終你好 (電影《美人魚》宣傳曲)",
+  "candidate_singer": "",
+  "query": "世間始終你好 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (世間始終你好 ~ 世間始終你好)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "莫文蔚 Karen Mok"
+}

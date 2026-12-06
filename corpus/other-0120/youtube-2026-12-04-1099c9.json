@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0120",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=ESqB4CQMEQU",
+  "retrieved_at": "2026-12-04T15:12:09+00:00",
+  "sha256": "7ed354e2c3d30945b6f8059736df2ec8731f8de965c5dcdc1d0fbc31371e11a2",
+  "page_title": "我的中國心",
+  "candidate_title": "我的中國心",
+  "candidate_singer": "",
+  "query": "我的中國心 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (我的中國心 ~ 我的中國心)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "張明敏 - Topic"
+}

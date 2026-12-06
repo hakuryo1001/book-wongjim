@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0130",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=WDMTVD9OU74",
+  "retrieved_at": "2026-12-04T15:01:03+00:00",
+  "sha256": "e6135b24bf5404d73163a418734ed621af393d6ac110a51e11353897fa535e53",
+  "page_title": "梅艷芳, 梁朝偉, 黄霑 - 心隨流水遠",
+  "candidate_title": "梅艷芳, 梁朝偉, 黄霑 - 心隨流水遠",
+  "candidate_singer": "",
+  "query": "心隨流水遠 黃霑",
+  "text": "男：風雲一轉\n女：心隨流水飄遠\n男：我隨緣碧波上\n合：讓心浪輕捲\n男：因緣思怨\n女：都隨湖海飄遠\n男：我隨漁舟一葉\n合：和自在結緣\n男：望海鳥高飛　清風在耳邊勸　泛舟去覓你我自由\n合：遂我心頭願 江湖恩怨 都隨流水飄遠 我浮沉煙波內 和甜夢結緣\n倚天屠龍記 (1986年TVB版梁朝偉主演電視劇)\n바람에 구름 가듯\n흐르는 물에 마음을 띄워\n푸른 파도의 인연 따라\n유유히 흘러가리\n사랑과 미움 모두 모아\n물결에 흘려 보내고\n한 잎 조각배 가는 대로\n자유를 벗 삼으리라\n높이 날아오르는 바다새\n귓가를 어루만지는 청풍\n그대와 함께 자유를 찾아\n꿈을 향해 노를 젓네\n강호은원\n모두 물결에 흘려 보내고\n물안개처럼 피어올라\n달콤한꿈에 젖으리라...",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (梅艷芳, 梁朝偉, 黄霑 - 心隨流水遠 ~ 心隨流水遠)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Hasla Music TV"
+}

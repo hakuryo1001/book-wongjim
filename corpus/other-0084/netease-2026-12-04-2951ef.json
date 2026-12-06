@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0084",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=457640645",
+  "retrieved_at": "2026-12-04T15:06:18+00:00",
+  "sha256": "218298d150b58fe90ed17a5fd3cc2127832badd2d0833d1abae8ba33f5f371cc",
+  "page_title": "我想",
+  "candidate_title": "我想",
+  "candidate_singer": "宋佩豫",
+  "query": "我想 黃霑",
+  "text": "作词 : 余佳运\n作曲 : 余佳运\n我想要带 你 去所有的 地方\n把全部幸 福 都藏在你身 上\n我想你能 就 这样靠在我 身旁\nye\n我想要带 你 去所有的 地方\n把所有美 好都撒在你 脸上\n我想把你 的 世界全部都照亮\n填满在你最灿烂美好的时光\n一生总会遇到许多过客\n错过一次就真的错过了（错过一次就错过了）\n曾经你也是那人海之中 的一个\n我想我做了最好的选择\n写过许多关于爱情的歌\n谢谢你尊重了我的选择\n我想着你就写了这首歌 简单的 oh no..\n想着想着就这样睡着了\n我想要带 你 去所有的地方\n把全部幸 福都藏在你身上\n我想你能 就这样靠在我 身旁\n看着那太阳东起西落又天亮\n我想要带 你 去所有的地方\n把所有美 好都撒在你脸上\n我想把你 的 世界全部都照亮\n填满在你最灿烂美好的时光\n我想要带 你去所有的地方\n把全部幸 福 都藏在你身上\n我想你能 就这样靠在我 身旁\n看着那太阳东起西落 又天亮",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (我想 ~ 我想)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

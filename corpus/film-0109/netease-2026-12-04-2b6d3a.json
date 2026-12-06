@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0109",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=335200",
+  "retrieved_at": "2026-12-04T15:05:59+00:00",
+  "sha256": "3e90b0c57daeadf59cbd86ab0a932dd2f2784a18e1c63e38b77159ca21634a4e",
+  "page_title": "醉了",
+  "candidate_title": "醉了",
+  "candidate_singer": "甄楚倩",
+  "query": "醉了 黃霑",
+  "text": "作词 : Wei Yuan Pan\n作曲 : 馮鏡輝\n编曲 : 卢东尼\n甄楚倩－醉了\n灵魂为你冷了 身躯也软了\n不管那柔和晨曦窗纱中洒照\n汹涌的海水 扑击于一啸\n它的呼吸也觉倦半躺于天晓\n情路为你醉了 心窝也飘渺\n依恋你无言怀里 勾出的浅笑\n身体的所想 已一一交出\n身心终于爱到疲如半醉了\n在你透满暖意手心里\n藏着世界最美的浪潮\n娇苦一寸半寸 无须再细算\n身体那困倦全抹去了\n能令世界扑向火中烧\n它烧暖了我 又焚化了我\n它安慰了我 梦魂也悄悄静了\nEnd",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (醉了 ~ 醉了)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

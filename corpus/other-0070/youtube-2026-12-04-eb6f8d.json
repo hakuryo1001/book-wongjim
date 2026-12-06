@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0070",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=cGGZbdgywGw",
+  "retrieved_at": "2026-12-04T15:11:37+00:00",
+  "sha256": "788239c1c6799aab37134362e2e35e34bc96d5a4827855d1a48ab1ffa74fa63c",
+  "page_title": "夜來香 | 林子祥 | 粵語 | 高清 | 演唱版本",
+  "candidate_title": "夜來香 | 林子祥 | 粵語 | 高清 | 演唱版本",
+  "candidate_singer": "",
+  "query": "夜來香 黃霑",
+  "text": "夜來香\n主唱:林子祥\n作曲:金玉谷\n作詞:黃霑\n..那千般優美夜色,有百般鶯囀迴響..\nStock footage provided by Vedan Media, downloaded from https://www.youtube.com/watch?v=64TJAUE_2Dk",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (夜來香 ~ 夜來香)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "啊比馬工作室  Ahbima Workshop"
+}

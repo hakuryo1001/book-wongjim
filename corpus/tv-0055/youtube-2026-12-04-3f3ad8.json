@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0055",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=0FhMyv6AFDM",
+  "retrieved_at": "2026-12-04T14:53:46+00:00",
+  "sha256": "e55c5b4dff51a8fc500796f5cde4bb17ccc8ca8ead805c1c8cc5550cb7ddb27c",
+  "page_title": "汪明荃〈美麗原野〉封面MV｜娛樂唱片",
+  "candidate_title": "汪明荃〈美麗原野〉封面MV｜娛樂唱片",
+  "candidate_singer": "",
+  "query": "美麗原野 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (汪明荃〈美麗原野〉封面MV｜娛樂唱片 ~ 美麗原野)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "CROWN 娛樂音樂"
+}

@@ -1,22 +1,22 @@
 {
   "song_id": "tv-0177",
   "source": "joox",
-  "kind": "locator",
+  "kind": "text",
   "url": "https://www.joox.com/hk/single/lgX9Zpe_f7LWV3px4HaFTw==",
-  "retrieved_at": "2026-12-04T09:35:46+00:00",
-  "sha256": "5565f1e11854abb5815f7cebdf940aec1f9715b5083cf21bf0c568a1d47d1120",
+  "retrieved_at": "2026-12-04T15:06:15+00:00",
+  "sha256": "dc98b95a1d00320aaff8b465be4de420e60dcf5e3304c9aaba6a2ff0a547de8c",
   "page_title": "清風不染 (完整版)",
   "candidate_title": "清風不染 (完整版)",
   "candidate_singer": "十寸思",
   "query": "清風不染 黃霑",
-  "text": null,
-  "status_code": null,
-  "note": "JOOX search hit. Lyric text was not stored.",
+  "text": "清風不染 (完整版) 歌詞\n清晨霞光躍林似金紗輕揚\n山間雲霧隱嶂如夢幻帷帳\n撐一葉舟於煙雨裡飄蕩\n聽鳴泉嘯竹聲聲在耳旁\n這方天地寧靜又安詳\n我心沉醉把俗塵都遺忘\n日暮白鶴歸野攜餘暉返鄉\n河畔芳草綠岸惹蝶舞蜂忙\n清風輕拂不染世間的滄桑\n卻拂花了塵亂了我心房\n此間風景如畫夢一場\n我願長留守這歲月悠長\n思緒飄遠回憶也泛了黃\n這寧靜裡藏著多少過往\n自然之美是心靈的歸港\n拋卻煩惱與這天地共徜徉",
+  "status_code": 200,
+  "note": "Lyric text stored.",
   "error": "",
   "score": 78.0,
   "reasons": [
     "title 100 (清風不染 ~ 清風不染)"
   ],
-  "description_looks_like_lyrics": null,
+  "description_looks_like_lyrics": true,
   "channel": ""
 }

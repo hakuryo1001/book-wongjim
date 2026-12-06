@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0067",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=OQn3eSlOV88",
+  "retrieved_at": "2026-12-04T15:11:18+00:00",
+  "sha256": "084a176adcf2f14677ef2076c69370b2834aa160d5ccd72f6a3d83fadaff65bc",
+  "page_title": "羅文 - 歡笑全為你",
+  "candidate_title": "羅文 - 歡笑全為你",
+  "candidate_singer": "",
+  "query": "歡笑全為你 黃霑",
+  "text": "作曲： 黃霑\n填詞： 黃霑\n編曲：\n監製：\n歌詞：\nAh...　在我心中美好歌聲起\nAh...　我身此際想去飛\n良朋共我喜相見　又再開心歡聚　美妙時光今晚再伴我一起\n＊Ah...　為你輕輕去打開心扉\nAh...　我的心聲響起\n讓我獻出真心意　共你再分享快樂　以熱情共歡笑送給知心的你\n＃這個美麗晚上　你會記在心裡\n心花朵朵開你前邊　今晚歡笑全為你\n＠La...　讓我今晚為你吐心聲\nAh...　我的歌聲響起\n奉獻出千般愛　為你再添歡與樂　我願呈奉一切送給知心的你\n重唱＊，＃，＠",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (羅文 - 歡笑全為你 ~ 歡笑全為你)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "koalaed1650"
+}

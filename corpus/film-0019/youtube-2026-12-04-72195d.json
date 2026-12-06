@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0019",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=2ubMdggd8tI",
+  "retrieved_at": "2026-12-04T15:08:05+00:00",
+  "sha256": "72195da8d852984899e3d6d4a51b9fc3ba8456ceaa0c0c4f8ab9d256517b75bb",
+  "page_title": "好學為福",
+  "candidate_title": "好學為福",
+  "candidate_singer": "",
+  "query": "好學為福 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: Garychanwilson Chan.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (好學為福 ~ 好學為福)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Garychanwilson Chan"
+}

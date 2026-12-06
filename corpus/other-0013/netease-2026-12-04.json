@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0013",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=29004095",
+  "retrieved_at": "2026-12-04T15:06:10+00:00",
+  "sha256": "3ab6425daa245ef579c346abbff5ddacc7f29e21bb4281abb28f740b4b2aefb9",
+  "page_title": "The Time Has Come (Nero's Combat)",
+  "candidate_title": "The Time Has Come (Nero's Combat)",
+  "candidate_singer": "Jason “Shyboy” Arnold",
+  "query": "The time has come for me to go 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 62.0,
+  "reasons": [
+    "title 95 (The Time Has Come ~ The time has come for me to go)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

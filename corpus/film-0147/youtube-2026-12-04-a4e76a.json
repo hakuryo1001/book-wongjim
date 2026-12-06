@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0147",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=FPVFiT-Kxr0",
+  "retrieved_at": "2026-12-04T15:10:20+00:00",
+  "sha256": "f7205a612b168b2d2aa4a50276640568b4c05b4882fed532cafba54f755d294b",
+  "page_title": "梁祝",
+  "candidate_title": "梁祝",
+  "candidate_singer": "",
+  "query": "梁祝 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (梁祝 ~ 梁祝)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Release - Topic"
+}

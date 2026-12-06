@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0043",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=q9sgmWbOWJE",
+  "retrieved_at": "2026-12-04T14:53:14+00:00",
+  "sha256": "4b6537a7eedf01c119fda353ac5546c982d2beb89b21221ae9b438b57ab8d94f",
+  "page_title": "撲蝶 - 汪明荃 2",
+  "candidate_title": "撲蝶 - 汪明荃 2",
+  "candidate_singer": "",
+  "query": "撲蝶 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (撲蝶 ~ 撲蝶)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Hor Mooi Yit"
+}

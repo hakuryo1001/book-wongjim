@@ -1,22 +1,22 @@
 {
   "song_id": "tv-0116",
   "source": "joox",
-  "kind": "locator",
+  "kind": "text",
   "url": "https://www.joox.com/hk/single/Wv7a0imVJjR23XN6ZFOp8g==",
-  "retrieved_at": "2026-12-04T09:33:51+00:00",
-  "sha256": "25b5911bc4533975388930b37223a83f6d279412b952ca296c95617aa15a55f9",
+  "retrieved_at": "2026-12-04T15:05:54+00:00",
+  "sha256": "099bdfcc1483d3e48803a0d2e88ff90089fb1e33fd73a1757f6b531fb198bf6a",
   "page_title": "始終會行運 (cover: 徐小明) (完整版)",
   "candidate_title": "始終會行運 (cover: 徐小明) (完整版)",
   "candidate_singer": "光明無憂",
   "query": "始終會行運 黃霑",
-  "text": null,
-  "status_code": null,
-  "note": "JOOX search hit. Lyric text was not stored.",
+  "text": "始終會行運 (cover: 徐小明) (完整版) 歌詞\n始終會行運\n作詞：黃霑\n作曲：顧嘉輝\n演唱：徐小明\n在情在理他心我心\n不必爭論也懶問\n為人為我不必區分\n一切事幹開心要緊\n順緣順意嘻哈半生\n歡欣自會接近\n自然入世自己有自信\n終此生始終有鴻運\n像風也像片雲\n樂得笑面對人\n任上天引導我行\n隨緣覓夢歡笑真\n合情合理開心稱心\n一心想做快活人\n未愁未怨實在有自信\n終此生始終都會行運\nRepeat\n未經許可,不得翻唱或使用",
+  "status_code": 200,
+  "note": "Lyric text stored.",
   "error": "",
   "score": 78.0,
   "reasons": [
     "title 100 (始終會行運 ~ 始終會行運)"
   ],
-  "description_looks_like_lyrics": null,
+  "description_looks_like_lyrics": true,
   "channel": ""
 }

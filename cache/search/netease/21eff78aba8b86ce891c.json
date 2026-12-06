@@ -1,1 +1,80 @@
-[]
+[
+  {
+    "title": "今天我非常寂寞",
+    "url": "https://music.163.com/song?id=92326",
+    "singer": "钟镇涛",
+    "fingerprint": "8df6b4611115fd67f4a97eed4e103cd4eff837dd823b327185894a9e5d7be212"
+  },
+  {
+    "title": "L-O-V-E Love",
+    "url": "https://music.163.com/song?id=92329",
+    "singer": "温拿乐队",
+    "fingerprint": "85f23a6bfb4d14eade4b170ffa5bcf9b884d22952b858456489db49c543d42b3"
+  },
+  {
+    "title": "始终都系朋友好",
+    "url": "https://music.163.com/song?id=387068",
+    "singer": "温拿乐队、黄霑",
+    "fingerprint": "ff8df6921174a43728ce03422168ad5131d0ce0dff36e528c2c13c84cdff649d"
+  },
+  {
+    "title": "点解(手牵手)",
+    "url": "https://music.163.com/song?id=92323",
+    "singer": "陈秋霞",
+    "fingerprint": "f67820161ec3bd13d0f9cb3fec655130d8048d95e65a825f29e11e1772fbd362"
+  },
+  {
+    "title": "钱最亲",
+    "url": "https://music.163.com/song?id=387062",
+    "singer": "黄霑",
+    "fingerprint": "b1761473b1eed66240a9c8760f52a94de7bb2d806aecd49be19d2cf04b5b656f"
+  },
+  {
+    "title": "L-O-V-E Love",
+    "url": "https://music.163.com/song?id=439076404",
+    "singer": "温拿乐队",
+    "fingerprint": "88c7983e44ee6e8f308ce562d619c824705d542e7ac4681f7df52085a2274d70"
+  },
+  {
+    "title": "人靠衣装",
+    "url": "https://music.163.com/song?id=387065",
+    "singer": "温拿乐队、黄霑、华娃",
+    "fingerprint": "049ca1546e1bb3495721bf7938b8e93c4567cddfa6f4fddddc58ce862adfaa14"
+  },
+  {
+    "title": "好学为福",
+    "url": "https://music.163.com/song?id=387064",
+    "singer": "温拿乐队、黄霑、华娃",
+    "fingerprint": "2c2f4719f230da892c454a204817988d0ec0127753a78be093240bad54129ac1"
+  },
+  {
+    "title": "今天我非常寂寞(Live)",
+    "url": "https://music.163.com/song?id=92468",
+    "singer": "钟镇涛",
+    "fingerprint": "8d9de15c3ff719a8356ac5b01d9174c469f3fce74ae5d2fdd6dc7ac59f1a736c"
+  },
+  {
+    "title": "L-O-V-E Love (電影\"大家樂\"插曲)",
+    "url": "https://music.163.com/song?id=1315683993",
+    "singer": "溫拿樂隊",
+    "fingerprint": "3c902418ff184407112b252c7f884e0dbdc3ebca31c1c7ecf7112d61fa6e1bf2"
+  },
+  {
+    "title": "点解(手牵手)",
+    "url": "https://music.163.com/song?id=439076403",
+    "singer": "陈秋霞",
+    "fingerprint": "977579d64b1c1fa53e33a33850d6887f5e5bb99b1c18fe62f10f29e45accba3b"
+  },
+  {
+    "title": "点解(手牵手) (电影\"大家乐\"插曲)",
+    "url": "https://music.163.com/song?id=1315686355",
+    "singer": "陈秋霞",
+    "fingerprint": "457ad38814b1e86f3c60f77076e319f73a149296db0b5c929419c894095e0b81"
+  },
+  {
+    "title": "今天我非常寂寞 (电影\"大家乐\"插曲)",
+    "url": "https://music.163.com/song?id=1315686357",
+    "singer": "温拿乐队",
+    "fingerprint": "4fb199dbf62728eea2a5c114ba52702e80b9636e9f7811567fdef23c494487bc"
+  }
+]

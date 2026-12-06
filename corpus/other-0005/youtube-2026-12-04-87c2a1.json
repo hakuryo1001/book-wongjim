@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0005",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=P8Nttr72I-k",
+  "retrieved_at": "2026-12-04T15:10:33+00:00",
+  "sha256": "87c2a179276ad97deec5de4bc05d6065856b074d139ff823eebd917c7a52bcbf",
+  "page_title": "姚蘇蓉 ~ 愛你三百六十年",
+  "candidate_title": "姚蘇蓉 ~ 愛你三百六十年",
+  "candidate_singer": "",
+  "query": "愛你三百六十年 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: 精典流行曲.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (姚蘇蓉 ~ 愛你三百六十年 ~ 愛你三百六十年)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "精典流行曲"
+}

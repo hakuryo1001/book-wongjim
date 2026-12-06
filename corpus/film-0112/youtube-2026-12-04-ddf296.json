@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0112",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=RWaKutcs3B4",
+  "retrieved_at": "2026-12-04T15:09:44+00:00",
+  "sha256": "fab132ae4c44b56f3067dba31b2a421a8c3547f53ce60c709567768c5f91505e",
+  "page_title": "Daoist Priest Rap 道士之歌 (Wu Ma & James Wong)",
+  "candidate_title": "Daoist Priest Rap 道士之歌 (Wu Ma & James Wong)",
+  "candidate_singer": "",
+  "query": "道士之歌 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (Daoist Priest Rap 道士之歌 (Wu Ma & James Wong) ~ 道士之歌)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "chowyunfat2"
+}

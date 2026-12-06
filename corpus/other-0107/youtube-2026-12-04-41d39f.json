@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0107",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=mLO8SyXgrV0",
+  "retrieved_at": "2026-12-04T15:12:05+00:00",
+  "sha256": "41d39f89e9694c20a23f20fdb99f0f5834f938cd1f57cc2995734957da532a80",
+  "page_title": "蔡幸娟 - 有誰知我此時情",
+  "candidate_title": "蔡幸娟 - 有誰知我此時情",
+  "candidate_singer": "",
+  "query": "有誰知我此時情 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: kmshp2.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (蔡幸娟 - 有誰知我此時情 ~ 有誰知我此時情)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "kmshp2"
+}

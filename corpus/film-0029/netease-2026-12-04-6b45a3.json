@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0029",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=251190",
+  "retrieved_at": "2026-12-04T15:05:49+00:00",
+  "sha256": "a4fdf87e7fef2672c0620a986cf2e7f9f02a68de2483b77e4d7ef41aa9ded866",
+  "page_title": "昨夜今夜明夜",
+  "candidate_title": "昨夜今夜明夜",
+  "candidate_singer": "江蕾",
+  "query": "昨夜今夜明夜 黃霑",
+  "text": "昨夜我知道了爱，你从黑暗中走来，用你那纯情的笑脸，把我的心扉打开，\n今夜我充满着爱，你把我希望带来，用你那热情的拥抱，添我生命的姿采，\n可是昨夜已成过去，今夜也快要离开，到明夜来临的时候，你还会不会爱，\n会不会爱，明夜你还来不来，明夜你再爱不爱，明夜是无限的幸福，\n还是无尽的悲哀，要是明夜你不再爱，要是明夜你不来，\n请让今夜永远地存在，让我永远有爱，永远有爱，明夜你要是不爱，\n请别让明夜到来，别让幸福的今夜带着你的爱离开。\n感谢\n文次郎",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (昨夜今夜明夜 ~ 昨夜今夜明夜)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

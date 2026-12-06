@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0043",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=2688641419",
+  "retrieved_at": "2026-12-04T15:06:13+00:00",
+  "sha256": "64d39f7616c4b2fc2a59246cbdcad1d89821d6234e683e6d6d9228a91e8bae5a",
+  "page_title": "我是痴情無限",
+  "candidate_title": "我是痴情無限",
+  "candidate_singer": "李丽蕊",
+  "query": "我是痴情無限 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (我是痴情無限 ~ 我是痴情無限)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

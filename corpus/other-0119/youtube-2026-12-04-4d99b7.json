@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0119",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=Xnns_ZOYv8c",
+  "retrieved_at": "2026-12-04T15:12:12+00:00",
+  "sha256": "7138a83a00d4fef6ea65e4cee558919ddc1ce087657ad359cc83de2f71d89785",
+  "page_title": "Civilized culture - Singing 寶玉成婚 (191225 DSCN1215)",
+  "candidate_title": "Civilized culture - Singing 寶玉成婚 (191225 DSCN1215)",
+  "candidate_singer": "",
+  "query": "寶玉成婚 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (Civilized culture - Singing 寶玉成婚 (191225 DSCN1215) ~ 寶玉成婚)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "eyy h"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0025",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=473289678",
+  "retrieved_at": "2026-12-04T15:05:50+00:00",
+  "sha256": "c7b3ac2e51f5a8f50fd06add3f7a23d33c208903df8e5ce3a889d328c1c4b0e2",
+  "page_title": "L-O-V-E Love",
+  "candidate_title": "L-O-V-E Love",
+  "candidate_singer": "温拿乐队",
+  "query": "L-O-V-E Love 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (L-O-V-E Love ~ L-O-V-E Love)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

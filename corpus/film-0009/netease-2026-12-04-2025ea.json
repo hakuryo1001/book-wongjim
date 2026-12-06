@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0009",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=34723674",
+  "retrieved_at": "2026-12-04T15:05:48+00:00",
+  "sha256": "2025ea4833672051e2a9e458eef9aace6fa22b24f08f09434ace0906704decdd",
+  "page_title": "the way of the dragon final",
+  "candidate_title": "the way of the dragon final",
+  "candidate_singer": "顾嘉煇",
+  "query": "The Way of the Dragon 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (the way of the dragon final ~ The Way of the Dragon)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

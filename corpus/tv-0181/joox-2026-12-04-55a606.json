@@ -1,0 +1,23 @@
+{
+  "song_id": "tv-0181",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/deHOz9u0gT2SHAbtPsZTqQ==",
+  "retrieved_at": "2026-12-04T15:06:17+00:00",
+  "sha256": "55a606664944e8009858e1c48a9f4c8da57d84527fc649589b13f4d90551ad3e",
+  "page_title": "大時代過客 (cover: 鄭少秋)",
+  "candidate_title": "大時代過客 (cover: 鄭少秋)",
+  "candidate_singer": "陳信軍",
+  "query": "大時代過客 黃霑",
+  "text": null,
+  "status_code": 200,
+  "note": "Single page fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (大時代過客 ~ 大時代過客)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

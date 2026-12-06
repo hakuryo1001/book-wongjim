@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0115",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=RDkSUEIdSk0",
+  "retrieved_at": "2026-12-04T15:12:02+00:00",
+  "sha256": "adaf2807544c9fc6511401bd767da3da28dac86a27d64e528a7093595de78208",
+  "page_title": "珍珠指環的約誓 -- 有酒今朝醉         燕芳",
+  "candidate_title": "珍珠指環的約誓 -- 有酒今朝醉         燕芳",
+  "candidate_singer": "",
+  "query": "珍珠指環的約誓 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: Athena Kung.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (珍珠指環的約誓 ~ 珍珠指環的約誓)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Athena Kung"
+}

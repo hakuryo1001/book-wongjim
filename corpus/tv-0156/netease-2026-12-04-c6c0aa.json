@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0156",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=318076",
+  "retrieved_at": "2026-12-04T15:05:43+00:00",
+  "sha256": "d363f623b27c6726fcf704155039ea450a71f076e55b4f17969a64675f145925",
+  "page_title": "梅花烙",
+  "candidate_title": "梅花烙",
+  "candidate_singer": "钟镇涛、叶蒨文",
+  "query": "梅花烙 黃霑",
+  "text": "Music\n（叶）：梅花深处 笑语欣欣\n（钟）：桃腮香里 最醉人\n（叶）：无厌地相看 望尽你千望\n（钟）：望一生 看尽这一生\n（叶）：梅花花影里 吻吻亲亲\n（钟）：情痴痴一抱 已象永恒\n（叶）：无悔又不厌 用尽我感受\n（钟）：荡进缤纷 烙下梅花印\n（叶）：温馨与激情的爱\n（钟）：深深刻骨铭心 钻进心坎\n（叶）：是漫天花雨\n（钟）：用青春铸下烙印\nMusic\n（叶）：梅花深处 笑语欣欣\n（钟）：桃腮香里 最醉人\n（叶）：无厌地相看 望尽你千望\n（钟）：望一生 看尽这一生\n（叶）：梅花花影里 吻吻亲亲\n（钟）：情痴痴一抱 已象永恒\n（叶）：无悔又不厌 用尽我感受\n（钟）：荡进缤纷 烙下梅花印\n（叶）：温馨与激情的爱\n（钟）：深深刻骨铭心 钻进心坎\n（叶）：是漫天花雨\n（钟）：用青春铸下烙印\n（钟）：用青春铸下烙印\nMusic\nEnd",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (梅花烙 ~ 梅花烙)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

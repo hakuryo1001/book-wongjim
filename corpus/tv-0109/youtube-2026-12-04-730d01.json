@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0109",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=9PdJFkcMw5Y",
+  "retrieved_at": "2026-12-04T14:55:42+00:00",
+  "sha256": "15eea40a121ae02caf51c15762e6ea6ed9ab0668af0bb9ceea45ba8695b6a26d",
+  "page_title": "梅艷芳 Anita Mui - 赤的疑惑&交出我的心 Full HD",
+  "candidate_title": "梅艷芳 Anita Mui - 赤的疑惑&交出我的心 Full HD",
+  "candidate_singer": "",
+  "query": "交出我的心 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (梅艷芳 Anita Mui - 赤的疑惑&交出我的心 Full HD ~ 交出我的心)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Y.C.L"
+}

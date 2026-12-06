@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0126",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=TaAAJU5GOyE",
+  "retrieved_at": "2026-12-04T15:06:59+00:00",
+  "sha256": "9bf568c81b5288ef8cfe7df19bf4ab302122ee0c568bc604d26eeb5564aa14b8",
+  "page_title": "風裡不回顧 _ 秀玲",
+  "candidate_title": "風裡不回顧 _ 秀玲",
+  "candidate_singer": "",
+  "query": "風裡不回顧 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: 華語金曲_Nhạc Hoa Bất Hủ.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (風裡不回顧 _ 秀玲 ~ 風裡不回顧)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "華語金曲_Nhạc Hoa Bất Hủ"
+}

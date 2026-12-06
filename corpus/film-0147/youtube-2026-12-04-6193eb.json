@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0147",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=6eUs3zwF5Q4",
+  "retrieved_at": "2026-12-04T15:10:20+00:00",
+  "sha256": "870e7052dd2d114764cf88094f9fb15c2b6a48a25d2d7d387afb0d8ffb11de3e",
+  "page_title": "關正傑 《 梁祝 • 恨綿綿 》  (粵語)  ♥  The Butterfly Lovers ♥ ♪♫*•",
+  "candidate_title": "關正傑 《 梁祝 • 恨綿綿 》  (粵語)  ♥  The Butterfly Lovers ♥ ♪♫*•",
+  "candidate_singer": "",
+  "query": "梁祝 黃霑",
+  "text": "《 恨綿綿 》 作詞：鄭國江作曲：何占豪/陳綱\n為何世間良緣每多波折\n總教美夢成泡影\n情天偏偏缺 蒼天愛捉弄人\n情緣常破滅 無奈困於繭中掙不脫\n想化蝴蝶 衝開萬千結\n情緣強中斷時 痛苦不消說\n可歌往事留在腦海 夢中空泣血\n即使未許白頭 柔情難以絕\n情義似水滔滔斬不斷\n翻作恨史 千秋待清雪",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (關正傑 《 梁祝 • 恨綿綿 》 (粵語) ♥ The Butterfly Lovers ♥ ♪♫*• ~ 梁祝)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Music13ilove • 宇宙和諧  世界一家  •"
+}

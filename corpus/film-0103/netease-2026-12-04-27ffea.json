@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0103",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=3388130921",
+  "retrieved_at": "2026-12-04T15:05:59+00:00",
+  "sha256": "27ffeaf6820fd7804a5f5a64a07e8e859a6c8076c456b52ff04d69c3a1ab06bc",
+  "page_title": "十里平湖",
+  "candidate_title": "十里平湖",
+  "candidate_singer": "仕维",
+  "query": "十里平湖 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (十里平湖 ~ 十里平湖)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

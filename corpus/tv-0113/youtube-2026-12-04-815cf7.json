@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0113",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=yRbNhSVA23I",
+  "retrieved_at": "2026-12-04T14:56:48+00:00",
+  "sha256": "a983d6e3bddd3d70decd3e6249150117ce2339cef4c8df2bf437c08b8fa6fe2d",
+  "page_title": "鮑翠薇 - 夢裡幾番哀 1984",
+  "candidate_title": "鮑翠薇 - 夢裡幾番哀 1984",
+  "candidate_singer": "",
+  "query": "夢裡幾番哀 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (鮑翠薇 - 夢裡幾番哀 1984 ~ 夢裡幾番哀)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "紅豆沙姐姐"
+}

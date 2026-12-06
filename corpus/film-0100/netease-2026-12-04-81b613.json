@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0100",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=2738149922",
+  "retrieved_at": "2026-12-04T15:05:58+00:00",
+  "sha256": "81b61372061caa6e07c32023566ef96d5dd6114f3ffa23cf2898ef5e97c43b22",
+  "page_title": "帮扶（蒲公英之歌）live版",
+  "candidate_title": "帮扶（蒲公英之歌）live版",
+  "candidate_singer": "恰恰恰恰恰、戊道子",
+  "query": "蒲公英之歌 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (帮扶（蒲公英之歌）live版 ~ 蒲公英之歌)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

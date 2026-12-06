@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0109",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=1868442579",
+  "retrieved_at": "2026-12-04T15:05:41+00:00",
+  "sha256": "fcf9de3f0df588e2874f4350c632f7a1eea6c6a2828dfbb289777fc1159ce577",
+  "page_title": "交出我的心",
+  "candidate_title": "交出我的心",
+  "candidate_singer": "吕珊",
+  "query": "交出我的心 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (交出我的心 ~ 交出我的心)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

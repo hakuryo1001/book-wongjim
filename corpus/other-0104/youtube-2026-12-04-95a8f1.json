@@ -3,20 +3,20 @@
   "source": "youtube",
   "kind": "locator",
   "url": "https://www.youtube.com/watch?v=2SmrNmiJLrQ",
-  "retrieved_at": "2026-12-04T09:25:21+00:00",
-  "sha256": "6aeb165b2db83e431a4408acb325c50947a56cfca96583ad7e77eacfba1b42e6",
+  "retrieved_at": "2026-12-04T15:11:45+00:00",
+  "sha256": "95a8f1ddd70bfb7a5ac12744618ccead9c3a0c8d5db2f0e865547fb0fbb0b46f",
   "page_title": "【Bossa Nova】葉德嫻 - 彷彿就是昨天 (城市生活節奏'82 黑膠)",
   "candidate_title": "【Bossa Nova】葉德嫻 - 彷彿就是昨天 (城市生活節奏'82 黑膠)",
   "candidate_singer": "",
   "query": "彷彿就是昨天 黃霑",
   "text": null,
   "status_code": null,
-  "note": "description_looks_like_lyrics: yes. Channel: Retro Tracks【復古音道】. Description text was not stored.",
+  "note": "Description fetched. Channel: Retro Tracks【復古音道】.",
   "error": "",
   "score": 78.0,
   "reasons": [
     "title 99 (【Bossa Nova】葉德嫻 - 彷彿就是昨天 (城市生活節奏'82 黑膠) ~ 彷彿就是昨天)"
   ],
-  "description_looks_like_lyrics": true,
+  "description_looks_like_lyrics": false,
   "channel": "Retro Tracks【復古音道】"
 }

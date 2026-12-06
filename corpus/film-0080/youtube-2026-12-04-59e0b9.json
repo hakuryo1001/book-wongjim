@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0080",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=VywDRvIHI04",
+  "retrieved_at": "2026-12-04T15:09:02+00:00",
+  "sha256": "b115cde11dbce60223cf8cfd86105c3e1f49db445aa851e89cebcb0b0a6ae382",
+  "page_title": "道",
+  "candidate_title": "道",
+  "candidate_singer": "",
+  "query": "道 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (道 ~ 道)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "James Wong - Topic"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0163",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=WcssN-haCkA",
+  "retrieved_at": "2026-12-04T15:10:18+00:00",
+  "sha256": "224ee50cf4be16aa5e13493458b885f4c4ed6dc68873bf27232f77c89ce73b8c",
+  "page_title": "王馨平 - 姥姥之歌 (卡通電影「小倩」原聲唱片）",
+  "candidate_title": "王馨平 - 姥姥之歌 (卡通電影「小倩」原聲唱片）",
+  "candidate_singer": "",
+  "query": "姥姥之歌 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: TimRandyHo.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (王馨平 - 姥姥之歌 (卡通電影「小倩」原聲唱片） ~ 姥姥之歌)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "TimRandyHo"
+}

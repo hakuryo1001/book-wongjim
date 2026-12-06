@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0042",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=hBCNbzzdkow",
+  "retrieved_at": "2026-12-04T14:52:53+00:00",
+  "sha256": "492e5ab652b9386d5a010f816b6532fbc482e6c3473801df17cda448c8632969",
+  "page_title": "今生不負愛 | 汪明荃 | 粵語 | 高清 | 演唱版本",
+  "candidate_title": "今生不負愛 | 汪明荃 | 粵語 | 高清 | 演唱版本",
+  "candidate_singer": "",
+  "query": "今生不負愛 黃霑",
+  "text": "今生不負愛\n主唱:汪明荃\n作曲:顧嘉煇\n作詞:黃霑\n畫作:啊比馬工作室\n情在我的心中轉\n令我心裡泛起溫暖\n輕輕呼 低低喚\n只知相聚有緣\n難道你是我今世冤\n或者你是今生的怨\n芳心轉 芳心亂\n分不清愛熱情暖\n從那天與君初相識\n心裡就存美願\n願君永久也多珍惜\n今生不負愛戀\n無論你是今生冤\n或者我和你是有緣\n我心中 痴痴願\n相依相聚長遠",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (今生不負愛 ~ 今生不負愛)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "啊比馬工作室  Ahbima Workshop"
+}

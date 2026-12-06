@@ -3,18 +3,19 @@
 % \usepackage[paperwidth=148mm, paperheight=210mm, top=1.27cm, bottom=1.27cm, inner=1.9cm, outer=1.27cm, headsep=1.5cm, footskip=1.75cm]{geometry} % Custom dimensions and margins
 % Adjusted margins to ensure space for page numbers
 \usepackage[paperwidth=148mm, paperheight=210mm, 
-         top=1.27cm, bottom=2.5cm, inner=2.2cm, outer=1.27cm, 
-         headsep=1.5cm, footskip=1.5cm]{geometry}
+         top=1.7cm, bottom=2.5cm, inner=2.2cm, outer=1.27cm, 
+         headheight=14pt, headsep=0.4cm, footskip=1.5cm]{geometry}
 
 
 \usepackage[utf8]{inputenc}
-\usepackage{ctex}
+\usepackage[space]{ctex}
 
 \usepackage{fancyhdr}
 \pagestyle{fancy}
 \fancyhf{} % Clear all header and footer fields
-% \fancyfoot[C]{\thepage} % Center the page number at the bottom
-% Define left and right page numbering
+\fancyhead[LE]{\small\nouppercase{\leftmark}} % chapter on even pages
+\fancyhead[RO]{\small\nouppercase{\rightmark}} % current song on odd pages
+\renewcommand{\headrulewidth}{0.4pt}
 \fancyfoot[LE]{\thepage} % Left side for even pages
 \fancyfoot[RO]{\thepage} % Right side for odd pages
 % Ensure the chapter pages (plain style) also have this layout
@@ -27,8 +28,7 @@
 
 % *-----------------------------------------------------------------------*
 \begin{document}
-% to avoid overfull hbox
-\sloppy
+\raggedbottom
 % % \jcz{} must be run so the document can process jyutcitzi 
 \jcz{}
 
@@ -37,14 +37,11 @@
 
 
 \input{cover/cover.tex}
+\clearpage
 
-% % \jczSourceHan{}
+% \jczSourceHan{}
 
-% Set \publiceditiontrue to omit lyric text from a shareable PDF.
-% Clearance from CASH and the estate is still required before any public edition.
-\newif\ifpublicedition
-% \publiceditiontrue
-
+\markboth{目錄}{目錄}
 \tableofcontents
 
 

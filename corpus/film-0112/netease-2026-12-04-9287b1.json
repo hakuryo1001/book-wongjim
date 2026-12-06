@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0112",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=25642874",
+  "retrieved_at": "2026-12-04T15:06:01+00:00",
+  "sha256": "0c2e26e42ccc1f42da873124963f4cfed3a79bbdc3185738364511b14c5398e5",
+  "page_title": "狐狸精(Live)",
+  "candidate_title": "狐狸精(Live)",
+  "candidate_singer": "罗志祥",
+  "query": "狐狸精 黃霑",
+  "text": "狐狸精 - 罗志祥\n词:林怡芬\n曲:Cho i Jun Young\n不要以为我没发现你又偷偷跑去跟她见面\n不要问我什么意见你的眼神明明就是有鬼\n我的警告可是最后一遍\n如果你还一样不知检点\n跟那个狐狸精闪一边离开我的视线\n又怎么了我的大小姐\n不必谄媚\n我不过是去喝杯咖啡\n鬼话连篇\n电话不接还摆张臭脸\n看你表现\n你不要又来借题发挥\n因为你每次都爱大惊小怪\n自己乱想乱掰怀疑我的清白\n是你不知好歹\n切所以我每次跟朋友吃完饭即使是男生\n我也懒得说出来你说你应不应该\n奇怪改一改\n或许我就不再耍赖不耐烦\n然后我就学学别人怎么撒娇",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (狐狸精 ~ 狐狸精)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

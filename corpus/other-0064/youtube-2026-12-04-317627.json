@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0064",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=oVbBTrrvfTg",
+  "retrieved_at": "2026-12-04T15:11:13+00:00",
+  "sha256": "0369601d84419d49e7c2cb55bd06fbfca75dd1c246c3d163a675e11b77820f90",
+  "page_title": "我心裡邊",
+  "candidate_title": "我心裡邊",
+  "candidate_singer": "",
+  "query": "我心裡邊 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (我心裡邊 ~ 我心裡邊)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "鄧麗君 Teresa Teng テレサ・テン"
+}

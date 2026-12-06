@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0147",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=YWj9lHjA0rI",
+  "retrieved_at": "2026-12-04T15:10:20+00:00",
+  "sha256": "2a4aa63ad1fde5205047e8c6db53d8758bac59e568b2ab2b9a8edd4e1847a8fc",
+  "page_title": "吳奇隆,楊采妮 - 《梁祝》電影版主題曲(轉自Siu's Room)",
+  "candidate_title": "吳奇隆,楊采妮 - 《梁祝》電影版主題曲(轉自Siu's Room)",
+  "candidate_singer": "",
+  "query": "梁祝 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (吳奇隆,楊采妮 - 《梁祝》電影版主題曲(轉自Siu's Room) ~ 梁祝)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Marco_c"
+}

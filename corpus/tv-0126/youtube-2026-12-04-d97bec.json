@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0126",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=TPnv-rE0FpE",
+  "retrieved_at": "2026-12-04T15:06:59+00:00",
+  "sha256": "d97bec6ab669ff0969fd897cdb361fb893a2f91ca3175e713775dcf125da4c16",
+  "page_title": "甄妮（三）甄賞集: 風裡不回顧（電視劇 \"陸小鳳之鳳舞九天\" 插曲）",
+  "candidate_title": "甄妮（三）甄賞集: 風裡不回顧（電視劇 \"陸小鳳之鳳舞九天\" 插曲）",
+  "candidate_singer": "",
+  "query": "風裡不回顧 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: 舊歌分享 + 日語教學.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (甄妮（三）甄賞集: 風裡不回顧（電視劇 \"陸小鳳之鳳舞九天\" 插曲） ~ 風裡不回顧)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "舊歌分享 + 日語教學"
+}

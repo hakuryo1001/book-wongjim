@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0130",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=wLRHILkqNA0",
+  "retrieved_at": "2026-12-04T15:01:13+00:00",
+  "sha256": "eda90231cfe3e297213be3f8467efb2194556f161814d7be27c6b9fdb53221bd",
+  "page_title": "心隨流水遠   梅艷芳 ‧梁朝偉〈歌手演唱版〉",
+  "candidate_title": "心隨流水遠   梅艷芳 ‧梁朝偉〈歌手演唱版〉",
+  "candidate_singer": "",
+  "query": "心隨流水遠 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: KaraOK4Ever.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (心隨流水遠 梅艷芳 ‧梁朝偉〈歌手演唱版〉 ~ 心隨流水遠)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "KaraOK4Ever"
+}

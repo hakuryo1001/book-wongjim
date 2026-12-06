@@ -1,9 +1,182 @@
 [
   {
     "title": "美丽的小姑娘",
+    "url": "https://music.163.com/song?id=414826267",
+    "singer": "卢冠廷",
+    "fingerprint": "b7b5a274c3d1519ae2ef57d191d458668f92c6fe53b23ed2c0812866ccf6ea25"
+  },
+  {
+    "title": "美丽的小姑娘",
     "url": "https://music.163.com/song?id=117615",
     "singer": "林子祥",
-    "description_looks_like_lyrics": true,
-    "fingerprint": "a5624653afd003047a9949831f8d27989844877c43293718e94699fb77bdea04"
+    "fingerprint": "97d35cb430328f472032b1fa2e10d952b48d4276b4c1c17efd5c738844351933"
+  },
+  {
+    "title": "路灯下的小姑娘",
+    "url": "https://music.163.com/song?id=33579666",
+    "singer": "张蔷",
+    "fingerprint": "6aa8a9da151cf665c145ecb535546e230bb36fb35f107107ff66362b891b5210"
+  },
+  {
+    "title": "采蘑菇的小姑娘",
+    "url": "https://music.163.com/song?id=1417892378",
+    "singer": "贝乐虎儿歌",
+    "fingerprint": "7857106c45fde9e906f866bd75e864b84f60bf638aa8381f4aee7848ddafa655"
+  },
+  {
+    "title": "路灯下的小姑娘",
+    "url": "https://music.163.com/song?id=1971708581",
+    "singer": "邓洁仪",
+    "fingerprint": "4291d35f60efd0b01ef1126ff2b6cffca5286ae4a6e7be189403a3f93707c687"
+  },
+  {
+    "title": "连锁反应 REMIX",
+    "url": "https://music.163.com/song?id=5255494",
+    "singer": "林姗姗",
+    "fingerprint": "2f61d26120cd684c9bf20b1d75f3d42a644898ec642f4c187f585b30352013f3"
+  },
+  {
+    "title": "采蘑菇的小姑娘（哄睡版）",
+    "url": "https://music.163.com/song?id=2725625287",
+    "singer": "贝乐虎儿歌",
+    "fingerprint": "02dc1ba4091bdf83fbafcc512dfa7cf2a4f22439269554750dbcfa0d70421f77"
+  },
+  {
+    "title": "采蘑菇的小姑娘",
+    "url": "https://music.163.com/song?id=1467930145",
+    "singer": "安安",
+    "fingerprint": "9146f580228763528fa16de69a6b5b5492038f0ff3ac9efae9e7edc5f9d44652"
+  },
+  {
+    "title": "歌单下的小姑娘（数恸音乐 remix）",
+    "url": "https://music.163.com/song?id=3469212875",
+    "singer": "数恸音乐",
+    "fingerprint": "7d581988dee7a26afb71eb3373a23f02ee0c119397f01474d96715fb68717d51"
+  },
+  {
+    "title": "南方姑娘",
+    "url": "https://music.163.com/song?id=202373",
+    "singer": "赵雷",
+    "fingerprint": "7121b65441187c60527007894484fba38da19d0781cde26fe1df9206ef683234"
+  },
+  {
+    "title": "采蘑菇的小姑娘",
+    "url": "https://music.163.com/song?id=1451397019",
+    "singer": "儿歌多多",
+    "fingerprint": "4399ae83f6ad77d468ab58ea07d641fd9a411fee4b5501172e1a384c8179e3b5"
+  },
+  {
+    "title": "我的美丽",
+    "url": "https://music.163.com/song?id=1901319325",
+    "singer": "小霞",
+    "fingerprint": "a892afd274fcc9a9fa7c0a0e27b23d4e6b840d72caff7ac6b7ad5cbd7358d9f9"
+  },
+  {
+    "title": "采蘑菇的小姑娘",
+    "url": "https://music.163.com/song?id=395674",
+    "singer": "中央人民广播电台少年广播合唱团",
+    "fingerprint": "b3f639156f5b2c1621b7fdbe485b87bd258ee0e37951547a42abab8e53c19742"
+  },
+  {
+    "title": "漂亮的姑娘就要嫁人了",
+    "url": "https://music.163.com/song?id=3412114028",
+    "singer": "巷子里的北方",
+    "fingerprint": "73c5a4a629e47374e74d128dabf14d5b9b780658687554b7ecb5b5f7ba079d01"
+  },
+  {
+    "title": "姑娘爱情郎",
+    "url": "https://music.163.com/song?id=1969012000",
+    "singer": "慕容晓晓",
+    "fingerprint": "f5acd23ffe681250a9ace29973a464193db93503e13c7eea3574620e0a1abf52"
+  },
+  {
+    "title": "采蘑菇的小姑娘（DJ版）",
+    "url": "https://music.163.com/song?id=2159389706",
+    "singer": "儿歌多多",
+    "fingerprint": "b69eb84f51cfb1f65cad471a84b156cdc530ed3646e62befb73bbbc7ee143569"
+  },
+  {
+    "title": "阿尿姑娘",
+    "url": "https://music.163.com/song?id=3468587262",
+    "singer": "太上黄",
+    "fingerprint": "eebd44dd5f86fc02f9c2efbb0c9c1d6cf1e944ff182fdf60003a1a6f0b5043d6"
+  },
+  {
+    "title": "Beautiful Girls",
+    "url": "https://music.163.com/song?id=19082149",
+    "singer": "Sean Kingston",
+    "fingerprint": "b387a030ca473e488a3db8a5759a88969ef7c5733763d589ed492b8476ebf08f"
+  },
+  {
+    "title": "阿尿姑娘（焌柠）",
+    "url": "https://music.163.com/song?id=3468586807",
+    "singer": "太上黄、焌柠",
+    "fingerprint": "8a2274296ba81e21adb0fc47c8aee2b76473c30038754dac371c9201de68a91d"
+  },
+  {
+    "title": "美丽的姑娘(中文版)",
+    "url": "https://music.163.com/song?id=3321222489",
+    "singer": "米叔啊",
+    "fingerprint": "b759e7536bceef8db5c1b0ad470594472361345041f978b18c5905671bf8bc81"
+  },
+  {
+    "title": "Jolie nana",
+    "url": "https://music.163.com/song?id=1463059465",
+    "singer": "Aya Nakamura",
+    "fingerprint": "02725212c9e6b8293d089f6b01b0fe9a83c7764cbcf6ce92406b1f9fd0dec112"
+  },
+  {
+    "title": "长安姑娘（抖音最火版）",
+    "url": "https://music.163.com/song?id=3395198183",
+    "singer": "DJ小阿玉",
+    "fingerprint": "7a93bd87acf558051c494136557fe8649b405605c15bbeec8ea573030080e677"
+  },
+  {
+    "title": "路边的野花不要采　",
+    "url": "https://music.163.com/song?id=225883",
+    "singer": "邓丽君",
+    "fingerprint": "a812865c9e9a2a0e19ce4e5695f0e94569860da29e15565c869901a4e23ef2f3"
+  },
+  {
+    "title": "好姑娘",
+    "url": "https://music.163.com/song?id=5257269",
+    "singer": "李晓杰",
+    "fingerprint": "54c5b7a530a29f18a50bf389bc77c799a9e0474ed4fe6143810e68ede9954c27"
+  },
+  {
+    "title": "去追一只鹿",
+    "url": "https://music.163.com/song?id=1407561335",
+    "singer": "万象凡音、小时姑娘",
+    "fingerprint": "01fde3ff61027358bc83c339018b32a38f00bad6594d7fb16bf6423deb49a146"
+  },
+  {
+    "title": "Jolie nana",
+    "url": "https://music.163.com/song?id=1494818131",
+    "singer": "Aya Nakamura",
+    "fingerprint": "28cbb1e26f450e77b318a703258b4618f68a98b9f3204e6cce918e2392213ad4"
+  },
+  {
+    "title": "龙梅子 / 老猫-漂亮的姑娘就要嫁人啦-小蒋版-(国会鼓)",
+    "url": "https://music.163.com/song?id=2603798677",
+    "singer": "DJ小蒋",
+    "fingerprint": "b9bc33fbd6821a13e8a9cc9a519464ad72f5051d507f68c6eed8facef4f6c8ed"
+  },
+  {
+    "title": "姑娘在远方",
+    "url": "https://music.163.com/song?id=3468818500",
+    "singer": "土豆泥",
+    "fingerprint": "e684a1693e3d363833e87e29d3fed34a396047f32c4e1869105867369ac6b6e4"
+  },
+  {
+    "title": "花房姑娘",
+    "url": "https://music.163.com/song?id=63713",
+    "singer": "崔健",
+    "fingerprint": "165992984bb3d1e6445c8255e0519ba8850fe6ac93617e21768f159d4d9d8fcf"
+  },
+  {
+    "title": "路边的野花不要采　",
+    "url": "https://music.163.com/song?id=473336809",
+    "singer": "邓丽君",
+    "fingerprint": "349d36cf5f7bead2fc7a3a67c73c66bc83c0e6c372c4f699bd13bc61d66cdcbb"
   }
 ]

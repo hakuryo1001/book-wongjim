@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0086",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=214019",
+  "retrieved_at": "2026-12-04T15:06:16+00:00",
+  "sha256": "e98b8ad6bbb78d1a885917d04ba5957af1c8c824fff1701ae178ea7cab5aec07",
+  "page_title": "牡丹",
+  "candidate_title": "牡丹",
+  "candidate_singer": "程琳",
+  "query": "牡丹 黃霑",
+  "text": "我从小就相爱牡丹花\n因为我的家乡洛阳是牡丹花城\n因为它象征着中华民族的精神\n牡丹呀牡丹\n开辟了中华好河山\n牡丹啊牡丹\n香透了人们的心甜\n年年人不同\n岁岁花依然\n古来多少诗歌\n依旧赞牡丹\n牡丹啊牡丹\n那是中华的容颜\n牡丹啊牡丹\n亭亭玉立在人间\n风雨总无情\n花落有香传\n今有多少歌首\n纵情赞牡丹\n啦啦啦啦啦啦\n啦啦啦啦啦啦\n啦啦啦啦啦啦\n啦啦啦啦啦啦",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (牡丹 ~ 牡丹)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

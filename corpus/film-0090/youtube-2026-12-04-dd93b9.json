@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0090",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=0jl-4MvinPw",
+  "retrieved_at": "2026-12-04T15:09:28+00:00",
+  "sha256": "eba2b993a30210ecf7c7b8b0844eefa2fd3e3911afbf4e9022bfb87e059a228d",
+  "page_title": "The Diary Of A Big Man / 大丈夫日記 (1988) Isolated Score #12 Fat Instructs Joey",
+  "candidate_title": "The Diary Of A Big Man / 大丈夫日記 (1988) Isolated Score #12 Fat Instructs Joey",
+  "candidate_singer": "",
+  "query": "大丈夫日記 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (The Diary Of A Big Man / 大丈夫日記 (1988) Isolated Score #12 Fat Instructs Joey ~ 大丈夫日記)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "NOSTALGY"
+}

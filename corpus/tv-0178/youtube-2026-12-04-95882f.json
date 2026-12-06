@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0178",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=aERbzYkWMRk",
+  "retrieved_at": "2026-12-04T15:07:40+00:00",
+  "sha256": "95882fd3ff7ef004d6022392a01a2f7196f3333ad9b802827f9d241c1041c06d",
+  "page_title": "笑喇笑喇笑一笑(布袋和尚主題曲)主唱黃霑",
+  "candidate_title": "笑喇笑喇笑一笑(布袋和尚主題曲)主唱黃霑",
+  "candidate_singer": "",
+  "query": "笑喇笑喇笑一笑 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: lung gor.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (笑喇笑喇笑一笑 ~ 笑喇笑喇笑一笑)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "lung gor"
+}

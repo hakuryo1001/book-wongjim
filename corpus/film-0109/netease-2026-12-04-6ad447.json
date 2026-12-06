@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0109",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=2737187754",
+  "retrieved_at": "2026-12-04T15:06:01+00:00",
+  "sha256": "6ad447c407242413447783e84b6d1d20ece5c06002eac4a7924868a8ac28839b",
+  "page_title": "醉了（老鸭）",
+  "candidate_title": "醉了（老鸭）",
+  "candidate_singer": "精神避难所",
+  "query": "醉了 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (醉了 ~ 醉了)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0070",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=vPDHiLSco1g",
+  "retrieved_at": "2026-12-04T15:11:37+00:00",
+  "sha256": "c88328a37611d0af4adc7b333c77deecbe0b6d241c01a67ba6233015b001dd2e",
+  "page_title": "陶喆  -夜來香",
+  "candidate_title": "陶喆  -夜來香",
+  "candidate_singer": "",
+  "query": "夜來香 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (陶喆 -夜來香 ~ 夜來香)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "ameda125"
+}

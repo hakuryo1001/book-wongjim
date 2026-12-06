@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0030",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=5vM5BHRmmSI",
+  "retrieved_at": "2026-12-04T15:10:56+00:00",
+  "sha256": "082a9ecc3cb4151d33874338f55f06421c06b77c4fd72914424ff87c9779490d",
+  "page_title": "陳秋霞 Chelsia Chen - 請你留一個夢(國語版)",
+  "candidate_title": "陳秋霞 Chelsia Chen - 請你留一個夢(國語版)",
+  "candidate_singer": "",
+  "query": "請你留一個夢 黃霑",
+  "text": "陳秋霞 - 請你留一個美夢(國語版)歌詞\n請你為我  編一個美夢\n讓我能夠  擁你在心中\n明知會假  總算是不虛空\n願你永遠  在我的夢中\n請你為我  編一個美夢\n讓我能夠  歡笑在心中\n歲月匆匆  轉眼人去無蹤\n我要追尋  只能在夢中\n當初是我  不會尋夢\n因此心中  充滿虛空\n今天就請你  給我留個美夢\n好讓我終此生  永有甜夢\n請你為我  編一個美夢\n讓我能夠  擁你在心中\n明知會假  總算是不虛空\n願你永遠  在我的夢中\n當初是我  不會尋夢\n因此心中  充滿虛空\n今天就請你  給我留個美夢\n好讓我終此生  永有甜夢\n請你為我  編一個美夢\n讓我能夠  擁你在心中\n明知會假  總算是不虛空\n願你永遠  在我的夢中",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (陳秋霞 Chelsia Chen - 請你留一個夢(國語版) ~ 請你留一個夢)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Chih-Yi Sung"
+}

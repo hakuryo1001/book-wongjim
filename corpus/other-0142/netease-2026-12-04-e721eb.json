@@ -1,0 +1,23 @@
+{
+  "song_id": "other-0142",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=3354826716",
+  "retrieved_at": "2026-12-04T15:06:24+00:00",
+  "sha256": "caa858cde60aa289127a9fc77aff2f655a0dc2b69577632699e81e480acbbb15",
+  "page_title": "普通人",
+  "candidate_title": "普通人",
+  "candidate_singer": "陈蕾",
+  "query": "普通人 黃霑",
+  "text": "作词 : 陈蕾\n作曲 : 陈蕾\n编曲 : SONi Cheng\n错也错过了　我配不起好结果\n谁也不要劝喻我\n容我可以去犯错　只想找到突破\n应对世界我要直路或转左\n想发梦却被你说我太傻\n而我不察觉　输不起终驱使我躺卧\n耳濡目染让我相信这一生只有将就\n与其被你在说　不设实际　不按预计\n索性不修边幅的走\n只想当个普普通通的人\n人生想可以简简单单的混\n平凡如是福　我却总抱怨　这生欠了作品\n无结论　无止境的将结果　看低三分\n创建世界要往大路或窄巷\n不确定以后胜算太渺茫\n城市早变化　怎么彷佛只得我空荡\n耳濡目染让我相信这一生只有将就\n与其被你在说　不设实际　不按预计\n索性不修边幅的走\n只敢当个普普通通的人\n人生总可以简简单单的混\n平凡如是福　我却总抱怨　这生欠了作品\n无结论　无止境的将结果　看低三分\n没有怎失去\n从不生烟火不必惊告吹\n我却是谁\n谁又边打压　边想我创一次壮举\n即使当个普普通通的人\n仍不可躲过高高低低的运\n平庸成负担　我也想蜕变　可否赐我勇敢\n谁暗地　由心底的将远景　看得失真\n贝斯 : 陳俊威 Wai Chan\n和声 : Summer Tso\n吉他 : SONi Cheng\n母带工程师 : Simon Li\n鼓 : Kwan Shing\n人声 : Panther Chan",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (普通人 ~ 普通人)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

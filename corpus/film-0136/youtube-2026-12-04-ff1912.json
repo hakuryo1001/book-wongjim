@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0136",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=S9cL-x2TeJI",
+  "retrieved_at": "2026-12-04T15:10:13+00:00",
+  "sha256": "ff19124569e7c556aecf63ff11b35b6fd57a8ce64ea6a238c3564dd60294c03d",
+  "page_title": "羅文  人生如此",
+  "candidate_title": "羅文  人生如此",
+  "candidate_singer": "",
+  "query": "人生如此 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: Karen Wang.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (羅文 人生如此 ~ 人生如此)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Karen Wang"
+}

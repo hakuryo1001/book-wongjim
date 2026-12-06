@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0093",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=dLigUU-SHjo",
+  "retrieved_at": "2026-12-04T15:09:24+00:00",
+  "sha256": "477ee7b9b149ce0b7bb0a1b3943bf561e078d29b9948dae3f7fab84d91ba186f",
+  "page_title": "情為何物3_恐",
+  "candidate_title": "情為何物3_恐",
+  "candidate_singer": "",
+  "query": "情為何物 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: L.S.Donna Wong.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (情為何物3_恐 ~ 情為何物)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "L.S.Donna Wong"
+}

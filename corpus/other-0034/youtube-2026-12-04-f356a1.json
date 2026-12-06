@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0034",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=6u8mUqNBsDM",
+  "retrieved_at": "2026-12-04T15:10:54+00:00",
+  "sha256": "f746ef883930c66710a917d47a2ea5620f54b470a9aee8da19f53f1b7d532cd7",
+  "page_title": "才子也有寂寞時《當你寂寞》唱+詞+曲.黃霑 原唱.羅文 1978 (想聽 羅文版 當你寂寞 請到下面連結)",
+  "candidate_title": "才子也有寂寞時《當你寂寞》唱+詞+曲.黃霑 原唱.羅文 1978 (想聽 羅文版 當你寂寞 請到下面連結)",
+  "candidate_singer": "",
+  "query": "當你寂寞 黃霑",
+  "text": "想聽 羅文版 當你寂寞 請到下面連結\nhttps://youtu.be/ZAqDhCNkJcQ\n*********\n當你寂寞\n唱：黃霑\n詞：黃霑\n曲：黃霑\n原唱：羅文\n當你寂寞，當你苦悶，你心中可有飄過我這首歌。\n歌裡字字，充滿思念，你可聽出聲聲慨歎都是我。\n是我記住是我掛住你的一切，寫出心中譜出心中這首歌，你的歡笑我的感慨都已結聚，等待心聲唱和。\n所以日後，當你苦悶，請把歌聲再聽，記住我。\n是我記住是我掛住你的一切，寫出心中譜出心中這首歌，你的歡笑我的感慨都已結聚，等待心聲唱和。",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (才子也有寂寞時《當你寂寞》唱+詞+曲.黃霑 原唱.羅文 1978 (想聽 羅文版 當你寂寞 請到下面連結) ~ 當你寂寞)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "忘了!忘不了"
+}

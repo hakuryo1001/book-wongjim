@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0086",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=rVsvZeuPFvQ",
+  "retrieved_at": "2026-12-04T15:11:44+00:00",
+  "sha256": "9b4c0ec3939a5a1f5366f3e8252ac9f299ac2429d4fc4950bf143806faa4286f",
+  "page_title": "《卉》(A2/7): 牡丹",
+  "candidate_title": "《卉》(A2/7): 牡丹",
+  "candidate_singer": "",
+  "query": "牡丹 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (《卉》(A2/7): 牡丹 ~ 牡丹)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "jackng1987"
+}

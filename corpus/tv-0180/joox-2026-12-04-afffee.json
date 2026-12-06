@@ -1,22 +1,22 @@
 {
   "song_id": "tv-0180",
   "source": "joox",
-  "kind": "locator",
+  "kind": "text",
   "url": "https://www.joox.com/hk/single/JkXjFEfdKXQkiTJxLhrepg==",
-  "retrieved_at": "2026-12-04T09:35:52+00:00",
-  "sha256": "afffee81d191b91874c662005c96ca1e2e6d5b12c2df6f2e6011d0554c4d2540",
+  "retrieved_at": "2026-12-04T15:06:14+00:00",
+  "sha256": "0edc5effa9c00dfbb0dcf2333f02025bcf7c6e294b5fdcaaf84ce089267950d7",
   "page_title": "一個人 (cover: 陳奕迅) (完整版)",
   "candidate_title": "一個人 (cover: 陳奕迅) (完整版)",
   "candidate_singer": "懷舊歌手阿威",
   "query": "一個人 黃霑",
-  "text": null,
-  "status_code": null,
-  "note": "JOOX search hit. Lyric text was not stored.",
+  "text": "一個人 (cover: 陳奕迅) (完整版) 歌詞\n一個人 (《洗冤錄Ⅱ》電視劇主題曲) - 陳奕迅 (Eason Chan)\n詞：黃霑\n曲：金培達\n得一個人\n單身一個我昂然獨行\n身心躍起\n望向天際擁抱星月吻\n得一個人\n竟也不孤單\n作伴有我夢我影我身\n沐浴雷電自由自在人\n前路是命運與緣份\n用我一闕歌一個心\n來爲我未來一一探問\n問你幾次冤多少愛\n纔在一生永遠鑄下印\n長爲我透骨透肉透深心\n得一個人\n單身一個我昂然獨行\n身心躍起\n望向天際擁抱星月吻\n得一個人\n竟也不孤單\n作伴有我夢我影我身\n沐浴雷電自由自在人\n前路是命運與緣份\n用我一闕歌一個心\n來爲我未來一一探問\n問你幾次冤多少愛\n纔在一生永遠鑄下印\n長爲我透骨透肉透深心\n是否願意今生陪我一陣\n橫豎你也是得一個人\n得一個人\n竟也不孤單\n作伴有我夢我影我身\n沐浴雷電自由自在人\n前路是命運與緣份\n用我一闕歌一個心\n來爲我未來一一探問\n問你幾次冤多少愛\n纔在一生永遠鑄下印\n長爲我透骨透肉透深心\n用我一闕歌一個心\n來爲我未來一一探問\n問你幾次冤多少愛\n纔在一生永遠鑄下印\n長爲我透骨透肉透深心\n未經許可,不得翻唱或使用",
+  "status_code": 200,
+  "note": "Lyric text stored.",
   "error": "",
   "score": 78.0,
   "reasons": [
     "title 100 (一個人 ~ 一個人)"
   ],
-  "description_looks_like_lyrics": null,
+  "description_looks_like_lyrics": true,
   "channel": ""
 }

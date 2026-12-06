@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0132",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=1818844870",
+  "retrieved_at": "2026-12-04T15:06:03+00:00",
+  "sha256": "809e1ed0b0738ff1229fc25a9ee9de8fde5f3124837e1b2fb4e46edae5e74775",
+  "page_title": "Bicycle",
+  "candidate_title": "Bicycle",
+  "candidate_singer": "金请夏",
+  "query": "愛的Bicycle 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 62.0,
+  "reasons": [
+    "title 95 (Bicycle ~ 愛的Bicycle)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

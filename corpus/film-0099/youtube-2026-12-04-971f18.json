@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0099",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=OFFRDtmWeso",
+  "retrieved_at": "2026-12-04T15:09:32+00:00",
+  "sha256": "9a9279abe7195b86d323556d4fe9a44d81b814b65e877e915e1624206dd3b3d1",
+  "page_title": "滄海一聲笑(粵語)-羅文",
+  "candidate_title": "滄海一聲笑(粵語)-羅文",
+  "candidate_singer": "",
+  "query": "滄海一聲笑 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (滄海一聲笑 ~ 滄海一聲笑)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "San Chian"
+}

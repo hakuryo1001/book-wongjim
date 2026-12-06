@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0148",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=282287",
+  "retrieved_at": "2026-12-04T15:06:05+00:00",
+  "sha256": "b27bd6c157829edbe512a1117bb89050b953fa6403aa23dfd7a44339ec39b7db",
+  "page_title": "你你我我",
+  "candidate_title": "你你我我",
+  "candidate_singer": "潘迪华",
+  "query": "你你我我 黃霑",
+  "text": "《你你我我》\n电影「梁祝」插曲\n作词：黄沾\n作曲：胡伟立\n发行：妙音唱片\n时间：2011.11.2\n演唱：童丽\n你你我我\n为什么两颗心\n会成一颗\n是你是你特别迷人\n令我一生只爱一个\n仿佛已早注定\n我属于你\n此刻抱你入怀\n永恒也属于我\n童丽 -《你你我我》\n你你我我\n为什么两颗心\n会成一颗\n是你是你特别迷人\n令我一生只爱一个\n仿佛已早注定\n我属于你\n此刻抱你入怀\n永恒也属于我\n童丽 -《你你我我》\n—— The End ——",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (你你我我 ~ 你你我我)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

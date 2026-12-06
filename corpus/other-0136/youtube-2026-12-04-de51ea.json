@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0136",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=b4IRT7wEnWw",
+  "retrieved_at": "2026-12-04T15:12:16+00:00",
+  "sha256": "de51eafa16d2b0f606ed3b366e00a275f11cb13e097216f0163c65626af1db09",
+  "page_title": "偎依黃昏裡...",
+  "candidate_title": "偎依黃昏裡...",
+  "candidate_singer": "",
+  "query": "偎依黃昏裡 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: kin chong Chiu.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (偎依黃昏裡... ~ 偎依黃昏裡)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "kin chong Chiu"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0103",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=3442396038",
+  "retrieved_at": "2026-12-04T15:06:00+00:00",
+  "sha256": "0160acc378d8acffa2383e8e246935a76fde038859906b00eaf4671f53ced1d4",
+  "page_title": "十里平湖",
+  "candidate_title": "十里平湖",
+  "candidate_singer": "若琪",
+  "query": "十里平湖 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (十里平湖 ~ 十里平湖)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

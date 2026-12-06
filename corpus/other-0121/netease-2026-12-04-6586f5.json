@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0121",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=291297",
+  "retrieved_at": "2026-12-04T15:06:22+00:00",
+  "sha256": "01cda2373156affb6b011301a10fa86dda9929152181c638a78e0969ba80f0b2",
+  "page_title": "是否",
+  "candidate_title": "是否",
+  "candidate_singer": "孙嫣然",
+  "query": "是否 黃霑",
+  "text": "作词 : 罗大佑\n作曲 : 罗大佑\n是否这次我将真的离开你\n是否这次我将不再哭\n是否这次我将一去不回头\n走向那条漫漫永无止境的路\n是否这次我已真的离开你\n是否泪水已干不再流\n是否应验了我曾说的那句话\n情到深处人孤独\n多少次的寂寞挣扎在心头\n只为挽回我将离去的脚步\n多少次我忍住胸口的泪水\n只是为了告诉我自己\n我不在乎\n是否这次我已真的离开你\n是否泪水已干不再流\n是否应验了我曾说的那句话\n情到深处人孤独\n多少次的寂寞挣扎在心头\n只为挽回我将远去的脚步\n多少次我忍住胸口的泪水\n只是为了告诉我自己\n我不在乎\n是否这次我已真的离开你\n是否泪水已干不再流\n是否应验了我曾说的那句话\n情到深处人孤独",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (是否 ~ 是否)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

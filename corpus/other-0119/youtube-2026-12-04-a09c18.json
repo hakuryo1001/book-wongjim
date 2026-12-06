@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0119",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=Y1DGKxCR_HA",
+  "retrieved_at": "2026-12-04T15:12:12+00:00",
+  "sha256": "292449a4e9927a27b5b3c832a2a1035fbbd04998850d8b492f12f078030cdbad",
+  "page_title": "粵曲《寶玉成婚》演唱：陳家聲#粵劇演員陳家聲#粵劇 #粵劇粵曲",
+  "candidate_title": "粵曲《寶玉成婚》演唱：陳家聲#粵劇演員陳家聲#粵劇 #粵劇粵曲",
+  "candidate_singer": "",
+  "query": "寶玉成婚 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (粵曲《寶玉成婚》演唱：陳家聲#粵劇演員陳家聲#粵劇 #粵劇粵曲 ~ 寶玉成婚)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "粤剧粤戏"
+}

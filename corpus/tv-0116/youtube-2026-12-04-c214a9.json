@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0116",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=zD8My-_3B6A",
+  "retrieved_at": "2026-12-04T14:57:51+00:00",
+  "sha256": "79b0c23b15e8d632e3a1b69f5463aa2a979193b4f8840608ea38cfbac43bab3b",
+  "page_title": "張國榮【始終會行運 1984】(歌詞MV)(HD)(作曲：顧嘉煇)(填詞：黃霑)電視劇\"鹿鼎記\"主題曲",
+  "candidate_title": "張國榮【始終會行運 1984】(歌詞MV)(HD)(作曲：顧嘉煇)(填詞：黃霑)電視劇\"鹿鼎記\"主題曲",
+  "candidate_singer": "",
+  "query": "始終會行運 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (張國榮【始終會行運 1984】(歌詞MV)(HD)(作曲：顧嘉煇)(填詞：黃霑)電視劇\"鹿鼎記\"主題曲 ~ 始終會行運)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "沿途有你 2"
+}

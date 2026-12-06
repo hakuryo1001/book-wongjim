@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0137",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=xU8wewDBFxU",
+  "retrieved_at": "2026-12-04T15:07:05+00:00",
+  "sha256": "bae186b27d7af5b402c8cd9fc61a0e5e18d1a0d4f5f87b5ac2423c6ccab5e44f",
+  "page_title": "呂方 - 未了緣 (Sing-along)",
+  "candidate_title": "呂方 - 未了緣 (Sing-along)",
+  "candidate_singer": "",
+  "query": "未了緣 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: Sing Along.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (呂方 - 未了緣 (Sing-along) ~ 未了緣)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Sing Along"
+}

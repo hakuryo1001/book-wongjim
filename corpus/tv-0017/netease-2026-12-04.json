@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0017",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=5273907",
+  "retrieved_at": "2026-12-04T15:05:40+00:00",
+  "sha256": "7f4664c6caf80da469fb9b2c5ef0d525a2decefd540baeda416db83fa31c26a9",
+  "page_title": "警幻曲",
+  "candidate_title": "警幻曲",
+  "candidate_singer": "群星",
+  "query": "警幻曲 黃霑",
+  "text": "警幻曲-华语群星\n电视剧《红楼梦》插曲\n开辟鸿蒙\n谁为情种\n都只为\n都只为风月情浓\n都只为\n都只为风月情浓\n奈何天\n伤怀日\n寂寥时\n试遣愚衷\n演出这悲金悼玉的红楼梦\n红楼梦",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (警幻曲 ~ 警幻曲)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

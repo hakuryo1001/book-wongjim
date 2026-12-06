@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0141",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=1ISAMzTjooQ",
+  "retrieved_at": "2026-12-04T15:07:14+00:00",
+  "sha256": "ab593893d778b6426a270a3a4c25b8e194935dc0766eaf96adae915f6e87a118",
+  "page_title": "【無出碟(aTV)】鄭少秋 - 浪滔滔 (ATV電視劇《上海風雲》主題曲) (1989)",
+  "candidate_title": "【無出碟(aTV)】鄭少秋 - 浪滔滔 (ATV電視劇《上海風雲》主題曲) (1989)",
+  "candidate_singer": "",
+  "query": "浪滔滔 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: cantonpopmusic.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (【無出碟(aTV)】鄭少秋 - 浪滔滔 (ATV電視劇《上海風雲》主題曲) (1989) ~ 浪滔滔)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "cantonpopmusic"
+}

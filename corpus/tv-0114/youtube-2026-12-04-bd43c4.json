@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0114",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=HLrN_jlzcWE",
+  "retrieved_at": "2026-12-04T14:57:15+00:00",
+  "sha256": "bd43c420927d64ef4f2eabf8a5d8c4f3c10f7cd987d1138b8ff16bfd69701bd7",
+  "page_title": "不見我淚流 （決戰玄武門 插曲）主唱 鮑翠薇",
+  "candidate_title": "不見我淚流 （決戰玄武門 插曲）主唱 鮑翠薇",
+  "candidate_singer": "",
+  "query": "不見我淚流 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: 楊靖.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (不見我淚流 ~ 不見我淚流)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "楊靖"
+}

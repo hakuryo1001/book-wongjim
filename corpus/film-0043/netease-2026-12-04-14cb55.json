@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0043",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=1868441765",
+  "retrieved_at": "2026-12-04T15:05:50+00:00",
+  "sha256": "377c188e37ae11daf39e14bd62e4f3f4a6defd7ed7640caaa4260c11dfb9fb22",
+  "page_title": "Do Re Me",
+  "candidate_title": "Do Re Me",
+  "candidate_singer": "环星儿童合唱团",
+  "query": "Do Re Me 黃霑",
+  "text": "作词 : 黄霑\n作曲 : 顾嘉煇\n作词：黄霑\n作曲：顾嘉辉\n演唱：环星儿童合唱团\nDo Re Mi 童年事\n童年大家确系想起都欢喜\n成日叫 成日笑\n成日喊包螺野一阵又泵地\n又上山 又踢水\n辣挞猫面笑嘻嘻\n系怕老豆样样闹\n但阿妈佢锡晒你\n乐趣一世成日记\nDo Re Mi 童年事\n顽皮绝顶每日反斗不识死\n堂上曳 同罚企\n成日冇规矩冇虚伪好欢喜\n又跳高 又挞低\n读书就无心机\n做细路实在妙\n系有牵挂冇闭医\n乐趣不会忘记\n-----\nDo Re Mi 童年事\n童年大家确系想起都欢喜\n成日叫 成日笑\n成日喊包螺野一阵又泵地\n又上山 又踢水\n辣挞猫面笑嘻嘻\n系怕老豆样样闹\n但阿妈佢锡晒你\n乐趣一世成日记\n系怕老豆样样闹\n但阿妈佢锡晒你\n乐趣一世成日记\n歌词提供者：MlleK",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (Do Re Me ~ Do Re Me)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

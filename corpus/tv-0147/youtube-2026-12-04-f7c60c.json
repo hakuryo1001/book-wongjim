@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0147",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=8rNVyRC1Uok",
+  "retrieved_at": "2026-12-04T15:03:08+00:00",
+  "sha256": "6d338e5a2968b605c701a04221d9fdb1fae686fb2f3f93fb5a75c9fb878cac85",
+  "page_title": "MV - 投入生命 / Chí Anh Hùng (Cover)",
+  "candidate_title": "MV - 投入生命 / Chí Anh Hùng (Cover)",
+  "candidate_singer": "",
+  "query": "投入生命 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (MV - 投入生命 / Chí Anh Hùng (Cover) ~ 投入生命)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Huỳnh Quí Phát"
+}

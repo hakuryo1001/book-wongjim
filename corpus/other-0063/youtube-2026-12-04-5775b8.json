@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0063",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=4xscWbll7xI",
+  "retrieved_at": "2026-12-04T15:11:26+00:00",
+  "sha256": "e057b222b9b22cf591010ed3145b5549c19140d18dd218d7778818da440a9808",
+  "page_title": "關淑怡 - 忘記他 (霑霑自喜30年)",
+  "candidate_title": "關淑怡 - 忘記他 (霑霑自喜30年)",
+  "candidate_singer": "",
+  "query": "忘記他 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (關淑怡 - 忘記他 (霑霑自喜30年) ~ 忘記他)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "efilehkorg"
+}

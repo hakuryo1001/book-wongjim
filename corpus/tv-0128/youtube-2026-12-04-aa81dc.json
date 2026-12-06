@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0128",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=s4-qBo7QYdE",
+  "retrieved_at": "2026-12-04T15:07:08+00:00",
+  "sha256": "aa81dc6ad59631bb4e6324282c3eceba7e1eee5e4029c2131d70ae6adb69156d",
+  "page_title": "劍伴誰在   梅艷芳 ‧梁朝偉〈歌手演唱版〉",
+  "candidate_title": "劍伴誰在   梅艷芳 ‧梁朝偉〈歌手演唱版〉",
+  "candidate_singer": "",
+  "query": "劍伴誰在 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: KaraOK4Ever.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (劍伴誰在 梅艷芳 ‧梁朝偉〈歌手演唱版〉 ~ 劍伴誰在)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "KaraOK4Ever"
+}

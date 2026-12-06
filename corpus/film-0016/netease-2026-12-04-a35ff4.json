@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0016",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=2730706537",
+  "retrieved_at": "2026-12-04T15:05:48+00:00",
+  "sha256": "a35ff42d964de0efa47e04fea0ec8c893c56e35d654cd4ec4a3f9798117d00da",
+  "page_title": "But I love you",
+  "candidate_title": "But I love you",
+  "candidate_singer": "Cherry",
+  "query": "But I love you 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (But I love you ~ But I love you)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

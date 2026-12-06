@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0109",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=_oKMV66i088",
+  "retrieved_at": "2026-12-04T14:55:35+00:00",
+  "sha256": "27978f4cf783d40b124c5bb14aee8b0603c6fd98eafe657b6fc9982f582ef0f7",
+  "page_title": "遺忘歌手-梅艷芳  交出我的心",
+  "candidate_title": "遺忘歌手-梅艷芳  交出我的心",
+  "candidate_singer": "",
+  "query": "交出我的心 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: nam ol.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (遺忘歌手-梅艷芳 交出我的心 ~ 交出我的心)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "nam ol"
+}

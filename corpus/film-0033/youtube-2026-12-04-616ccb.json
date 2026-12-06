@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0033",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=YbzgKqLW9E0",
+  "retrieved_at": "2026-12-04T15:08:33+00:00",
+  "sha256": "c5491533dc57c1bcc7aaa0d2ecc22fae2ce0b2228ed38260be42422e306c5f15",
+  "page_title": "羅文〈倚天屠龍記〉｜動態歌詞MV",
+  "candidate_title": "羅文〈倚天屠龍記〉｜動態歌詞MV",
+  "candidate_singer": "",
+  "query": "倚天屠龍記 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (羅文〈倚天屠龍記〉｜動態歌詞MV ~ 倚天屠龍記)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "CROWN 娛樂音樂"
+}

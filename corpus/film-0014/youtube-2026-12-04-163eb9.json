@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0014",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=PjOGl2cHl9U",
+  "retrieved_at": "2026-12-04T15:08:18+00:00",
+  "sha256": "163eb97db65b9bf973163f6eb7a6961d96ddd02ea6b27adcca363d7ce924cbdf",
+  "page_title": "溫拿 The Wynners ~  玩吓啦【Music Video 】",
+  "candidate_title": "溫拿 The Wynners ~  玩吓啦【Music Video 】",
+  "candidate_singer": "",
+  "query": "玩吓啦 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: 637 TWS.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (溫拿 The Wynners ~ 玩吓啦【Music Video 】 ~ 玩吓啦)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "637 TWS"
+}

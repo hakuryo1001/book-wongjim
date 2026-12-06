@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0042",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=weUbC77JkmE",
+  "retrieved_at": "2026-12-04T14:53:03+00:00",
+  "sha256": "6183c72e41551243044bde5aebcf9dfeb67b7843a09d021a426ebabcee5dbbde",
+  "page_title": "今生不負愛 (汪明荃版本)(粵語)(歌手演唱版)",
+  "candidate_title": "今生不負愛 (汪明荃版本)(粵語)(歌手演唱版)",
+  "candidate_singer": "",
+  "query": "今生不負愛 黃霑",
+  "text": "歌名:今生不負愛 (汪明荃版本)(粵語)\n主唱: 汪明荃 作詞：黃霑 作曲：顧嘉煇 編曲：顧嘉煇\n(1980年TVB電視劇 京華春夢 插曲)\n#卡拉OK伴奏 #卡拉OK #中文伴奏 #音樂伴奏 #懷舊金曲 #今生不負愛 (粵語) #汪明荃演唱版 #jckaraok #karaoke #翻唱 #jackie #醉人金曲",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (今生不負愛 ~ 今生不負愛)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "jckaraok"
+}

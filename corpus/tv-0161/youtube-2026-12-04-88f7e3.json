@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0161",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=A8ZWG9w8MtQ",
+  "retrieved_at": "2026-12-04T15:07:42+00:00",
+  "sha256": "c875a6f0cf24698daebba5075a0bdcb049e58d5ccfead3fdfa794e4158fb4611",
+  "page_title": "無悔愛你一生",
+  "candidate_title": "無悔愛你一生",
+  "candidate_singer": "",
+  "query": "無悔愛你一生 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (無悔愛你一生 ~ 無悔愛你一生)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Cally Kwong - Topic"
+}

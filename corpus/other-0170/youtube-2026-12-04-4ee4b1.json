@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0170",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=YU-56OQxJs8",
+  "retrieved_at": "2026-12-04T15:12:45+00:00",
+  "sha256": "1018b5963033240565adaf9dac29a968e5e79989a311e31bba32b09c530bdeee",
+  "page_title": "冼劍麗 - 紅燭淚（字幕版）",
+  "candidate_title": "冼劍麗 - 紅燭淚（字幕版）",
+  "candidate_singer": "",
+  "query": "紅燭淚 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (冼劍麗 - 紅燭淚（字幕版） ~ 紅燭淚)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Philip CHU"
+}

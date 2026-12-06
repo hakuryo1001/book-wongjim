@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0121",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=LaO1EHCDF8o",
+  "retrieved_at": "2026-12-04T15:12:00+00:00",
+  "sha256": "6cac49841ae6dbe6fccf81a255e94a38bd21f0d776bda8214df49648763afe7b",
+  "page_title": "周郎 是否 黃霑？ 歌詞向華娃 暗示分離《願你》1978 (片.猛龍特警隊 救港惩奸) 唱.華娃 詞.周郎(黃霑?) 曲.菊池俊輔",
+  "candidate_title": "周郎 是否 黃霑？ 歌詞向華娃 暗示分離《願你》1978 (片.猛龍特警隊 救港惩奸) 唱.華娃 詞.周郎(黃霑?) 曲.菊池俊輔",
+  "candidate_singer": "",
+  "query": "是否 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: 忘了!忘不了.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (周郎 是否 黃霑？ 歌詞向華娃 暗示分離《願你》1978 (片.猛龍特警隊 救港惩奸) 唱.華娃 詞.周郎(黃霑?) 曲.菊池俊輔 ~ 是否)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "忘了!忘不了"
+}

@@ -3,20 +3,20 @@
   "source": "youtube",
   "kind": "locator",
   "url": "https://www.youtube.com/watch?v=1FlLdeM3B-o",
-  "retrieved_at": "2026-12-04T09:20:06+00:00",
-  "sha256": "16209abbff6af764984c09bc3f517da51b4e4b6c0bcf892de4d3af61894f04af",
+  "retrieved_at": "2026-12-04T15:10:43+00:00",
+  "sha256": "dd09a5919d6ccdbf3fbe5ceb994e36f2fae6b5f8e3ca361d6e9ff9d7910aa3df",
   "page_title": "莫旭秋 | 我要你忘了我 | 莫旭秋秋的懷念世紀金曲演唱會",
   "candidate_title": "莫旭秋 | 我要你忘了我 | 莫旭秋秋的懷念世紀金曲演唱會",
   "candidate_singer": "",
   "query": "我要你忘了我 黃霑",
   "text": null,
   "status_code": null,
-  "note": "description_looks_like_lyrics: yes. Channel: 環星音樂 / 環星娛樂 WSM Music HK. Description text was not stored.",
+  "note": "Description fetched. Channel: 環星音樂 / 環星娛樂 WSM Music HK.",
   "error": "",
   "score": 78.0,
   "reasons": [
     "title 99 (莫旭秋 | 我要你忘了我 | 莫旭秋秋的懷念世紀金曲演唱會 ~ 我要你忘了我)"
   ],
-  "description_looks_like_lyrics": true,
+  "description_looks_like_lyrics": false,
   "channel": "環星音樂 / 環星娛樂 WSM Music HK"
 }

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0013",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=27499371",
+  "retrieved_at": "2026-12-04T15:06:10+00:00",
+  "sha256": "6eb886e9101f839b4b5ed0ecf10e45d47d02b12997ca972fb9d7125ca14d17e0",
+  "page_title": "The Time Has Come",
+  "candidate_title": "The Time Has Come",
+  "candidate_singer": "Davi",
+  "query": "The time has come for me to go 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 62.0,
+  "reasons": [
+    "title 95 (The Time Has Come ~ The time has come for me to go)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

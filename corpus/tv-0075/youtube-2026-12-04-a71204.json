@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0075",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=Vj9VcPBVI3I",
+  "retrieved_at": "2026-12-04T14:53:58+00:00",
+  "sha256": "74e618ade2dc78686242ccfe42d281c5b02229e602b6d8d41dd2d4aaed1ede2d",
+  "page_title": "汪明荃〈探幽谷〉封面MV｜娛樂唱片",
+  "candidate_title": "汪明荃〈探幽谷〉封面MV｜娛樂唱片",
+  "candidate_singer": "",
+  "query": "探幽谷 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (汪明荃〈探幽谷〉封面MV｜娛樂唱片 ~ 探幽谷)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "CROWN 娛樂音樂"
+}

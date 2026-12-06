@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0044",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=331826",
+  "retrieved_at": "2026-12-04T15:06:13+00:00",
+  "sha256": "520b97dfa95f024eff815cc6a33a210268fd96dd1c063973b1f84f3d48a5ab76",
+  "page_title": "快樂是痛苦開始",
+  "candidate_title": "快樂是痛苦開始",
+  "candidate_singer": "张德兰",
+  "query": "快樂是痛苦開始 黃霑",
+  "text": "作曲 : 黄霑\n快乐是痛苦的开始\n作词：黄霑\n作曲：黄霑\n演唱：张德兰\n華星唱片公司\nedit by O.James\n以为从此可以\n时时共享快乐时\n奈何人生快乐\n原是痛苦的开始\n快乐时光里\n潜藏万种伤心意\n为何人生一切快乐\n携着那苦楚而至\n有千般痴心百重爱\n快乐也是难留住\n我的心此刻千百样爱\n变千伤百样痍\n却仍然心不悔\n愿承受伤心失意\n但求从前种种快乐\n能伴那苦楚重至",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (快樂是痛苦開始 ~ 快樂是痛苦開始)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

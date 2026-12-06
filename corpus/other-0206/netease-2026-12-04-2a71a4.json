@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0206",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=3384327099",
+  "retrieved_at": "2026-12-04T15:06:32+00:00",
+  "sha256": "5ef010cf92006069daf7f4e7d2f09b6fca1be1d71497564a5c6c1e91db435c5f",
+  "page_title": "望你 (烟嗓版)",
+  "candidate_title": "望你 (烟嗓版)",
+  "candidate_singer": "车晓易",
+  "query": "望你 黃霑",
+  "text": "我多想亲吻那天上的星辰\n因为那就是你灵动的眼睛\n就算今生不能与你相爱\n你仍是我眼中最美的风景\n望啊望天上的星辰\n闪啊闪是你的眼睛\n梦中有你给我一片柔情\n我要打马走进你的心门\n我多想拥抱那风中的彩云\n因为那就是你飘逸的身影\n就算今生不能与你同行\n我也要成为守护你的绿荫\n望啊望风中的彩云\n飘啊飘是你的身影\n在心上刻下你那深深的烙印\n我要驰骋天涯把你追寻\n望啊望风中的彩云\n飘啊飘是你的身影\n在心上刻下你那深深的烙印\n我要驰骋天涯把你追寻\n我要驰骋天涯把你追寻\n把你追寻\n把你追寻",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (望你 ~ 望你)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

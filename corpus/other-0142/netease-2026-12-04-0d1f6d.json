@@ -1,0 +1,23 @@
+{
+  "song_id": "other-0142",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=2695672046",
+  "retrieved_at": "2026-12-04T15:06:26+00:00",
+  "sha256": "e9be15befd8294f701c595e62fc73cde325115c48e78777a58b1742a6d3e8699",
+  "page_title": "普通人",
+  "candidate_title": "普通人",
+  "candidate_singer": "孙楠",
+  "query": "普通人 黃霑",
+  "text": "作  词 : 张镒麟\n作  曲 : 张镒麟\n编  曲 : 张镒麟/谭清华\n音乐制作 : 张镒麟音乐工作室\n录 音 师 : 邵凯/唐显坤/张凯博/谢承恩\n混 音 师 : 王博\n监  制 : 吴振平\n统  筹 : 刘星辰/马辰旭\n管弦乐团 : 星舟爱乐团\n伴  唱 : 胡晓帆\n录 音 棚 : 中国电影乐团录音棚/99studio录音棚/广州半音文化录音室\n混 音 棚 : Dagudong Mix Studio\n就当我们是陌生人\n擦肩而过的路人\n浩浩荡荡几十年\n眼也花了头也灰白\n就当我们是热血的人\n青葱岁月激情理想\n来为往事干一杯\n刻骨铭心的静美\n就当我们是普通人\n不经意过了一辈子\n相互守望一起奔忙\n陪伴着我一起荒唐\n这世间 一瞬间\n人生若如初见\n愿你过往千层雪\n归来仍是少年\n这年华 这风沙\n都来不及牵挂\n愿你不负这冬夏\n轮回里仍是他\n就当我们是身边的人\n至亲至爱的亲人\n谁的命运谁的青春\n恍然隔世一寸光阴\n就当我们是相爱的人\n不离不弃的缘分\n风雨过后要相信爱情\n你说的话我都相信\n这世间 一瞬间\n人生若如初见\n愿你过往千层雪\n归来仍是少年\n这年华 这风沙\n都来不及牵挂\n愿你不负这冬夏\n轮回里仍是他\n这年华 这风沙\n都来不及牵挂\n愿你不负这冬夏\n轮回里仍是他",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (普通人 ~ 普通人)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

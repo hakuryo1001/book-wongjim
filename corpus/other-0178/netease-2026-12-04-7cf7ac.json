@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0178",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=3457800982",
+  "retrieved_at": "2026-12-04T15:06:30+00:00",
+  "sha256": "e75fae5deef8e647a06a44ac1a3fedcb99f6dc0d02fc9387cab3877531e3846f",
+  "page_title": "凡人歌（《碧海情天》电视剧主题曲）",
+  "candidate_title": "凡人歌（《碧海情天》电视剧主题曲）",
+  "candidate_singer": "高胜美",
+  "query": "碧海情天 黃霑",
+  "text": "作词 : 李宗盛\n作曲 : 李宗盛\n（台视\"碧海情天\"主题曲）\n你我皆凡人\n生在人世间\n终日奔波苦\n一刻不得闲\n既然不是仙\n难免有杂念\n道义放两旁\n利字摆中间\n多少男子汉\n一怒为红颜\n多少同林鸟\n已成分飞燕\n人生何其短\n何必苦苦恋\n爱人不见了\n向谁去喊冤\n问你何时曾看见\n这世界为了人们改变\n有了梦寐以求的容颜\n是否就算是拥有春天\n你我皆凡人\n生在人世间\n终日奔波苦\n一刻不得闲\n既然不是仙\n难免有杂念\n道义放两旁\n利字摆中间\n多少男子汉\n一怒为红颜\n多少同林鸟\n已成分飞燕\n人生何其短\n何必苦苦恋\n爱人不见了\n向谁去喊冤\n问你何时曾看见\n这世界为了人们改变\n有了梦寐以求的容颜\n是否就算是拥有春天",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (凡人歌（《碧海情天》电视剧主题曲） ~ 碧海情天)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

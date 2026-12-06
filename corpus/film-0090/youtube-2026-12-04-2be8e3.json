@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0090",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=_bZnII-RLRw",
+  "retrieved_at": "2026-12-04T15:09:28+00:00",
+  "sha256": "65b28fb43cdd636b4f3c6c7083f25c91875ceb36d7ac87a13d927f9e553f586f",
+  "page_title": "[TV•POP] 大丈夫日記•鄧英敏/吳麗珠/黃寶欣《歡樂今宵新幹線》1989.10.05",
+  "candidate_title": "[TV•POP] 大丈夫日記•鄧英敏/吳麗珠/黃寶欣《歡樂今宵新幹線》1989.10.05",
+  "candidate_singer": "",
+  "query": "大丈夫日記 黃霑",
+  "text": "\"TV•POP\"系列為您送上昔日電視台播放過的各類音樂和流行曲。\n片段輯錄自TVB綜藝節目《歡樂今宵新幹線》(1989.10.05)\n演出:鄧英敏/吳麗珠/黃寶欣\n「論盡影圈五十年」最後一集，全體藝員獻上經典電影歌曲。\n《大丈夫日記》(1988)\n原唱:周潤發/王祖賢/葉蒨文\n曲:黃 霑\n詞:黃 霑\n唱:鄧英敏/吳麗珠/黃寶欣",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 ([TV•POP] 大丈夫日記•鄧英敏/吳麗珠/黃寶欣《歡樂今宵新幹線》1989.10.05 ~ 大丈夫日記)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "T Lai"
+}

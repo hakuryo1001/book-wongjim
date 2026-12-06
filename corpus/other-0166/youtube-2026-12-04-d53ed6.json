@@ -3,20 +3,20 @@
   "source": "youtube",
   "kind": "locator",
   "url": "https://www.youtube.com/watch?v=oLchACKvPyI",
-  "retrieved_at": "2026-12-04T09:28:24+00:00",
-  "sha256": "d669e449fa505601f5b3af212f589ad2667960226034578b0c159c596ce9350e",
+  "retrieved_at": "2026-12-04T15:12:31+00:00",
+  "sha256": "d53ed66576c62a397ac7b933c9dfc26ca90da4bfb11fc5b1cf11c0c48348f03c",
   "page_title": "White Christmas 銀白聖誕節",
   "candidate_title": "White Christmas 銀白聖誕節",
   "candidate_singer": "",
   "query": "銀白聖誕 黃霑",
   "text": null,
   "status_code": null,
-  "note": "description_looks_like_lyrics: yes. Channel: 酷哥 Curtis Lee. Description text was not stored.",
+  "note": "Description fetched. Channel: 酷哥 Curtis Lee.",
   "error": "",
   "score": 78.0,
   "reasons": [
     "title 99 (White Christmas 銀白聖誕節 ~ 銀白聖誕)"
   ],
-  "description_looks_like_lyrics": true,
+  "description_looks_like_lyrics": false,
   "channel": "酷哥 Curtis Lee"
 }

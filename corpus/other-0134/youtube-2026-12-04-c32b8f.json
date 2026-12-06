@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0134",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=Ua6erbHyLzM",
+  "retrieved_at": "2026-12-04T15:12:13+00:00",
+  "sha256": "b6b11b1f0642c9709ba4e145b3e9843e0921b7531770fd0f47bf3d0df2bfa856",
+  "page_title": "葉麗儀(情盡於此)1984",
+  "candidate_title": "葉麗儀(情盡於此)1984",
+  "candidate_singer": "",
+  "query": "情盡於此 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (葉麗儀(情盡於此)1984 ~ 情盡於此)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Tiger Keung 制作樂園"
+}

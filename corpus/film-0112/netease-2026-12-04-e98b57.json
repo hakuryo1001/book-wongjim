@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0112",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=1443043275",
+  "retrieved_at": "2026-12-04T15:06:02+00:00",
+  "sha256": "e98b57de3cee15244e34a2b5b8c313e7b8ecddbd7551add823a8a3904403430f",
+  "page_title": "狐狸精",
+  "candidate_title": "狐狸精",
+  "candidate_singer": "黑土鸽鸽、墨三木",
+  "query": "狐狸精 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (狐狸精 ~ 狐狸精)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

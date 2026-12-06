@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0012",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=Aal1ueCmiNU",
+  "retrieved_at": "2026-12-04T15:10:30+00:00",
+  "sha256": "00658404e0ff924e51aa31b34a8d75bac9980c93094a4f8fe83a7b8d8a873aa9",
+  "page_title": "《白孃孃》32 誰能阻擋我的愛 (許仙)",
+  "candidate_title": "《白孃孃》32 誰能阻擋我的愛 (許仙)",
+  "candidate_singer": "",
+  "query": "誰能阻擋我的愛 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (《白孃孃》32 誰能阻擋我的愛 (許仙) ~ 誰能阻擋我的愛)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "jackng1987"
+}

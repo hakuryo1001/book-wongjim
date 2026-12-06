@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0014",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=33497269",
+  "retrieved_at": "2026-12-04T15:05:47+00:00",
+  "sha256": "20c4b7241ef52ef968d7927767d683425e7aad2b30cdec998e876b71588c5f9b",
+  "page_title": "玩吓啦 (live)",
+  "candidate_title": "玩吓啦 (live)",
+  "candidate_singer": "温拿乐队",
+  "query": "玩吓啦 黃霑",
+  "text": "作词 : 黄沾\n作曲 : 温拿\n天天揾个两三餐 啰啰挛心挂挂\n家吓乜野都假 最好系唱野玩结他\n高歌一曲最轻松 好应该高兴下\n今朝辛苦到依家 周身冤真怕怕\n家吓乜野都假 最好系笑下玩吓啦\n一于高声笑嘻哈 好应该高兴下\n无谓皱眉多牵挂 且把忧伤先放下\n算我唱到叽叽呱呱\n无有怕 理得佢 笑甩下巴\n金刚圈咁紧嘅开支 马骝精都会怕\n家吓乜野都假 最好系跳跳扎玩吓啦\n天天奔波咁紧张 好应该松吓喇\nMusic\n无谓翳住谷鬼气 开心哋好讲说话\n有理无理睇开的啦\n化化化老虎蟹都要玩番吓\n今天几大要开心 世界啉都咪怕\n家吓乜野都假 闹我就当佢吹喇叭\n一生几何有开心 好应该高兴吓\n一生几何有开心 好应该高兴吓",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (玩吓啦 ~ 玩吓啦)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

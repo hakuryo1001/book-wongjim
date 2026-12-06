@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0013",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=1359501993",
+  "retrieved_at": "2026-12-04T15:06:13+00:00",
+  "sha256": "da7fbc59948f2a7a8cea63a03a13014a732c96a40ef14bbaa6a6235d1c79b32c",
+  "page_title": "The Time Has Come (Extended)",
+  "candidate_title": "The Time Has Come (Extended)",
+  "candidate_singer": "Noisecontrollers、Devin Wild",
+  "query": "The time has come for me to go 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 62.0,
+  "reasons": [
+    "title 95 (The Time Has Come ~ The time has come for me to go)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

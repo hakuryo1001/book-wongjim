@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0100",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=3395893581",
+  "retrieved_at": "2026-12-04T15:06:21+00:00",
+  "sha256": "457510b4956b2138bfe1f3fdcbec4b38d2a07d37aea475899ba29051b13920fa",
+  "page_title": "年少",
+  "candidate_title": "年少",
+  "candidate_singer": "治愈房车",
+  "query": "年少 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (年少 ~ 年少)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

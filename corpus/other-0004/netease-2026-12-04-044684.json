@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0004",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=1490302191",
+  "retrieved_at": "2026-12-04T15:06:11+00:00",
+  "sha256": "04468422d270eb33a0daa7d93282a452ac57617168bbbb5583f6144dfc5b95a1",
+  "page_title": "Tears of Love",
+  "candidate_title": "Tears of Love",
+  "candidate_singer": "TurSun",
+  "query": "Tears Of Love 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (Tears of Love ~ Tears Of Love)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

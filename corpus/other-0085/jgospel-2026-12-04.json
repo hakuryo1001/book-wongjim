@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0085",
+  "source": "jgospel",
+  "kind": "text",
+  "url": "https://www.jgospel.net/c/1033/38289/292/3986/%E9%97%9C%E8%8F%8A%E8%8B%B1-%E5%8F%AF%E6%84%9B%E4%BB%8A%E6%9C%9D%E6%84%9B.aspx",
+  "retrieved_at": "2026-12-04T18:35:50+00:00",
+  "sha256": "2ef2423eb7083aae4c6ad58987cf377ffe08a979d5ffff963c45803b1277a9a3",
+  "page_title": "可愛今朝愛",
+  "candidate_title": "可愛今朝愛",
+  "candidate_singer": "關菊英",
+  "query": "可愛今朝愛",
+  "text": "作詞：黃霑\n作曲：馮添枝\n有花堪折今朝就折，莫等春歸花落人離別，\n折取好花枝，奉上心中詩，撫慰她的鬱結。\n有她可愛今朝就愛，莫等芬芳吐盡情緣滅，\n愛惜面前人，奉獻心中真，共度美麗時節。\n一生快樂有幾春，應該有緣便須結，\n遲疑就會今生虛度，春歸空悲切。\n趁它花放心花亦放，莫等匆匆花謝人離別，\n趁得面前人願獻心中真，過盡美麗時節。\n有她可愛今朝就愛，莫等芬芳吐盡情緣滅，\n愛惜面前人，奉獻心中真，共度美麗時節。\n一生快樂有幾春，應該有緣便須結，\n遲疑就會今生虛度，春歸空悲切。\n趁它花放心花亦放，莫等匆匆花謝人離別，\n趁得面前人願獻心中真，過盡美麗時節。",
+  "status_code": 200,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (可愛今朝愛 ~ 可愛今朝愛)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

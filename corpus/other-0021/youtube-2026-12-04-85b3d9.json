@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0021",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=2tAudqwuXTk",
+  "retrieved_at": "2026-12-04T15:10:41+00:00",
+  "sha256": "63ff4ce0d008d2cf0da60f51f4310393ae743e6bf3db821c9426ef612f163122",
+  "page_title": "四朵金花 - 歡笑樂園開心地 [粵] (Karaoke)",
+  "candidate_title": "四朵金花 - 歡笑樂園開心地 [粵] (Karaoke)",
+  "candidate_singer": "",
+  "query": "歡笑樂園開心地 黃霑",
+  "text": "Sing Along @ https://youtu.be/Ca1lnIDHM5g\n改編自1946年James Baskett,Nicodemus Stewart的【Everybody's Got a Laughing Place】\n1975年迪士尼樂園表演團音樂劇曲(粵語版)\n作曲: Allie Wrubel | 作詞: 黃霑 | 編曲: 顧嘉煇\n歌手: 四朵金花\n和聲: 陳欣健,關正傑等\n收錄於1975年【世界真細小·歡笑樂園開心地】四朵金花專輯\n迪士尼香港大巡遊歌曲(粵語版)為照顧不懂英語的觀眾",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (四朵金花 - 歡笑樂園開心地 [粵] (Karaoke) ~ 歡笑樂園開心地)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Sing Along"
+}

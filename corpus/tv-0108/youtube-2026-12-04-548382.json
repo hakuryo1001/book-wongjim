@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0108",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=tCzujkqo1PY",
+  "retrieved_at": "2026-12-04T14:55:06+00:00",
+  "sha256": "c662f0e874cc2c20362e1a809fdc05b566d09840b6aa2a3fe786edad32ec2fbc",
+  "page_title": "【譚輝智唱響迎新年晚會】《千愁記舊情》 | FC譚輝智 | 2024.12.28 | 4K",
+  "candidate_title": "【譚輝智唱響迎新年晚會】《千愁記舊情》 | FC譚輝智 | 2024.12.28 | 4K",
+  "candidate_singer": "",
+  "query": "千愁記舊情 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (【譚輝智唱響迎新年晚會】《千愁記舊情》 | FC譚輝智 | 2024.12.28 | 4K ~ 千愁記舊情)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "譚輝智官方後援會 FC Club"
+}

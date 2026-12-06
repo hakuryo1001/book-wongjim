@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0041",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=YFBm56Loksk",
+  "retrieved_at": "2026-12-04T15:08:41+00:00",
+  "sha256": "caf85edf574d88219e97f22548042aacc6b1c627951ed2e52292656a9e213ce5",
+  "page_title": "鄭少秋【名劍 1980】(歌詞MV)(HD)(作曲：顧嘉煇)(填詞：黃霑)電影《名劍》主題曲(Adam Cheng)",
+  "candidate_title": "鄭少秋【名劍 1980】(歌詞MV)(HD)(作曲：顧嘉煇)(填詞：黃霑)電影《名劍》主題曲(Adam Cheng)",
+  "candidate_singer": "",
+  "query": "名劍 黃霑",
+  "text": "演唱：鄭少秋(Adam Cheng)\n作曲：顧嘉煇\n填詞：黃霑\n電影《名劍》主題曲\n情不了，往日留千種愛，\n忘不掉，此際剩百聲哀。\n名劍上刻有萬般牽掛，愛恨長困英雄，最是無可奈。\n潮千尺，美夢隨浪不再，\n愁千丈，寶劍亦劈不開。\n湖海逝，衝去萬般恩怨，卻剩名劍英雄深深情意在。\n潮千尺，美夢隨浪不再，\n愁千丈，寶劍亦劈不開。\n湖海逝，衝去萬般恩怨，卻剩名劍英雄深深情意在。",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (鄭少秋【名劍 1980】(歌詞MV)(HD)(作曲：顧嘉煇)(填詞：黃霑)電影《名劍》主題曲(Adam Cheng) ~ 名劍)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "沿途有你 2"
+}

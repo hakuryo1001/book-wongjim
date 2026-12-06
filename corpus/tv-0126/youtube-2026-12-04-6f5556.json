@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0126",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=nEr8UnRr9e0",
+  "retrieved_at": "2026-12-04T15:06:59+00:00",
+  "sha256": "6f5556b22c7222b338499cb40c7fb697aa34b16853d39d3f7ba77c29b74e4828",
+  "page_title": "風裡不回顧-甄妮-伴奏 KARAOKE",
+  "candidate_title": "風裡不回顧-甄妮-伴奏 KARAOKE",
+  "candidate_singer": "",
+  "query": "風裡不回顧 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: Using Karaoke.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (風裡不回顧 ~ 風裡不回顧)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Using Karaoke"
+}

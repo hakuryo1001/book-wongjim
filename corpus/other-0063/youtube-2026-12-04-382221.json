@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0063",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=eGu_YMhlX2Y",
+  "retrieved_at": "2026-12-04T15:11:26+00:00",
+  "sha256": "382221a1bd87cd9a6455de0d5aa2ecad598230108d95ab272db51fc97e996933",
+  "page_title": "關淑怡 - 忘記他 勁歌金曲 ［1995］",
+  "candidate_title": "關淑怡 - 忘記他 勁歌金曲 ［1995］",
+  "candidate_singer": "",
+  "query": "忘記他 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: czar9sk.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (關淑怡 - 忘記他 勁歌金曲 ［1995］ ~ 忘記他)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "czar9sk"
+}

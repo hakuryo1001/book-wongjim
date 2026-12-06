@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0009",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=34723675",
+  "retrieved_at": "2026-12-04T15:05:47+00:00",
+  "sha256": "27f6277aa1ca1810048fd43a044c5b5b312aa1677254ac699b4b94ad12c6100c",
+  "page_title": "the way of the dragon inst",
+  "candidate_title": "the way of the dragon inst",
+  "candidate_singer": "顾嘉煇",
+  "query": "The Way of the Dragon 黃霑",
+  "text": "不怕强权不怕豪吏\n永存心中浩然正气\n你愿前往不在眼里\n因为仁义在我心底\n生也不贪死也不虑\n不贪不虑自然无敌\n仁者无忧勇者不惧\n无忧不惧所向无敌\n不怕强权不怕豪吏\n永存心中浩然正气\n你愿前往不在眼里\n因为仁义在我心底\n仁者无忧勇者不惧\n无忧不惧所向无敌\n所向无敌所向无敌\n所向无敌",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (the way of the dragon inst ~ The Way of the Dragon)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

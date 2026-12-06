@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0141",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=LxKEgsaRIg0",
+  "retrieved_at": "2026-12-04T15:07:14+00:00",
+  "sha256": "dabe40a3b092d68e2c744286cbe07f5101a45e53491b647ceb44042a92ad6ee4",
+  "page_title": "鄭少秋 ~ 浪滔滔",
+  "candidate_title": "鄭少秋 ~ 浪滔滔",
+  "candidate_singer": "",
+  "query": "浪滔滔 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: YeeHeiHei.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (鄭少秋 ~ 浪滔滔 ~ 浪滔滔)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "YeeHeiHei"
+}

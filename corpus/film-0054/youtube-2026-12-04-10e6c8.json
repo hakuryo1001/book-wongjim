@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0054",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=qdXtKSVyfxY",
+  "retrieved_at": "2026-12-04T15:08:53+00:00",
+  "sha256": "1cb9d41c3e29fb0270b00b0ca85b3920b341e3329c8ab2aa7db1c67a5da6558a",
+  "page_title": "梅艷芳【魔術師 1984】(歌詞MV)(1080p)(作曲/填詞：黃霑)(Anita Mui)電影《大小不良》主題曲",
+  "candidate_title": "梅艷芳【魔術師 1984】(歌詞MV)(1080p)(作曲/填詞：黃霑)(Anita Mui)電影《大小不良》主題曲",
+  "candidate_singer": "",
+  "query": "魔術師 黃霑",
+  "text": "演唱：梅艷芳(Anita Mui)\n作曲：黃霑\n填詞：黃霑\n編曲：羅迪(Romeo Diaz)\n電影《大小不良》主題曲\n魔術師 求求你施法一次\n來令我分享吓俗世\n開心事嘅意思\n魔術師 求求你幫我一次\n來讓我分享世上愛\n將歡樂試一次\n從來都不知乜嘢叫愛\n從來無見過人生意義\n求求你對我多些關注\n將友情話比我知\n求魔術師 求求你講聲你可以\n用妙法將你誠意\n分啲讓我一試",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (梅艷芳【魔術師 1984】(歌詞MV)(1080p)(作曲/填詞：黃霑)(Anita Mui)電影《大小不良》主題曲 ~ 魔術師)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "沿途有你 2"
+}

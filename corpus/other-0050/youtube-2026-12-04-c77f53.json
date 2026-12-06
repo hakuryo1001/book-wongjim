@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0050",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=bfX6vUo-X0M",
+  "retrieved_at": "2026-12-04T15:11:18+00:00",
+  "sha256": "23d271e10de0b59255508f9ecbffec698d6cd4c2c1a099895e8916506a3cbd46",
+  "page_title": "舊侶難忘 (羅文版本)(粵語)(歌手演唱版)",
+  "candidate_title": "舊侶難忘 (羅文版本)(粵語)(歌手演唱版)",
+  "candidate_singer": "",
+  "query": "舊侶難忘 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (舊侶難忘 ~ 舊侶難忘)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "jckaraok"
+}

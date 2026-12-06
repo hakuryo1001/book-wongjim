@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0103",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=tF6JzeuAUiU",
+  "retrieved_at": "2026-12-04T15:09:45+00:00",
+  "sha256": "bd7103007aff662f31b0f4eec63157b02f4ea8f4f084f6622007a1af17310ab9",
+  "page_title": "十里平湖霜满天",
+  "candidate_title": "十里平湖霜满天",
+  "candidate_singer": "",
+  "query": "十里平湖 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (十里平湖霜满天 ~ 十里平湖)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "M & M's"
+}

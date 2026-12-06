@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0103",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=1342183925",
+  "retrieved_at": "2026-12-04T15:05:59+00:00",
+  "sha256": "bf2e009d57ce5723d6c2be78354726e1e5544838551a6da0326012aadf041457",
+  "page_title": "黄霑-十 里 平 湖",
+  "candidate_title": "黄霑-十 里 平 湖",
+  "candidate_singer": "冰镇榴莲酥",
+  "query": "十里平湖 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (黄霑-十 里 平 湖 ~ 十里平湖)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

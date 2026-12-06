@@ -1,22 +1,24 @@
-"""NetEase search. A lyric endpoint is read only to set a yes/no flag."""
+"""NetEase search. The lyric endpoint's text is stored when it is this song's lyric."""
 
 from __future__ import annotations
 
+import re
+import threading
 from urllib.parse import quote
 
 from common import sha256_text, utc_now
-from matching import REVIEW, score_match
 from sources.base import Adapter, Candidate, FetchResult
 from sources.httputil import read_search_cache, write_search_cache
-from sources.lyrics_flag import looks_like_lyrics
+from sources.lyrics_flag import clean_lyric_text
 
-SEARCH = "https://music.163.com/api/search/get?s={query}&type=1&offset=0&limit=5"
+SEARCH = "https://music.163.com/api/search/get?s={query}&type=1&offset=0&limit=30"
 LYRIC = "https://music.163.com/api/song/lyric?id={song_id}&lv=1"
+SONG_ID = re.compile(r"[?&]id=(\d+)")
 
 
 class NeteaseAdapter(Adapter):
     name = "netease"
-    stores_text = False
+    stores_text = True
 
     def __init__(self, gate, refresh: bool = False):
         self.gate = gate
@@ -24,6 +26,7 @@ class NeteaseAdapter(Adapter):
         self.errors: list[str] = []
         self._fails = 0
         self.stopped = False
+        self._lock = threading.Lock()
 
     def search(self, song: dict) -> list[Candidate]:
         if self.stopped:
@@ -34,7 +37,7 @@ class NeteaseAdapter(Adapter):
             query = f"{title} 黃霑"
             cached = None if self.refresh else read_search_cache(self.name, query)
             if cached is None:
-                cached = self._search_query(song, query)
+                cached = self._search_query(query)
                 if cached is not None:
                     write_search_cache(self.name, query, cached)
             if self.stopped:
@@ -51,19 +54,23 @@ class NeteaseAdapter(Adapter):
                         source=self.name,
                         query=query,
                         fingerprint=row.get("fingerprint") or sha256_text(row["url"]),
-                        looks_like_lyrics=row.get("description_looks_like_lyrics"),
                     )
                 )
         return found
 
     def _fail(self, message: str) -> None:
-        self.errors.append(message)
-        self._fails += 1
-        if self._fails >= 3 and not self.stopped:
-            self.stopped = True
-            self.errors.append("stopped: three NetEase lookups in a row failed")
+        with self._lock:
+            self.errors.append(message)
+            self._fails += 1
+            if self._fails >= 3 and not self.stopped:
+                self.stopped = True
+                self.errors.append("stopped: three NetEase lookups in a row failed")
 
-    def _search_query(self, song: dict, query: str) -> list[dict] | None:
+    def _ok(self) -> None:
+        with self._lock:
+            self._fails = 0
+
+    def _search_query(self, query: str) -> list[dict] | None:
         response, error = self.gate.get(
             SEARCH.format(query=quote(query)),
             headers={"Referer": "https://music.163.com/"},
@@ -87,9 +94,9 @@ class NeteaseAdapter(Adapter):
         if not isinstance(result, dict):
             self._fail(f"{query}: search result was not a song list")
             return None
-        self._fails = 0
+        self._ok()
         songs = result.get("songs") if isinstance(result.get("songs"), list) else []
-        ranked = []
+        rows = []
         for item in songs:
             if not isinstance(item, dict):
                 continue
@@ -101,52 +108,45 @@ class NeteaseAdapter(Adapter):
             song_id = item.get("id")
             if not title or not song_id:
                 continue
-            score, _reasons = score_match(song, title=title, singer=singer)
-            if score < REVIEW:
-                continue
-            ranked.append((score, title, singer, song_id))
-        ranked.sort(key=lambda item: item[0], reverse=True)
-        rows = []
-        for _score, title, singer, song_id in ranked[:2]:
-            flag = self._lyric_flag(song_id)
             url = f"https://music.163.com/song?id={song_id}"
             rows.append(
                 {
                     "title": title,
                     "url": url,
                     "singer": singer,
-                    "description_looks_like_lyrics": flag,
-                    "fingerprint": sha256_text(url + str(flag)),
+                    "fingerprint": sha256_text(url),
                 }
             )
         return rows
 
-    def _lyric_flag(self, song_id: int) -> bool:
+    def _lyric_text(self, song_id: str) -> str:
         response, error = self.gate.get(
             LYRIC.format(song_id=song_id),
             headers={"Referer": "https://music.163.com/"},
             ignore_cookies=True,
         )
         if response is None or response.status_code >= 400:
-            return False
+            return ""
         try:
             payload = response.json()
         except ValueError:
-            return False
+            return ""
         lrc = payload.get("lrc") if isinstance(payload, dict) else None
         lyric = lrc.get("lyric") if isinstance(lrc, dict) else ""
-        return looks_like_lyrics(lyric if isinstance(lyric, str) else "")
+        if not isinstance(lyric, str):
+            return ""
+        self._ok()
+        return clean_lyric_text(lyric)
 
     def fetch(self, candidate: Candidate) -> FetchResult:
-        flag = candidate.looks_like_lyrics
-        word = "yes" if flag else "no" if flag is False else "unknown"
+        match = SONG_ID.search(candidate.url or "")
+        lyric = self._lyric_text(match.group(1)) if match else ""
         return FetchResult(
             url=candidate.url,
             retrieved_at=utc_now(),
-            sha256=candidate.fingerprint or sha256_text(candidate.url),
+            sha256=sha256_text(lyric or candidate.url),
             page_title=candidate.title,
-            text=None,
-            stores_text=False,
-            note=f"description_looks_like_lyrics: {word}. Lyric text was not stored.",
-            extra={"description_looks_like_lyrics": flag},
+            text=lyric or None,
+            stores_text=bool(lyric),
+            note="Lyric endpoint fetched.",
         )

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0044",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=b2xyTbLlkZw",
+  "retrieved_at": "2026-12-04T15:08:48+00:00",
+  "sha256": "caab191ff153ab9b143c96e55995b1767e4c6362c52fbec0fc92eacd46b5b386",
+  "page_title": "雷安娜丨舊夢不須記丨彩雲再現雷安娜演唱會",
+  "candidate_title": "雷安娜丨舊夢不須記丨彩雲再現雷安娜演唱會",
+  "candidate_singer": "",
+  "query": "舊夢不須記 黃霑",
+  "text": "Audio available on:\nMOOV : http://moov.hk/moovnow/music/product/productdetail.do?contributorid=00020072&roleid=Artist&productid=VAWS00229280\nWorldStar Music Int'l Ltd. All rights reserved.\nPlease subscribe to 環星娛樂 : http://www.youtube.com/user/wsmchannel\n舊夢不須記\n曲/詞：黃霑　編：麥皓輪\n舊夢不須記　逝去種種昨日經已死\n從前人渺隨夢境失掉　莫憶風裡淚流怨別離\n* 舊事也不須記　事過境遷以後不再提起\n從前情愛何用多等待　萬千恩怨讓我盡還你\n此後人生漫漫長路　自尋路向天際分飛\n他日與君倘有未了緣　始終都會海角重遇你\n因此舊夢不須記　亦不必苦與悲\n緣來緣去前事的喜與淚　在今天裡讓我盡還你 *\n(重唱 *)",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (雷安娜丨舊夢不須記丨彩雲再現雷安娜演唱會 ~ 舊夢不須記)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "環星音樂 / 環星娛樂 WSM Music HK"
+}

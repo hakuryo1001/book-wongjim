@@ -1,0 +1,23 @@
+{
+  "song_id": "film-0136",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=34084554",
+  "retrieved_at": "2026-12-04T15:06:05+00:00",
+  "sha256": "a614a82539bf56050c91b3e6e61e4ba9e65cfadc7a8843074cbf157c00450fe6",
+  "page_title": "人生如此",
+  "candidate_title": "人生如此",
+  "candidate_singer": "Chyna",
+  "query": "人生如此 黃霑",
+  "text": "无人问我心里可会好过\n仍然乐意找个好友一坐\n完全为了好过孤独过 That's all！\n为何是我感到不妥 常常害怕未来未能触摸\n其实就算短见不是错 That's all！\n求求尽快告诉我 这个世界已不错\n谁人自觉困恼正因想得太多\n良朋话我应要开朗欢笑 情人问我 今晚不再需要\n狂人乱讲 天国接近了 That's all！\n肥婆问我有冇感到不妥 垂头乱嗡一切感到不错\n林夕话会抽片刻伴我 That's all！\n为何在说心里想我 然后共我尽情热情触摸\n原来顿觉这个不是我 That's all！\n求求尽快告诉我 这个世界已不错\n谁人自觉困恼正因想得太多\n良朋话我应要开朗欢笑 情人问我 今晚不再需要\n狂人乱讲 天国接近了 That's all！\n从没有失意 从没有希望\n是这么简单 就这么 像觉得感人 像觉得复杂\n若看得清楚 就这么\nMusic   0-0\n求求尽快告诉我 这个世界已不错\n谁人自觉困恼正因想得太多\n良朋话我应要开朗欢笑 情人问我 今晚不再需要\n狂人乱讲 天国接近了 That's all！( Oh , that's all！)\n从没有失意 从没有希望\n是这么简单 就这么 像觉得感人 像觉得复杂\n若看得清楚 就这么\n肥婆问我有冇感到不妥 垂头乱嗡一切感到不错\n林夕话会抽片刻伴我 That's all！\n为何在说心里想我 然后共我尽情热情触摸\n原来顿觉这个不是我 That's all！( Oh , that's all！)",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (人生如此 ~ 人生如此)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

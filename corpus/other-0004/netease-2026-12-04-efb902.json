@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0004",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=1441948179",
+  "retrieved_at": "2026-12-04T15:06:10+00:00",
+  "sha256": "efb902a8f8f8872fab032b5547ae28d87b7ba1e6ea39cc254b4b9649e5c51047",
+  "page_title": "Tears of Love",
+  "candidate_title": "Tears of Love",
+  "candidate_singer": "Mikhail Shmatenko",
+  "query": "Tears Of Love 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (Tears of Love ~ Tears Of Love)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

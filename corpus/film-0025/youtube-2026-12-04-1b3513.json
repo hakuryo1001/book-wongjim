@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0025",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=aUFW3Ys2zCs",
+  "retrieved_at": "2026-12-04T15:08:10+00:00",
+  "sha256": "c3a43ce58961248f93252821cad972ad8927ce26038f39da26e83e4682e37c33",
+  "page_title": "The Wynners - L-O-V-E Love",
+  "candidate_title": "The Wynners - L-O-V-E Love",
+  "candidate_singer": "",
+  "query": "L-O-V-E Love 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (The Wynners - L-O-V-E Love ~ L-O-V-E Love)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Tony Juang"
+}

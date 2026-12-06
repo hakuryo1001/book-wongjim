@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0106",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=RBqsToWHFFs",
+  "retrieved_at": "2026-12-04T15:11:49+00:00",
+  "sha256": "7ec18ca40a1be64962b3b96d8e7e3c4afac9f1bec1d3eb59e7676cef20db9676",
+  "page_title": "張德蘭 - 可知道 (Official Lyric Video 官方歌詞版)",
+  "candidate_title": "張德蘭 - 可知道 (Official Lyric Video 官方歌詞版)",
+  "candidate_singer": "",
+  "query": "可知道 黃霑",
+  "text": "張德蘭 - 可知道 (Official Lyric Video 官方歌詞版)\n曲：黃霑\n詞：黃霑\n可知道 逝去光陰過後無奈何\n彈指間 人像花開花謝轉得多\n風一過 就會青春去盡人奈何\n明天到 人在花間不是我\n世事怎得千年慮 千秋後問君又如何\n人到他朝就如隔世 今宵不管那明朝我\n可知道一切 逝去不返過後無奈何\n且歡笑渡此刻 留下風中一份愛給我\n明天到 人在花間不是我\n#張德蘭 #TeresaCheung #可知道",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (張德蘭 - 可知道 (Official Lyric Video 官方歌詞版) ~ 可知道)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "永恒唱片 Wing Hang Record"
+}

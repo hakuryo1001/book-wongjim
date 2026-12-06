@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0116",
+  "source": "joox",
+  "kind": "text",
+  "url": "https://www.joox.com/hk/single/0Cvxv65bG5mslh6BDzDvhQ==",
+  "retrieved_at": "2026-12-04T15:05:54+00:00",
+  "sha256": "80f3dd35ea52a0d2cbe0bbb8886a17343b4d5f5310e27d12adcb380b1baba0fd",
+  "page_title": "始終會行運",
+  "candidate_title": "始終會行運",
+  "candidate_singer": "徐小明",
+  "query": "始終會行運 黃霑",
+  "text": "始終會行運 歌詞\n始終會行運\n作詞：黃霑\n作曲：顧嘉輝\n演唱：徐小明\n在情在理 他心我心\n不必爭論也懶問\n為人為我 不必區分\n一切事幹 開心要緊\n順緣順意 嘻哈半生\n歡欣自會接近\n自然入世 自己有自信\n終此生 始終有鴻運\n像風也像片雲\n樂得笑面對人\n任上天引導我行\n隨緣覓夢歡笑真\n合情合理 開心稱心\n一心想做快活人\n未愁未怨 實在有自信\n終此生 始終都會行運\nRepeat",
+  "status_code": 200,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (始終會行運 ~ 始終會行運)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0123",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=I01enCoYKD8",
+  "retrieved_at": "2026-12-04T15:09:56+00:00",
+  "sha256": "a1ce6792b40fa7de10080afc99f89569e3d4466bf43d53a28a438b27c05eb547",
+  "page_title": "冰冰🎤我愛上了英雄 / 夢境成真〈星聲金曲 中環碼頭 2019/12/14〉",
+  "candidate_title": "冰冰🎤我愛上了英雄 / 夢境成真〈星聲金曲 中環碼頭 2019/12/14〉",
+  "candidate_singer": "",
+  "query": "我愛上了英雄 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: bigbiu.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (冰冰🎤我愛上了英雄 / 夢境成真〈星聲金曲 中環碼頭 2019/12/14〉 ~ 我愛上了英雄)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "bigbiu"
+}

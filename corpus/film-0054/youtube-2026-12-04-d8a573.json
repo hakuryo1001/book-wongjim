@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0054",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=ge9s3DBn8wI",
+  "retrieved_at": "2026-12-04T15:08:53+00:00",
+  "sha256": "695d79748ae32d0e453e12c3076805e3b9b37a8a4af091bda7c2bd0d99ef0810",
+  "page_title": "魔術師 (電影「大小不良」主題曲) - acoustic cover",
+  "candidate_title": "魔術師 (電影「大小不良」主題曲) - acoustic cover",
+  "candidate_singer": "",
+  "query": "魔術師 黃霑",
+  "text": "曲詞: 黃霑\n魔術師 求求你施法一次\n來令我分享吓俗世\n開心事嘅意思\n魔術師 求求你幫我一次\n來讓我分享世上愛\n將歡樂試一次\n從來都不知乜嘢叫愛\n從來無見過人生意義\n求求你對我多些關注\n將友情話比我知\n求魔術師 求求你講聲你可以\n用妙法將你誠意\n分啲讓我一試\n#梅艷芳 #香港金像獎 #電影主題曲 #翻唱 #開場表演 #林家謙 #Serrini",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (魔術師 ~ 魔術師)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Jasmine Ho"
+}

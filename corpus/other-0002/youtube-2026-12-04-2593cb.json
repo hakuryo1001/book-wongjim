@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0002",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=ALjWcYDKHqw",
+  "retrieved_at": "2026-12-04T15:10:43+00:00",
+  "sha256": "2593cb5ca8f179ee6b6ad046b52fa82db5d47059ea2c46ff503707799ebe32dd",
+  "page_title": "青山 Qing Shan -- b2 我要你忘了我",
+  "candidate_title": "青山 Qing Shan -- b2 我要你忘了我",
+  "candidate_singer": "",
+  "query": "我要你忘了我 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: Pairote Lohakul.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (青山 Qing Shan -- b2 我要你忘了我 ~ 我要你忘了我)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Pairote Lohakul"
+}

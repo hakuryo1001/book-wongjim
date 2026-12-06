@@ -1,0 +1,23 @@
+{
+  "song_id": "film-0147",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=5272265",
+  "retrieved_at": "2026-12-04T15:06:07+00:00",
+  "sha256": "2f015e0f917e9ac7f18c8bffa476fdd4fd495371cab2fef76583f091529cb89b",
+  "page_title": "梁祝",
+  "candidate_title": "梁祝",
+  "candidate_singer": "群星",
+  "query": "梁祝 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (梁祝 ~ 梁祝)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

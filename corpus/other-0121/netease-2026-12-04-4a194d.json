@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0121",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=27949885",
+  "retrieved_at": "2026-12-04T15:06:23+00:00",
+  "sha256": "1ee8f69105e679a9c6f67cddfba5ba691a37f60493b7bdb778297c9f3aaf4622",
+  "page_title": "是否 (Piano Session Live)",
+  "candidate_title": "是否 (Piano Session Live)",
+  "candidate_singer": "G.E.M.邓紫棋",
+  "query": "是否 黃霑",
+  "text": "作词 : 罗大佑\n作曲 : 罗大佑\n编曲 : G.E.M.邓紫棋\n制作人 : Lupo Groinig\n是否这次我将真的离开你\n是否这次我将不再哭\n是否这次我将一去不回头\n走向那条漫漫永无止境的路\n是否这次我已真的离开你\n是否泪水已干不再流\n是否应验了我曾说的那句话\n情到深处人孤独\n多少次的寂寞挣扎在心头\n只为挽回我将远去的脚步\n多少次我忍住胸口的泪水\n只是为了告诉我自己\n我不在乎\n是否这次我已真的离开你\n是否泪水已干不再流\n是否应验了我曾说的那句话\n情到深处人孤独\n多少次的寂寞挣扎在心头\n只为挽回我将远去的脚步\n多少次我忍住胸口的泪水\n只是为了告诉我自己\n我不在乎\n是否这次我已真的离开你\n是否泪水已干不再流\n是否应验了我曾说的那句话\n情到深处人孤独",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (是否 ~ 是否)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

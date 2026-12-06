@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0173",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=78C_6LefI0k",
+  "retrieved_at": "2026-12-04T15:12:48+00:00",
+  "sha256": "232f2102abed30a97d99178531b48bc010375e405f00207017d25ba3576cb1dd",
+  "page_title": "遲來的愛 (粵語原創版) － 楊子毅  (高清)",
+  "candidate_title": "遲來的愛 (粵語原創版) － 楊子毅  (高清)",
+  "candidate_singer": "",
+  "query": "遲來的愛 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (遲來的愛 ~ 遲來的愛)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Chingai Young"
+}

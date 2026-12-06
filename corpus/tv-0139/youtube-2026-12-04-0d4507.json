@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0139",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=eT-EdPEjUNs",
+  "retrieved_at": "2026-12-04T15:02:17+00:00",
+  "sha256": "7bc698cc42c21bdc2bb9911e20c7a56c845ba62b0955c27884ee0366b2d66823",
+  "page_title": "鄭少秋: Sacrifice Your Heart (揮出一片心) - OST - The Sword and The Sabre 1988 (決戰皇城) - English Translation",
+  "candidate_title": "鄭少秋: Sacrifice Your Heart (揮出一片心) - OST - The Sword and The Sabre 1988 (決戰皇城) - English Translation",
+  "candidate_singer": "",
+  "query": "揮出一片心 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (鄭少秋: Sacrifice Your Heart (揮出一片心) - OST - The Sword and The Sabre 1988 (決戰皇城) - English Translation ~ 揮出一片心)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "TVB English Song Translations"
+}

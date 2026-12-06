@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0138",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=HB3iy37WIn4",
+  "retrieved_at": "2026-12-04T15:10:08+00:00",
+  "sha256": "f265de71ab1034b1d1b78c804eea066fec85037a8f6e20620bdbdae6b78491ea",
+  "page_title": "留戀....鄭少秋--陳松玲合唱",
+  "candidate_title": "留戀....鄭少秋--陳松玲合唱",
+  "candidate_singer": "",
+  "query": "留戀 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (留戀....鄭少秋--陳松玲合唱 ~ 留戀)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "過海:第二視頻"
+}

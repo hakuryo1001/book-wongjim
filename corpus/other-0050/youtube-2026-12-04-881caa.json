@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0050",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=pgqmOjuQXaY",
+  "retrieved_at": "2026-12-04T15:11:18+00:00",
+  "sha256": "7a2dfd0384f4d5a2590c1bb49fd59c70bf0516f10b090d68d1bb9c0689c0c53d",
+  "page_title": "蔡楓華 84高溫演唱會 舊侶難忘",
+  "candidate_title": "蔡楓華 84高溫演唱會 舊侶難忘",
+  "candidate_singer": "",
+  "query": "舊侶難忘 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (蔡楓華 84高溫演唱會 舊侶難忘 ~ 舊侶難忘)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Sally Chan"
+}

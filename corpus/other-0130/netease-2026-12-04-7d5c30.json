@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0130",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=320601",
+  "retrieved_at": "2026-12-04T15:06:26+00:00",
+  "sha256": "f0fb530e1e0aa1b2ee8b2fb98b1f6ff04b740737e8bd9627dfcaf254a5739b44",
+  "page_title": "男人女人",
+  "candidate_title": "男人女人",
+  "candidate_singer": "叶丽仪",
+  "query": "男人女人 黃霑",
+  "text": "男人女人\n难道男人一定要爱的很辛苦\n才能证明对你是真的在乎\n为什么你会如此的盲目\n甘心拿一生的幸福一生的幸福来赌注\n我真的想不清楚\n出了什么错误\n你会在我面前哭\n拒绝跟我说清楚\n送你回家这一路\n回想自己的付出\n心情好无助\n感觉好无辜\n一而再的对你让步\n希望给你快乐幸福\n可惜我的付出\n你从不曾满足\n吧啦啦吧啦啦吧\n才能证明女人是男人的全部\n为什么你总是看不清楚\n任性让人有点招架不住\n哦----------\n吧啦啦吧啦啦吧吧吧吧",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (男人女人 ~ 男人女人)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

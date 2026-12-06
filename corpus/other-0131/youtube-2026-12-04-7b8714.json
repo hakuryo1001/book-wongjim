@@ -3,20 +3,20 @@
   "source": "youtube",
   "kind": "locator",
   "url": "https://www.youtube.com/watch?v=BmDBcpABE7U",
-  "retrieved_at": "2026-12-04T09:26:36+00:00",
-  "sha256": "7f8ac95077baaf9dbfed8b0eb179ddd89c7ff51758de723c0be9a399d450885c",
+  "retrieved_at": "2026-12-04T15:12:08+00:00",
+  "sha256": "7b87141b404f93556b0fe488b66e777be4d2015e7ba8ccc9ec76f01f94d38f2a",
   "page_title": "葉麗儀/ 請你留步@春的迴響",
   "candidate_title": "葉麗儀/ 請你留步@春的迴響",
   "candidate_singer": "",
   "query": "請你留步 黃霑",
   "text": null,
   "status_code": null,
-  "note": "description_looks_like_lyrics: yes. Channel: Nothing At All. Description text was not stored.",
+  "note": "Description fetched. Channel: Nothing At All.",
   "error": "",
   "score": 78.0,
   "reasons": [
     "title 99 (葉麗儀/ 請你留步@春的迴響 ~ 請你留步)"
   ],
-  "description_looks_like_lyrics": true,
+  "description_looks_like_lyrics": false,
   "channel": "Nothing At All"
 }

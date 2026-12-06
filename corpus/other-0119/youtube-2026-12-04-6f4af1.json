@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0119",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=3_fFYUcHPE8",
+  "retrieved_at": "2026-12-04T15:12:12+00:00",
+  "sha256": "4f5b9b1e7699bf326040e6f5ac5b56e0a6ef631e6a0122a5ab6c7fef7e3f621d",
+  "page_title": "寶玉成婚",
+  "candidate_title": "寶玉成婚",
+  "candidate_singer": "",
+  "query": "寶玉成婚 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (寶玉成婚 ~ 寶玉成婚)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Roman Tam - Topic"
+}

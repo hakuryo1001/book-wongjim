@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0130",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=2123694802",
+  "retrieved_at": "2026-12-04T15:06:24+00:00",
+  "sha256": "5b8770165b03b97fb213b5eea611ce4ba15bf8663e84b235d72c89dd8c481648",
+  "page_title": "男人女人（张远）-快乐老友记版",
+  "candidate_title": "男人女人（张远）-快乐老友记版",
+  "candidate_singer": "今晚取消晚餐",
+  "query": "男人女人 黃霑",
+  "text": "爱爱爱爱了几回\n也明白其中滋味\n付出的从来不会等于收回\n我却还在等待着谁能出现\n伤伤伤伤了几回\n也曾经为爱憔悴\n爱情里好人总比坏人狼狈\n我却还是学不会狠心对谁\n男人男人多希望你是好人\n多希望用你的真让我不必再心疼\n女人女人我答应做个好人\n我答应用我一生来换你的快乐一生",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (男人女人 ~ 男人女人)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

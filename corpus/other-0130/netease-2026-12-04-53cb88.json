@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0130",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=1877751247",
+  "retrieved_at": "2026-12-04T15:06:25+00:00",
+  "sha256": "53cb88d9a843cd57ce308a48018e149d3348392fe5b93f4a9cf6345ad307c75b",
+  "page_title": "男人女人",
+  "candidate_title": "男人女人",
+  "candidate_singer": "郭炳坚",
+  "query": "男人女人 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (男人女人 ~ 男人女人)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

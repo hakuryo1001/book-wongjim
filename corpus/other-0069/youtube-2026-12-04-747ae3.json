@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0069",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=ZoKW9dJ0GzI",
+  "retrieved_at": "2026-12-04T15:11:33+00:00",
+  "sha256": "f4afaeb9d14dcb946a7deaeccae0b8de427144958cbbb6c95d6d3a105f2844d6",
+  "page_title": "[TV•POP] 愛的音訊•新界區兒童合唱團",
+  "candidate_title": "[TV•POP] 愛的音訊•新界區兒童合唱團",
+  "candidate_singer": "",
+  "query": "愛的音訊 黃霑",
+  "text": "\"TV•POP\"系列為您送上昔日電視台播放過的各類音樂和流行曲。\n片段輯錄自TVB綜藝節目《歡樂今宵》(1991.08.14)\n演出:新界區兒童合唱團/曾 江/朱慧珊\n貝多芬的第九交響曲《快樂頌》是香港中、小學生的音樂課必唱歌曲，其信息正面，帶有歡樂的氣氛，非常適宜合唱團演出。\n《愛的音訊》(1981)\n原唱:關正傑\n曲:Ludwig van Beethoven\n詞:黃 霑\n唱:新界區兒童合唱團",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 ([TV•POP] 愛的音訊•新界區兒童合唱團 ~ 愛的音訊)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "T Lai"
+}

@@ -3,14 +3,180 @@
     "title": "大丈夫 (Movie edit)",
     "url": "https://music.163.com/song?id=1378492147",
     "singer": "RADWIMPS",
-    "description_looks_like_lyrics": false,
-    "fingerprint": "16334d4ac398de3e65a3f9ea457335a4204ae9a5eef084741f98e389fb5fb030"
+    "fingerprint": "c24aa1c52c2ec8c3a332af9cc3d56bafc88831d04b9d7636840f7751e8ee6c92"
+  },
+  {
+    "title": "大丈夫",
+    "url": "https://music.163.com/song?id=428203967",
+    "singer": "wacci",
+    "fingerprint": "bfdb3d41d0c98ac87c4280facf50b9e8753d00db8875b5e60b513992de6ba39a"
+  },
+  {
+    "title": "大丈夫 (Live)",
+    "url": "https://music.163.com/song?id=2758218656",
+    "singer": "张峻豪SHUN",
+    "fingerprint": "4958fba69a17f243687a18edab399b28b7a13e476c208af2326bfc5bfa12a53a"
+  },
+  {
+    "title": "傲气傲笑万重浪",
+    "url": "https://music.163.com/song?id=92608",
+    "singer": "黄霑",
+    "fingerprint": "c2f47d5aa618091219544589c31cba619c4be6869bd9eff209b3ccf3e269c624"
   },
   {
     "title": "大丈夫日记",
     "url": "https://music.163.com/song?id=92416",
     "singer": "王祖贤、周润发、叶蒨文",
-    "description_looks_like_lyrics": true,
-    "fingerprint": "0e8dc3b4f8cdf54ef6ed5d1caa5ad7caab281e38852a141c72622cc950447a47"
+    "fingerprint": "f5ad7135069e5f652e16fe822cebb7837fe07f6d687cda64e54e3af8bc04578c"
+  },
+  {
+    "title": "大丈夫",
+    "url": "https://music.163.com/song?id=1841736544",
+    "singer": "たかやん",
+    "fingerprint": "8f7af62265e62aa6c42677405ed6ea8478fbcc85b108410380c4b15439ea9174"
+  },
+  {
+    "title": "大丈夫",
+    "url": "https://music.163.com/song?id=1400243461",
+    "singer": "RADWIMPS",
+    "fingerprint": "88a6fdd2e5eae6de532957e661a91a88f0c2fb271176c01866c43401987e6c7d"
+  },
+  {
+    "title": "大丈夫日记",
+    "url": "https://music.163.com/song?id=92643",
+    "singer": "黄霑",
+    "fingerprint": "5f29fc8d96a03a2c147643443cc28b8fa69138a883fdee74f37656b3de686829"
+  },
+  {
+    "title": "流水浮灯",
+    "url": "https://music.163.com/song?id=92630",
+    "singer": "黄霑",
+    "fingerprint": "f4c4a71894b7174686af5468b007bdaef368d193e8d8c9621eb558e41f27694e"
+  },
+  {
+    "title": "英姿飒爽犹酣战",
+    "url": "https://music.163.com/song?id=92606",
+    "singer": "黄霑",
+    "fingerprint": "755d894aa9f6ff88ea252a624251c47685952373eff5fb71a58bff9ecef531ce"
+  },
+  {
+    "title": "大丈夫",
+    "url": "https://music.163.com/song?id=551340803",
+    "singer": "Supper Moment",
+    "fingerprint": "1aecfd884c1ef4784c0003a9953bd3b9346cee9fb190db6372bbd725d0e757f2"
+  },
+  {
+    "title": "思情",
+    "url": "https://music.163.com/song?id=92625",
+    "singer": "黄霑",
+    "fingerprint": "d85ca560bcd3b500013a3c7ae3000e05155c9d91c4e055499b6e7d36fc61f05a"
+  },
+  {
+    "title": "佛光初现",
+    "url": "https://music.163.com/song?id=31721578",
+    "singer": "黄霑",
+    "fingerprint": "b07b1f11c1b7c1160c69f81be12f7b95a20b3052886c9fd38f6839d406988ea0"
+  },
+  {
+    "title": "索命梵音",
+    "url": "https://music.163.com/song?id=31721558",
+    "singer": "黄霑",
+    "fingerprint": "839452767daec6228867d570c554be2f5bef1f406d10b87eebe644d7d23fab79"
+  },
+  {
+    "title": "大丈夫 (Play World Tour Live)",
+    "url": "https://music.163.com/song?id=533774085",
+    "singer": "蔡依林",
+    "fingerprint": "070df40107d53e8a9703b281488eb67ae978e0d9ef79e4483b9ee3addd173c6b"
+  },
+  {
+    "title": "道(粤语版)",
+    "url": "https://music.163.com/song?id=31721538",
+    "singer": "黄霑",
+    "fingerprint": "a7b315aa08917a68a64892b7a35946584d01057f9881395edf4e77d36a1a0db7"
+  },
+  {
+    "title": "十里平湖(电影版)",
+    "url": "https://music.163.com/song?id=31721568",
+    "singer": "黄霑",
+    "fingerprint": "3b432bf9e2e15ccbeee1de80b2df2149245efc406141e153e9765ad13d1f54c6"
+  },
+  {
+    "title": "道(国语版)",
+    "url": "https://music.163.com/song?id=31721535",
+    "singer": "黄霑",
+    "fingerprint": "14f5e0c3413e044b4ce79d2be29344232615c5dc0ee3f2de69d8d0dd9316c2a6"
+  },
+  {
+    "title": "此恨绵绵",
+    "url": "https://music.163.com/song?id=92638",
+    "singer": "黄霑",
+    "fingerprint": "e3ab8c6afef9a38b719f65191daa9868237af7b4ae2d53589b7055cae8d785eb"
+  },
+  {
+    "title": "倩",
+    "url": "https://music.163.com/song?id=31721531",
+    "singer": "黄霑",
+    "fingerprint": "22d39bb9282074a0103ea0040a4fecfeb5f886197a4c3c3c6ca84be3177e8263"
+  },
+  {
+    "title": "大丈夫",
+    "url": "https://music.163.com/song?id=27904153",
+    "singer": "宋雪莱",
+    "fingerprint": "02730b6f69e7a3265b073b121b61226cdd6c6821f951bfeb3ab26f6c43ae293a"
+  },
+  {
+    "title": "大丈夫",
+    "url": "https://music.163.com/song?id=178869",
+    "singer": "叶振棠",
+    "fingerprint": "db294527067ca78b2ce30c9ac863b8ca847dda1752d99a4f854cf6d2c742a6dd"
+  },
+  {
+    "title": "初遇",
+    "url": "https://music.163.com/song?id=92629",
+    "singer": "黄霑",
+    "fingerprint": "0b8cc1347953cd270abdbd6bec7e8252e1965f27141704e8fd1dac8ee1ca2c34"
+  },
+  {
+    "title": "十里平湖霜满天",
+    "url": "https://music.163.com/song?id=31721545",
+    "singer": "黄霑",
+    "fingerprint": "45af5bf2deec0a1041b3064ee09f0cbe19d9d516f596aa6b6eaae3701d1f1e4c"
+  },
+  {
+    "title": "雨夜.兰若寺",
+    "url": "https://music.163.com/song?id=31721584",
+    "singer": "黄霑",
+    "fingerprint": "b05352ec72113b98b70d47a76b4b44b6aa6f39f198017babab9553168e6f5a3e"
+  },
+  {
+    "title": "大丈夫",
+    "url": "https://music.163.com/song?id=2026481735",
+    "singer": "マルシィ",
+    "fingerprint": "81433f7e0ce767a7d53e15943f7901c69c5ff9c71c58d0c50f5fb3761d4fac01"
+  },
+  {
+    "title": "大丈夫",
+    "url": "https://music.163.com/song?id=2105226598",
+    "singer": "张家辉、陈伟霆",
+    "fingerprint": "d0eeb2d717f1c794d2bff9cfae9291db54f6ca5774c614b17cf94b69520c77f1"
+  },
+  {
+    "title": "识情",
+    "url": "https://music.163.com/song?id=92633",
+    "singer": "黄霑",
+    "fingerprint": "d550ea3fb9f70a549319196b34b5498974808e30f93d9a848bab1d16191f0c1d"
+  },
+  {
+    "title": "大丈夫",
+    "url": "https://music.163.com/song?id=3357255905",
+    "singer": "康熙、艾洛樱Aluvin",
+    "fingerprint": "0446ce231f3cea524260cda0aee8255b3729e93ffd4f5c4b773ea5817bf0e853"
+  },
+  {
+    "title": "大丈夫",
+    "url": "https://music.163.com/song?id=2046762866",
+    "singer": "小春Kenzy",
+    "fingerprint": "871d9fb6f8a940171d9cf6a498494d4b2d4bf28d9c8bbf220c46f4ebb64ff140"
   }
 ]

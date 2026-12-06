@@ -1,0 +1,23 @@
+{
+  "song_id": "film-0147",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=358976",
+  "retrieved_at": "2026-12-04T15:06:06+00:00",
+  "sha256": "8d318f5d63c32800fa9a0d27f66c9f5c77fc3a6b0ec4f005d7ce91378c7754fd",
+  "page_title": "梁祝",
+  "candidate_title": "梁祝",
+  "candidate_singer": "黑鸭子",
+  "query": "梁祝 黃霑",
+  "text": "碧草青青花盛开\n彩蝶双双久徘徊\n千古传颂生生爱\n山伯永恋祝英台\n同窗共读整三载\n促膝并肩两无猜\n十八相送情切切\n谁知一别在楼台\n楼台一别恨如海\n泪染双翅身化彩蝶\n翩翩花丛来\n历尽磨难真情在\n天长地久不分开",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (梁祝 ~ 梁祝)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

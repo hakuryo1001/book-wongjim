@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0173",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=oMjTZmDQpVM",
+  "retrieved_at": "2026-12-04T15:12:48+00:00",
+  "sha256": "7ab478fbc219a14b9c68f54e821f9d228a8e7625207d2a43ecf94d0e16a22f4f",
+  "page_title": "《遲來的愛》粵語版︳少薇",
+  "candidate_title": "《遲來的愛》粵語版︳少薇",
+  "candidate_singer": "",
+  "query": "遲來的愛 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: 茶餘飯後.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (《遲來的愛》粵語版︳少薇 ~ 遲來的愛)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "茶餘飯後"
+}

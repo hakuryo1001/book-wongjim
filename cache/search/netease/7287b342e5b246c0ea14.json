@@ -3,14 +3,180 @@
     "title": "霓裳羽衣",
     "url": "https://music.163.com/song?id=2618321815",
     "singer": "陈默之",
-    "description_looks_like_lyrics": true,
-    "fingerprint": "fe64736e77dc44dcc5fa8d2dd376848248c3b2039d17504ebebe3159412aee46"
+    "fingerprint": "8d78f2e604699fd52e4bbc03c8bad46877c089c69715e5270612abf6cb80382a"
   },
   {
     "title": "霓裳羽衣",
     "url": "https://music.163.com/song?id=27580602",
     "singer": "张军",
-    "description_looks_like_lyrics": false,
-    "fingerprint": "26c0f8bba716227d8f6523b63f4aad663ef71241c431a22be9335c8acc331c1d"
+    "fingerprint": "97bd689d930a5fccc1cb32f04cf678a3d9389bab52b4b3353a4b9583a89794e9"
+  },
+  {
+    "title": "傲气傲笑万重浪",
+    "url": "https://music.163.com/song?id=92608",
+    "singer": "黄霑",
+    "fingerprint": "c2f47d5aa618091219544589c31cba619c4be6869bd9eff209b3ccf3e269c624"
+  },
+  {
+    "title": "流水浮灯",
+    "url": "https://music.163.com/song?id=92630",
+    "singer": "黄霑",
+    "fingerprint": "f4c4a71894b7174686af5468b007bdaef368d193e8d8c9621eb558e41f27694e"
+  },
+  {
+    "title": "英姿飒爽犹酣战",
+    "url": "https://music.163.com/song?id=92606",
+    "singer": "黄霑",
+    "fingerprint": "755d894aa9f6ff88ea252a624251c47685952373eff5fb71a58bff9ecef531ce"
+  },
+  {
+    "title": "思情",
+    "url": "https://music.163.com/song?id=92625",
+    "singer": "黄霑",
+    "fingerprint": "d85ca560bcd3b500013a3c7ae3000e05155c9d91c4e055499b6e7d36fc61f05a"
+  },
+  {
+    "title": "佛光初现",
+    "url": "https://music.163.com/song?id=31721578",
+    "singer": "黄霑",
+    "fingerprint": "b07b1f11c1b7c1160c69f81be12f7b95a20b3052886c9fd38f6839d406988ea0"
+  },
+  {
+    "title": "索命梵音",
+    "url": "https://music.163.com/song?id=31721558",
+    "singer": "黄霑",
+    "fingerprint": "839452767daec6228867d570c554be2f5bef1f406d10b87eebe644d7d23fab79"
+  },
+  {
+    "title": "道(粤语版)",
+    "url": "https://music.163.com/song?id=31721538",
+    "singer": "黄霑",
+    "fingerprint": "a7b315aa08917a68a64892b7a35946584d01057f9881395edf4e77d36a1a0db7"
+  },
+  {
+    "title": "十里平湖(电影版)",
+    "url": "https://music.163.com/song?id=31721568",
+    "singer": "黄霑",
+    "fingerprint": "3b432bf9e2e15ccbeee1de80b2df2149245efc406141e153e9765ad13d1f54c6"
+  },
+  {
+    "title": "道(国语版)",
+    "url": "https://music.163.com/song?id=31721535",
+    "singer": "黄霑",
+    "fingerprint": "14f5e0c3413e044b4ce79d2be29344232615c5dc0ee3f2de69d8d0dd9316c2a6"
+  },
+  {
+    "title": "此恨绵绵",
+    "url": "https://music.163.com/song?id=92638",
+    "singer": "黄霑",
+    "fingerprint": "e3ab8c6afef9a38b719f65191daa9868237af7b4ae2d53589b7055cae8d785eb"
+  },
+  {
+    "title": "倩",
+    "url": "https://music.163.com/song?id=31721531",
+    "singer": "黄霑",
+    "fingerprint": "22d39bb9282074a0103ea0040a4fecfeb5f886197a4c3c3c6ca84be3177e8263"
+  },
+  {
+    "title": "霓裳羽衣",
+    "url": "https://music.163.com/song?id=5252658",
+    "singer": "常静、瑞鸣音乐",
+    "fingerprint": "ca63e6ab41d335f4cc9940054cc6a6523b4eb8a2db0d96d5f73392f1193c964b"
+  },
+  {
+    "title": "初遇",
+    "url": "https://music.163.com/song?id=92629",
+    "singer": "黄霑",
+    "fingerprint": "0b8cc1347953cd270abdbd6bec7e8252e1965f27141704e8fd1dac8ee1ca2c34"
+  },
+  {
+    "title": "十里平湖霜满天",
+    "url": "https://music.163.com/song?id=31721545",
+    "singer": "黄霑",
+    "fingerprint": "45af5bf2deec0a1041b3064ee09f0cbe19d9d516f596aa6b6eaae3701d1f1e4c"
+  },
+  {
+    "title": "雨夜.兰若寺",
+    "url": "https://music.163.com/song?id=31721584",
+    "singer": "黄霑",
+    "fingerprint": "b05352ec72113b98b70d47a76b4b44b6aa6f39f198017babab9553168e6f5a3e"
+  },
+  {
+    "title": "识情",
+    "url": "https://music.163.com/song?id=92633",
+    "singer": "黄霑",
+    "fingerprint": "d550ea3fb9f70a549319196b34b5498974808e30f93d9a848bab1d16191f0c1d"
+  },
+  {
+    "title": "十里平湖(插曲)",
+    "url": "https://music.163.com/song?id=31721557",
+    "singer": "黄霑",
+    "fingerprint": "ad203e5479ab7ff297b05d159ae17829c359ebff4a51f3b72bedea01a6cc50c5"
+  },
+  {
+    "title": "抓一个温馨晚上(插曲)",
+    "url": "https://music.163.com/song?id=31721563",
+    "singer": "黄霑",
+    "fingerprint": "ad0e5e74c79466e066f118882ce204899fe09fde032d5af1f7635c20da0582c8"
+  },
+  {
+    "title": "迷",
+    "url": "https://music.163.com/song?id=31721580",
+    "singer": "黄霑",
+    "fingerprint": "4845d6231b5f772bdcf949e9cdd833d267a06bbe7d9f7ded618d4ef6e0379b95"
+  },
+  {
+    "title": "霓裳羽衣（合唱版）",
+    "url": "https://music.163.com/song?id=2618328262",
+    "singer": "苏星婕、陈默之",
+    "fingerprint": "c637610f888ecda9c120ca7f2411536a07cbbf14be3664f3eb86f3146dbc3732"
+  },
+  {
+    "title": "劫后余生",
+    "url": "https://music.163.com/song?id=31721572",
+    "singer": "黄霑",
+    "fingerprint": "5ca2c8653c1791b60443033c97d5902831b8fa04ecb86e07640932af2c313d94"
+  },
+  {
+    "title": "卷轴",
+    "url": "https://music.163.com/song?id=31721552",
+    "singer": "黄霑",
+    "fingerprint": "694b6c529c2871661562135a7a40cdb786e0ff4414afa8b1a9727fc3a1f966ec"
+  },
+  {
+    "title": "霓裳羽衣",
+    "url": "https://music.163.com/song?id=2122242596",
+    "singer": "叶健",
+    "fingerprint": "09ded884e21ffc7005e62fb49df8a944e2865dab8508cb8e1b48d20b05d72fd0"
+  },
+  {
+    "title": "霓裳羽衣",
+    "url": "https://music.163.com/song?id=546542030",
+    "singer": "Sand",
+    "fingerprint": "2a893fb539a372d0e1b167922b4e315e17e93c9c077ae988fa51762a63afbeff"
+  },
+  {
+    "title": "霓裳羽衣",
+    "url": "https://music.163.com/song?id=1870509698",
+    "singer": "上海老城隍庙乐队（苏祖杨、张银泉、马恒意、徐中仪、周有德）",
+    "fingerprint": "f6abd63cd0702a5783dd071bc6bdd797ebdc799b1a1f40cc8450d7c8d91bd4d2"
+  },
+  {
+    "title": "霓裳羽衣 (古筝)",
+    "url": "https://music.163.com/song?id=2099580007",
+    "singer": "养生音乐盒",
+    "fingerprint": "d184cd91412bf2dbd11cb739487505a5b30fe42a7c25e0d5209a1b1cb6b9087a"
+  },
+  {
+    "title": "霓裳羽衣",
+    "url": "https://music.163.com/song?id=1938610243",
+    "singer": "安然鹿",
+    "fingerprint": "67ae767eda5e9fcd24445a0cafc8746fb9adb9f8939d5c021e93a01c6d9a1a95"
+  },
+  {
+    "title": "霓裳羽衣（霓裳曲）",
+    "url": "https://music.163.com/song?id=2657792957",
+    "singer": "上海老城隍庙乐队、张银泉、马恒意、徐中仪、周有德",
+    "fingerprint": "7b53830e1e0d001c3177e1aa73b2b9370bb427243af1ed9ac7a77231845c1ec0"
   }
 ]

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0115",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=aeuYe_xm3xI",
+  "retrieved_at": "2026-12-04T14:57:28+00:00",
+  "sha256": "4c2d7ef639a6f328fde1f9cbf84acc9f268df1795a22d1622a4b40dda274aac5",
+  "page_title": "[TV•POP] 今天開心笑/鮮花滿月樓/上海灘/世間始終你好•蔡楓華/鮑翠薇/張德蘭/葉麗儀/李龍基",
+  "candidate_title": "[TV•POP] 今天開心笑/鮮花滿月樓/上海灘/世間始終你好•蔡楓華/鮑翠薇/張德蘭/葉麗儀/李龍基",
+  "candidate_singer": "",
+  "query": "今天開心笑 黃霑",
+  "text": "\"TV•POP\"系列為您送上昔日電視台播放過的各類音樂和流行曲。\n片段輯錄自TVB綜藝節目《歡樂今宵》(1984.09.18)\n演出:蔡楓華/鮑翠薇/張德蘭/葉麗儀/李龍基/何守信/鄭裕玲\n《歡樂今宵》之「翡翠金曲展光輝」開場一幕，由眾歌星輪流演繹經典劇集金曲，讓觀眾大飽耳福。\n《今天開心笑》(1984)\n原唱:鮑翠薇\n曲:顧嘉煇\n詞:黃 霑\n唱:蔡楓華\n《鮮花滿月樓》(1978)\n原唱:張德蘭\n曲:顧嘉煇\n詞:盧國沾\n唱:鮑翠薇\n《上海灘》(1980)\n原唱:葉麗儀\n曲:顧嘉煇\n詞:黃 霑\n唱:張德蘭\n《世間始終你好》(1983)\n原唱:羅 文/甄 妮\n曲:顧嘉煇\n詞:黃 霑\n編:顧嘉煇\n唱:蔡楓華/李龍基/鮑翠薇/張德蘭/葉麗儀",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 ([TV•POP] 今天開心笑/鮮花滿月樓/上海灘/世間始終你好•蔡楓華/鮑翠薇/張德蘭/葉麗儀/李龍基 ~ 今天開心笑)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "T Lai"
+}

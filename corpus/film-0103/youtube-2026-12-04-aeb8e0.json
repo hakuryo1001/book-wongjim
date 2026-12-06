@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0103",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=RU-pNcLW6Ik",
+  "retrieved_at": "2026-12-04T15:09:45+00:00",
+  "sha256": "aeb8e0b5fcb9fdd9624af7c0da983e41e2c218062b89c33b401285a87bbfa813",
+  "page_title": "1990 倩女幽魂II人間道插曲   十里平湖 A Chinese Ghost Story OST   The Poetry",
+  "candidate_title": "1990 倩女幽魂II人間道插曲   十里平湖 A Chinese Ghost Story OST   The Poetry",
+  "candidate_singer": "",
+  "query": "十里平湖 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: 吾爱分享.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (1990 倩女幽魂II人間道插曲 十里平湖 A Chinese Ghost Story OST The Poetry ~ 十里平湖)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "吾爱分享"
+}

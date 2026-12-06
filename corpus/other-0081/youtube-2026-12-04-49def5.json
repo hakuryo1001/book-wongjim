@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0081",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=XCGkfRYtGUA",
+  "retrieved_at": "2026-12-04T15:11:36+00:00",
+  "sha256": "37a03143ada1f9d0d65884e0c0d0287bd435e7fb36a5779ec02c3e31fc030798",
+  "page_title": "明明是同一首歌，为什么“粤语版”比“国语版”好听，到底差哪了",
+  "candidate_title": "明明是同一首歌，为什么“粤语版”比“国语版”好听，到底差哪了",
+  "candidate_singer": "",
+  "query": "明明是 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (明明是同一首歌，为什么“粤语版”比“国语版”好听，到底差哪了 ~ 明明是)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "聆听X-音乐工作室"
+}

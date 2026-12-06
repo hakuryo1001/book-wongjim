@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0073",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=toiQmicKYxE",
+  "retrieved_at": "2026-12-04T15:11:29+00:00",
+  "sha256": "b99cc1b43c489a349b76778b6ea61fb795ebbd5f45c1207a89b4d819ed3b9f35",
+  "page_title": "葉德嫻 - 美夢 (Official Lyric Video 官方歌詞版)",
+  "candidate_title": "葉德嫻 - 美夢 (Official Lyric Video 官方歌詞版)",
+  "candidate_singer": "",
+  "query": "美夢 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: 永恒唱片 Wing Hang Record.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (葉德嫻 - 美夢 (Official Lyric Video 官方歌詞版) ~ 美夢)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "永恒唱片 Wing Hang Record"
+}

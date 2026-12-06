@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0107",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=9dB_pKG2Yvc",
+  "retrieved_at": "2026-12-04T14:54:47+00:00",
+  "sha256": "6546142bec27858a681d3b499ff3cc7d5935105519cc9240d893e661cbdadc9d",
+  "page_title": "羅文vs甄妮【世間始終你好 1983】(歌詞MV)(HD)(作曲：顧嘉煇)(填詞：黃霑)無綫《射鵰英雄傳之華山論劍》主題曲",
+  "candidate_title": "羅文vs甄妮【世間始終你好 1983】(歌詞MV)(HD)(作曲：顧嘉煇)(填詞：黃霑)無綫《射鵰英雄傳之華山論劍》主題曲",
+  "candidate_singer": "",
+  "query": "世間始終你好 黃霑",
+  "text": "\"1983射鵰英雄傳之華山論劍\"主題曲\n演唱：羅文/甄妮\n作曲：顧嘉煇\n填詞：黃霑\n編曲：顧嘉煇",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (羅文vs甄妮【世間始終你好 1983】(歌詞MV)(HD)(作曲：顧嘉煇)(填詞：黃霑)無綫《射鵰英雄傳之華山論劍》主題曲 ~ 世間始終你好)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "沿途有你 2"
+}

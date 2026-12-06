@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0023",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=zBmNVm2Uu4M",
+  "retrieved_at": "2026-12-04T15:08:07+00:00",
+  "sha256": "ed7e64bf1cd232b533ce0a9c99c6dd69f27245ead37681f6be81f6cf6cc9d3d1",
+  "page_title": "投向青山綠水（華娃，劉韻，麥韻）",
+  "candidate_title": "投向青山綠水（華娃，劉韻，麥韻）",
+  "candidate_singer": "",
+  "query": "投向青山綠水 黃霑",
+  "text": "曲：黃霑　　詞：黃霑　　原唱：華娃，劉韻，麥韻\n電影＂大家樂＂插曲\n同去　環抱青山綠水\n讓天地的清新　洗我俗軀\n迎接　原野新鮮氣息\n讓天地的清風　吹進懷裏\n拋開心裡千萬苦悶\n衝往深山去\n捨棄心裏種種抑鬱\n向住夕陽追\n沉醉　明媚自然樂趣\n讓天地的呼吸　撫慰情緒\n啦‧‧‧　啦‧‧‧‧\n啦‧‧‧　啦‧‧‧‧\n帶著心內美麗歌聲\n飛往山中翠\n帶著心裡各樣美夢\n向住快樂追\n投向　原野青山綠水\n讓天地的清新　湧進懷裡",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (投向青山綠水 ~ 投向青山綠水)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Man GuitarSong"
+}

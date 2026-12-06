@@ -1,0 +1,23 @@
+{
+  "song_id": "film-0007",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=2746907116",
+  "retrieved_at": "2026-12-04T15:05:49+00:00",
+  "sha256": "a997f7e491e7e67d977e935f286520d6b60f3c7d630df698721498bec0c0ce53",
+  "page_title": "Rules To Be A Man",
+  "candidate_title": "Rules To Be A Man",
+  "candidate_singer": "艾瑞欧ERIOE",
+  "query": "To Be a Man 黃霑",
+  "text": "作词 : 艾瑞欧ERIOE\n作曲 : 艾瑞欧ERIOE\n出品 : 网易电波\nA man could laugh, but a man couldn’t laugh behind.\nA man could fight, but a man could never cry.\nA man could die, but a man could never lie.\nThey said that’s the rules to be a man.\n’Cause I’ve lied to my mother, said I aint took the cigarette.\nAnd I’ve cried in my bed all night when she said dad’s dead.\nGuess that I’m not qualified to be a man.\nBut this road is too hard to comprehend.\nto be a man.\nto be a man.\nto be a man.\nA man could be ugly, but a man couldn’t be ugly inside.\nA man could be poor, but never let his spirit bend.\nA man could love, but a man should only love his fam.\nThat’s the rules I followed to be a man.\nBut I’ve seen too much — a man beats his wife and spits out rude.\nI’ve seen too much — they spend their parents’ bloods with an attitude.\nOf course, not every male deserves to be named as“man.”\nSurely, this road is difficult for you and me to comprehend.\nto be a man.\n录混 : JinSee/Zee\n母带 : JinSee\n企划 : 温瑞梁/胡磊\n出品人 : Dylan刘勇",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (Rules To Be A Man ~ To Be a Man)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

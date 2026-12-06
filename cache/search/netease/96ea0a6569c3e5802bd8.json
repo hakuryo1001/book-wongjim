@@ -3,14 +3,180 @@
     "title": "梁祝",
     "url": "https://music.163.com/song?id=156650",
     "singer": "吴奇隆",
-    "description_looks_like_lyrics": true,
-    "fingerprint": "9fd98f31e9af0a72b4099737d912e35353bc4f7a0479e8998244f623baef06d1"
+    "fingerprint": "78962a238d9b425c4ef0d747cf88ae782480ed1d7bc489b74e43004b70f5938a"
   },
   {
     "title": "梁祝庙",
     "url": "https://music.163.com/song?id=92510",
     "singer": "陈钢、何占豪",
-    "description_looks_like_lyrics": false,
-    "fingerprint": "8049eb3b830d8a8571fc368742e1af277b63ca684166c7eae66232c490bcff3d"
+    "fingerprint": "b5fe1cc20291b82ae8d7383d08e2b022f749d46edd93926fccd68628f8388519"
+  },
+  {
+    "title": "梁祝",
+    "url": "https://music.163.com/song?id=122672",
+    "singer": "吕思清",
+    "fingerprint": "cc3620bfbbfc393a895b71670209c9ded1e5f29da55d31ad4350c15b5b83546e"
+  },
+  {
+    "title": "梁祝",
+    "url": "https://music.163.com/song?id=419594287",
+    "singer": "中国交响乐团",
+    "fingerprint": "0f3e6d7f90c9f35a9fc97417f459416302b0374a128107eab371baaa161e7a96"
+  },
+  {
+    "title": "梁祝",
+    "url": "https://music.163.com/song?id=5036727",
+    "singer": "Richard Clayderman",
+    "fingerprint": "95404c44669a2d87f4861836aa6096b66e3d6be3dff1461daa1a9891812b069e"
+  },
+  {
+    "title": "梁祝（钢琴曲）",
+    "url": "https://music.163.com/song?id=1443714721",
+    "singer": "顾彬",
+    "fingerprint": "04fe8ccf74b7483403fca23e266b46eacbace76721f7f964ad08975cbd035113"
+  },
+  {
+    "title": "梁祝 (古筝独奏)",
+    "url": "https://music.163.com/song?id=520568284",
+    "singer": "华夏民族乐团",
+    "fingerprint": "a6de12ce221b1a45d3f7cdf7569e51d932ff8fe98a227d69d41be5ee752030fe"
+  },
+  {
+    "title": "傲气傲笑万重浪",
+    "url": "https://music.163.com/song?id=92608",
+    "singer": "黄霑",
+    "fingerprint": "c2f47d5aa618091219544589c31cba619c4be6869bd9eff209b3ccf3e269c624"
+  },
+  {
+    "title": "梁祝",
+    "url": "https://music.163.com/song?id=5275713",
+    "singer": "Richard Clayderman",
+    "fingerprint": "c49501bb27129b2f3947b8bd8456c3002e752a053e76573619a26f4f88e9f470"
+  },
+  {
+    "title": "梁祝",
+    "url": "https://music.163.com/song?id=319522",
+    "singer": "杨采妮",
+    "fingerprint": "3d7d29ad4379153a10b5cbdb2fd83d015eb0efad0eac00f5857af9f955f28fcc"
+  },
+  {
+    "title": "梁祝（钢琴版）",
+    "url": "https://music.163.com/song?id=430787621",
+    "singer": "钱同学",
+    "fingerprint": "a9f1926f007448c91e08398dfdd1c3356df04e46c5d3dd312bf9a9757d7fcfb3"
+  },
+  {
+    "title": "梁祝",
+    "url": "https://music.163.com/song?id=320584",
+    "singer": "俞丽拿",
+    "fingerprint": "2074a0114801443e39a8d1ce3d4b4954f1d9c575bdfe7db9b99870de6e47003d"
+  },
+  {
+    "title": "梁祝",
+    "url": "https://music.163.com/song?id=358976",
+    "singer": "黑鸭子",
+    "fingerprint": "0f271a5e0132d7239c0c3a5d840ee6f3733add6ea75948f4a7cbc506596e27ed"
+  },
+  {
+    "title": "梁祝",
+    "url": "https://music.163.com/song?id=27836996",
+    "singer": "群星",
+    "fingerprint": "8f2792c6b697d7b9765a95e386844e155fd597b742c125af7bb3b2c1eb0399a0"
+  },
+  {
+    "title": "流水浮灯",
+    "url": "https://music.163.com/song?id=92630",
+    "singer": "黄霑",
+    "fingerprint": "f4c4a71894b7174686af5468b007bdaef368d193e8d8c9621eb558e41f27694e"
+  },
+  {
+    "title": "梁祝",
+    "url": "https://music.163.com/song?id=156713",
+    "singer": "吴奇隆",
+    "fingerprint": "1537ac6678562e4a4976ca5b7e8426669e6555517e6e2335124d9265e4764858"
+  },
+  {
+    "title": "梁祝",
+    "url": "https://music.163.com/song?id=332693",
+    "singer": "赵聪、刘兴辰",
+    "fingerprint": "531c283a6af95c5f0a5849379c6a3470223f5d9b60605bfc81923c99b1b0c86c"
+  },
+  {
+    "title": "英姿飒爽犹酣战",
+    "url": "https://music.163.com/song?id=92606",
+    "singer": "黄霑",
+    "fingerprint": "755d894aa9f6ff88ea252a624251c47685952373eff5fb71a58bff9ecef531ce"
+  },
+  {
+    "title": "梁祝",
+    "url": "https://music.163.com/song?id=5272265",
+    "singer": "群星",
+    "fingerprint": "2f015e0f917e9ac7f18c8bffa476fdd4fd495371cab2fef76583f091529cb89b"
+  },
+  {
+    "title": "梁祝",
+    "url": "https://music.163.com/song?id=5264824",
+    "singer": "群星",
+    "fingerprint": "d244355f0db85e69fba05d78edc656c17af174cd6dbeeb4af054da106a1a48c5"
+  },
+  {
+    "title": "梁祝",
+    "url": "https://music.163.com/song?id=92505",
+    "singer": "吴奇隆",
+    "fingerprint": "05a7f42f1f4ceff8f477c2eb3fb96283ea08845c3b805552fc5d6c1f654b67d4"
+  },
+  {
+    "title": "思情",
+    "url": "https://music.163.com/song?id=92625",
+    "singer": "黄霑",
+    "fingerprint": "d85ca560bcd3b500013a3c7ae3000e05155c9d91c4e055499b6e7d36fc61f05a"
+  },
+  {
+    "title": "佛光初现",
+    "url": "https://music.163.com/song?id=31721578",
+    "singer": "黄霑",
+    "fingerprint": "b07b1f11c1b7c1160c69f81be12f7b95a20b3052886c9fd38f6839d406988ea0"
+  },
+  {
+    "title": "索命梵音",
+    "url": "https://music.163.com/song?id=31721558",
+    "singer": "黄霑",
+    "fingerprint": "839452767daec6228867d570c554be2f5bef1f406d10b87eebe644d7d23fab79"
+  },
+  {
+    "title": "道(粤语版)",
+    "url": "https://music.163.com/song?id=31721538",
+    "singer": "黄霑",
+    "fingerprint": "a7b315aa08917a68a64892b7a35946584d01057f9881395edf4e77d36a1a0db7"
+  },
+  {
+    "title": "十里平湖(电影版)",
+    "url": "https://music.163.com/song?id=31721568",
+    "singer": "黄霑",
+    "fingerprint": "3b432bf9e2e15ccbeee1de80b2df2149245efc406141e153e9765ad13d1f54c6"
+  },
+  {
+    "title": "道(国语版)",
+    "url": "https://music.163.com/song?id=31721535",
+    "singer": "黄霑",
+    "fingerprint": "14f5e0c3413e044b4ce79d2be29344232615c5dc0ee3f2de69d8d0dd9316c2a6"
+  },
+  {
+    "title": "梁祝",
+    "url": "https://music.163.com/song?id=5271351",
+    "singer": "群星",
+    "fingerprint": "d0f13d4c23239953ab0577665c75bbdf81c56d872bd98e360db9dc502107c70b"
+  },
+  {
+    "title": "此恨绵绵",
+    "url": "https://music.163.com/song?id=92638",
+    "singer": "黄霑",
+    "fingerprint": "e3ab8c6afef9a38b719f65191daa9868237af7b4ae2d53589b7055cae8d785eb"
+  },
+  {
+    "title": "倩",
+    "url": "https://music.163.com/song?id=31721531",
+    "singer": "黄霑",
+    "fingerprint": "22d39bb9282074a0103ea0040a4fecfeb5f886197a4c3c3c6ca84be3177e8263"
   }
 ]

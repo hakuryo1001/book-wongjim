@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0090",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=yZQYjlAhjH0",
+  "retrieved_at": "2026-12-04T15:11:41+00:00",
+  "sha256": "4deb01f02d999ebfaf5760183854496b576d6415cc8058c9179d4fc738c8f787",
+  "page_title": "譜一首愛的歌 (香港電台廣播劇主題曲)",
+  "candidate_title": "譜一首愛的歌 (香港電台廣播劇主題曲)",
+  "candidate_singer": "",
+  "query": "譜一首愛的歌 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (譜一首愛的歌 ~ 譜一首愛的歌)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Deng Ai Lin - Topic"
+}

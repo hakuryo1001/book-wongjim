@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0120",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=Ww9kZFqKjMw",
+  "retrieved_at": "2026-12-04T15:09:55+00:00",
+  "sha256": "78d84b8342b350b17656ae119fc47fec84451298dc9a73cf7b5382c6b4d505df",
+  "page_title": "林子祥電影金曲 (1)（歌詞字幕按CC）男兒當自強；敢爱敢做；海市蜃樓；長路漫漫伴你闖",
+  "candidate_title": "林子祥電影金曲 (1)（歌詞字幕按CC）男兒當自強；敢爱敢做；海市蜃樓；長路漫漫伴你闖",
+  "candidate_singer": "",
+  "query": "長路漫漫伴你闖 黃霑",
+  "text": "喜歡歌曲的感謝您點贊，訂閲 :)\nhttps://www.youtube.com/channel/UCF2ipb6UIRpKVOHaruBBLpg\n01 男兒當自強【00:00】作詞: 黃霑   作曲: 黃霑（改編自古曲'將軍令'）編曲：鮑比達（電影《黃飛鴻之男兒當自強》主題曲）\n02 敢爱敢做【04:17】作詞：潘偉源 作曲：Hammond/Warren（電影《神奇兩女俠》主題曲）\n03 海市蜃樓【09:16】作詞：鄭國江 作曲：林子祥 編曲：鮑比達（電影《我愛夜來香》主題曲）\n04 長路漫漫伴你闖【12:49】作詞：黃霑   作曲：顧家輝 (電影《武狀元蘇乞兒》主題曲)      編曲：顧家輝",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (林子祥電影金曲 (1)（歌詞字幕按CC）男兒當自強；敢爱敢做；海市蜃樓；長路漫漫伴你闖 ~ 長路漫漫伴你闖)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "真愛音樂Music-Love-Peace-Joy"
+}

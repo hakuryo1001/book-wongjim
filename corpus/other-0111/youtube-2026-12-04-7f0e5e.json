@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0111",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=dLXcz7AWctU",
+  "retrieved_at": "2026-12-04T15:11:52+00:00",
+  "sha256": "6a978752be894f713db7a4b1937a5cb0b1e4b3e8e27fc14dc3174e63331bb3f1",
+  "page_title": "退色的彩照",
+  "candidate_title": "退色的彩照",
+  "candidate_singer": "",
+  "query": "退色的彩照 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (退色的彩照 ~ 退色的彩照)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Deanie Ip - Topic"
+}

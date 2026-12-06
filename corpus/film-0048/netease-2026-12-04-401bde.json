@@ -1,0 +1,23 @@
+{
+  "song_id": "film-0048",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=3338603132",
+  "retrieved_at": "2026-12-04T15:05:53+00:00",
+  "sha256": "401bde9c3c765250c0f8bf5ec29dd0f5e24d362c4bf39c6d5fb5b22c5eee7e46",
+  "page_title": "福星高照",
+  "candidate_title": "福星高照",
+  "candidate_singer": "谢采妘",
+  "query": "福星高照 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (福星高照 ~ 福星高照)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

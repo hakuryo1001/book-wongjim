@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0026",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=DRsBk57cq8k",
+  "retrieved_at": "2026-12-04T15:08:22+00:00",
+  "sha256": "5b01b4f2b14e7d6409ed1ae0b06a11f0067b7376dc968a78aa4d786f0af3f0fb",
+  "page_title": "韋綺珊丨點解手牽手丨有FOLK氣非一般民歌演唱會",
+  "candidate_title": "韋綺珊丨點解手牽手丨有FOLK氣非一般民歌演唱會",
+  "candidate_singer": "",
+  "query": "點解手牽手 黃霑",
+  "text": "點解手牽手\n曲/詞︰黃霑　唱︰韋綺珊\n點解手牽手　令我心中樂悠悠\n難道大家手相牽　就會牽開心裡憂\n點解手牽手　令我心中樂悠悠\n唯望你的一雙手　在我手中輕輕滲透\n今天開始我與你　開始手牽手\n但願日後也與你　共對相歡開笑口\n雙雙手牽手　令我心中再無愁\n唯望你的一雙手　為我解開心裡扣\n為你解開心裡扣",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (韋綺珊丨點解手牽手丨有FOLK氣非一般民歌演唱會 ~ 點解手牽手)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "環星音樂 / 環星娛樂 WSM Music HK"
+}

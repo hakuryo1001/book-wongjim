@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0044",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=SZSs0_SbV-Q",
+  "retrieved_at": "2026-12-04T15:08:48+00:00",
+  "sha256": "dc176da244e886098f52221dafde1c1de48748b69f255c9496f04cbc1336e680",
+  "page_title": "雷安娜 舊夢不須記",
+  "candidate_title": "雷安娜 舊夢不須記",
+  "candidate_singer": "",
+  "query": "舊夢不須記 黃霑",
+  "text": "旧梦不须记\n作词：黄霑\n作曲：黄霑\n演唱：雷安娜\n旧梦不须记　逝去种种昨日经已死\n从前人渺　随梦境失掉　莫忆风里泪流怨别离\n* 旧事也不须记　事过境迁以后不再提起\n从前情爱　何用多等待　万千恩怨让我尽还你\n此后人生漫漫长路　自寻路向天际分飞\n他日与君　倘有未了缘　始终都会海角重遇你\n因此旧梦不须记　亦不必苦与悲\n缘来缘去　前事的喜与泪　在今天里让我尽还你",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (雷安娜 舊夢不須記 ~ 舊夢不須記)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "tomoyo262"
+}

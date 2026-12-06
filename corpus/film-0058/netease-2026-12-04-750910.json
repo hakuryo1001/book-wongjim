@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0058",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=434070238",
+  "retrieved_at": "2026-12-04T15:05:54+00:00",
+  "sha256": "e755a9f66454afd0b94f0dad73823689441adf6c94f5d15aa5f547278f92e176",
+  "page_title": "不夜城",
+  "candidate_title": "不夜城",
+  "candidate_singer": "羽果",
+  "query": "不夜城 黃霑",
+  "text": "作词 : 谢俊\n作曲 : 谢晖\n不夜城-羽果\n词：谢俊\n曲：谢晖\n午夜的喧嚣不见了\n霓虹灯在沉默中睡去\n夜色如水没有彼岸\n我像一只鱼游来游去\n无人的街道在变幻\n夜车就像木马在旋转\n我把这狂野的浪漫\n留在城市的每个窗外\n多想对寂寞说声晚安\n我想要今夜的风作伴\n美丽的夜空为我点亮多么灿烂\n月光下就是我的舞台自由自在\n要把所有不快乐遗忘我会期待\n每个属于我的夜晚\n我想对寂寞说声晚安\n我想要今夜的风作伴\n美丽的夜空为我点亮多么灿烂\n月光下就是我的舞台自由自在\n要把所有不快乐遗忘我会期待\n每个属于我的夜晚\n风吹新月伴\n疏星几点浮云散\n梦睡成了海\n置身天涯海角\n摇曳心茫茫\n化作无垠思绪长\n别笑我痴狂\n我愿今夜未央",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (不夜城 ~ 不夜城)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

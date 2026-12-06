@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0042",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=300201",
+  "retrieved_at": "2026-12-04T15:06:14+00:00",
+  "sha256": "a189b0010bffe9ff8ac7d787eddd0c00b248961eb37038de5be21fd62ac99fd8",
+  "page_title": "我想",
+  "candidate_title": "我想",
+  "candidate_singer": "王菲",
+  "query": "我想 黃霑",
+  "text": "作词 : 林夕\n作曲 : 张亚东\n编曲 : 张亚东\n制作人 : 梁荣骏\n可能是\n但是未成事\n几乎是\n但是未曾是\n原来\n或者\n假使\n暗恋你\n太久\n瞒着自己欢喜\n已足够\n假如是\n亦是自然事\n等于是\n但是若无其事\n其实只差\n亲口说出你\n名字\n然而未必\n讲出我心意\n没有\n意义\n你想\n我讲\n你知\n没有\n意义\n你知\n我想\n我想\n别问我何事\n为你做各样傻事\n是\n是都不必讲你知\n可能是\n并未十成是\n假如是\n亦是极陈年事\n无奈梦中\n即使叫出你\n名字\n期望未必\n跟真相一致\n当然是\n月夜在提示\n感情事\n就像象形文字\n尤其\n若果\n差点\n快将要\n成事\n柔情蜜意的感觉\n又怎么可以\n耐心解释你知\n又不\n歪曲意思\n是\n为你疯癫至此\n是\n是都不可制止\n是\n是都不讲你知\n没有\n意义\n你想\n我讲\n你知\n没有\n意义\n你知\n我想\n我想\n没有\n意义\n你想\n要知\n容易\n没有\n意义\n你知\n我想\n我想",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (我想 ~ 我想)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

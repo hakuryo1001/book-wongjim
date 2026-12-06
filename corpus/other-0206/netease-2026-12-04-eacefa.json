@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0206",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=3382618229",
+  "retrieved_at": "2026-12-04T15:06:32+00:00",
+  "sha256": "84e2dc099192b1ae60521925b456eedc8b9cd7d9df4f1cc77a09026652b4be87",
+  "page_title": "望你(深情版)",
+  "candidate_title": "望你(深情版)",
+  "candidate_singer": "渡川祤",
+  "query": "望你 黃霑",
+  "text": "我多想轻触那天边的晚云\n因为那好似你温婉的眉心\n就算此生不能和你相依\n你仍是我岁月最深的铭记\n静静遥望天边的晚云\n轻轻游荡是你的眉心\n梦里存你留下一份温馨\n我愿跨过千山奔赴归期\n我多想相拥那林间的清风\n因为那如同你脱俗的身形\n就算此生不能和你同行\n我愿化作晨光陪你朝夕行\n静静遥望林间的清风\n缓缓穿行是你的身形\n心底藏下留下淡淡的印记\n我愿走遍南北把你寻觅\n静静遥望林间的清风\n缓缓穿行是你的身形\n心底藏下留下淡淡的印记\n我愿走遍南北把你寻觅\n我愿走遍南北把你寻觅\n把你寻觅",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (望你 ~ 望你)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

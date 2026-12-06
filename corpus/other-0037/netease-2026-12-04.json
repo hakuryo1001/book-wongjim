@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0037",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=528015231",
+  "retrieved_at": "2026-12-04T15:06:12+00:00",
+  "sha256": "58e056f3104b55f65f2cc01e915ecfa605cc0163cf3c888f4edfb65969a3c693",
+  "page_title": "發你個財財",
+  "candidate_title": "發你個財財",
+  "candidate_singer": "陈晓茵",
+  "query": "發你個財財 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (發你個財財 ~ 發你個財財)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

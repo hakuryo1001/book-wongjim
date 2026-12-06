@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0016",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=3CB2gne6eK0",
+  "retrieved_at": "2026-12-04T15:10:35+00:00",
+  "sha256": "d363184dc7d610e26b8d2fe47482bfa2e79022d09fd8955e1854355db9f48ed2",
+  "page_title": "仙杜拉【好彩又到Sunday】(歌詞MV)(1080p)(作曲：Daniel Boone)(填詞：黃霑)(Sandra Lang)原曲：Beautiful Sunday",
+  "candidate_title": "仙杜拉【好彩又到Sunday】(歌詞MV)(1080p)(作曲：Daniel Boone)(填詞：黃霑)(Sandra Lang)原曲：Beautiful Sunday",
+  "candidate_singer": "",
+  "query": "好彩又到Sunday 黃霑",
+  "text": "演唱：仙杜拉(Sandra Lang)\n作曲：Daniel Boone\n填詞：黃霑\n原曲：Beautiful Sunday\n打工嘅報酬係二分四\n辛苦過人重要激氣\n做到我疲 好彩又到Sunday\n我哋一班約埋啊肥佬李\n蝦餃吔完又去睇戲\n做咗六日咁長 一於盡興Sunday\n嘻~嘻~嘻 歡天夾喜地\n大眾喜 喜 喜 喜到極笑楊眉\n個個開 開 開 開心到碌地\n玩到熱情又佻皮 玩到下個星期\n去酒家帶埋支拔蘭地\n雞鮑翅吔完大菜跟尾\n食到肥 歡欣渡過Sunday\n去Night Club跳其Slow四\n一啤啤響舞池洞篤企\n其實絕冇奇 皆因係正Sunday\n當佢死啦 死啦 死啦\n幾何有Sunday\n何況個天 天 天 點會話跌落嚟\n個個玩 玩 玩 玩到碌地\n玩到熱情又佻皮 玩到下個星期\n當佢死啦 死啦 死啦\n幾何有Sunday\n何況個天 天 天 點會話跌落嚟\n個個玩 玩 玩 玩到碌地",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (仙杜拉【好彩又到Sunday】(歌詞MV)(1080p)(作曲：Daniel Boone)(填詞：黃霑)(Sandra Lang)原曲：Beautiful Sunday ~ 好彩又到Sunday)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "沿途有你 2"
+}

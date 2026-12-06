@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0141",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=29758429",
+  "retrieved_at": "2026-12-04T15:06:04+00:00",
+  "sha256": "720263eafafe8d512106c7b25526d421c4553b9cd954aec9a83ea25b7eb5d122",
+  "page_title": "青春心(国)",
+  "candidate_title": "青春心(国)",
+  "candidate_singer": "张学友",
+  "query": "青春心 黃霑",
+  "text": "作词 : 黄霑\n作曲 : 黄霑\n编曲 : 奥金宝\n张学友-青春心\n青春心辽阔领域无限\n没有高山不可攀\n万里路像一个湾\n挑战极限突破界限到无限\n练好自身本领显身手\n闯过一关再一关\n活泼胸襟敲开快乐空间\n自我自豪凭自爱换他灿烂\n青春心任我七海飞翻\n在天空海阔之间\n让美梦到无限\n青春心任我七海飞翻\n在天空海阔之间\n让美梦到无限到无限",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (青春心 ~ 青春心)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

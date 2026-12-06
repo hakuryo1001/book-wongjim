@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0156",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=qoW50SsXCKw",
+  "retrieved_at": "2026-12-04T15:07:26+00:00",
+  "sha256": "6acb5ca8594f26f2b88f308b30b0772292e7952fdd26176464da7fd527364a0e",
+  "page_title": "馬景濤在梅花烙的經典片段 #咆哮帝",
+  "candidate_title": "馬景濤在梅花烙的經典片段 #咆哮帝",
+  "candidate_singer": "",
+  "query": "梅花烙 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: HoHo ManPower.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (馬景濤在梅花烙的經典片段 #咆哮帝 ~ 梅花烙)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "HoHo ManPower"
+}

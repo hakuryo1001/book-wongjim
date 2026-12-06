@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0001",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=wjC-CIAm8yM",
+  "retrieved_at": "2026-12-04T15:07:48+00:00",
+  "sha256": "4b9f5636a1fea20da4005a0fff6f82851c323eceec0821bce6af4c95b965a329",
+  "page_title": "關正傑 - 惜別歌",
+  "candidate_title": "關正傑 - 惜別歌",
+  "candidate_singer": "",
+  "query": "惜別歌 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (關正傑 - 惜別歌 ~ 惜別歌)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

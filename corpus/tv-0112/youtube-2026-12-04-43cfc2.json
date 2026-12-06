@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0112",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=3upnzh9LbNM",
+  "retrieved_at": "2026-12-04T14:56:29+00:00",
+  "sha256": "43cfc2a9890b50dd650e8a1d3b8f13cca407f06c3b41bcabf60a7ba015d89f30",
+  "page_title": "同途萬里人   羅文〈歌手演唱版〉",
+  "candidate_title": "同途萬里人   羅文〈歌手演唱版〉",
+  "candidate_singer": "",
+  "query": "同途萬里人 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: KaraOK4Ever.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (同途萬里人 羅文〈歌手演唱版〉 ~ 同途萬里人)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "KaraOK4Ever"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0136",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=QM0E7Fl48V0",
+  "retrieved_at": "2026-12-04T15:10:13+00:00",
+  "sha256": "33f3790c91369dbc9039cce49080ec4751cf3ecf79e038653ed9dd0625dbf890",
+  "page_title": "青蛇插曲 人生如此（粵語）+ 流光飛舞（國語）",
+  "candidate_title": "青蛇插曲 人生如此（粵語）+ 流光飛舞（國語）",
+  "candidate_singer": "",
+  "query": "人生如此 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (青蛇插曲 人生如此（粵語）+ 流光飛舞（國語） ~ 人生如此)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "hyl wrx"
+}

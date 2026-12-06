@@ -1,9 +1,182 @@
 [
   {
+    "title": "Underdog (Live)",
+    "url": "https://music.163.com/song?id=2720118736",
+    "singer": "万妮达Vinida Weng、严浩翔",
+    "fingerprint": "87e75d46b221cfd938f4962629ca068a52d385ac77d94a16caa8a4108e765d6f"
+  },
+  {
+    "title": "hardcore head to toe （Feat.畸形儿KKK）",
+    "url": "https://music.163.com/song?id=444356622",
+    "singer": "法老",
+    "fingerprint": "32fd389f955d0138a4b0729a79b8ee4cfc5cc1bd85b5aee5ea67c53da4269a60"
+  },
+  {
     "title": "我就是你的卓玛",
     "url": "https://music.163.com/song?id=3449061065",
     "singer": "果粒泡泡",
-    "description_looks_like_lyrics": true,
-    "fingerprint": "6ad824e7fd19fc40424cad50109390aba4954764834895602f0c23cc5a02a2f4"
+    "fingerprint": "7a27931964aa88b130ca7ccd0e6b00eee29eb2293e05a097dd50597dd27c2b0a"
+  },
+  {
+    "title": "我是你的歌手",
+    "url": "https://music.163.com/song?id=1970514900",
+    "singer": "任嘉伦",
+    "fingerprint": "80f2f921b35b093bf3853d95b9d71e45a0a4010d4ad4b0b2c751b1dacbb44bfc"
+  },
+  {
+    "title": "我就是你的卓玛",
+    "url": "https://music.163.com/song?id=3452545404",
+    "singer": "心馨昕",
+    "fingerprint": "6c6159a3d412426036cdce5b8a3b0f631062a60c4162928cd647c1d995c2e6e9"
+  },
+  {
+    "title": "大灰狼和七只小山羊",
+    "url": "https://music.163.com/song?id=1804606313",
+    "singer": "朱妮托尼",
+    "fingerprint": "77ab3c8ca247fb4c923d60e095863c1b563dc99095e1626de1a328f97da2d104"
+  },
+  {
+    "title": "余生都是你",
+    "url": "https://music.163.com/song?id=1930158826",
+    "singer": "黄子韬",
+    "fingerprint": "32f3c90ce3a5abfc20c27c9f1fa833b561955bbcd943a2fa924d49e2ac5b5458"
+  },
+  {
+    "title": "爱我还是他 (live)",
+    "url": "https://music.163.com/song?id=2731836395",
+    "singer": "黄丽玲",
+    "fingerprint": "9181caba19c1a346b9f6ce2f9230d26beb1626798579c8c898b8c9624fbec143"
+  },
+  {
+    "title": "八音盒血案",
+    "url": "https://music.163.com/song?id=3351417918",
+    "singer": "e叫兽、圖毘、kugaa",
+    "fingerprint": "844df778e2fbf36b12508959f9ab0656791f062d59a67d7cbe4fcd0db851d316"
+  },
+  {
+    "title": "爱被思念冲散",
+    "url": "https://music.163.com/song?id=2045092849",
+    "singer": "黄格雷、等一下就回家",
+    "fingerprint": "d3ab96f36202b55afb763ccaf30582611e4ccaaf6f0b08412b94b8c8e15a7435"
+  },
+  {
+    "title": "别再骗我",
+    "url": "https://music.163.com/song?id=1408724714",
+    "singer": "斯外戈",
+    "fingerprint": "5c2110519b463a7c1237ad2eaf01a463e350709995be794000a27b67c5494024"
+  },
+  {
+    "title": "亚洲最强势力",
+    "url": "https://music.163.com/song?id=1846503991",
+    "singer": "幸存者联盟",
+    "fingerprint": "5b9ed4df8ebf739db4f03d86e53b4ae6354fdaaf0fab93cf6240b40d405ae746"
+  },
+  {
+    "title": "我就是你的卓玛",
+    "url": "https://music.163.com/song?id=3449058347",
+    "singer": "恻隐",
+    "fingerprint": "cdc95748cddd5460c90e6201566a28991cfa33d0e5ea28c63dbb3145ac3dccf3"
+  },
+  {
+    "title": "語畢，請再一遍",
+    "url": "https://music.163.com/song?id=2158346662",
+    "singer": "BabyGrape格蕾普、Drogas",
+    "fingerprint": "8b8f0024c9a162c5eb4a19e1f98b2472994f5da355fd3c4eead4ad85e281ab72"
+  },
+  {
+    "title": "我就是你的卓玛",
+    "url": "https://music.163.com/song?id=3449061062",
+    "singer": "夏知秋",
+    "fingerprint": "0291baf750c340f9cf9d08a1ee5937eadca3b69973c00c84ce787c5872440813"
+  },
+  {
+    "title": "僵尸全明星",
+    "url": "https://music.163.com/song?id=32192169",
+    "singer": "萧敬腾",
+    "fingerprint": "5a0e5b208a396678d19df0d1496518ceb6b3968cab113e935cd2fb2fb673da2f"
+  },
+  {
+    "title": "坠入星空",
+    "url": "https://music.163.com/song?id=1820330682",
+    "singer": "季星星、马英伦",
+    "fingerprint": "338c076f00e2fdfc1f3a2613eac4fa1da06451fd0af5975c7030786142981846"
+  },
+  {
+    "title": "臭男人",
+    "url": "https://music.163.com/song?id=5244296",
+    "singer": "黄义达",
+    "fingerprint": "a4790fc0f85a6e025bfaeb11ad567e497d337cb91d741df5c124eb4e944c253c"
+  },
+  {
+    "title": "我就是你的卓玛",
+    "url": "https://music.163.com/song?id=3454290951",
+    "singer": "故事人生",
+    "fingerprint": "9e389c5b1584b043b4273e86ce280478b3fe7a90d8b7dc7576fd4886be0c1022"
+  },
+  {
+    "title": "脑 Brain feat.黄鹤Miah",
+    "url": "https://music.163.com/song?id=2021168468",
+    "singer": "CORSAK胡梦周、黄鹤Miah",
+    "fingerprint": "6119184a0a011dbbf960fdb5213c58683c58ed9aff375dc686f13ee58768eeab"
+  },
+  {
+    "title": "青春舞曲 (Live)",
+    "url": "https://music.163.com/song?id=504646535",
+    "singer": "张震岳、MC HotDog 热狗、艾福杰尼",
+    "fingerprint": "232f7f275d71dd9bdde8aa811fe13db47939c0ccd0840426e52cb3a51c46a747"
+  },
+  {
+    "title": "我不配",
+    "url": "https://music.163.com/song?id=1824223846",
+    "singer": "Nov",
+    "fingerprint": "49da30336f1473486e36939b9ea6e5cead68be1e5b4803f98d7abd593431e02b"
+  },
+  {
+    "title": "复古",
+    "url": "https://music.163.com/song?id=481980567",
+    "singer": "Kc",
+    "fingerprint": "96269d11c97dab237728570b8f12e04adc051fe2dc05bddd530a6cd4c056c86e"
+  },
+  {
+    "title": "陪我一生幸福好不好",
+    "url": "https://music.163.com/song?id=1408225878",
+    "singer": "樊子豪",
+    "fingerprint": "699b0d0bf9604d694699f098e2bd45f1895d80354076b2cffc5c8fb193decb72"
+  },
+  {
+    "title": "耍的潇洒",
+    "url": "https://music.163.com/song?id=543986504",
+    "singer": "谢帝",
+    "fingerprint": "577f33a674c470a801aa4763ccd67e20b5aed5222d8680c8789044ff35150a15"
+  },
+  {
+    "title": "圆周率",
+    "url": "https://music.163.com/song?id=574505876",
+    "singer": "GAI周延",
+    "fingerprint": "0fc2f8194f5d4f2c87857dcb20354dd03b86c6acffa460923cb04a42e07fca59"
+  },
+  {
+    "title": "爆米花",
+    "url": "https://music.163.com/song?id=1959752385",
+    "singer": "朱妮托尼",
+    "fingerprint": "af5a0c71f50888872641916aaf59371cddef8ea88513b5b9f307c113edacde6a"
+  },
+  {
+    "title": "煎蛋",
+    "url": "https://music.163.com/song?id=1335841183",
+    "singer": "万妮达Vinida Weng、Dough-Boy",
+    "fingerprint": "570d92cb2a49fd042410293e220cb956389ef6e4cb89c05a1111aa7f7f6b6319"
+  },
+  {
+    "title": "圆周率",
+    "url": "https://music.163.com/song?id=1316578000",
+    "singer": "GAI周延",
+    "fingerprint": "92f09017a03a5adca1dbffa4786bf7e7534cfbb331de07962c854cab01db8c31"
+  },
+  {
+    "title": "天王星磨牙",
+    "url": "https://music.163.com/song?id=1951203175",
+    "singer": "小老虎、喜辰晨",
+    "fingerprint": "2961bd8876a03497a9d336ad63c7b5203e728e47ae70821de87fae2816ab4f70"
   }
 ]

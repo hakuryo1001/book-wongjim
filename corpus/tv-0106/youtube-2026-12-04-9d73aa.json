@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0106",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=kAZ30G-mGkA",
+  "retrieved_at": "2026-12-04T15:06:03+00:00",
+  "sha256": "9d73aaef927ad4e54cc9a25b0316f7297941f9a8f732f5137524966779549385",
+  "page_title": "射鵰英雄傳 1983 插曲 - 肯去承擔愛 By Yeung2112",
+  "candidate_title": "射鵰英雄傳 1983 插曲 - 肯去承擔愛 By Yeung2112",
+  "candidate_singer": "",
+  "query": "肯去承擔愛 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: yeung2112.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (射鵰英雄傳 1983 插曲 - 肯去承擔愛 By Yeung2112 ~ 肯去承擔愛)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "yeung2112"
+}

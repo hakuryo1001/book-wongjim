@@ -1,22 +1,22 @@
 {
   "song_id": "tv-0121",
   "source": "joox",
-  "kind": "locator",
+  "kind": "text",
   "url": "https://www.joox.com/hk/single/5__uWXdm+Ms0I+EsCkETgQ==",
-  "retrieved_at": "2026-12-04T09:34:00+00:00",
-  "sha256": "325801ce0532da7fe59e23080f52f497ccd90dfae2617ec5803cf1b51aada483",
+  "retrieved_at": "2026-12-04T15:05:57+00:00",
+  "sha256": "126403c51d700d2d98c2498d83a55ac205b197588bd16674198b0834bfd67bf5",
   "page_title": "柔情似水 (Live)",
   "candidate_title": "柔情似水 (Live)",
   "candidate_singer": "黃耀明",
   "query": "柔情似水 黃霑",
-  "text": null,
-  "status_code": null,
-  "note": "JOOX search hit. Lyric text was not stored.",
+  "text": "柔情似水 (Live) 歌詞\n柔情似水 (Live) - 黃耀明 (Anthony Wong)\n作詞：黃霑\n作曲：顧嘉煇\n柔情似水彎彎\n彎彎曲折繞心間\n湧出心底愛癡癡\n湧出幽夢無限\n但是世間千個山\n千山阻我盡情浪漫\n未許心底沁癡癡\n卻迫出我淚無限\n問問情是何物\n這邊心潮傾泛\n那邊卻是羣山阻隔將美夢衝散\n柔情似水彎彎\n彎彎繞你心裏千千山\n可惜千山隔絕癡癡愛\n沁出只有淚無限\n問問情是何物\n這邊心潮傾泛\n那邊卻是羣山阻隔將美夢衝散\n柔情似水彎彎\n彎彎繞你心裏千千山\n可惜千山隔絕癡癡愛\n沁出只有淚無限\n可惜千山隔絕癡癡愛\n沁出只有淚無限",
+  "status_code": 200,
+  "note": "Lyric text stored.",
   "error": "",
   "score": 78.0,
   "reasons": [
     "title 100 (柔情似水 ~ 柔情似水)"
   ],
-  "description_looks_like_lyrics": null,
+  "description_looks_like_lyrics": true,
   "channel": ""
 }

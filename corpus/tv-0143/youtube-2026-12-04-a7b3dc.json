@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0143",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=55fhbidb9EM",
+  "retrieved_at": "2026-12-04T15:02:34+00:00",
+  "sha256": "a7b3dc66bdb3142851331a77d1fac7ce2cd7b035416997312bbccd3c79aed2b3",
+  "page_title": "如果還有明天",
+  "candidate_title": "如果還有明天",
+  "candidate_singer": "",
+  "query": "還有明天 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: 黃耀德.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (如果還有明天 ~ 還有明天)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "黃耀德"
+}

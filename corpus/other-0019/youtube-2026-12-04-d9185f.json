@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0019",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=K2Q8eb2i_Cc",
+  "retrieved_at": "2026-12-04T15:10:45+00:00",
+  "sha256": "db34dc6840a52a53d6cf1107db7c709e53e1a7f398a3d9483589f7225fed3f53",
+  "page_title": "世界真細小 (Live)",
+  "candidate_title": "世界真細小 (Live)",
+  "candidate_singer": "",
+  "query": "世界真細小 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (世界真細小 ~ 世界真細小)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Michael Kwan - Topic"
+}

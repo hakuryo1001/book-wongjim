@@ -1,0 +1,23 @@
+{
+  "song_id": "other-0051",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=117615",
+  "retrieved_at": "2026-12-04T15:06:13+00:00",
+  "sha256": "b11518026a29851fec2c4d2ad23d8ea28e1c7d1227e8e8c4e9fad5c75885681d",
+  "page_title": "美丽的小姑娘",
+  "candidate_title": "美丽的小姑娘",
+  "candidate_singer": "林子祥",
+  "query": "美麗的小姑娘 黃霑",
+  "text": "作词 : BALL, KENNY\n作曲 : Soloviev/Sedoi/Bearb Brexler\n留我一句歌 美丽小姑娘\n留下你欢声笑浪\n在那孤单夜\n慰寂寥解惆怅\n温暖心中我种种寒\n来让我驱黑夜\n更用来消迷惘\n深心中起我新希望\n留我一片心 美丽小姑娘\n长为你痴痴渴望\n在我深心内\n以热情消创伤\n点起心中爱火光芒\n长伴我找欢乐\n两扶持追理想\n一生中都爱小姑娘\n啦啦啦 ...",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 63.0,
+  "reasons": [
+    "title 83 (美丽的小姑娘 ~ 美麗的小姑娘)",
+    "singer match"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

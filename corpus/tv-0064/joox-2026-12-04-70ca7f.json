@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0064",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/lOtlogvRC+0p0ZARSGvQRw==",
+  "retrieved_at": "2026-12-04T15:05:46+00:00",
+  "sha256": "70ca7f8487064664d6602f83c32ee7b43f942098c1f91221522c2a7ee5c28394",
+  "page_title": "男兒志在四方",
+  "candidate_title": "男兒志在四方",
+  "candidate_singer": "虞姬",
+  "query": "男兒志在四方 黃霑",
+  "text": null,
+  "status_code": 200,
+  "note": "Single page fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (男兒志在四方 ~ 男兒志在四方)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

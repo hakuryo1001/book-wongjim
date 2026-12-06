@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0107",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=OgYASOVNsPI",
+  "retrieved_at": "2026-12-04T15:06:18+00:00",
+  "sha256": "236c06b4e35f47a4925c30832dfa6c9fcdd382e4f2265acc5a9612fd933e8cec",
+  "page_title": "顧嘉煇Joseph Koo (1931-2023): 世間始終你好 (射鵰英雄傳之華山論劍)",
+  "candidate_title": "顧嘉煇Joseph Koo (1931-2023): 世間始終你好 (射鵰英雄傳之華山論劍)",
+  "candidate_singer": "",
+  "query": "世間始終你好 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (顧嘉煇Joseph Koo (1931-2023): 世間始終你好 (射鵰英雄傳之華山論劍) ~ 世間始終你好)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "hongkongclassics"
+}

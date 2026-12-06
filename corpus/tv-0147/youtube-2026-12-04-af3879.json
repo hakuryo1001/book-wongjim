@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0147",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=tMeHPNAPJ7U",
+  "retrieved_at": "2026-12-04T15:03:00+00:00",
+  "sha256": "52062eec142e64d1760c439c4916adb6174d594cc2c9dfa7a626c069aa1584bf",
+  "page_title": "[TV•POP] 投入生命•溫兆倫《歡樂今宵》之「武尊少林群英會」1993.08.11",
+  "candidate_title": "[TV•POP] 投入生命•溫兆倫《歡樂今宵》之「武尊少林群英會」1993.08.11",
+  "candidate_singer": "",
+  "query": "投入生命 黃霑",
+  "text": "\"TV•POP\"系列為您送上昔日電視台播放過的各類音樂和流行曲。\n片段輯錄自TVB綜藝節目《歡樂今宵》(1993.08.11)\n演出:黎 姿/潘宗明/汪明荃/吳 剛/梁詠琳\n一班《武尊少林》劇集演員這晚雲集《歡樂今宵》，宣傳下週一（8月16日）推出的新劇，劉家輝、歐瑞偉、廖麗麗、白彪、李桂英等武打演員各具特色，有份客串的中國國家體操運動員李寧更光臨演出趣劇，劇中一對男、女主角溫兆倫和黎姿則分別獻唱《武》劇主題曲和插曲。\n《投入生命》(1993)\n收錄於溫兆倫《投入生命 新歌+精選》專輯\n曲:徐嘉良\n詞:黃 霑\n編:徐嘉良\n監:劉 東\n唱:溫兆倫",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 ([TV•POP] 投入生命•溫兆倫《歡樂今宵》之「武尊少林群英會」1993.08.11 ~ 投入生命)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "T Lai"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0107",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=HRpJ0hW2oIc",
+  "retrieved_at": "2026-12-04T15:12:05+00:00",
+  "sha256": "7c4b867af60170d1cfcfc3ce8fa75e690b7d3ede16f0e4948e9e5fec03d13603",
+  "page_title": "鄧麗君 Teresa Teng テレサテン粵語 有誰知我此時情",
+  "candidate_title": "鄧麗君 Teresa Teng テレサテン粵語 有誰知我此時情",
+  "candidate_singer": "",
+  "query": "有誰知我此時情 黃霑",
+  "text": "玉慘花愁出鳳城\n蓮花樓下柳青青\n尊前一唱陽關曲\n別個人人第五程\n尋好夢 夢難成\n有誰知我此時情\n枕前淚共階前雨\n隔個窗兒滴到明\n尋好夢 夢難成\n有誰知我此時情\n枕前淚共階前雨\n隔個窗兒滴到明",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (鄧麗君 Teresa Teng テレサテン粵語 有誰知我此時情 ~ 有誰知我此時情)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "TeresaTeng 鄧麗君 テレサテン"
+}

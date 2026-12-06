@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0089",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=N0YyM1C7JlM",
+  "retrieved_at": "2026-12-04T15:11:49+00:00",
+  "sha256": "d12e386e55452fd8bcbb6cbf3ee152bf1b596420e6f9a7a4b5251c42c2916a1e",
+  "page_title": "《仍然記得嗰一次》杜麗莎 /作曲： 林子祥/ 填詞： 黃霑「@mila_lam Cover 」🎤Live 234集",
+  "candidate_title": "《仍然記得嗰一次》杜麗莎 /作曲： 林子祥/ 填詞： 黃霑「@mila_lam Cover 」🎤Live 234集",
+  "candidate_singer": "",
+  "query": "仍然記得嗰一次 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: 求歌🍀.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (《仍然記得嗰一次》杜麗莎 /作曲： 林子祥/ 填詞： 黃霑「@mila_lam Cover 」🎤Live 234集 ~ 仍然記得嗰一次)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "求歌🍀"
+}

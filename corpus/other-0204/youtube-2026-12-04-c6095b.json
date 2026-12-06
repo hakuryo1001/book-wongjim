@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0204",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=SHGaLvubzl0",
+  "retrieved_at": "2026-12-04T15:12:48+00:00",
+  "sha256": "d93f49afb2df0abcaa19463020a48cb078c88983405406928f2b122861494271",
+  "page_title": "感覺是多麼的美",
+  "candidate_title": "感覺是多麼的美",
+  "candidate_singer": "",
+  "query": "感覺是多麼的美 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (感覺是多麼的美 ~ 感覺是多麼的美)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Kelly Chen 陳慧琳"
+}

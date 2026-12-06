@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0107",
+  "source": "joox",
+  "kind": "text",
+  "url": "https://www.joox.com/hk/single/WYyRCsIl78RoKPPUCgaDsA==",
+  "retrieved_at": "2026-12-04T15:05:51+00:00",
+  "sha256": "ffc07120499a0c0c70e41404e6eabdcd17048ac0ace5bb859137b92849f12e69",
+  "page_title": "世間始終你好",
+  "candidate_title": "世間始終你好",
+  "candidate_singer": "李羿慧",
+  "query": "世間始終你好 黃霑",
+  "text": "世間始終你好 歌詞\n世間始終你好-李羿慧\n作詞：黃霑\n作曲：顧嘉輝\n編曲：淦立康\n混音：淦立康\n製作人：劉志貴\n監製：淦立康\n問世間 是否此山最高\n或者另有高處比天高\n在世間 自有山比此山更高\n但愛心找不到比你好\n無一可比你\n一山還比一山高\n真愛有如天高\n愛更高\n千百樣好\n論武功 俗世中不知邊個高\n或者 絕招同途異路\n但我知 論愛心找不到更好\n待我心 世間始終你好\n無一可比你\n一山還比一山高\n真愛有如天高\n愛更高\n千百樣好\n論武功 俗世中不知邊個高\n或者 絕招同途異路\n但我知 論愛心找不到更好\n待我心 世間始終你好\n待我心 世間始終你好",
+  "status_code": 200,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (世間始終你好 ~ 世間始終你好)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

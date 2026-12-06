@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0024",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=sejibdE6HmM",
+  "retrieved_at": "2026-12-04T15:10:58+00:00",
+  "sha256": "7aaa2b9bba040acc881356f753dacc3b384df5dd2b955eaf4dd7951206f901ea",
+  "page_title": "蔡麗貞「飛嚟探你哋」（小飛俠peter pan ）兒歌 集體回憶",
+  "candidate_title": "蔡麗貞「飛嚟探你哋」（小飛俠peter pan ）兒歌 集體回憶",
+  "candidate_singer": "",
+  "query": "飛來探你哋 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: @yiuman72.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (蔡麗貞「飛嚟探你哋」（小飛俠peter pan ）兒歌 集體回憶 ~ 小飛俠)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "@yiuman72"
+}

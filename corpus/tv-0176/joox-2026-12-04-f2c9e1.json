@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0176",
+  "source": "joox",
+  "kind": "text",
+  "url": "https://www.joox.com/hk/single/7Na3LKJKg3lRgQu8kNwy2w==",
+  "retrieved_at": "2026-12-04T15:06:13+00:00",
+  "sha256": "0dcf15f71e6432259eb3e913f83a6b66639326764f1a7166cdb0e8e57a5a8122",
+  "page_title": "頭頂一片天",
+  "candidate_title": "頭頂一片天",
+  "candidate_singer": "馬浚偉",
+  "query": "頭頂一片天 黃霑",
+  "text": "頭頂一片天 歌詞\n頭頂一片天 - 馬浚偉\n詞：黃霑\n曲：顧嘉煇\n頭頂一片天\n無限快意到目前\n微笑看看今朝天也從人願\n年輕的野心\n嘗試戰勝自然\n隨意試試身手\n接受挑戰\n但躍上了頂峰心境已漸變\n從前無愁是我\n不似今年\n獨惜今天難覓你再對面前\n贏盡了世界一切\n你卻不見\n獨惜今天難覓你再對面前\n贏盡了世界一切\n你卻不見\n但躍上了頂峰\n心境已漸變\n從前無愁是我\n不似今年\n獨惜今天難覓你再對面前\n贏盡了世界一切\n你卻不見\n誰為我再獻真心不斷",
+  "status_code": 200,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (頭頂一片天 ~ 頭頂一片天)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0138",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=_khgVDjpcD4",
+  "retrieved_at": "2026-12-04T15:10:08+00:00",
+  "sha256": "77a3371fe73eb940ea6a85f9bbaa6128ec6f1b85b024f25ccc29ee597a9f8bd3",
+  "page_title": "陳慧嫻【留戀 1995】(歌詞MV)(1080p)(作曲：Dan Fogelberg)(填詞：劉卓輝)(Priscilla Chan)",
+  "candidate_title": "陳慧嫻【留戀 1995】(歌詞MV)(1080p)(作曲：Dan Fogelberg)(填詞：劉卓輝)(Priscilla Chan)",
+  "candidate_singer": "",
+  "query": "留戀 黃霑",
+  "text": "演唱：陳慧嫻(Priscilla Chan)\n作曲：Dan Fogelberg\n填詞：劉卓輝\n夢見他出現 那是曾經自然\n但這刻他的聲音卻一直沉澱\n原來別了多年 也像忘了相見\n遙遙路彼此分開也許是情願\n沒有他的歲月 似在回憶復原\n但覺得彷彿當天永是甜\n呆在夜半窗前 往日回到身邊\n最真一刻的心再等待重現\n或已不再見 一切事過境遷\n但我知始終一絲留戀\n沒有太多掛念 沒情迷意亂\n但對他始終感覺留戀\n為何他此情遙遠\n沒有他的歲月 似在回憶復原\n但覺得彷彿當天永是甜\n呆在夜半窗前 往日回到身邊\n最真一刻的心再等待重現\n或已不再見 一切事過境遷\n但我知始終一絲留戀\n沒有太多掛念 沒情迷意亂\n但對他始終感覺留戀\n為何他此情遙遠",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (陳慧嫻【留戀 1995】(歌詞MV)(1080p)(作曲：Dan Fogelberg)(填詞：劉卓輝)(Priscilla Chan) ~ 留戀)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "沿途有你 2"
+}

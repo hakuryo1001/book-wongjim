@@ -1,0 +1,23 @@
+{
+  "song_id": "film-0106",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=27927918",
+  "retrieved_at": "2026-12-04T15:05:59+00:00",
+  "sha256": "456adeca15c8c0f177872a223a5c05486349d8c0ea9aa91bf3b17deb1d9ce346",
+  "page_title": "英雄出少年",
+  "candidate_title": "英雄出少年",
+  "candidate_singer": "黄霑",
+  "query": "英雄出少年 黃霑",
+  "text": "作词 : 黎彼得\n作曲 : 卢冠廷\n如来神掌 重现江湖\n武林至尊 还看今朝\n挡住了飞刀飞剑 掌风像雷像电\n万佛朝宗一轰 豪情人世重现\n闯荡江湖 千山踏遍\n掌出有神 建功立业\n创新天 凭我赤手空拳\n彩霞里 阳光下\n展露我的青春脸\n看今朝 数风云\n是英雄出少年\n如来神掌\n重现江湖\n武林至尊\n还看今朝\n挡住了飞刀飞剑 掌风像雷像电\n万佛朝宗一轰 豪情人世重现\n闯荡江湖 千山踏遍\n掌出有神 建功立业\n创新天 凭我赤手空拳\n彩霞里 阳光下\n展露我的青春脸\n看今朝 数风云\n是英雄出少年",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (英雄出少年 ~ 英雄出少年)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

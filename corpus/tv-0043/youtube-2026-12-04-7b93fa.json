@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0043",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=yHuG7YBOAJQ",
+  "retrieved_at": "2026-12-04T14:53:23+00:00",
+  "sha256": "7b93fadeee4506796eb4f620a62208e3c3bc8a34c3c980763f0cca181b557f72",
+  "page_title": "#撲蝶~芯妮🎶🎤 2022.11.10",
+  "candidate_title": "#撲蝶~芯妮🎶🎤 2022.11.10",
+  "candidate_singer": "",
+  "query": "撲蝶 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: ck Leung.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (#撲蝶~芯妮🎶🎤 2022.11.10 ~ 撲蝶)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "ck Leung"
+}

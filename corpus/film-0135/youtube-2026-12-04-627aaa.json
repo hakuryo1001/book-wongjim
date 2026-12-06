@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0135",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=yw9pGT4xWQQ",
+  "retrieved_at": "2026-12-04T15:10:17+00:00",
+  "sha256": "6da6c132d9163ac42c2de254121b96ccd36a031114036ecafabcd0b2826933ba",
+  "page_title": "青蛇——流光飞舞 莫呼洛迦 人生如此",
+  "candidate_title": "青蛇——流光飞舞 莫呼洛迦 人生如此",
+  "candidate_singer": "",
+  "query": "莫呼洛迦 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (青蛇——流光飞舞 莫呼洛迦 人生如此 ~ 莫呼洛迦)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "大象天地"
+}

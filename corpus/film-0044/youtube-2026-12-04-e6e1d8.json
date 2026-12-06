@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0044",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=DyeN0nFQ0P0",
+  "retrieved_at": "2026-12-04T15:08:48+00:00",
+  "sha256": "ce4195ed7aad58c57074edf183dda7cdb67e7409c73b7c103aebbad4910ec7f3",
+  "page_title": "Annabelle 雷安娜 ~ 舊夢不須記 【Music Video 】",
+  "candidate_title": "Annabelle 雷安娜 ~ 舊夢不須記 【Music Video 】",
+  "candidate_singer": "",
+  "query": "舊夢不須記 黃霑",
+  "text": "81年首張個人大碟\n曲/詞︰黃霑\n舊夢不須記\n逝去種種昨日經已死\n從前人渺　隨夢境失掉\n莫憶風裡淚流怨別離\n舊事也不須記\n事過境遷以後不再提起\n從前情愛　何用多等待\n萬千恩怨讓我盡還你\n此後人生漫漫長路\n自尋路向天際分飛\n他日與君　倘有未了緣\n始終都會海角重遇你\n因此舊夢不須記　亦不必苦與悲\n緣來緣去　前事的喜與淚\n在今天裡讓我盡還你",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (Annabelle 雷安娜 ~ 舊夢不須記 【Music Video 】 ~ 舊夢不須記)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "637 TWS"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0035",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=VQVe7uhxSH8",
+  "retrieved_at": "2026-12-04T15:08:32+00:00",
+  "sha256": "c70b952699ab8567a4c31bf6450cb1dda0f61807df4a9e37020cd991ad8fa516",
+  "page_title": "不可以逃避 (cover by RingoPang @中環天星碼頭) 2019.03.24",
+  "candidate_title": "不可以逃避 (cover by RingoPang @中環天星碼頭) 2019.03.24",
+  "candidate_singer": "",
+  "query": "不可以逃避 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: Ringo Vocal.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (不可以逃避 ~ 不可以逃避)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Ringo Vocal"
+}

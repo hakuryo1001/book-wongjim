@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0074",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=2625879721",
+  "retrieved_at": "2026-12-04T15:05:56+00:00",
+  "sha256": "9b80f6c24ab4368f4b2f406cab93be14c6af66f4ae9f428bae1a486fbfc3e964",
+  "page_title": "躲也躲不了",
+  "candidate_title": "躲也躲不了",
+  "candidate_singer": "张曜安",
+  "query": "躲也躲不了 黃霑",
+  "text": "天在笑啊 花儿在飘\n大自然真奇妙\n人在笑啊 头儿在摇\n那满天花雨躲不了\n风儿在吹啊 那云儿飘\n天边响起歌谣\n花落花飞 云来云去\n要躲也躲不了\n啊 啊\n是多么美 是多么妙\n我怎么怎么忘得了\n天还在笑 花儿在飘\n大自然真奇妙\n心中又想起 你教我的歌\n要躲也躲不了\n风儿在吹啊 那云儿飘\n天边响起歌谣\n花落花飞 云来云去\n要躲也躲不了\n啊 啊\n是多么美 是多么妙\n我怎么怎么忘得了\n风儿在吹啊 那云儿飘\n天边响起歌谣\n花落花飞 云来云去\n要躲也躲不了\n啊 啊\n是多么美 是多么妙\n我怎么怎么忘得了\n是多么美 是多么妙\n我怎么怎么忘得了",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (躲也躲不了 ~ 躲也躲不了)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

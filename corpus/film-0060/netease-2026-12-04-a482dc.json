@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0060",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=2028803156",
+  "retrieved_at": "2026-12-04T15:05:52+00:00",
+  "sha256": "6c5bba2c0a75902f68b89934f31ac4d2eb9fdabdbfd2c2153b6b656318d31b92",
+  "page_title": "酒不醉人自醉 (女声版)",
+  "candidate_title": "酒不醉人自醉 (女声版)",
+  "candidate_singer": "冯涵",
+  "query": "酒不醉人自醉 黃霑",
+  "text": "作词 : 韩超\n作曲 : 韩超\n爱情是一杯酒\n一点一滴醉心头\n就算彻夜亦不休\n那也是喝不够\n缘分十字路口\n一分一秒不放手\n多少春夏和秋冬\n我陪你走\n酒不醉人自醉\n因为我太美\n今生有你相陪\n抱的佳人归\n酒不醉人自醉\n幸福的滋味\n来世再永相随\n我无怨无悔\n爱情是一杯酒\n一点一滴醉心头\n就算彻夜亦不休\n那也是喝不够\n缘分十字路口\n一分一秒不放手\n多少春夏和秋冬\n我陪你走\n酒不醉人自醉\n因为我太美\n今生有你相陪\n抱的佳人归\n酒不醉人自醉\n幸福的滋味\n来世再永相随\n我无怨无悔\n酒不醉人自醉\n因为我太美\n今生有你相陪\n抱的佳人归\n酒不醉人自醉\n幸福的滋味\n来世再永相随\n我无怨无悔\n来世再永相随\n我无怨无悔\n发行 : 承东文化",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (酒不醉人自醉 ~ 酒不醉人自醉)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

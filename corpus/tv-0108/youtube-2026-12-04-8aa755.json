@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0108",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=jsc02uujzBg",
+  "retrieved_at": "2026-12-04T14:55:09+00:00",
+  "sha256": "7c66d269240fceaf7cd733497b045231fb0f7ddb1cf79bb8d83d03367ea05f7c",
+  "page_title": "羅文: A Thousand Sorrows (千愁記舊情) - OST - Legend of the Condor Heroes 1983 (射鵰英雄傳) - English",
+  "candidate_title": "羅文: A Thousand Sorrows (千愁記舊情) - OST - Legend of the Condor Heroes 1983 (射鵰英雄傳) - English",
+  "candidate_singer": "",
+  "query": "千愁記舊情 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (羅文: A Thousand Sorrows (千愁記舊情) - OST - Legend of the Condor Heroes 1983 (射鵰英雄傳) - English ~ 千愁記舊情)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "TVB English Song Translations"
+}

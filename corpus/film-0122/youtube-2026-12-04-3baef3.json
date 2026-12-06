@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0122",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=Y9iB__PBaCY",
+  "retrieved_at": "2026-12-04T15:09:52+00:00",
+  "sha256": "3baef3fe28aed078e673a769110362f610999266ab51ccea9972b08e43ef4bc1",
+  "page_title": "開心做齣戲 一 黃霑",
+  "candidate_title": "開心做齣戲 一 黃霑",
+  "candidate_singer": "",
+  "query": "開心做齣戲 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: oped柱君.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (開心做齣戲 一 黃霑 ~ 開心做齣戲)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "oped柱君"
+}

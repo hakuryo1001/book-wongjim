@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0206",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=3367684631",
+  "retrieved_at": "2026-12-04T15:06:32+00:00",
+  "sha256": "f346daf9b24824fe1c57529d9e39e115c6cd10996413f035f53aef70279702b1",
+  "page_title": "望你",
+  "candidate_title": "望你",
+  "candidate_singer": "陸禄鹿",
+  "query": "望你 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (望你 ~ 望你)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

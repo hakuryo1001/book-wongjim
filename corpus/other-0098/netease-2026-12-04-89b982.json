@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0098",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=110218",
+  "retrieved_at": "2026-12-04T15:06:21+00:00",
+  "sha256": "a14de7d413d6a7555a7f5c90ab5a13cd4893bbd0d2b8808c6175e509350cfe73",
+  "page_title": "童年",
+  "candidate_title": "童年",
+  "candidate_singer": "李健",
+  "query": "童年 黃霑",
+  "text": "作词 : 李健\n作曲 : 李健\n那一天 我翻开从前的相片\n阳光下 一家人笑容多灿烂\n那一年 我五岁 最爱动物园\n全家逛了一遍又一遍\n看可爱的童年变成一张张相片\n我不知不觉学会了怀念\n哪个孩子会珍惜自己的童年\n懂得珍惜已过了多年\n还记得那一天 买了小木船\n只是不久再也没看见\n当无忧的童年变成一张张相片\n我渐渐体会从前的艰难\n哪个孩子不盼望 快长大成人\n哪想童年一去不再来\n长大以后的快乐 没有想象的多\n曾经简单的问题 现在却疑惑\n看可爱的童年变成一张张相片\n我不知不觉学会了怀念\n哪个孩子会珍惜自己的童年\n懂得珍惜已过了多年\n当无忧的童年变成一张张相片\n我渐渐体会从前的艰难\n哪个孩子不盼望 快长大成人\n哪想童年一去不再来\n如今我已长大 在好好生活\n那些瞬间再没有错过",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (童年 ~ 童年)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0063",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=Gboe7AT8sTA",
+  "retrieved_at": "2026-12-04T15:11:26+00:00",
+  "sha256": "f7634e277153de82f467705eba821934b9f185c119925bb1ce883bb9e00def73",
+  "page_title": "Shirley Kwan - 關淑怡 -《忘記他》(1995 Live)",
+  "candidate_title": "Shirley Kwan - 關淑怡 -《忘記他》(1995 Live)",
+  "candidate_singer": "",
+  "query": "忘記他 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (Shirley Kwan - 關淑怡 -《忘記他》(1995 Live) ~ 忘記他)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "關淑怡 Shirley Kwan"
+}

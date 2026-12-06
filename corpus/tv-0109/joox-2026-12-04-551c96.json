@@ -1,22 +1,22 @@
 {
   "song_id": "tv-0109",
   "source": "joox",
-  "kind": "locator",
+  "kind": "text",
   "url": "https://www.joox.com/hk/single/HVg2HGZQ_e06iUNM5YC9FA==",
-  "retrieved_at": "2026-12-04T09:33:39+00:00",
-  "sha256": "551c96e3eda53d595df4f868528d39393f4c8150fc59728aaac73c35a101dc20",
+  "retrieved_at": "2026-12-04T15:05:50+00:00",
+  "sha256": "569c6e0d316c63c1464867270722bfb6e200aabc04ee921809b03e9199a4e3c1",
   "page_title": "交出我的心",
   "candidate_title": "交出我的心",
   "candidate_singer": "羅文",
   "query": "交出我的心 黃霑",
-  "text": null,
-  "status_code": null,
-  "note": "JOOX search hit. Lyric text was not stored.",
+  "text": "交出我的心 歌詞\n交出我的心 - 羅文 (Roman Tam)\n詞：黃霑\n曲：顧家輝\n來交出我的心\n我願來奉獻心中的真\n我願投入去\n全個投入去\n不顧後果前因\n交出我一生\n憑一顆愛心\n交付每分誠懇\n我願能為你\n為你能做到\n不折不扣的一百分\n全面去愛\n讓深心的興奮\n發出光輝\n去撫慰去接近\n沒有掩飾\n為你換來無比深恩\n傾出我的心\n全傾出我的心\n我願呈奉每一分歡欣\n愛在燃亮我\n求愛然亮我\n不怕讓愛火焚身\n傾出我此生\n憑一片真心\n將美麗與君平分\n我願能為你\n求你能讓我\n一世努力做滿一百分",
+  "status_code": 200,
+  "note": "Lyric text stored.",
   "error": "",
   "score": 78.0,
   "reasons": [
     "title 100 (交出我的心 ~ 交出我的心)"
   ],
-  "description_looks_like_lyrics": null,
+  "description_looks_like_lyrics": true,
   "channel": ""
 }

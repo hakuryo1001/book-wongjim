@@ -1,35 +1,68 @@
-"""YouTube search via yt-dlp. Descriptions are read only to set a yes/no flag."""
+"""YouTube search via yt-dlp. A description that is this song's lyric is stored."""
 
 from __future__ import annotations
 
 import json
+import re
 import shutil
 import subprocess
 import sys
-import time
+import threading
 from pathlib import Path
 from urllib.parse import quote
 
 from common import sha256_text, utc_now
-from matching import REVIEW, score_match
 from sources.base import Adapter, Candidate, FetchResult
 from sources.httputil import read_search_cache, write_search_cache
-from sources.lyrics_flag import looks_like_lyrics
+from sources.lyrics_flag import clean_lyric_text
+
+VIDEO_ID = re.compile(r"(?:v=|youtu\.be/|shorts/)([\w-]{6,})")
+
+
+def video_id(url: str) -> str:
+    match = VIDEO_ID.search(url or "")
+    return match.group(1) if match else ""
+
+
+def info_entries(stdout: str) -> list[dict]:
+    text = (stdout or "").strip()
+    if not text:
+        return []
+    try:
+        payload = json.loads(text)
+    except json.JSONDecodeError:
+        rows = []
+        for line in text.splitlines():
+            line = line.strip()
+            if not line:
+                continue
+            try:
+                item = json.loads(line)
+            except json.JSONDecodeError:
+                continue
+            if isinstance(item, dict):
+                rows.append(item)
+        return rows
+    if isinstance(payload, dict) and isinstance(payload.get("entries"), list):
+        return [item for item in payload["entries"] if isinstance(item, dict)]
+    if isinstance(payload, dict):
+        return [payload]
+    if isinstance(payload, list):
+        return [item for item in payload if isinstance(item, dict)]
+    return []
 
 
 class YoutubeAdapter(Adapter):
     name = "youtube"
-    stores_text = False
-    max_stored = 2
+    stores_text = True
 
     def __init__(self, gate, refresh: bool = False):
         self.gate = gate
         self.refresh = refresh
         self.errors: list[str] = []
-        self._fails = 0
-        self.stopped = False
+        self._lock = threading.Lock()
         self._binary = self._find_binary()
-        self._last = 0.0
+        self.slots: threading.Semaphore | None = None
 
     def _find_binary(self) -> str | None:
         candidates = [
@@ -41,11 +74,15 @@ class YoutubeAdapter(Adapter):
                 return str(path)
         return shutil.which("yt-dlp")
 
+    def _note(self, message: str) -> None:
+        if not message:
+            return
+        with self._lock:
+            self.errors.append(message)
+
     def search(self, song: dict) -> list[Candidate]:
-        if self.stopped:
-            return []
         if not self._binary:
-            self._fail("yt-dlp is not installed")
+            self._note("yt-dlp is not installed")
             return []
         found: list[Candidate] = []
         seen: set[str] = set()
@@ -53,37 +90,32 @@ class YoutubeAdapter(Adapter):
             query = f"{title} 黃霑"
             cached = None if self.refresh else read_search_cache(self.name, query)
             if cached is None:
-                cached = self._search_query(song, query)
+                cached = self._search_query(query)
                 if cached is not None:
                     write_search_cache(self.name, query, cached)
             for row in cached or []:
-                if row["url"] in seen:
+                url = row["url"]
+                if url in seen:
                     continue
-                seen.add(row["url"])
+                seen.add(url)
                 found.append(
                     Candidate(
                         title=row.get("title") or "",
-                        url=row["url"],
+                        url=url,
                         singer="",
                         channel=row.get("channel") or "",
                         source=self.name,
                         query=query,
-                        fingerprint=row.get("fingerprint") or "",
-                        looks_like_lyrics=row.get("description_looks_like_lyrics"),
                     )
                 )
         return found
 
-    def _pause(self) -> None:
-        delay = getattr(self.gate, "delay", 1.0) or 1.0
-        delay = min(max(delay, 0.5), 2.0)
-        wait = delay - (time.monotonic() - self._last)
-        if self._last and wait > 0:
-            time.sleep(wait)
-        self._last = time.monotonic()
-
     def _run(self, args: list[str], timeout: int = 45) -> subprocess.CompletedProcess | None:
-        self._pause()
+        if not self._binary:
+            self._note("yt-dlp is not installed")
+            return None
+        if self.slots is not None:
+            self.slots.acquire()
         try:
             return subprocess.run(
                 [self._binary, "--no-warnings", "--no-playlist", *args],
@@ -92,80 +124,96 @@ class YoutubeAdapter(Adapter):
                 timeout=timeout,
             )
         except (subprocess.TimeoutExpired, OSError) as exc:
-            self._fail(str(exc))
+            self._note(str(exc))
             return None
+        finally:
+            if self.slots is not None:
+                self.slots.release()
 
-    def _search_query(self, song: dict, query: str) -> list[dict] | None:
-        completed = self._run(["-J", "--flat-playlist", f"ytsearch5:{query}"], timeout=60)
+    def _search_query(self, query: str) -> list[dict] | None:
+        completed = self._run(["-J", "--flat-playlist", f"ytsearch15:{query}"], timeout=90)
         if completed is None:
             return None
         if completed.returncode != 0:
-            self._fail(f"{query}: {completed.stderr.strip()[:200]}")
+            self._note(f"{query}: {completed.stderr.strip()[:200]}")
             return None
         try:
             payload = json.loads(completed.stdout or "{}")
         except json.JSONDecodeError as exc:
-            self._fail(f"{query}: {exc}")
+            self._note(f"{query}: {exc}")
             return None
-        self._fails = 0
-        ranked = []
+        rows = []
+        seen: set[str] = set()
         for entry in payload.get("entries") or []:
             if not isinstance(entry, dict):
                 continue
             title = entry.get("title") or ""
-            video_id = entry.get("id") or ""
-            if not title or not video_id:
+            found_id = entry.get("id") or ""
+            if not title or not found_id:
                 continue
             url = entry.get("url") or entry.get("webpage_url") or ""
             if url and not url.startswith("http"):
-                url = "https://www.youtube.com/watch?v=" + video_id
+                url = "https://www.youtube.com/watch?v=" + found_id
             if not url.startswith("http"):
-                url = "https://www.youtube.com/watch?v=" + quote(video_id)
-            channel = entry.get("channel") or entry.get("uploader") or ""
-            score, _reasons = score_match(song, title=title)
-            if score < REVIEW:
+                url = "https://www.youtube.com/watch?v=" + quote(found_id)
+            if url in seen:
                 continue
-            ranked.append((score, title, url, channel))
-        ranked.sort(key=lambda item: item[0], reverse=True)
-        rows = []
-        for _score, title, url, channel in ranked[: self.max_stored]:
-            flag = self._description_flag(url)
+            seen.add(url)
             rows.append(
                 {
                     "title": title,
                     "url": url,
-                    "channel": channel,
-                    "description_looks_like_lyrics": flag,
-                    "fingerprint": sha256_text(url + str(flag)),
+                    "channel": entry.get("channel") or entry.get("uploader") or "",
                 }
             )
         return rows
 
-    def _description_flag(self, url: str) -> bool:
-        completed = self._run(["--skip-download", "--print", "%(description)s", url], timeout=45)
+    def fetch_descriptions(self, urls: list[str]) -> dict[str, str]:
+        """One yt-dlp process for every URL. Keys are video ids and watch URLs."""
+        unique: list[str] = []
+        seen: set[str] = set()
+        for url in urls:
+            if url and url not in seen:
+                seen.add(url)
+                unique.append(url)
+        if not unique:
+            return {}
+        completed = self._run(
+            ["--skip-download", "-J", *unique],
+            timeout=max(90, 20 * len(unique)),
+        )
         if completed is None or completed.returncode != 0:
-            return False
-        flag = looks_like_lyrics(completed.stdout or "")
-        return flag
-
-    def _fail(self, message: str) -> None:
-        self.errors.append(message)
-        self._fails += 1
-        if self._fails >= 3 and not self.stopped:
-            self.stopped = True
-            self.errors.append("stopped: three YouTube lookups in a row failed")
+            if completed is not None:
+                self._note(completed.stderr.strip()[:200])
+            return {}
+        found: dict[str, str] = {}
+        for entry in info_entries(completed.stdout or ""):
+            description = clean_lyric_text(entry.get("description") or "")
+            found_id = entry.get("id") or video_id(entry.get("webpage_url") or "")
+            page = entry.get("webpage_url") or entry.get("original_url") or ""
+            if found_id:
+                found[found_id] = description
+                found["https://www.youtube.com/watch?v=" + found_id] = description
+            if page:
+                found[page] = description
+        return found
 
     def fetch(self, candidate: Candidate) -> FetchResult:
-        flag = candidate.looks_like_lyrics
-        word = "yes" if flag else "no"
+        if not self._binary:
+            return FetchResult(
+                url=candidate.url,
+                retrieved_at=utc_now(),
+                error="yt-dlp is not installed",
+            )
+        descriptions = self.fetch_descriptions([candidate.url])
+        description = descriptions.get(candidate.url) or descriptions.get(video_id(candidate.url)) or ""
         channel = f" Channel: {candidate.channel}." if candidate.channel else ""
         return FetchResult(
             url=candidate.url,
             retrieved_at=utc_now(),
-            sha256=candidate.fingerprint or sha256_text(candidate.url),
+            sha256=sha256_text(description or candidate.url),
             page_title=candidate.title,
-            text=None,
-            stores_text=False,
-            note=f"description_looks_like_lyrics: {word}.{channel} Description text was not stored.",
-            extra={"description_looks_like_lyrics": flag},
+            text=description or None,
+            stores_text=bool(description),
+            note=f"Description fetched.{channel}",
         )

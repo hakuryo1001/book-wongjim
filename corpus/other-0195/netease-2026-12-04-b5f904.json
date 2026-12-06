@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0195",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=92443",
+  "retrieved_at": "2026-12-04T15:06:32+00:00",
+  "sha256": "d3a7fc7ce5b75345b2b9c3a82bb9742b0156a34f70bb6e226bd954d5f331bbd5",
+  "page_title": "今天不回家(Live)",
+  "candidate_title": "今天不回家(Live)",
+  "candidate_singer": "叶丽仪",
+  "query": "回家 黃霑",
+  "text": "今天不回家\n徘徊的人彷徨的心\n迷失在十字街头的你\n今天不回家\n为什么你不回家\n往事如烟爱情如谜\n迷失在旧日情爱的你\n今天不回家\n为什么你不回家\n朦胧的月暗淡的星\n迷失在烟雾梦境的你\n今天不回家\n为什么为什么不回家\n心在那里梦在那里\n不要忘了家的甜蜜\n迷失的人\n不要忘了家的甜蜜\n朦胧的月暗淡的星\n迷失在烟雾梦境的你\n今天不回家\n为什么为什么不回家\n心在那里梦在那里\n不要忘了家的甜蜜\n迷失的人\n不要忘了家的甜蜜\n家的甜蜜家的甜蜜\n家的甜蜜",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (今天不回家(Live) ~ 回家)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

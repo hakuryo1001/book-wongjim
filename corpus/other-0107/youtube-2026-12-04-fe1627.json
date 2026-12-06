@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0107",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=gaj0nl1KpmU",
+  "retrieved_at": "2026-12-04T15:12:05+00:00",
+  "sha256": "fe1627ac864ab87abcffe84763c9b5bd8d88bf3603ed0adffccb47639a7e5912",
+  "page_title": "鄧麗君 ~ 有誰知我此時情 (歌詞版）",
+  "candidate_title": "鄧麗君 ~ 有誰知我此時情 (歌詞版）",
+  "candidate_singer": "",
+  "query": "有誰知我此時情 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: larry law.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (鄧麗君 ~ 有誰知我此時情 (歌詞版） ~ 有誰知我此時情)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "larry law"
+}

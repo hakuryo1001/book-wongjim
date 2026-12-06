@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0187",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=Ha8rA3Xn6NE",
+  "retrieved_at": "2026-12-04T15:07:59+00:00",
+  "sha256": "220119e5816d6b3b84922eb812f88c433908a7e45bf60d0e4a88d72a020ce96a",
+  "page_title": "長恨歌 - 丁菲飛",
+  "candidate_title": "長恨歌 - 丁菲飛",
+  "candidate_singer": "",
+  "query": "長恨歌 黃霑",
+  "text": "長恨歌 (TVB電視劇《楊貴妃》插曲)\n曲：黃霑\n詞：黃霑\n唱：丁菲飛\n知否\n多少傾心傾國動人事蹟\n都是愁\n當中癡兒女\n總是淚盡方休\n知否\n青史篇篇以淚痕累積\n風流不堪記\n不堪問\n亦莫回眸\n情 從來易散\n濃情易散沒有天長地久\n唯有恨 無盡頭\n江山裡 千千恨到千秋\n長恨 無盡頭\n春秋裡 長綿不休\n無盡頭 無盡頭",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (長恨歌 ~ 長恨歌)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Cantonesian"
+}

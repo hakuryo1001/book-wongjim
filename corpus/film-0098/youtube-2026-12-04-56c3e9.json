@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0098",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=qk4cPqGSaqQ",
+  "retrieved_at": "2026-12-04T15:09:33+00:00",
+  "sha256": "56c3e91a4175cffa9a67f2b5e9937a992468f639e8bb7b6b06d5623ff324ac0e",
+  "page_title": "至尊無上 Casino Raiders 1989",
+  "candidate_title": "至尊無上 Casino Raiders 1989",
+  "candidate_singer": "",
+  "query": "至尊無上 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: sueichi0711.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (至尊無上 Casino Raiders 1989 ~ 至尊無上)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "sueichi0711"
+}

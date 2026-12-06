@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0058",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=WIZpHL6QMkw",
+  "retrieved_at": "2026-12-04T15:11:20+00:00",
+  "sha256": "912bc7f19cf149fa64c952a07757c7c512faafdaa52d664719a614e0aa3ca39e",
+  "page_title": "金曲重溫: 甄 妮 祝 福 你 1980 4K",
+  "candidate_title": "金曲重溫: 甄 妮 祝 福 你 1980 4K",
+  "candidate_singer": "",
+  "query": "祝福你 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: 金曲重溫 Golden songs.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (金曲重溫: 甄 妮 祝 福 你 1980 4K ~ 祝福你)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "金曲重溫 Golden songs"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0069",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=_CR4Ib75r7Q",
+  "retrieved_at": "2026-12-04T15:11:33+00:00",
+  "sha256": "cc6df1be9942aa206d4ab10a4c792da1d7b7d157eafc83472fc5efe23fe0e36b",
+  "page_title": "愛的音訊",
+  "candidate_title": "愛的音訊",
+  "candidate_singer": "",
+  "query": "愛的音訊 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (愛的音訊 ~ 愛的音訊)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Michael Kwan - Topic"
+}

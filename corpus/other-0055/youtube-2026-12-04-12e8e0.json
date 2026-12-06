@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0055",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=_Tinau9obu0",
+  "retrieved_at": "2026-12-04T15:11:06+00:00",
+  "sha256": "55af007baad524332fee98636ad030d7aa893245e92bfbf0022446191e070325",
+  "page_title": "我愛DISCO QUEEN",
+  "candidate_title": "我愛DISCO QUEEN",
+  "candidate_singer": "",
+  "query": "我愛 Disco Queen 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (我愛DISCO QUEEN ~ 我愛 Disco Queen)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "譚詠麟 Alan Tam"
+}

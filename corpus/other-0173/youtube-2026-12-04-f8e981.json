@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0173",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=U84zVNVJp-g",
+  "retrieved_at": "2026-12-04T15:12:48+00:00",
+  "sha256": "f8e981f242d595e6bfcc0c9b067678a6ffc6ea49665d51fbfbb90bbe9694b299",
+  "page_title": "#大歡 #大欢 #dahuan  #遲來的愛（原唱：#李茂山）",
+  "candidate_title": "#大歡 #大欢 #dahuan  #遲來的愛（原唱：#李茂山）",
+  "candidate_singer": "",
+  "query": "遲來的愛 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: Tsen Chao.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (#大歡 #大欢 #dahuan #遲來的愛（原唱：#李茂山） ~ 遲來的愛)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Tsen Chao"
+}

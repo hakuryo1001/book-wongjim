@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0141",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=3364504100",
+  "retrieved_at": "2026-12-04T15:06:05+00:00",
+  "sha256": "d2fca5cd348a6d144f2eca9d2ebdf292ee06b8045fee6d4f4a587681f50e93a2",
+  "page_title": "青春心动",
+  "candidate_title": "青春心动",
+  "candidate_singer": "用户17201364335",
+  "query": "青春心 黃霑",
+  "text": "作词 : 用户17201364335\n作曲 : 用户17201364335\n高中的风 吹过走廊尽头\n第一次心动 藏在眼眸\n假装不经意 却总在等候\n盼着转角 能和你邂逅 心跳得失控 勇敢又冲动\n热烈得像 盛夏的烟火\n后来遇见 第二个心动\n全班都懂 我藏的温柔\n目光一触碰 就慌乱闪躲\n可又期待 每一次相逢 他们总起哄 围着我尖叫 青春的喜欢 热闹又疯魔\n我热烈喜欢过 两个少年啊\n疯狂又勇敢 全是真心啊\n一边在靠近 一边又逃啊\n怕被看穿 心底的牵挂\n满脑子都是 遇见的刹那\n那是我青春 最甜的伤疤\n全班都知道 我藏不住喜欢啊\n那些尖叫和喧哗 全是青春啊",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (青春心动 ~ 青春心)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

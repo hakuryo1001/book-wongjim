@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0130",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=ecuz8x09yw8",
+  "retrieved_at": "2026-12-04T15:12:08+00:00",
+  "sha256": "f9d5ae83f09ddc764c5a24346a9bac4fcf472d4da6c5041accef6fd781ee4e15",
+  "page_title": "男人女人",
+  "candidate_title": "男人女人",
+  "candidate_singer": "",
+  "query": "男人女人 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (男人女人 ~ 男人女人)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Frances Yip - Topic"
+}

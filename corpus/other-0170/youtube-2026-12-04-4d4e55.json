@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0170",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=IHtixC8SvQ4",
+  "retrieved_at": "2026-12-04T15:12:45+00:00",
+  "sha256": "4d4e551c08185934436fa459bb71ead09000c3b5f17f48657426d4690cd5b6bc",
+  "page_title": "汪明荃(紅燭淚)1977",
+  "candidate_title": "汪明荃(紅燭淚)1977",
+  "candidate_singer": "",
+  "query": "紅燭淚 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: Tiger Keung 制作樂園.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (汪明荃(紅燭淚)1977 ~ 紅燭淚)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Tiger Keung 制作樂園"
+}

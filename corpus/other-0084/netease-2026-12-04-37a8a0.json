@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0084",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=3352458674",
+  "retrieved_at": "2026-12-04T15:06:19+00:00",
+  "sha256": "be35a2fc784840671ca104dbe47f8ffabbcd18450ae391c6611bfed3b6c85038",
+  "page_title": "我想",
+  "candidate_title": "我想",
+  "candidate_singer": "Reue、三颗蛋的文化、田昶、一粒尘埃、再来一对麦辣鸡翅、似水无痕、川织、Alxya、绫波丽、河豚、超爱喝可乐、安稳、小张、左腿、谦谦、那睡了宝贝、椰椰哇椰、小源、于涛、ThomBloom",
+  "query": "我想 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (我想 ~ 我想)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

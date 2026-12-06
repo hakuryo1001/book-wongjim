@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0107",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=k4AWlCFLE1w",
+  "retrieved_at": "2026-12-04T15:12:05+00:00",
+  "sha256": "43e1694be97eb917a2fd7dad19e2a9517ab4214bd3e1fbead9689ffa6023d5cb",
+  "page_title": "有誰知我此時情《淡淡幽情》 專輯－鄧麗君〈歌手演唱版〉",
+  "candidate_title": "有誰知我此時情《淡淡幽情》 專輯－鄧麗君〈歌手演唱版〉",
+  "candidate_singer": "",
+  "query": "有誰知我此時情 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: KaraOK4Ever.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (有誰知我此時情《淡淡幽情》 專輯－鄧麗君〈歌手演唱版〉 ~ 有誰知我此時情)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "KaraOK4Ever"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0035",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=_9-QVCsaG-s",
+  "retrieved_at": "2026-12-04T15:08:32+00:00",
+  "sha256": "f7c54a533a0f61bd402901b085678a241cc24e84284845db51eda3069c3f65ec",
+  "page_title": "杜雯惠 - 不可以逃避",
+  "candidate_title": "杜雯惠 - 不可以逃避",
+  "candidate_singer": "",
+  "query": "不可以逃避 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: Pax Law.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (杜雯惠 - 不可以逃避 ~ 不可以逃避)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Pax Law"
+}

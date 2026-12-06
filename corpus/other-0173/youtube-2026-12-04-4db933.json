@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0173",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=wN-L_WBwA3U",
+  "retrieved_at": "2026-12-04T15:12:48+00:00",
+  "sha256": "4db933d51a7475476ddb3ad0407f273e3cec658b76b783a22c999fe397534beb",
+  "page_title": "一首粵語版《遲來的愛》 依然是那麽的動聽",
+  "candidate_title": "一首粵語版《遲來的愛》 依然是那麽的動聽",
+  "candidate_singer": "",
+  "query": "遲來的愛 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: MO小西 經典歌曲作詞翻唱.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (一首粵語版《遲來的愛》 依然是那麽的動聽 ~ 遲來的愛)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "MO小西 經典歌曲作詞翻唱"
+}

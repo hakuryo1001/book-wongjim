@@ -1,0 +1,87 @@
+% One song, set like a Manyoshu poem: title, then a small 題詞, then the verse.
+% \song{title}{題詞} is followed by \begin{songverse}...\end{songverse}.
+% \songnotext{title}{題詞} is the compact entry when the corpus has no lyric.
+% Both write an unnumbered section line into the contents.
+
+\usepackage{needspace}
+
+\makeatletter
+\@ifundefined{phantomsection}{\newcommand{\phantomsection}{}}{}
+
+% The running head is one line tall. Keep the plain base characters there.
+\DeclareRobustCommand{\song@header}[1]{%
+  \begingroup
+    \renewcommand{\ruby}[2]{##1}%
+    #1%
+  \endgroup
+}
+
+% 1.25, as in the other Jyutcitzi books. A larger multiple inflates the
+% strut the ruby package puts between the gloss and the character.
+\newcommand{\song@openspacing}{%
+  \setlength{\baselineskip}{1.25\baselineskip}%
+}
+
+\newcommand{\song@toc}[1]{%
+  \phantomsection
+  \addcontentsline{toc}{section}{#1}%
+  \markright{\song@header{#1}}%
+}
+
+\newcommand{\song@title}[1]{%
+  \nopagebreak
+  {\centering\large\bfseries\song@openspacing #1\par}%
+}
+
+% Short prose across the same measure as the first line of the verse.
+\newcommand{\song@note}[1]{%
+  \if\relax\detokenize{#1}\relax\else
+    \nopagebreak
+    \vspace{0.45em}%
+    \nopagebreak
+    {\small\song@openspacing
+      \setlength{\leftskip}{\leftmargini}%
+      \setlength{\rightskip}{\leftmargini plus 1fil}%
+      \setlength{\parindent}{0pt}%
+      \setlength{\parfillskip}{0pt}%
+      #1\par}%
+  \fi
+}
+
+\newcommand{\song}[2]{%
+  \Needspace{8\baselineskip}%
+  \par\vspace{2.25em}%
+  \song@toc{#1}%
+  \song@title{#1}%
+  \song@note{#2}%
+  \nopagebreak
+  \vspace{0.55em}%
+}
+
+\newcommand{\stanzabreak}{\par\vspace{0.7\baselineskip}}
+
+\newenvironment{songverse}{%
+  \nopagebreak
+  \setlength{\topsep}{0.15em}%
+  \setlength{\partopsep}{0pt}%
+  \setlength{\parsep}{0pt}%
+  \begin{verse}%
+  \song@openspacing
+}{%
+  \end{verse}%
+  \par\nobreak\vspace{2.75em}%
+}
+
+\newcommand{\songnotext}[2]{%
+  \Needspace{5\baselineskip}%
+  \par\vspace{1.15em}%
+  \song@toc{#1}%
+  \song@title{#1}%
+  \song@note{#2}%
+  \nopagebreak
+  \vspace{0.3em}%
+  \nopagebreak
+  {\centering\small 歌詞未見\par}%
+  \vspace{0.55em}%
+}
+\makeatother

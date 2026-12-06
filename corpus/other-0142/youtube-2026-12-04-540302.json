@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0142",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=-S0mBYI5Mvk",
+  "retrieved_at": "2026-12-04T15:12:20+00:00",
+  "sha256": "73762b85a98eba3d031d03cb2b25a2b9d3590ea91693921b4a13f6c781bbd491",
+  "page_title": "普通人 (Live)",
+  "candidate_title": "普通人 (Live)",
+  "candidate_singer": "",
+  "query": "普通人 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (普通人 ~ 普通人)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Release - Topic"
+}

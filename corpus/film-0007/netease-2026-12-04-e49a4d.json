@@ -1,0 +1,23 @@
+{
+  "song_id": "film-0007",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=1822297474",
+  "retrieved_at": "2026-12-04T15:05:48+00:00",
+  "sha256": "dda9961f1731778acd2c917e756a5f7397200d294cea4dc3d871855ed15bb429",
+  "page_title": "You Make Me Want To Be A Man",
+  "candidate_title": "You Make Me Want To Be A Man",
+  "candidate_singer": "宇多田ヒカル",
+  "query": "To Be a Man 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (You Make Me Want To Be A Man ~ To Be a Man)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0110",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=Ik1TkKXn1Kk",
+  "retrieved_at": "2026-12-04T14:56:03+00:00",
+  "sha256": "b07ee1c89a24a7b515488348612cc25946226396f17d9228391c017db32cd88a",
+  "page_title": "梅艷芳 Anita Mui 不信愛有罪",
+  "candidate_title": "梅艷芳 Anita Mui 不信愛有罪",
+  "candidate_singer": "",
+  "query": "不信愛有罪 黃霑",
+  "text": "作詞：黃霑\n作曲：林哲司\n編曲：萩田光\n＊難道愛還分錯對　不應該就不可追　難道愛都都會有罪\n寧願錯而不要對　一心向幸福追　無限愛心怎麼會有罪\n＃明知春天　是匆匆會逝去似水逝去\n明知將會　人將會落淚為你流淚\n明知苦果　亦請你進夢裏我的夢裏\n懷著信念　未信愛是有罪\nRepeat ＊,＃\n不會肯去相信　人為愛有罪\n不會肯去相信　人為愛有罪\nRepeat ＃",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (梅艷芳 Anita Mui 不信愛有罪 ~ 不信愛有罪)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "anita-mui.com"
+}

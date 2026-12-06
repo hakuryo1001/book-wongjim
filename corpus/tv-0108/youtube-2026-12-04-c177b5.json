@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0108",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=VZA02borlkE",
+  "retrieved_at": "2026-12-04T14:55:13+00:00",
+  "sha256": "203ede0c736bfa059a79605155d0a1d0421120468409a96e9dd5ae097890da89",
+  "page_title": "010.千愁記舊情-羅文",
+  "candidate_title": "010.千愁記舊情-羅文",
+  "candidate_singer": "",
+  "query": "千愁記舊情 黃霑",
+  "text": "作詞：黃霑\n作曲：顧家輝\n沒有月也不見星\n迷茫路伴孑影\n從此斯人失去\n剩我千愁記舊情\n紅日再不會升\n熱心漸似冰\n從此星沉天際\n剩我低徊血淚凝\n日日伴隨難再現\n夜夜叫喚亦不應\n舊日笑面上的萬般千種親愛\n消失風中\n風卻未靜\n含淚訴不清\n問天未有聲\n何日再歡顏相見\n復得斯人說舊情\n#羅文 #RomanTam",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (010.千愁記舊情-羅文 ~ 千愁記舊情)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Tony Tony Chopper"
+}

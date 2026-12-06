@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0090",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=vEqL8uix2PI",
+  "retrieved_at": "2026-12-04T15:11:41+00:00",
+  "sha256": "0346dfd502d27443a8d0db71e942623f7774a734926ac7e2ee45f95e177ce0d8",
+  "page_title": "譜一首愛的歌",
+  "candidate_title": "譜一首愛的歌",
+  "candidate_singer": "",
+  "query": "譜一首愛的歌 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (譜一首愛的歌 ~ 譜一首愛的歌)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "如夢 (梁珈瑜) - Topic"
+}

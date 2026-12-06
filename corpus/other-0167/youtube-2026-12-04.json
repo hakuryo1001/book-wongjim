@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0167",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=QThp3uel4H0",
+  "retrieved_at": "2026-12-04T15:12:30+00:00",
+  "sha256": "5cfd95f50193de102e7673de4dbce9a762984d0e351d402f55e2a899d4dab672",
+  "page_title": "一想起中國我發奮做人！歌曲，林林七",
+  "candidate_title": "一想起中國我發奮做人！歌曲，林林七",
+  "candidate_singer": "",
+  "query": "我發奮做人 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: 林林七.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (一想起中國我發奮做人！歌曲，林林七 ~ 我發奮做人)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "林林七"
+}

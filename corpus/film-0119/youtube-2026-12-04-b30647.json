@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0119",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=015iN2kzBnc",
+  "retrieved_at": "2026-12-04T15:09:49+00:00",
+  "sha256": "b306472e9e95ef153b9c40c06e616cc3bfbe68f2b0056eead4efa898dada0182",
+  "page_title": "鄭中基 - 男兒當自強 (黃霑獅子山下演唱會2003)",
+  "candidate_title": "鄭中基 - 男兒當自強 (黃霑獅子山下演唱會2003)",
+  "candidate_singer": "",
+  "query": "男兒當自強 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: KWOKKAN LI.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (鄭中基 - 男兒當自強 (黃霑獅子山下演唱會2003) ~ 男兒當自強)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "KWOKKAN LI"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0017",
+  "source": "joox",
+  "kind": "text",
+  "url": "https://www.joox.com/hk/single/9Y9JAbRhNBTxqHu4y2Igaw==",
+  "retrieved_at": "2026-12-04T15:05:40+00:00",
+  "sha256": "7eabd188d39cdd83109bcef369c9007eecfe0a015d7b4ec6590aa66df95bc33f",
+  "page_title": "警幻曲",
+  "candidate_title": "警幻曲",
+  "candidate_singer": "华语群星",
+  "query": "警幻曲 黃霑",
+  "text": "警幻曲 歌詞\n警幻曲 - 華語群星\n電視劇《紅樓夢》插曲\n開闢鴻蒙\n誰為情種\n都只為\n都只為風月情濃\n都只為\n都只為風月情濃\n奈何天\n傷懷日\n寂寥時\n試遣愚衷\n演出這悲金悼玉的紅樓夢\n紅樓夢",
+  "status_code": 200,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (警幻曲 ~ 警幻曲)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

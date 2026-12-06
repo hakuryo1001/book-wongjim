@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0065",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=Npfd8qHuO0Y",
+  "retrieved_at": "2026-12-04T15:11:17+00:00",
+  "sha256": "bd3fa9778c2d7e553823ad286a67fb5f1bbec99777c6c1cae6efef8a62cbc255",
+  "page_title": "痴心再會期",
+  "candidate_title": "痴心再會期",
+  "candidate_singer": "",
+  "query": "痴心再會期 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (痴心再會期 ~ 痴心再會期)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Annabelle Louie 雷安娜"
+}

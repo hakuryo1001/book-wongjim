@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0148",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=92507",
+  "retrieved_at": "2026-12-04T15:06:04+00:00",
+  "sha256": "c17e271604fb2c14a26b60fa2f79f226930d379788501087692a75d5b514d6e9",
+  "page_title": "你你我我",
+  "candidate_title": "你你我我",
+  "candidate_singer": "吴奇隆、杨采妮",
+  "query": "你你我我 黃霑",
+  "text": "作词 : 黄霑\n作曲 : 胡伟立\n编曲 : 雷颂德\n你你\n我我\n为什么两颗心会成一颗\n是你是你特别迷人\n令我一生只爱一个\n仿佛已早注定我属于你\n此刻抱你入怀 永恒也属于我\n你你\n我我\n为什么两颗心会成一颗\n是你是你特别迷人\n令我一生只爱一个\n仿佛一早注定我属于你\n此刻抱你入怀 永恒也属于我",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (你你我我 ~ 你你我我)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

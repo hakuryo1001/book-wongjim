@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0127",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=uFigEXrs4eA",
+  "retrieved_at": "2026-12-04T15:00:15+00:00",
+  "sha256": "f49bc7f154382b8b11a89434416b764f98ad82b9d0f36aae4c0ff99373a7a7fb",
+  "page_title": "金曲重溫: 甄妮 雲上創前路 1986 4K Remastered",
+  "candidate_title": "金曲重溫: 甄妮 雲上創前路 1986 4K Remastered",
+  "candidate_singer": "",
+  "query": "雲上創前路 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (金曲重溫: 甄妮 雲上創前路 1986 4K Remastered ~ 雲上創前路)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "金曲重溫 Golden songs"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0128",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=Ux2cnoS2pes",
+  "retrieved_at": "2026-12-04T15:00:34+00:00",
+  "sha256": "14c4e8bced447e1c1710d6fcb83dd7d33944e12a502ead8314622a6f9bb3d0cb",
+  "page_title": "《劍伴誰在》1986 復古武俠版 ｜電視劇倚天屠龍記，梁朝偉、黎美嫻和鄧萃雯主演 倚天不出誰與爭鋒？一柄神劍，一生情牽。\"New Heavenly Sword and Dragon Sabre\"",
+  "candidate_title": "《劍伴誰在》1986 復古武俠版 ｜電視劇倚天屠龍記，梁朝偉、黎美嫻和鄧萃雯主演 倚天不出誰與爭鋒？一柄神劍，一生情牽。\"New Heavenly Sword and Dragon Sabre\"",
+  "candidate_singer": "",
+  "query": "劍伴誰在 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (《劍伴誰在》1986 復古武俠版 ｜電視劇倚天屠龍記，梁朝偉、黎美嫻和鄧萃雯主演 倚天不出誰與爭鋒？一柄神劍，一生情牽。\"New Heavenly Sword and Dragon Sabre\" ~ 劍伴誰在)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "EchoMind Vibes 時光迴響  and Soulful Synthetic"
+}

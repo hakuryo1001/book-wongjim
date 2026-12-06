@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0057",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=nz0b8NCDhcM",
+  "retrieved_at": "2026-12-04T15:11:12+00:00",
+  "sha256": "9217475f48346271eff3ec605583ba09cd967afce95252a10c9c8b83a185debd",
+  "page_title": "♡♡甄妮～小姐宣言♡西城秀樹～愛よいつまでも♡♡",
+  "candidate_title": "♡♡甄妮～小姐宣言♡西城秀樹～愛よいつまでも♡♡",
+  "candidate_singer": "",
+  "query": "小姐宣言 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (♡♡甄妮～小姐宣言♡西城秀樹～愛よいつまでも♡♡ ~ 小姐宣言)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Maxine Lin"
+}

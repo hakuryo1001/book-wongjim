@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0086",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=MwmL1ELUCtY",
+  "retrieved_at": "2026-12-04T15:11:44+00:00",
+  "sha256": "f9aba1cb23848698fc2022171e4177447d21c42f7681f0b0d3fb5e25d7036733",
+  "page_title": "無雙譜 插曲《真假牡丹》唱.李司棋 黃愷欣 黃造時 1981 寄調 黃梅調 梁山伯與祝英台 鐵樹開花",
+  "candidate_title": "無雙譜 插曲《真假牡丹》唱.李司棋 黃愷欣 黃造時 1981 寄調 黃梅調 梁山伯與祝英台 鐵樹開花",
+  "candidate_singer": "",
+  "query": "牡丹 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (無雙譜 插曲《真假牡丹》唱.李司棋 黃愷欣 黃造時 1981 寄調 黃梅調 梁山伯與祝英台 鐵樹開花 ~ 牡丹)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "忘了!忘不了"
+}

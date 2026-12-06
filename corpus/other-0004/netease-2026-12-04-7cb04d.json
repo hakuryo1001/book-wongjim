@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0004",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=408814019",
+  "retrieved_at": "2026-12-04T15:06:09+00:00",
+  "sha256": "7cb04d4ed61a11ec51a134cbf6c2d4f39ed3d05d95318e5ee76266793d661b58",
+  "page_title": "Tears of Love",
+  "candidate_title": "Tears of Love",
+  "candidate_singer": "Vexento",
+  "query": "Tears Of Love 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (Tears of Love ~ Tears Of Love)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

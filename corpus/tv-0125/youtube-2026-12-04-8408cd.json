@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0125",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=93NmsAbezuo",
+  "retrieved_at": "2026-12-04T14:59:39+00:00",
+  "sha256": "8408cd7f211fdbb17f590ccc2273da4926ec7279af7ca16622996e6abdffb3e6",
+  "page_title": "留下我美夢-甄妮 (主唱) KARAOKE",
+  "candidate_title": "留下我美夢-甄妮 (主唱) KARAOKE",
+  "candidate_singer": "",
+  "query": "留下我美夢 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: Using Karaoke.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (留下我美夢 ~ 留下我美夢)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Using Karaoke"
+}

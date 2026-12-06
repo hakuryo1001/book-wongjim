@@ -1,22 +1,22 @@
 {
   "song_id": "tv-0044",
   "source": "joox",
-  "kind": "locator",
+  "kind": "text",
   "url": "https://www.joox.com/hk/single/XA60IEEAZidy221QSfRAEQ==",
-  "retrieved_at": "2026-12-04T09:31:43+00:00",
-  "sha256": "75eb067de80fec11615fcda39cd411f71e12298de2ca49b634cff73b19d6eb05",
+  "retrieved_at": "2026-12-04T15:05:41+00:00",
+  "sha256": "93367dd65722804c13742e748a11b143e501f2e3747a98792fa8f69db9e27863",
   "page_title": "等郎歸 (完整版)",
   "candidate_title": "等郎歸 (完整版)",
   "candidate_singer": "王繼瓊",
   "query": "等郎歸 黃霑",
-  "text": null,
-  "status_code": null,
-  "note": "JOOX search hit. Lyric text was not stored.",
+  "text": "等郎歸 (完整版) 歌詞\n小窗深掩一盞燈\n銅鏡昏黃照舊容\n新繡羅裳塵上重\n紅妝褪盡無人問\n[Chorus]\n盼郎歸來\n望斷天涯路成灰\n歸鴻幾度書難寄\n淚溼青衫冷如水\n盼郎歸來\n花落幾回春不回\n只餘繡鞋門前擺\n等到烏髮添霜微\n[Verse 2]\n玉簪斜墜梳難整\n硃砂一點也憔悴\n木魚聲里長夜短\n檐前雨線數不清\n[Chorus]\n盼郎歸來\n望斷天涯路成灰\n戰鼓遠去音猶在\n夢裏呼名卻相違\n盼郎歸來\n歲月針腳縫成悲\n蠟淚一寸一寸墜\n照見鏡中人憔悴\n[Bridge]\n昨夜又聞城外磬\n似是馬蹄又似風\n我把相思添一筆\n題在西樓月影中\n[Chorus]\n盼郎歸來\n望斷天涯路成灰\n青燈伴我熬到盡\n只與影子說疲憊\n盼郎歸來\n鏡花水月握成灰\n若君不識妾紅淚\n願隨歸鴻葬餘輝\n[Outro]\n[簫聲漸遠 古箏餘音迴盪]\n遠山一聲鍾\n迴響入夢深\n再無人問我\n等到第幾更",
+  "status_code": 200,
+  "note": "Lyric text stored.",
   "error": "",
   "score": 78.0,
   "reasons": [
     "title 100 (等郎歸 ~ 等郎歸)"
   ],
-  "description_looks_like_lyrics": null,
+  "description_looks_like_lyrics": true,
   "channel": ""
 }

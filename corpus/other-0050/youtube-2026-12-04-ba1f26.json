@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0050",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=Y-e1IEXqG28",
+  "retrieved_at": "2026-12-04T15:11:18+00:00",
+  "sha256": "8af850a9cc436ab90f117d614c37534cdfee1f3ed3d4fb9f95782f54c2a7faa1",
+  "page_title": "舊侶難忘....羅文主唱",
+  "candidate_title": "舊侶難忘....羅文主唱",
+  "candidate_singer": "",
+  "query": "舊侶難忘 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (舊侶難忘....羅文主唱 ~ 舊侶難忘)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "過海:第二視頻"
+}

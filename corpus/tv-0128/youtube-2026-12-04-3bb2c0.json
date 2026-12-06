@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0128",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=fhpCqezCAgc",
+  "retrieved_at": "2026-12-04T15:00:39+00:00",
+  "sha256": "40ae00f7f96c1488c4304372f43dd22fcc23dff367d327a0c5f2ffba29e4d027",
+  "page_title": "梅艷芳/梁朝偉【劍伴誰在 1986】(歌詞MV)(1080p)(作曲：黎小田)(填詞：黃霑)電視劇《倚天屠龍記1986》主題曲",
+  "candidate_title": "梅艷芳/梁朝偉【劍伴誰在 1986】(歌詞MV)(1080p)(作曲：黎小田)(填詞：黃霑)電視劇《倚天屠龍記1986》主題曲",
+  "candidate_singer": "",
+  "query": "劍伴誰在 黃霑",
+  "text": "演唱：梅艷芳/梁朝偉\n作曲：黎小田\n填詞：黃霑\n電視劇《倚天屠龍記1986》主題曲",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (梅艷芳/梁朝偉【劍伴誰在 1986】(歌詞MV)(1080p)(作曲：黎小田)(填詞：黃霑)電視劇《倚天屠龍記1986》主題曲 ~ 劍伴誰在)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "沿途有你 2"
+}

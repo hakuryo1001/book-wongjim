@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0058",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=wuNvGlSfhWg",
+  "retrieved_at": "2026-12-04T15:11:20+00:00",
+  "sha256": "db98a0a53cb32c7acac0b58022952c8021f6b76f88587f0fe5995bb71bcc0a6f",
+  "page_title": "2023 Crystal 王雪晶【祝福你】官方4K首播",
+  "candidate_title": "2023 Crystal 王雪晶【祝福你】官方4K首播",
+  "candidate_singer": "",
+  "query": "祝福你 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: Crystal Ong 王雪晶 .",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (2023 Crystal 王雪晶【祝福你】官方4K首播 ~ 祝福你)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Crystal Ong 王雪晶 "
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0115",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=ExhU3VKHqMg",
+  "retrieved_at": "2026-12-04T15:12:02+00:00",
+  "sha256": "14deb775802ce60734f5b6061f555d47b80cfa92457fef35e1a87736b2a6539d",
+  "page_title": "珍珠指環的約誓...梅艷芳主唱",
+  "candidate_title": "珍珠指環的約誓...梅艷芳主唱",
+  "candidate_singer": "",
+  "query": "珍珠指環的約誓 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: 過海:第二視頻.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (珍珠指環的約誓...梅艷芳主唱 ~ 珍珠指環的約誓)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "過海:第二視頻"
+}

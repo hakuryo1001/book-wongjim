@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0012",
+  "source": "joox",
+  "kind": "text",
+  "url": "https://www.joox.com/hk/single/T_Osyh4INdHpq6CvrnveLA==",
+  "retrieved_at": "2026-12-04T15:05:41+00:00",
+  "sha256": "a6f33258c83aef9f939718f80bea266067128dfc668bd7bd79c8fdd1a0c59f93",
+  "page_title": "好哥哥",
+  "candidate_title": "好哥哥",
+  "candidate_singer": "韋秀嫻",
+  "query": "好哥哥 黃霑",
+  "text": "好哥哥 歌詞\n好哥哥 - 韋秀嫺\n詞：周聰\n曲：劉傑\n夢裏常伴好哥哥\n兩相歡諧和\n望你情重誠實愛我癡心一顆\n又怕緣份會輕過再不蹉跎\n自覺情重甜蜜愛意癡心只一個\n愛慕你好英姿有絕世哥哥\n盼共你應相宿相棲\n一生一世樂似歌\n義厚情重好哥哥兩相歡諧和\n望你懷着無限愛意心中只想我\n夢裏常伴好哥哥兩相歡諧和\n視我情重誠實愛你癡心只一個\n愛慕你好英姿有絕世哥哥\n盼共你應相宿相棲\n一生一世樂似歌\n義厚情重好哥哥兩相歡諧和\n望你懷着無限愛意心中只想我",
+  "status_code": 200,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (好哥哥 ~ 好哥哥)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

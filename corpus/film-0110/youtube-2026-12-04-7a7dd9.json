@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0110",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=pMcPgu7-nbs",
+  "retrieved_at": "2026-12-04T15:09:41+00:00",
+  "sha256": "843bca0032deaf3ff50d5426257808cebd95c20be4c51bc8c4257c0a78a77252",
+  "page_title": "道道道 (電影\"倩女幽魂Ⅲ-道道道\"主題曲)",
+  "candidate_title": "道道道 (電影\"倩女幽魂Ⅲ-道道道\"主題曲)",
+  "candidate_singer": "",
+  "query": "道道道 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (道道道 ~ 道道道)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "張學友 Jacky Cheung"
+}

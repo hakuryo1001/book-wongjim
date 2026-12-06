@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0133",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=efTYImOVyUs",
+  "retrieved_at": "2026-12-04T15:01:30+00:00",
+  "sha256": "d071a39edb583c4c7ec9cbcf0ac166e19172419190f82a7f3516662ec2900d12",
+  "page_title": "劉錫明,  方曉虹: The Chinese Dream (胡漢夢) - OST - The Legend of the Book and Sword 1986 (書劍恩仇錄)",
+  "candidate_title": "劉錫明,  方曉虹: The Chinese Dream (胡漢夢) - OST - The Legend of the Book and Sword 1986 (書劍恩仇錄)",
+  "candidate_singer": "",
+  "query": "胡漢夢 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (劉錫明, 方曉虹: The Chinese Dream (胡漢夢) - OST - The Legend of the Book and Sword 1986 (書劍恩仇錄) ~ 胡漢夢)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "TVB English Song Translations"
+}

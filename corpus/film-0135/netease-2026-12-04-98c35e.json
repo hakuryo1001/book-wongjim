@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0135",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=3385290153",
+  "retrieved_at": "2026-12-04T15:06:04+00:00",
+  "sha256": "98c35e4f434fb066400dbb58b335b4859da542cefd133051498f2a347efd3aee",
+  "page_title": "青蛇主题曲-莫呼洛迦 仪式电音改编",
+  "candidate_title": "青蛇主题曲-莫呼洛迦 仪式电音改编",
+  "candidate_singer": "黑蓝魔水",
+  "query": "莫呼洛迦 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (青蛇主题曲-莫呼洛迦 仪式电音改编 ~ 莫呼洛迦)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0016",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=1452120748",
+  "retrieved_at": "2026-12-04T15:05:48+00:00",
+  "sha256": "88ce5c910ddc24f8ef87114575c3e28292efea51c67dbcad10e49fc92fbb354c",
+  "page_title": "but i love you (feat. Chloe Lilac)",
+  "candidate_title": "but i love you (feat. Chloe Lilac)",
+  "candidate_singer": "Young Saab、Chloe Lilac",
+  "query": "But I love you 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (but i love you ~ But I love you)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

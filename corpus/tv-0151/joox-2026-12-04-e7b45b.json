@@ -1,22 +1,22 @@
 {
   "song_id": "tv-0151",
   "source": "joox",
-  "kind": "locator",
+  "kind": "text",
   "url": "https://www.joox.com/hk/single/2g54gshnCPMVB+T6nSc3QA==",
-  "retrieved_at": "2026-12-04T09:34:57+00:00",
-  "sha256": "e7b45be88050548c037d973c6e10dbe3864e9cca9a5539a1d85b4e19f3b885b1",
+  "retrieved_at": "2026-12-04T15:06:08+00:00",
+  "sha256": "20ae690abc668f3e813ba6741757239b8a36310e2e097aeee6a92d5bbe9a5c9e",
   "page_title": "願世間有青天 (cover: 胡偉立) (完整版)",
   "candidate_title": "願世間有青天 (cover: 胡偉立) (完整版)",
   "candidate_singer": "周懷君",
   "query": "願世間有青天 黃霑",
-  "text": null,
-  "status_code": null,
-  "note": "JOOX search hit. Lyric text was not stored.",
+  "text": "願世間有青天 (cover: 胡偉立) (完整版) 歌詞\n願世間有青天-胡偉立\n詞：黃霑\n曲：楊秉忠\n願世間有青天\n願天天也見太陽面\n熱紅我心曬黑我臉\n教我在人世找美善\n混濁成河處處污染\n退渾流清風前線\n望紅日發誓雄姿英發\n號召同路人\n爲人類建樂園\n盡全部努力丹心一片\n爲乾坤開拓新鮮\n就讓我心裏天天見青天\n願世間有青天\n願天天也見太陽面\n熱紅我心曬黑我臉\n教我在人世找美善\n掃盡塵寰殺退污染\n領導潮流清風並肩\n願同負責任憑我誓言\n號召同路人爲人類建樂園\n共同努力同將心獻\n令乾坤看盡笑臉\n就讓我心裏天天見青天\n未經許可,不得翻唱或使用",
+  "status_code": 200,
+  "note": "Lyric text stored.",
   "error": "",
   "score": 78.0,
   "reasons": [
     "title 100 (願世間有青天 ~ 願世間有青天)"
   ],
-  "description_looks_like_lyrics": null,
+  "description_looks_like_lyrics": true,
   "channel": ""
 }

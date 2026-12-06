@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0086",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=555527721",
+  "retrieved_at": "2026-12-04T15:06:17+00:00",
+  "sha256": "1ebfdc029eb9cef3c43f0ea394dc508cf8fcde81eb57c61229407750030af05f",
+  "page_title": "牡丹",
+  "candidate_title": "牡丹",
+  "candidate_singer": "彭浩淼",
+  "query": "牡丹 黃霑",
+  "text": "作词 : 彭浩淼\n作曲 : 彭浩淼\n红透一城俏牡丹 倾国两相欢\n一花一悠然最忆牡丹\n画栏绣幄 云锦霞裳\n红颜乱百花残\n蝶儿此番争香去 尤恐恋花晚\n今生不醉酒只为此花醉\n楼台春色晚 看明月静照\n何处灯火阑珊\n月寄相思愁欲断 红芊泪始干\n倾城花开何其晚\n待残红落尽 始露芳华\n春风共赏倚栏杆\n和风醉语游人散 花香蝶又缠\n清风一笑国色晚\n雨蒙夜渐深 湿过几层\n春风过处花开尽 盼伊人\n红透一城俏牡丹 倾国两相欢\n一花一悠然最忆牡丹\n画栏绣幄 云锦霞裳\n红颜乱百花残\n蝶儿此番争香去 尤恐恋花晚\n今生不醉酒只为此花醉\n楼台春色晚 看明月静照\n何处灯火阑珊\n月寄相思愁欲断 红芊泪始干\n倾城花开何其晚\n待残红落尽 始露芳华\n春风共赏倚栏杆\n和风醉语游人散 花香蝶又缠\n清风一笑国色晚\n雨蒙夜渐深 湿过几层\n春风过处花开尽 盼伊人",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (牡丹 ~ 牡丹)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

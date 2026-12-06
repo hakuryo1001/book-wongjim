@@ -1,23 +1,23 @@
 {
   "song_id": "tv-0181",
   "source": "joox",
-  "kind": "locator",
+  "kind": "text",
   "url": "https://www.joox.com/hk/single/IWnp_V4eJNtEPDXukFUqnQ==",
-  "retrieved_at": "2026-12-04T09:35:54+00:00",
-  "sha256": "33bb61ce29aa5491261b97a2b6e71ab6f609cce2db7a17386cc1281b48c60c1e",
+  "retrieved_at": "2026-12-04T15:06:15+00:00",
+  "sha256": "15aa5d91e834a811b7ac3a5b563674456dde920dccf29394855c4a6e54c84915",
   "page_title": "大時代過客 (cover: 鄭少秋) (完整版)",
   "candidate_title": "大時代過客 (cover: 鄭少秋) (完整版)",
   "candidate_singer": "宏少",
   "query": "大時代過客 黃霑",
-  "text": null,
-  "status_code": null,
-  "note": "JOOX search hit. Lyric text was not stored.",
+  "text": "大時代過客 (cover: 鄭少秋) (完整版) 歌詞\n大時代過客-宏少\n作詞：黃霑\n作曲：徐嘉良\n原唱：鄭少秋\n翻唱：宏少\n凝住了繽紛深淺記憶\n濃淡看過最美麗有過\n懷住了快意再起程\n沒有昨天的各樣心魔\n忘掉了得失邊一個多\n無謂計較你對或我錯\n擡望眼遠看滿天晚霞\n又見千千億世上風波\n匆匆又過\n對別人對世界對敵人輕鬆些爽快些\n笑既個個系我\n大時代過客作訪客\n你自由我自由各有各借路經過\n已認同冥冥裡有天數\n漫步在漫長路笑既個個系我\n大時代過客作訪客你自由我自由\n各有各唱自己歌各找自我\n凝住了繽紛深淺記憶\n濃淡看過最美麗有過\n懷住了快意再起程\n沒有昨天的各樣心魔\n忘掉了得失邊一個多\n無謂計較你對或我錯\n擡望眼遠看滿天晚霞\n又見千千億世上風波\n匆匆又過\n對別人對世界對敵人輕鬆些爽快些\n笑既個個系我\n大時代過客作訪客\n你自由我自由各有各借路經過\n已認同冥冥裡有天數\n漫步在漫長路笑既個個系我\n大時代過客作訪客你自由我自由\n各有各唱自己歌各找自我\n未經許可,不得翻唱或使用",
+  "status_code": 200,
+  "note": "Lyric text stored.",
   "error": "",
   "score": 78.0,
   "reasons": [
     "title 100 (大時代過客 ~ 大時代過客)",
     "singer differs"
   ],
-  "description_looks_like_lyrics": null,
+  "description_looks_like_lyrics": true,
   "channel": ""
 }

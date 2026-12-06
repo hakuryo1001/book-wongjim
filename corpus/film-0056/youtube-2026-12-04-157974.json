@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0056",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=wV8Q6TQYKew",
+  "retrieved_at": "2026-12-04T15:09:04+00:00",
+  "sha256": "6c85befd939d4c3c58aa810cb9ae5e31be927b992d04ccfa7fcdea76f7011ac8",
+  "page_title": "蔡幸娟_晚風 (200709)",
+  "candidate_title": "蔡幸娟_晚風 (200709)",
+  "candidate_singer": "",
+  "query": "晚風 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (蔡幸娟_晚風 (200709) ~ 晚風)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "bangtshunhong"
+}

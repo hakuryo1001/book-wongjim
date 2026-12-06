@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0044",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=UBYJ4VuxMDU",
+  "retrieved_at": "2026-12-04T15:08:48+00:00",
+  "sha256": "0a7142a400ed868ce9fc6b4fb706d50d4f54dc30a257f7c2e6a043a4e803091a",
+  "page_title": "舊夢不須記 (雷安娜版本)(粵語)(歌手演唱版)(懷舊金曲)",
+  "candidate_title": "舊夢不須記 (雷安娜版本)(粵語)(歌手演唱版)(懷舊金曲)",
+  "candidate_singer": "",
+  "query": "舊夢不須記 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (舊夢不須記 ~ 舊夢不須記)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "jckaraok"
+}

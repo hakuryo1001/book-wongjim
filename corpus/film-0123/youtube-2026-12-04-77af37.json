@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0123",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=vcOrPzcRdto",
+  "retrieved_at": "2026-12-04T15:09:56+00:00",
+  "sha256": "77af37cb0d6b79b2b8794e36ccd8d2df527c449231a7cb748af09f6afc400979",
+  "page_title": "我愛上了英雄 / 愛將🎤冰冰 星聲金曲中環碼頭2020/2/1",
+  "candidate_title": "我愛上了英雄 / 愛將🎤冰冰 星聲金曲中環碼頭2020/2/1",
+  "candidate_singer": "",
+  "query": "我愛上了英雄 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: bigbiu.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (我愛上了英雄 ~ 我愛上了英雄)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "bigbiu"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0024",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=386804",
+  "retrieved_at": "2026-12-04T15:05:52+00:00",
+  "sha256": "f1b7e86d6fe3d499a60a9bf5c4a253c052b35e7bb0c83c396dede609bbf4271d",
+  "page_title": "今天我非常寂寞(Live)",
+  "candidate_title": "今天我非常寂寞(Live)",
+  "candidate_singer": "温拿乐队",
+  "query": "今天我滿懷寂寞 黃霑",
+  "text": "作词 : 黄霑\n作曲 : 黄霑\n今天我满怀寂寞\n今天我满怀空虚\n在我心里万千郁结\n孤寂苦苦相追\n驱不散心头寂寞\n赶不去心内空虚\n难理心绪\n难解心中结\n苦闷似影长随\n昔日相聚欢笑\n共对无挂无虑\n他朝一旦别去\n那日再会再聚\n今天他满怀寂寞\n今天他满怀空虚\n无法揭去\n无边苦痛\n今日你心内有泪",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (今天我非常寂寞 ~ 今天我非常寂寞)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

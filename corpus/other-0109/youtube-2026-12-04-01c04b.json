@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0109",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=WF8a5TOAldM",
+  "retrieved_at": "2026-12-04T15:11:59+00:00",
+  "sha256": "35db1b9fe8705922df91cd68bf32c001e96842db7525e8f6274ac2c5f0c56f31",
+  "page_title": "胡琳 - 遇見舊情人 (Official Music Video)",
+  "candidate_title": "胡琳 - 遇見舊情人 (Official Music Video)",
+  "candidate_singer": "",
+  "query": "遇見舊情人 黃霑",
+  "text": "胡琳 - Sings Tess @ iTunes http://bit.ly/XfpE3X\n遇見舊情人\n詞/曲： 黃霑\n*遇見舊情人，人叢內眼光接近，欲語終無言，唯憑眼睛探問。\n面對舊時人，離情正想再問，又見身旁人，盈盈笑殷勤。\n怕令你突然失態，我驀然轉身，靜靜在街角下，偷偷看你走近。\n只見舊情人，回頭望四邊遠近，就似找從前，從前別了的人\nRepeat *",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (胡琳 - 遇見舊情人 (Official Music Video) ~ 遇見舊情人)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "bmabiancawu"
+}

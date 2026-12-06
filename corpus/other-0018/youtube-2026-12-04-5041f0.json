@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0018",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=TbQ8lTtUDOQ",
+  "retrieved_at": "2026-12-04T15:10:40+00:00",
+  "sha256": "5041f0605a701b362425e57c499d44a6ecfea785ff923bb4117a769692c7c9f8",
+  "page_title": "黃霑,華娃〈特別有型〉封面MV｜娛樂唱片",
+  "candidate_title": "黃霑,華娃〈特別有型〉封面MV｜娛樂唱片",
+  "candidate_singer": "",
+  "query": "特別有型 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: CROWN 娛樂音樂.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (黃霑,華娃〈特別有型〉封面MV｜娛樂唱片 ~ 特別有型)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "CROWN 娛樂音樂"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0154",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=216162",
+  "retrieved_at": "2026-12-04T15:06:08+00:00",
+  "sha256": "7f8cb53774b3fc4d2f84c8ba93ebe822959b9e53f385a43d32508499d24167e6",
+  "page_title": "粒粒皆辛苦(比赛版)",
+  "candidate_title": "粒粒皆辛苦(比赛版)",
+  "candidate_singer": "仙乐飘飘儿童合唱团",
+  "query": "粒粒皆辛苦 黃霑",
+  "text": "天咁黑 开饭嘞\n好爸妈笑脸再讲当年事\n要白米变成饭\n大地里每粒皆辛苦\n每饭也是不容易\n深插秧 要流汗\n每一根禾苗尽染耕人汗\n太阳晒 当闲事\n落大雨天一身湿\n要稻变饭不容易\n你碗中一粒米 要弯腰多少次\n白饭碗碗辛酸史 每饭千回\n汗汗汗汗汗 知不知\n细心多多咀嚼 同共记白米美味\n每一天 紧紧记\n地里汗里的深意思\n谢谢爸妈天天赐 每饭不忘\n必须必须知 知不知\n天天爱爸妈你 每饭不忘\n必须必须知 必须知 知不知\n必须知 知不知",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (粒粒皆辛苦 ~ 粒粒皆辛苦)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

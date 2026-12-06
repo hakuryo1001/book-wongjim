@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0170",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=vLH7Var5-lA",
+  "retrieved_at": "2026-12-04T15:12:45+00:00",
+  "sha256": "2bfd69418b5bbbe8f4877c208cff580bbadc3f6b63d78c7865a841960cfaf24a",
+  "page_title": "紅燭淚",
+  "candidate_title": "紅燭淚",
+  "candidate_singer": "",
+  "query": "紅燭淚 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (紅燭淚 ~ 紅燭淚)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "刘凤屏 - Topic"
+}

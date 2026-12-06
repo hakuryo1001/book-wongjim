@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0010",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=V1BFKG2E4lI",
+  "retrieved_at": "2026-12-04T15:10:48+00:00",
+  "sha256": "f4df53614ccdfdeaf512efe1ca5b359b78c401fe48e5fd32f651c0d7803f21a5",
+  "page_title": "恭喜你  蓓蕾 BillieTam1971",
+  "candidate_title": "恭喜你  蓓蕾 BillieTam1971",
+  "candidate_singer": "",
+  "query": "恭喜你 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (恭喜你 蓓蕾 BillieTam1971 ~ 恭喜你)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Francisco Raquiza"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0081",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=SvM1C3Ixk4k",
+  "retrieved_at": "2026-12-04T15:09:15+00:00",
+  "sha256": "6553f872b5b4c974bee4482f1d033c6d2f4b6c8a8d81214dd3c2a5e84d1f1627",
+  "page_title": "黎明不要來【倩女幽魂 電影主題曲】葉蒨文 | 動態歌詞 Lyrics | MV畫面【倩女幽魂】電影 | 王祖賢 第一個稱呼張國榮為「哥哥」",
+  "candidate_title": "黎明不要來【倩女幽魂 電影主題曲】葉蒨文 | 動態歌詞 Lyrics | MV畫面【倩女幽魂】電影 | 王祖賢 第一個稱呼張國榮為「哥哥」",
+  "candidate_singer": "",
+  "query": "黎明不要來 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (黎明不要來【倩女幽魂 電影主題曲】葉蒨文 | 動態歌詞 Lyrics | MV畫面【倩女幽魂】電影 | 王祖賢 第一個稱呼張國榮為「哥哥」 ~ 黎明不要來)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "三寶の音樂MV頻道"
+}

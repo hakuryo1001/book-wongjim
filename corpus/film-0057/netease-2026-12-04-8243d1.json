@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0057",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=327815",
+  "retrieved_at": "2026-12-04T15:05:54+00:00",
+  "sha256": "6c9078e55a291812ff1a3165c343e951e67e1e089a6df8fde607b5f41ed45ffd",
+  "page_title": "天堂",
+  "candidate_title": "天堂",
+  "candidate_singer": "郑华娟",
+  "query": "天堂 黃霑",
+  "text": "作词 : 郑华娟\n作曲 : 郑华娟\n嘿 亲爱的\n不是我\n不想留在你身旁\n我以为天堂\n总是在远方\n嘿 亲爱的\n坦白说\n我的过去\n有几分很像你\n一样在寻觅\n只是日日夜夜\n岁月过去\n走尽千万里\n我也曾向往\n也曾彷徨\n梦想的路上\n我日日夜夜\n轻轻叹息\n只想告诉你\n没有爱情的地方\n没有天堂",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (天堂 ~ 天堂)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

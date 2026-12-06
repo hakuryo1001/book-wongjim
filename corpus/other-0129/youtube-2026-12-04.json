@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0129",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=4e1iziLzUqU",
+  "retrieved_at": "2026-12-04T15:12:05+00:00",
+  "sha256": "80f189984e5ca70287d13342f6daa0db45cba3c131c4e46dc81360f3a4c4f690",
+  "page_title": "鮑翠薇 你問我 1984",
+  "candidate_title": "鮑翠薇 你問我 1984",
+  "candidate_singer": "",
+  "query": "你問我 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (鮑翠薇 你問我 1984 ~ 你問我)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "hk80music"
+}

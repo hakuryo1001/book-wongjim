@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0127",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=28CD-btEcEo",
+  "retrieved_at": "2026-12-04T15:00:19+00:00",
+  "sha256": "29747cc65afe55d15068bd6b1c62fbbd1ecf981208acbd35f6385a7c6685acc3",
+  "page_title": "雲上創前路 (TVB電視劇 陸小鳳之鳳舞九天 插曲)",
+  "candidate_title": "雲上創前路 (TVB電視劇 陸小鳳之鳳舞九天 插曲)",
+  "candidate_singer": "",
+  "query": "雲上創前路 黃霑",
+  "text": "原唱: 甄妮\n作詞：黃霑 作曲：顧嘉輝\n起步\n海闊天空開心路\n雲下輕躍像鳳舞\n萬里吞吐風騷\n飛渡\n衝上天際光輝途\n虹上起舞逐日高\n伴我御雲駕霧\n是你的心\n令我人生變得好\n尋覓雄心壯志\n雲上共創前路\n忘悼舊旅途\n舒我胸襟跨新步\n明日展翅望上飛\n與天公更比高\n明日展翅望上飛\n與天公更比高",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (雲上創前路 ~ 雲上創前路)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "angusych"
+}

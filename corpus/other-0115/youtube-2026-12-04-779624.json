@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0115",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=78l2OZiqYbc",
+  "retrieved_at": "2026-12-04T15:12:02+00:00",
+  "sha256": "779624ed6899e4b93a68c6a58bde8ab4ef45eff225611bd13e6febbb4da0a9cc",
+  "page_title": "piano: 珍珠指環的約誓",
+  "candidate_title": "piano: 珍珠指環的約誓",
+  "candidate_singer": "",
+  "query": "珍珠指環的約誓 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: Kindness & Compassion.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (piano: 珍珠指環的約誓 ~ 珍珠指環的約誓)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Kindness & Compassion"
+}

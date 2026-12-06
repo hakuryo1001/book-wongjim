@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0159",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=n4AiI1qnfWo",
+  "retrieved_at": "2026-12-04T15:10:18+00:00",
+  "sha256": "721643ccdfd635fa179751c3e278102132c3e15c677acc4f4a724405a70e51e9",
+  "page_title": "請你入綺夢",
+  "candidate_title": "請你入綺夢",
+  "candidate_singer": "",
+  "query": "請你入綺夢 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: 關淑怡 Shirley Kwan.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (請你入綺夢 ~ 請你入綺夢)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "關淑怡 Shirley Kwan"
+}

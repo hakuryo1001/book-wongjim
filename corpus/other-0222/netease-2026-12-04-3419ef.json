@@ -1,0 +1,23 @@
+{
+  "song_id": "other-0222",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=22815496",
+  "retrieved_at": "2026-12-04T15:06:34+00:00",
+  "sha256": "3116ab2ddc70c8d0c2f0012b946542d402a96cd244fe167f0cc3146d9b04af11",
+  "page_title": "blessing",
+  "candidate_title": "blessing",
+  "candidate_singer": "南里侑香",
+  "query": "Blessing 黃霑",
+  "text": "kiss me my angel\nフレスコの空から\n愛の翼はためかせて欲しい\nbless me and my heart\n離れないでいたいの\n夢を葉えて\nいちめんの秋だね\nキラキラ胸を刺す\n二人いることが\nそのまま祈りになる\n初めて戀してるみたいに\n綺麗な不安が溢れてく\n君の目の方へ\nkiss me my angel\n灰色の野原に\n愛の調べ さざめき降り注ぐ\nbless me and my heart\n離れないでいたいの\n夢を葉えて\n雲を拔けてくる\n迷いのない光\n二人手を取って\n一枚の繪のように\n初めて觸れ合った一瞬に\n私の全てが流れ込む\n君の目の中に\nsing me my angel\nフレスコの空から\n愛の調べ ソプラノ響かせて\nbless me my sorrow\n信じ續けたいの\n愛の遙かを\n賴りにしていた花が散る\n綺麗な不安が溢れ出す\n君の目の方へ\nkiss me my angel\nbless me and my heart\nkiss me my angel\nフレスコの空から\n愛の翼はためかせて欲しい\n願いは一つ\n離れないでいたいの\nとこしえに\n愛を葉えて\nいちめんのひかりに\nいのりをこめて",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (blessing ~ Blessing)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0163",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=nIme7uvtI1A",
+  "retrieved_at": "2026-12-04T15:07:35+00:00",
+  "sha256": "22fdd3e47950d3ac50550a9019c85f5ff307b6ea4280125ae672ea80221ebb94",
+  "page_title": "一生拖你手   鄭少秋〈歌手演唱版〉",
+  "candidate_title": "一生拖你手   鄭少秋〈歌手演唱版〉",
+  "candidate_singer": "",
+  "query": "一生拖你手 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: KaraOK4Ever.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (一生拖你手 鄭少秋〈歌手演唱版〉 ~ 一生拖你手)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "KaraOK4Ever"
+}

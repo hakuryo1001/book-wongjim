@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0170",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=CWt2Xi5Rdbo",
+  "retrieved_at": "2026-12-04T15:12:45+00:00",
+  "sha256": "c50db58cdc9dafd33728fede05af427a8f41c0d30c0f6c3dbc4377520cad156a",
+  "page_title": "紅燭淚(古箏二胡)-HQ",
+  "candidate_title": "紅燭淚(古箏二胡)-HQ",
+  "candidate_singer": "",
+  "query": "紅燭淚 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (紅燭淚 ~ 紅燭淚)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "San Chian"
+}

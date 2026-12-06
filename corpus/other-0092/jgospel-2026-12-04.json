@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0092",
+  "source": "jgospel",
+  "kind": "text",
+  "url": "https://www.jgospel.net/c/1/156867/292/3986/%E9%97%9C%E6%AD%A3%E5%82%91-%E7%B7%A3.aspx",
+  "retrieved_at": "2026-12-04T18:35:50+00:00",
+  "sha256": "8afe56a81af47488f21d0187258b881406bb6623b433e28fe0aa4a1088eb5e9a",
+  "page_title": "緣",
+  "candidate_title": "緣",
+  "candidate_singer": "關正傑",
+  "query": "緣",
+  "text": "香港電台主題曲\n緣 愛亦是緣 怨亦是緣\n心中不必轉\n且接受 萬事千端\n緣 見亦是緣 散亦是緣\n心中不必怨\n不掛念 萬事隨緣\n空出我心 納種種世上緣\n樣樣不苦惱 永遠也未掛牽\n隨緣 隨人生的方向轉\n心歡喜 不生怨\n一切事 就讓它空中結緣\n空出我心 納種種世上緣\n樣樣不苦惱 永遠也未掛牽\n隨緣 隨人生的方向轉\n心歡喜 不生怨\n一切事 就讓它空中結緣",
+  "status_code": 200,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (緣 ~ 緣)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0043",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=NRQGaGwXP5g",
+  "retrieved_at": "2026-12-04T15:06:20+00:00",
+  "sha256": "69d8caf9783a2313236a2f6ce90ff2dde047b42eaede0753d371baf247888f3a",
+  "page_title": "撲蝶 - 小翠絲主唱",
+  "candidate_title": "撲蝶 - 小翠絲主唱",
+  "candidate_singer": "",
+  "query": "撲蝶 黃霑",
+  "text": "無線電視劇【京華春夢】插曲\n原唱 : 汪明荃\n撲蝶 - 小翠絲主唱\nhttps://youtu.be/NRQGaGwXP5g\n撲蝶 - 卡拉OK 純音樂\nhttps://www.patreon.com/posts/pu-die-qia-la-ok-86209804?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (撲蝶 ~ 撲蝶)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Tracy小翠絲"
+}

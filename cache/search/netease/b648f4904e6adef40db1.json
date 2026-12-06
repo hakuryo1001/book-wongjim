@@ -1,1 +1,182 @@
-[]
+[
+  {
+    "title": "红太阳",
+    "url": "https://music.163.com/song?id=1905605159",
+    "singer": "陈冠蒲",
+    "fingerprint": "448f963808d1b23bdc9449bef0cfb12e3884e4bf47e20ecdf3b1fada896ebd69"
+  },
+  {
+    "title": "八阵图·功盖三分",
+    "url": "https://music.163.com/song?id=3469155394",
+    "singer": "舒亦亦",
+    "fingerprint": "92861ed1def6830d95dc02d46b74ccb2ec4a90919a88437012868763efcc1293"
+  },
+  {
+    "title": "八阵图",
+    "url": "https://music.163.com/song?id=194580",
+    "singer": "郑少秋",
+    "fingerprint": "f54a8a3ccdee6fedd78fc01ee95dea574f76a50d429afa589b3c7b12a8473219"
+  },
+  {
+    "title": "八阵图(儿童古诗词)",
+    "url": "https://music.163.com/song?id=1940522562",
+    "singer": "小白组合",
+    "fingerprint": "b4af5f0b269c647dbcaea6ae8107571fa64c3f4fee7256cc71a34978dff17bcf"
+  },
+  {
+    "title": "八阵图",
+    "url": "https://music.163.com/song?id=2599552573",
+    "singer": "儿童早教",
+    "fingerprint": "e98f84426ae7f81e6047068a4bcea0b9375dc2cde1149da0fa6166ac4b969b86"
+  },
+  {
+    "title": "八阵图",
+    "url": "https://music.163.com/song?id=28720442",
+    "singer": "有声读物",
+    "fingerprint": "e76311faae2a84374b094b1ad42eb8e68815eb901e5654d49d3d07fa83372a27"
+  },
+  {
+    "title": "落寞的夜晚",
+    "url": "https://music.163.com/song?id=1905603529",
+    "singer": "徐嘉良",
+    "fingerprint": "33ea0c8f0ee443fd321673ed983accc938840b226ed0b3cdec456392eccd9bf1"
+  },
+  {
+    "title": "离别",
+    "url": "https://music.163.com/song?id=1905605237",
+    "singer": "徐嘉良",
+    "fingerprint": "c2b9fe34fce032a5dce63ebb98aa9a42ed7d82c6910b1e5d985daf558160e47f"
+  },
+  {
+    "title": "沧海一声笑",
+    "url": "https://music.163.com/song?id=92641",
+    "singer": "罗大佑、黄霑、徐克",
+    "fingerprint": "41cf5b99ca91c572d11f40c1525f60f11a1fd99a01a910f4fb68de19354e1968"
+  },
+  {
+    "title": "情 古筝版",
+    "url": "https://music.163.com/song?id=31721589",
+    "singer": "黄霑",
+    "fingerprint": "f537548e7796430cfd77392ea11911c79159aa8e04210e029651a9d26fb8e2d8"
+  },
+  {
+    "title": "佛光初现",
+    "url": "https://music.163.com/song?id=31721578",
+    "singer": "黄霑",
+    "fingerprint": "b07b1f11c1b7c1160c69f81be12f7b95a20b3052886c9fd38f6839d406988ea0"
+  },
+  {
+    "title": "问我(Live)",
+    "url": "https://music.163.com/song?id=92471",
+    "singer": "钟镇涛",
+    "fingerprint": "aa0c9fb1f9edba3a9362a7f8edb173aa9a298e68792aa9dc7c0520536e88ff0a"
+  },
+  {
+    "title": "随遇而安",
+    "url": "https://music.163.com/song?id=27591641",
+    "singer": "黄霑",
+    "fingerprint": "4972ca56ced62e96f8989f4174b8203320a60333a910ac074c2d36e683e24c3f"
+  },
+  {
+    "title": "八阵图与旅客",
+    "url": "https://music.163.com/song?id=135240",
+    "singer": "麦浚龙",
+    "fingerprint": "32b89d23ea6f31f371b558ade1b2f60e688407e9459ed84d2f1ac06eeefbc667"
+  },
+  {
+    "title": "晨",
+    "url": "https://music.163.com/song?id=31721579",
+    "singer": "黄霑",
+    "fingerprint": "1ad425d2d3b7bb964297ef0489b9995cd27d3ad2d7643f9de07ebf8881b1fb45"
+  },
+  {
+    "title": "世界真细小",
+    "url": "https://music.163.com/song?id=92647",
+    "singer": "黄霑",
+    "fingerprint": "aabc89d1e40a198ef85471393ede0bb9c2ab516a371d5850fbcb160e614da249"
+  },
+  {
+    "title": "正气山庄",
+    "url": "https://music.163.com/song?id=31721550",
+    "singer": "黄霑",
+    "fingerprint": "a15691e5b450c3aa57e131f5cb9ee2767145866651cc49bf8794d7b50fde6191"
+  },
+  {
+    "title": "索命梵音",
+    "url": "https://music.163.com/song?id=31721558",
+    "singer": "黄霑",
+    "fingerprint": "839452767daec6228867d570c554be2f5bef1f406d10b87eebe644d7d23fab79"
+  },
+  {
+    "title": "道(国语版)",
+    "url": "https://music.163.com/song?id=31721535",
+    "singer": "黄霑",
+    "fingerprint": "14f5e0c3413e044b4ce79d2be29344232615c5dc0ee3f2de69d8d0dd9316c2a6"
+  },
+  {
+    "title": "晚来一阵风兼雨",
+    "url": "https://music.163.com/song?id=92583",
+    "singer": "黄霑",
+    "fingerprint": "1449047814a7d17d343427910e2dcdffb42b75261a93f3256089f2630a3640ce"
+  },
+  {
+    "title": "幻",
+    "url": "https://music.163.com/song?id=31721581",
+    "singer": "黄霑",
+    "fingerprint": "6cf3bfac0a1c1faf0847ed231a59d800d19b3083897113ecd07f85ab3546b476"
+  },
+  {
+    "title": "道",
+    "url": "https://music.163.com/song?id=109122",
+    "singer": "黄霑",
+    "fingerprint": "b3401f055f39f903829eec390dca51da3b8884bb5998a51f682189ceef2fa2be"
+  },
+  {
+    "title": "道(粤语版)",
+    "url": "https://music.163.com/song?id=31721538",
+    "singer": "黄霑",
+    "fingerprint": "a7b315aa08917a68a64892b7a35946584d01057f9881395edf4e77d36a1a0db7"
+  },
+  {
+    "title": "六指琴魔",
+    "url": "https://music.163.com/song?id=27927916",
+    "singer": "黄霑",
+    "fingerprint": "d5f36f2859417f5c8724db6b9bbd048c826996c10481e902ab6c9d866e9e0191"
+  },
+  {
+    "title": "卷轴",
+    "url": "https://music.163.com/song?id=31721552",
+    "singer": "黄霑",
+    "fingerprint": "694b6c529c2871661562135a7a40cdb786e0ff4414afa8b1a9727fc3a1f966ec"
+  },
+  {
+    "title": "劫后余生",
+    "url": "https://music.163.com/song?id=31721572",
+    "singer": "黄霑",
+    "fingerprint": "5ca2c8653c1791b60443033c97d5902831b8fa04ecb86e07640932af2c313d94"
+  },
+  {
+    "title": "十里平湖(电影版)",
+    "url": "https://music.163.com/song?id=31721568",
+    "singer": "黄霑",
+    "fingerprint": "3b432bf9e2e15ccbeee1de80b2df2149245efc406141e153e9765ad13d1f54c6"
+  },
+  {
+    "title": "迷",
+    "url": "https://music.163.com/song?id=31721580",
+    "singer": "黄霑",
+    "fingerprint": "4845d6231b5f772bdcf949e9cdd833d267a06bbe7d9f7ded618d4ef6e0379b95"
+  },
+  {
+    "title": "初遇",
+    "url": "https://music.163.com/song?id=92629",
+    "singer": "黄霑",
+    "fingerprint": "0b8cc1347953cd270abdbd6bec7e8252e1965f27141704e8fd1dac8ee1ca2c34"
+  },
+  {
+    "title": "开心做出戏",
+    "url": "https://music.163.com/song?id=94672",
+    "singer": "黄霑",
+    "fingerprint": "1aca387fd458b066e2550511044f60ce23622d1f2f33659696a8077ae780a8e3"
+  }
+]

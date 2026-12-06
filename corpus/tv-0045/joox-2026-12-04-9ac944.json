@@ -1,22 +1,22 @@
 {
   "song_id": "tv-0045",
   "source": "joox",
-  "kind": "locator",
+  "kind": "text",
   "url": "https://www.joox.com/hk/single/ITlb8BzHiJu4b0eEm0_ihg==",
-  "retrieved_at": "2026-12-04T09:31:45+00:00",
-  "sha256": "9ac94490f31e9e19d53fe8749cabad3a52286d3276fa0768d80633c2affd3857",
+  "retrieved_at": "2026-12-04T15:06:03+00:00",
+  "sha256": "9cabf8d596f64d51331798daf483ac9fb785a1bd97a4af53b072b68321a5ad9a",
   "page_title": "愛你一世一生",
   "candidate_title": "愛你一世一生",
   "candidate_singer": "李思思",
   "query": "愛你一世一生 黃霑",
-  "text": null,
-  "status_code": null,
-  "note": "JOOX search hit. Lyric text was not stored.",
+  "text": "愛你一世一生 歌詞\n愛你一世一生\n永遠不分你共我\n到白首兩心印\n兩心相印就變一個\n要你心中加愛鎖\n要你心裏永屬我\n愛情枷癡心結\n兩顆心繫作一個\n愛堅不可破\n盟約諾言你不要負我\n令癡心受折磨\n愛你一生不夠多\n愛到他生也是你共我\n永聚首千生千世\n心心相印就變一個",
+  "status_code": 200,
+  "note": "Lyric text stored.",
   "error": "",
   "score": 78.0,
   "reasons": [
     "title 100 (愛你一世一生 ~ 愛你一世一生)"
   ],
-  "description_looks_like_lyrics": null,
+  "description_looks_like_lyrics": true,
   "channel": ""
 }

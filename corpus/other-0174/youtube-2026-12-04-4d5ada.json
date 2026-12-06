@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0174",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=3DombtpzExg",
+  "retrieved_at": "2026-12-04T15:12:38+00:00",
+  "sha256": "4d5ada2e694a8ca1ab329ad593175b62db63655500b995fa89109c4119d62034",
+  "page_title": "經典回憶～黃霑王羽互串互窒",
+  "candidate_title": "經典回憶～黃霑王羽互串互窒",
+  "candidate_singer": "",
+  "query": "回憶 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: nam ol.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (經典回憶～黃霑王羽互串互窒 ~ 回憶)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "nam ol"
+}

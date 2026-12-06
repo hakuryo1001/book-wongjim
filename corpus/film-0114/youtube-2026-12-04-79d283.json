@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0114",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=9W5Koy2xBlU",
+  "retrieved_at": "2026-12-04T15:09:44+00:00",
+  "sha256": "931620eabd899a236091082922a071b9d1a95d8b6334ed0176e373493f2919e0",
+  "page_title": "Salute梅姐《何日》再共一次醉 倫永亮唱+曲 黄霑詞",
+  "candidate_title": "Salute梅姐《何日》再共一次醉 倫永亮唱+曲 黄霑詞",
+  "candidate_singer": "",
+  "query": "何日 黃霑",
+  "text": "想聽 不同版本《何日》何日君再來 請到\nhttps://youtube.com/playlist?list=PLGycrVTthWF1c87ep8HwAobqXmr6av_NN\n***********\n何日\n詞：黃霑\n曲：倫永亮\n唱：倫永亮\n寒風吹送雪花　隨歌聲飄飛\n投入白茫夜裡　在心中漸碎\n浮起千串記憶　和那次的你\n何日在何日　問其實可問誰\n可知呀可知何日　你輕輕再吻干從前淚\n用你甜蜜呀　一一依你我盟誓　問何日再共一次醉\n漫天千片雪花　隨心思飄起\n人在寂寥夜裡　輕輕問句\n誰可以告知　重演那一次\n何日在何日　問其實可問誰\n可知呀可知何日　我再與你笑中重聚\n若再重會啊　一一供你我回味　是迷是愛是痴醉\n若再重會啊　一一供你我回味　是迷是愛是痴醉",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (Salute梅姐《何日》再共一次醉 倫永亮唱+曲 黄霑詞 ~ 何日)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "忘了!忘不了"
+}

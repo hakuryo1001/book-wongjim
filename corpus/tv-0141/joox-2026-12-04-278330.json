@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0141",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/EzWnWUpDsm27eBZJKXFdjg==",
+  "retrieved_at": "2026-12-04T15:06:07+00:00",
+  "sha256": "278330abee8992e99343112d89a7c2323683857a8734cc233c6d11dba31d4eb9",
+  "page_title": "浪滔滔人渺渺",
+  "candidate_title": "浪滔滔人渺渺",
+  "candidate_singer": "DJ大兵",
+  "query": "浪滔滔 黃霑",
+  "text": null,
+  "status_code": 200,
+  "note": "Single page fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (浪滔滔人渺渺 ~ 浪滔滔)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

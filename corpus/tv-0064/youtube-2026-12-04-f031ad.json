@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0064",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=PySUU6hkfkk",
+  "retrieved_at": "2026-12-04T14:53:52+00:00",
+  "sha256": "8e2ba865a0db2c1931d35d3624b0223978ccf0083c8ca4d0acb4ddad66b70ca9",
+  "page_title": "鄭少秋〈男兒志在四方〉封面MV｜娛樂唱片",
+  "candidate_title": "鄭少秋〈男兒志在四方〉封面MV｜娛樂唱片",
+  "candidate_singer": "",
+  "query": "男兒志在四方 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (鄭少秋〈男兒志在四方〉封面MV｜娛樂唱片 ~ 男兒志在四方)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "CROWN 娛樂音樂"
+}

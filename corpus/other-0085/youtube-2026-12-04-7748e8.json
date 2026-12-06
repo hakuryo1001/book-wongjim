@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0085",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=IP8F_HBPtlg",
+  "retrieved_at": "2026-12-04T15:11:34+00:00",
+  "sha256": "bc9d29eec9ae0661d6c2d836707532c357c90c1bf7c56d203f5c6a3b72b7a46d",
+  "page_title": "可愛今朝愛",
+  "candidate_title": "可愛今朝愛",
+  "candidate_singer": "",
+  "query": "可愛今朝愛 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (可愛今朝愛 ~ 可愛今朝愛)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "關菊英 - Topic"
+}

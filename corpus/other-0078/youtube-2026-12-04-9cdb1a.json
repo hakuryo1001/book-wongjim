@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0078",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=G4-5Y0Sj79Q",
+  "retrieved_at": "2026-12-04T15:11:27+00:00",
+  "sha256": "f9f4b6b19ee61d26c35c734dddf3d295e15a723f632a3275bf22e9b9a62547c7",
+  "page_title": "黃霑愛情觀 葉德嫻.唱《只要你還是愛我》1981 詞+曲.黃霑 編曲.鮑比達 演.林保怡",
+  "candidate_title": "黃霑愛情觀 葉德嫻.唱《只要你還是愛我》1981 詞+曲.黃霑 編曲.鮑比達 演.林保怡",
+  "candidate_singer": "",
+  "query": "只要你還是愛我 黃霑",
+  "text": "只要你還是愛我\n唱：葉德嫻\n詞+曲：黃霑\n編曲：鮑比達\n我為你　人面對種種錯\n全未幻想過未來　不計後果\n* 我陪伴你　明白也許這是傻\n人奉盡一切熱情　只要你還是愛我\n絕對未存幻夢　不管以後會如何\n人只想近你　用心去愛　不強求結果\n人甘心去陪著你　無論有多少錯\n從未稍有悔恨　只要你還是愛我　愛我夠多",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (黃霑愛情觀 葉德嫻.唱《只要你還是愛我》1981 詞+曲.黃霑 編曲.鮑比達 演.林保怡 ~ 只要你還是愛我)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "忘了!忘不了"
+}

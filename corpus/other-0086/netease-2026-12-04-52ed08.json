@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0086",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=709566",
+  "retrieved_at": "2026-12-04T15:06:18+00:00",
+  "sha256": "220025d68299f3689427e36e28e757eda83b98c79ff1384406329faa1db74af7",
+  "page_title": "牡丹",
+  "candidate_title": "牡丹",
+  "candidate_singer": "Dew",
+  "query": "牡丹 黃霑",
+  "text": "作词 : 清水悠\n作曲 : 清水悠\n牡丹 きっと知っているでしょ\n朝日に似た母の温もり\n牡丹 ずっと何を夢みる\n花びらの数ほどの思いを秘めて\n朝霧の庭で見つけた背中\n足元に駆け寄る私を見て\n大切に思う人へ捧げるために\n牡丹は咲くとあなたは言った\n差し出した手のひらに残る朝露\nあなたのやさしさでやっと輝く\n牡丹 きっと伝えておくれ\n愛することを恐れぬように\n私が行くいばらの道に\n牡丹の花 咲かせてみたい\n朝露の庭で見つけた背中\n足元に駆け寄る私を見て\n大切に思うこと忘れぬために\n牡丹は咲くとあなたは言った\nこの庭に舞い降りた朝日と踊る\nあなたは私の遠いあこがれ\n朽ちることのない遠い憧れ\n~おわり~",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (牡丹 ~ 牡丹)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

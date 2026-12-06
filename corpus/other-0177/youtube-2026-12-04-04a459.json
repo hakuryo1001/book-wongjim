@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0177",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=TPG6kVYJn64",
+  "retrieved_at": "2026-12-04T15:12:36+00:00",
+  "sha256": "12a3082eb471c40ec2b3e35b8532fbaad472c15d9aa966de3a114e1511ad8dce",
+  "page_title": "串串牽掛",
+  "candidate_title": "串串牽掛",
+  "candidate_singer": "",
+  "query": "串串牽掛 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (串串牽掛 ~ 串串牽掛)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

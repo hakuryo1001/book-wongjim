@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0008",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=rHOT10qUTKg",
+  "retrieved_at": "2026-12-04T15:10:25+00:00",
+  "sha256": "1e8aa3ae3565259fb0b1abff1f195386cded1632c5a9283b897aba146c968ac3",
+  "page_title": "全心全意愛你",
+  "candidate_title": "全心全意愛你",
+  "candidate_singer": "",
+  "query": "全心全意愛你 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (全心全意愛你 ~ 全心全意愛你)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Zulin Wu - Topic"
+}

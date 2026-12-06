@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0170",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=yA60c7n1U5s",
+  "retrieved_at": "2026-12-04T15:12:45+00:00",
+  "sha256": "47742d2d68f4aecf4757558dbd3d1d076fcfab3ce7883b406da0b40c84e95249",
+  "page_title": "紅燭淚 演唱：陸聲刻 作曲：王粵生　作詞：唐滌生  原唱：紅線女 製作：羅發財   2026 5 10",
+  "candidate_title": "紅燭淚 演唱：陸聲刻 作曲：王粵生　作詞：唐滌生  原唱：紅線女 製作：羅發財   2026 5 10",
+  "candidate_singer": "",
+  "query": "紅燭淚 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: YUI YUN LAW.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (紅燭淚 演唱：陸聲刻 作曲：王粵生 作詞：唐滌生 原唱：紅線女 製作：羅發財 2026 5 10 ~ 紅燭淚)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "YUI YUN LAW"
+}

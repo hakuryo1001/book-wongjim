@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0147",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=yY6Q5SyRm6c",
+  "retrieved_at": "2026-12-04T15:12:18+00:00",
+  "sha256": "2f856cd24e6da12625445821cf8b64517355d19d44267b53a9d2b40cdcbefd5d",
+  "page_title": "張國榮 ─ 《留住昨天》Wild West KTV",
+  "candidate_title": "張國榮 ─ 《留住昨天》Wild West KTV",
+  "candidate_singer": "",
+  "query": "留住昨天 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: 西野Wild West KTV.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (張國榮 ─ 《留住昨天》Wild West KTV ~ 留住昨天)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "西野Wild West KTV"
+}

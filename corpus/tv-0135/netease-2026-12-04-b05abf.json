@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0135",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=3469194178",
+  "retrieved_at": "2026-12-04T15:05:44+00:00",
+  "sha256": "b05abf5241ad106235dfd5bd33d036350cfc3df239f6a3d81c7dce3e3fe35f4c",
+  "page_title": "世事磨去少年心(节奏DJ版)",
+  "candidate_title": "世事磨去少年心(节奏DJ版)",
+  "candidate_singer": "Sia Liu",
+  "query": "少年心 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (世事磨去少年心(节奏DJ版) ~ 少年心)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

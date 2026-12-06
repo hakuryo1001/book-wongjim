@@ -1,22 +1,22 @@
 {
   "song_id": "tv-0107",
   "source": "joox",
-  "kind": "locator",
+  "kind": "text",
   "url": "https://www.joox.com/hk/single/VtxjYlhUbiypJiqwGCfqKg==",
-  "retrieved_at": "2026-12-04T09:33:36+00:00",
-  "sha256": "9f4030351b052616e20b7a083218a00b973d4171fa258ca6f44a5fa993566845",
+  "retrieved_at": "2026-12-04T15:05:49+00:00",
+  "sha256": "66b7c1cd9ce2c8fd86842c858592d2b3d6656d8bc5c391f08c33134f9295f243",
   "page_title": "世間始終你好 (港風女聲版)",
   "candidate_title": "世間始終你好 (港風女聲版)",
   "candidate_singer": "嘉欣",
   "query": "世間始終你好 黃霑",
-  "text": null,
-  "status_code": null,
-  "note": "JOOX search hit. Lyric text was not stored.",
+  "text": "世間始終你好 (港風女聲版) 歌詞\n詞：黃霑\n曲：顧嘉煇\n問世間 是否此山最高\n或者另有高處比天高\n在世間 自有山比此山更高\n但愛心找不到比你好\n一山還比一山高\n真愛有如天高\n千百樣好\n論武功 俗世中不知邊個高\n或者 絕招同途異路\n但我知 論愛心找不到更好\n待我心 世間始終你好\n無一可比你\n一山還比一山高\n真愛有如天高\n千百樣好\n論武功 俗世中不知邊個高\n或者 絕招同途異路\n但我知 論愛心找不到更好\n待我心 世間始終你好\n待我心 世間始終你好",
+  "status_code": 200,
+  "note": "Lyric text stored.",
   "error": "",
   "score": 78.0,
   "reasons": [
     "title 100 (世間始終你好 ~ 世間始終你好)"
   ],
-  "description_looks_like_lyrics": null,
+  "description_looks_like_lyrics": true,
   "channel": ""
 }

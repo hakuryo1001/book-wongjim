@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0078",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=cBIKWJm6-LM",
+  "retrieved_at": "2026-12-04T15:09:20+00:00",
+  "sha256": "93676a1f93051acf2ffd2bcf163705744eaf716dda1692369b86375ece7daf65",
+  "page_title": "Leslie Cheung: 奔向未來日子 with romanization and translation (see description)",
+  "candidate_title": "Leslie Cheung: 奔向未來日子 with romanization and translation (see description)",
+  "candidate_singer": "",
+  "query": "奔向未來日子 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (Leslie Cheung: 奔向未來日子 with romanization and translation (see description) ~ 奔向未來日子)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "lookatthesigns"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0043",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=DtXLsBNx5C8",
+  "retrieved_at": "2026-12-04T15:08:40+00:00",
+  "sha256": "c21fe9c1e7587cac452a98b497c613850f3754babff46a62fa04cffb6cb6e54c",
+  "page_title": "Do Re Me",
+  "candidate_title": "Do Re Me",
+  "candidate_singer": "",
+  "query": "Do Re Me 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (Do Re Me ~ Do Re Me)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "辛尼哥哥 - Topic"
+}

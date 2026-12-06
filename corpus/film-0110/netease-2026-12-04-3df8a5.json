@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0110",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=2107323482",
+  "retrieved_at": "2026-12-04T15:06:01+00:00",
+  "sha256": "684ab5ad179a98ed721cb2dad47861435e42d75c7e6fdd388a0577cff9c2e17e",
+  "page_title": "道道道 (Live)",
+  "candidate_title": "道道道 (Live)",
+  "candidate_singer": "吴俊成",
+  "query": "道道道 黃霑",
+  "text": "作词 : 无\n作曲 : 无\n编曲 : 无\n红尘 世界\n一片茫茫雾\n觅道觅道 自寻 我\n千里步 问谁好\n风里路 是我前途\n沙 急啊似 刀\n风也疯狂发怒\n令人皱眉低首\n冲入 漫漫路\n全 凭 意志\n开 展我 凌云 步\n迈著大 步 望前去\n走正路 定 寻到\n找到道道道与自豪\n不怕风似快刀\n不怕沙尘障路\n少年汉莫低首\n相伴同求道\n茫茫世界\n开辟我红尘路\n日日大步踏前去\n终有日获成功\n得到道道道 与 自豪",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (道道道 ~ 道道道)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

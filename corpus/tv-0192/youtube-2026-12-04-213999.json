@@ -3,20 +3,20 @@
   "source": "youtube",
   "kind": "locator",
   "url": "https://www.youtube.com/watch?v=cq72In-xhpM",
-  "retrieved_at": "2026-12-04T09:06:50+00:00",
-  "sha256": "fc964ffb3ce99cc2fb968c11744175018fa82b60b21cf385eb038d0695fa249e",
+  "retrieved_at": "2026-12-04T15:07:47+00:00",
+  "sha256": "2139990dcc0cde36a98aa6fa8abeb1decf0e16b171185cb5c48546d4d0977739",
   "page_title": "「美麗緣份（電視劇“金牌冰人”主題曲）」- 馬浚偉",
   "candidate_title": "「美麗緣份（電視劇“金牌冰人”主題曲）」- 馬浚偉",
   "candidate_singer": "",
   "query": "美麗緣份 黃霑",
   "text": null,
   "status_code": null,
-  "note": "description_looks_like_lyrics: no. Channel: CuePoint: Movie & Music. Description text was not stored.",
+  "note": "Description fetched.",
   "error": "",
   "score": 78.0,
   "reasons": [
     "title 99 (「美麗緣份（電視劇“金牌冰人”主題曲）」- 馬浚偉 ~ 美麗緣份)"
   ],
   "description_looks_like_lyrics": false,
-  "channel": "CuePoint: Movie & Music"
+  "channel": ""
 }

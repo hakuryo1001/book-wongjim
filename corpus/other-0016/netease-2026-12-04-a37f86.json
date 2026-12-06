@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0016",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=492834192",
+  "retrieved_at": "2026-12-04T15:06:11+00:00",
+  "sha256": "23b3b94635e7e2aa91e2ab275282697672a897d25608a59c9dff7452c183769c",
+  "page_title": "Sunday",
+  "candidate_title": "Sunday",
+  "candidate_singer": "GroovyRoom、Heize、朴宰范",
+  "query": "好彩又到Sunday 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 62.0,
+  "reasons": [
+    "title 95 (Sunday ~ 好彩又到Sunday)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

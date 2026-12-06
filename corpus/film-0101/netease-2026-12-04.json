@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0101",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=2050876797",
+  "retrieved_at": "2026-12-04T15:05:58+00:00",
+  "sha256": "24ca76fec27e508428a150ade8c12154237a9e777afb4a26f7de4b18312dc4ea",
+  "page_title": "人間道",
+  "candidate_title": "人間道",
+  "candidate_singer": "てとら、v flower",
+  "query": "人間道 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (人間道 ~ 人間道)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

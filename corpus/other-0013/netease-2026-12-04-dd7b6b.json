@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0013",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=1838722129",
+  "retrieved_at": "2026-12-04T15:06:13+00:00",
+  "sha256": "dd7b6b0b15336ec15b847894c2b93322f9d84869cd3967bb94b4370f98a07705",
+  "page_title": "The Time Has Come",
+  "candidate_title": "The Time Has Come",
+  "candidate_singer": "Moments",
+  "query": "The time has come for me to go 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 62.0,
+  "reasons": [
+    "title 95 (The Time Has Come ~ The time has come for me to go)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0132",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=F7R_ybS00_s",
+  "retrieved_at": "2026-12-04T15:12:09+00:00",
+  "sha256": "d7ac4c2a96ad433d2100e887510ee9413eaeefe739f1ddb54b07a1f860345a27",
+  "page_title": "徐小鳳 - 說不出假說話 (Sing-along)",
+  "candidate_title": "徐小鳳 - 說不出假說話 (Sing-along)",
+  "candidate_singer": "",
+  "query": "說不出假說話 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (徐小鳳 - 說不出假說話 (Sing-along) ~ 說不出假說話)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Sing Along"
+}

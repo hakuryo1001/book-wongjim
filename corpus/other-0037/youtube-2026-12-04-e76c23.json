@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0037",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=pv4BFGQTLZw",
+  "retrieved_at": "2026-12-04T15:10:58+00:00",
+  "sha256": "ecb3d02b6101c25d711d8e4b9a8094a48e91695e4ceb8d3b4a0cf20be87137cc",
+  "page_title": "聽完之後祝你發大財！發你個財財│張武孝 大AL",
+  "candidate_title": "聽完之後祝你發大財！發你個財財│張武孝 大AL",
+  "candidate_singer": "",
+  "query": "發你個財財 黃霑",
+  "text": "新年，梗係要聽返首賀年歌！\n為大家送上張武孝，大AL哥其中一首名曲「發你個財財」，不過你又知唔知，原來呢首歌係黃霑特別為大AL 哥所寫嘅！大家聽完後，祝福你今年發大財！\n作詞：黃霑\n作曲：黃霑\n編曲：區志雄\n演唱：大AL",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (聽完之後祝你發大財！發你個財財│張武孝 大AL ~ 發你個財財)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "老友鬼鬼GoodGoodBuddy"
+}

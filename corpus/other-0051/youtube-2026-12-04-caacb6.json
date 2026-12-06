@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0051",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=wLp2Sv_jeEM",
+  "retrieved_at": "2026-12-04T15:11:06+00:00",
+  "sha256": "caacb686bd166a109170408ae890c56e37688d2595cbafbdf022c7de6addbe2d",
+  "page_title": "美麗的小姑娘    良仔   2022.1.29",
+  "candidate_title": "美麗的小姑娘    良仔   2022.1.29",
+  "candidate_singer": "",
+  "query": "美麗的小姑娘 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel:   李飛星.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (美麗的小姑娘 良仔 2022.1.29 ~ 美麗的小姑娘)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "  李飛星"
+}

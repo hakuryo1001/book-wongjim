@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0147",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=Phd9UeSOn_M",
+  "retrieved_at": "2026-12-04T15:02:59+00:00",
+  "sha256": "cba8450e4cd41adb27bd22036d5b9e569f247f51b6516a3dda699976120aa439",
+  "page_title": "投入生命 - 演唱 徐梓衡 - 作词：黄霑 - 作曲：徐嘉良 - 衡英堂龍狮兄弟表演 - 编辑導演 徐梓衡 Chí Anh Hùng  Hằng Anh Đường  Lương Tấn Hằng",
+  "candidate_title": "投入生命 - 演唱 徐梓衡 - 作词：黄霑 - 作曲：徐嘉良 - 衡英堂龍狮兄弟表演 - 编辑導演 徐梓衡 Chí Anh Hùng  Hằng Anh Đường  Lương Tấn Hằng",
+  "candidate_singer": "",
+  "query": "投入生命 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (投入生命 ~ 投入生命)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Lương Tấn Hằng 越南徐梓衡"
+}

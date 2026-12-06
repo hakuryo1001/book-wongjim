@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0014",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=FD1Vyf5fNVY",
+  "retrieved_at": "2026-12-04T15:08:18+00:00",
+  "sha256": "fee3c5d2854a26b4a15d6252a8313b6df827729bfcbf1ea74db6e52698d5166d",
+  "page_title": "[TV•POP] L-O-V-E/玩吓啦/Sha La La La•李龍基/鄭敬基/甘國衛/曾航生《歡樂今宵新幹線》之「星光燦爛金曲夜」1989.07.24",
+  "candidate_title": "[TV•POP] L-O-V-E/玩吓啦/Sha La La La•李龍基/鄭敬基/甘國衛/曾航生《歡樂今宵新幹線》之「星光燦爛金曲夜」1989.07.24",
+  "candidate_singer": "",
+  "query": "玩吓啦 黃霑",
+  "text": "\"TV•POP\"系列為您送上昔日電視台播放過的各類音樂和流行曲。\n片段輯錄自TVB綜藝節目《歡樂今宵新幹線》(1989.07.24)\n演出:李龍基/鄭敬基/甘國衛/曾航生/鍾保羅/盧敏儀\n1989年第三季，《歡樂今宵》之「星光燦爛金曲夜」逢星期一晚和觀眾見面，這晚主題是「樂隊」，節目好拍檔鍾保羅和盧敏儀大數過去二三十年經典樂隊和歌曲，四位EYT成員李龍基、鄭敬基、甘國衛、曾航生大唱香港本地樂隊溫拿經典名曲，充滿歡樂氣氛。\n《L-O-V-E》(1975)\n原唱:溫拿樂隊\n曲:黃 霑\n詞:黃 霑\n唱:李龍基/鄭敬基/甘國衛/曾航生\n《玩吓啦》(1975)\n原唱:溫拿樂隊\n曲:溫拿樂隊\n詞:黃 霑\n唱:李龍基/鄭敬基/甘國衛/曾航生\n《Sha La La La》(1974)\n原唱:溫拿樂隊\n曲:Torben Lendager\n詞:Poul Dehnhardt\n唱:李龍基/鄭敬基/甘國衛/曾航生",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 ([TV•POP] L-O-V-E/玩吓啦/Sha La La La•李龍基/鄭敬基/甘國衛/曾航生《歡樂今宵新幹線》之「星光燦爛金曲夜」1989.07.24 ~ 玩吓啦)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "T Lai"
+}

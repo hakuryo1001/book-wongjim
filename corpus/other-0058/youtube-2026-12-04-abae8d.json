@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0058",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=eGwr7AK3Lnk",
+  "retrieved_at": "2026-12-04T15:11:20+00:00",
+  "sha256": "abae8d27da05edf73b982ba8ad0322af00c45311a3816f6e10880875234970e3",
+  "page_title": "群星 -《祝福你》 MV",
+  "candidate_title": "群星 -《祝福你》 MV",
+  "candidate_singer": "",
+  "query": "祝福你 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: Timeless Music Hong Kong天碟.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (群星 -《祝福你》 MV ~ 祝福你)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Timeless Music Hong Kong天碟"
+}

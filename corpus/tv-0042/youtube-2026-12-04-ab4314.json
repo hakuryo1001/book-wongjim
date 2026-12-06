@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0042",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=lN9e9XsCEXI",
+  "retrieved_at": "2026-12-04T14:52:55+00:00",
+  "sha256": "518a6fa5bbb42e1a83bc812f0d487f5e87906ca76ac1877f010080f069c55418",
+  "page_title": "今生不負愛 (汪明荃) \"京華春夢\" 插曲 作詞:黃霑 作曲:顧嘉輝 by Angela Saik 石依湄",
+  "candidate_title": "今生不負愛 (汪明荃) \"京華春夢\" 插曲 作詞:黃霑 作曲:顧嘉輝 by Angela Saik 石依湄",
+  "candidate_singer": "",
+  "query": "今生不負愛 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (今生不負愛 ~ 今生不負愛)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Angela Saik 石依湄"
+}

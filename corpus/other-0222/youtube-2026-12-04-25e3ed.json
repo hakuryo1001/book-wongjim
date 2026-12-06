@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0222",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=-pcKrMTELIc",
+  "retrieved_at": "2026-12-04T15:13:10+00:00",
+  "sha256": "d5f3c1c3429cd8a917ca402ba38d0c78695d7918249de65ec515cf8bf28607fe",
+  "page_title": "張敬軒 Hins Cheung - Blessing (HKGNA 音樂節 2024)",
+  "candidate_title": "張敬軒 Hins Cheung - Blessing (HKGNA 音樂節 2024)",
+  "candidate_singer": "",
+  "query": "Blessing 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (張敬軒 Hins Cheung - Blessing (HKGNA 音樂節 2024) ~ Blessing)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Hins Live"
+}

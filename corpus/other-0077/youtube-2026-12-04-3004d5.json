@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0077",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=ykvmSmQOSRk",
+  "retrieved_at": "2026-12-04T15:11:28+00:00",
+  "sha256": "baae350cd53396c7ace06d3404bfa5ad58c04727a1e6059a1584788026294c70",
+  "page_title": "葉德嫻 - 就是為你為你",
+  "candidate_title": "葉德嫻 - 就是為你為你",
+  "candidate_singer": "",
+  "query": "就是為你為你 黃霑",
+  "text": "就是為你為你\n作曲：黃霑\n編曲：鮑比達\n作詞：鄭國江\n獻盡一切一切 就是為你為你\n呈奉我整個人 全未退避\n獻盡心內我一切 樣樣為你為你\n投入這一個晚上 全心為你\n你不要眉頭皺起 不必激親自己\n我與你相見是緣 且共對喜揚眉\n我地今夜笑多笑 樣樣就更加美\n人在這一個晚上 存心就你\n獻盡一切一切 就是為你為你\n呈奉我整個人 全未退避\n獻盡心內我一切 樣樣為你為你\n投入這一個晚上 全心為你\n你不要眉頭皺起 不必激親自己\n我與你相見是緣 且共對喜揚眉\n我地今夜笑多笑 樣樣就更加美\n人在這一個晚上 存心就你\n今晚全為我的你 一心全為我的你\n我愛你",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (葉德嫻 - 就是為你為你 ~ 就是為你為你)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "timoyueo"
+}

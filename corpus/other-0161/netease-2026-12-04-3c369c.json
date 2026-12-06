@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0161",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=318685",
+  "retrieved_at": "2026-12-04T15:06:27+00:00",
+  "sha256": "ffd28592ea2ddd262771d169babc8ef68c9de432389490e7b826c15d8a66a178",
+  "page_title": "同你同我",
+  "candidate_title": "同你同我",
+  "candidate_singer": "叶蒨文",
+  "query": "同你同我 黃霑",
+  "text": "作词 : 黄霑\n作曲 : 黄霑\n编曲 : 戴乐民\n陪我去以微笑，同把光芒青春燃烧\n同开心，欢乐飘，来欣赏浮生的美妙\n同我，同我，你同我，你同伴\n来燃出生命无比光芒，燃出自我\n嫣然一笑，化成音波，将心弦清歌来穿梭\n陪我去以微笑，同把光芒青春燃烧\n同开心，欢乐飘，来欣赏阳光的美妙\n同我，同我，你同我，你同伴\n来燃出生命无比光芒，燃出自我\n嫣然一笑，化成音波，将心弦清歌来穿梭\n陪我去以微笑，同把光芒青春燃烧\n同开心，欢乐飘，来欣赏阳光的美妙\n同我，同我，你同我，你同伴\n来燃出生命无比光芒，燃出自我",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (同你同我 ~ 同你同我)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

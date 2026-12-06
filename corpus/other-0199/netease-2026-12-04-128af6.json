@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0199",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=3466861167",
+  "retrieved_at": "2026-12-04T15:06:31+00:00",
+  "sha256": "128af6d851f9709e02128af6eb46943990225106325000a21117c676e890281c",
+  "page_title": "相逢一笑",
+  "candidate_title": "相逢一笑",
+  "candidate_singer": "夜晨",
+  "query": "相逢一笑 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (相逢一笑 ~ 相逢一笑)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0035",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=Vv0gNXXi3R0",
+  "retrieved_at": "2026-12-04T15:08:32+00:00",
+  "sha256": "49f36edd9d0498cc98ba1cb630bf993fd87728715e2160ff7eea04ed2c4eb0d8",
+  "page_title": "andykeung -不可以逃避",
+  "candidate_title": "andykeung -不可以逃避",
+  "candidate_singer": "",
+  "query": "不可以逃避 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: Wincybb.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (andykeung -不可以逃避 ~ 不可以逃避)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Wincybb"
+}

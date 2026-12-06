@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0186",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=g8zb_PNa2ik",
+  "retrieved_at": "2026-12-04T15:07:53+00:00",
+  "sha256": "2770c3ed7ab58ddfe0b60172bea85df4cffbd03d8ef6d1250b9d6ea21b641112",
+  "page_title": "Playing F 洞箫 - 黃霑.清平調 in C",
+  "candidate_title": "Playing F 洞箫 - 黃霑.清平調 in C",
+  "candidate_singer": "",
+  "query": "清平調 黃霑",
+  "text": "雲想衣裳花想容 春風拂檻露華濃\n若非群玉山頭見 會向瑤台月下逢\n一枝紅艷露凝香 雲雨巫山枉斷腸\n借問漢宮誰得似 可憐飛燕倚新妝\n名花傾國兩相歡 長得君王帶笑看\n解釋春風無限恨 沉香亭北倚欄杆\n李白",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (Playing F 洞箫 - 黃霑.清平調 in C ~ 清平調)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "charles Wong"
+}

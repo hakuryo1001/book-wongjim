@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0134",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=C-TYHT_Zp60",
+  "retrieved_at": "2026-12-04T15:07:11+00:00",
+  "sha256": "8c67b507b9fa027c1a6235901c9330b776def058afbf14f1d7fc968eb1bcc3e9",
+  "page_title": "人類的錯 (1987 大明羣英 黃霑 寫詞)",
+  "candidate_title": "人類的錯 (1987 大明羣英 黃霑 寫詞)",
+  "candidate_singer": "",
+  "query": "人類的錯 黃霑",
+  "text": "1987年 無線劇 大明羣英 主題曲 人類的錯\n關正傑 演唱\n顧嘉輝 作曲\n黃霑 寫詞\n人類的錯\n歷遍千秋的東方錦繡山河\n是個好好的地上樂園住所\n歷史巨流 究竟因何 偏多人類的錯\n甚麼促使他針對兄弟\n甚麼令人格折墮\n令這山河 到今天存了許多仇恨經過\n從前友愛則愛 成為互害鬥害\n令地球充滿地獄的火\n從前笑語相見 今天苦苦相煎\n快樂事忽然變禍\n千秋萬代東方錦繡山河\n是否任人性再闖禍\n歷史足跡到那一年 不再蹈人類的錯\n歷史足跡到那一年 不再蹈人類的錯",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (人類的錯 ~ 人類的錯)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "micki"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0017",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=2749789534",
+  "retrieved_at": "2026-12-04T15:06:10+00:00",
+  "sha256": "0fd8b68fa49c4ebd9f481b5cac59c0ce0b54959f2fa015834107aa6d524ef9dc",
+  "page_title": "笑哈哈",
+  "candidate_title": "笑哈哈",
+  "candidate_singer": "黄霑",
+  "query": "笑哈哈 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (笑哈哈 ~ 笑哈哈)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0119",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=lSxsB88qEUs",
+  "retrieved_at": "2026-12-04T15:12:12+00:00",
+  "sha256": "fdf92ce1e0088e46bef86c261c6b71aa772bd61af7e5c23b3b2f7cd262694fa3",
+  "page_title": "東東翠兒：D 哥哥  寶玉成婚   柴灣 青年廣場   2023.4.26",
+  "candidate_title": "東東翠兒：D 哥哥  寶玉成婚   柴灣 青年廣場   2023.4.26",
+  "candidate_singer": "",
+  "query": "寶玉成婚 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: 東anton mark.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (東東翠兒：D 哥哥 寶玉成婚 柴灣 青年廣場 2023.4.26 ~ 寶玉成婚)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "東anton mark"
+}

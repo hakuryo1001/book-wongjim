@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0106",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=347490",
+  "retrieved_at": "2026-12-04T15:06:22+00:00",
+  "sha256": "85e608b4eacd9297b940f773e7b7d5265ce655cb1dabceb315e7e84fc84b2aca",
+  "page_title": "可知道",
+  "candidate_title": "可知道",
+  "candidate_singer": "Beyond",
+  "query": "可知道 黃霑",
+  "text": "作词 : 黄家驹\n作曲 : 黄家驹\n可知道\n词 \\ 黄家驹. 曲 \\ 黄家驹. 主唱 \\ 黄家驹.\n若你发觉世界 已变了\n偶尔看见美丽预言涌至\n若你放眼远看 这一切\n你会慨叹世上总有不安\noh !!!oh!!!\n愿你听我告诉 远远处\n那里永远背着古老枷锁\n没有智慧勇气 去抵抗\n遍野破碎破旧堆满家土\n可知道\n远处某方充满无奈的挣扎\n永远看不到那明日的方向\n盼你我可将困境挽救\noh!!! oh!!!\n上帝告诉你我 要以爱\n爱会战胜世上一切厄困\n若你也有听过 请跟我\n以爱化作创做未来宗旨\n可知道\n远处某方充满无奈的挣扎\n盼你我可把困境冲破\n谁会不惊慌给抛弃\n穷困的他很需要你\nbeyond再见理想",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (可知道 ~ 可知道)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

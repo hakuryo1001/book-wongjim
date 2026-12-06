@@ -1,22 +1,22 @@
 {
   "song_id": "tv-0152",
   "source": "joox",
-  "kind": "locator",
+  "kind": "text",
   "url": "https://www.joox.com/hk/single/PVkZNn0cxpiSizO32ct_Dw==",
-  "retrieved_at": "2026-12-04T09:34:58+00:00",
-  "sha256": "da1fcfaa17c3af109df4c3b1db25d9e4adb69fd2156036e501ebf4c402e3a6f3",
+  "retrieved_at": "2026-12-04T15:06:08+00:00",
+  "sha256": "f3d8948b936bffa11cd9a663bdbf2c129deea1d8c755d17ee6f0ba7b6a6962cf",
   "page_title": "絕世絕招 (DJ杜心軍 remix) (Remix)",
   "candidate_title": "絕世絕招 (DJ杜心軍 remix) (Remix)",
   "candidate_singer": "DJ杜心軍",
   "query": "絕世絕招 黃霑",
-  "text": null,
-  "status_code": null,
-  "note": "JOOX search hit. Lyric text was not stored.",
+  "text": "絕世絕招 (DJ杜心軍 remix) (Remix) 歌詞\n絕世絕招-張智霖(Julian Cheung)\n詞：黃霑\n曲：顧嘉輝\n男：\n啊啊啊\n女：\n啊啊啊\n合：\n擡頭望望向青天美景\n男：\n絕世絕招絕頂\n女：\n情傾人傾心傾\n男：\n仰天一笑望窮蒼問句\n合：\n究竟世上什麼最勁\n男：\n射鵰射獅射虎\n女：\n留英雄身影\n男：\n仰天一笑望乾坤問句\n合：\n最高最極限是誰定\n男：\n人間好漢\n女：\n豪情壯志紅塵精英\n合：\n傾我自發自創的衝勁\n寫我的經自我發光發聲\n雲上抱月抱星願共青天一試\n心中焯熱情\n男：\n人間好漢\n女：\n豪情壯志紅塵精英\n合：\n傾我自發自創的衝勁\n寫我的經自我發光發聲\n雲上抱月抱星願共青天一試\n心中焯熱情\n男：\n射鵰射獅射虎\n女：\n留英雄身影\n男：\n要此生此世任人心自決\n合：\n至高極限自來定\n啊啊啊\n未經許可,不得翻唱或使用",
+  "status_code": 200,
+  "note": "Lyric text stored.",
   "error": "",
   "score": 78.0,
   "reasons": [
     "title 100 (絕世絕招 ~ 絕世絕招)"
   ],
-  "description_looks_like_lyrics": null,
+  "description_looks_like_lyrics": true,
   "channel": ""
 }

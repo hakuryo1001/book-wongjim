@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0138",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=pjMhwlD8Rp4",
+  "retrieved_at": "2026-12-04T15:10:08+00:00",
+  "sha256": "6bd4f04a7a23daab840353a3180b12b4b6daa1e63689d248aacf845b98192c4d",
+  "page_title": "鄭少秋/陳松齡【留戀 1993】(歌詞MV)(1080p)(作曲：徐嘉良)(填詞：黃霑)電影《陰陽法王》插曲",
+  "candidate_title": "鄭少秋/陳松齡【留戀 1993】(歌詞MV)(1080p)(作曲：徐嘉良)(填詞：黃霑)電影《陰陽法王》插曲",
+  "candidate_singer": "",
+  "query": "留戀 黃霑",
+  "text": "演唱：鄭少秋/陳松齡\n作曲：徐嘉良\n填詞：黃霑\n電影《陰陽法王》插曲",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (鄭少秋/陳松齡【留戀 1993】(歌詞MV)(1080p)(作曲：徐嘉良)(填詞：黃霑)電影《陰陽法王》插曲 ~ 留戀)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "沿途有你 2"
+}

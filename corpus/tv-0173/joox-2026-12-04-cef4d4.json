@@ -1,22 +1,22 @@
 {
   "song_id": "tv-0173",
   "source": "joox",
-  "kind": "locator",
+  "kind": "text",
   "url": "https://www.joox.com/hk/single/wq4IwaUkeQC2817zF2PbUw==",
-  "retrieved_at": "2026-12-04T09:35:39+00:00",
-  "sha256": "cef4d4e4d4f8a86bf33aa2c4e2c25c688700974f3f10ac8918514217d4734394",
+  "retrieved_at": "2026-12-04T15:06:13+00:00",
+  "sha256": "3496b21237a24ef39ec97d983d7f6d692c6582e4dfa6a216ea90f80ab2619449",
   "page_title": "難得有你 (完整版)",
   "candidate_title": "難得有你 (完整版)",
   "candidate_singer": "溫沐清",
   "query": "難得有你 黃霑",
-  "text": null,
-  "status_code": null,
-  "note": "JOOX search hit. Lyric text was not stored.",
+  "text": "難得有你 (完整版) 歌詞\n難得有你\n作詞：鄒志傑\n作曲：鄒志傑\n編曲：鄒志傑\n混音：鄒志傑\n走過幾萬里的孤寂\n沒人肯把結局再重提\n暴雨淋溼了那些回憶\n甚至忘了要去向哪裏\n以爲這輩子就停在一地\n忽然懂了莫測的天意\n滿腹的心酸通通拋棄\n只想緊緊地依靠着你\n茫茫人海里偏偏是你\n換走了我半生的嘆息\n哪怕這世界充滿了猜忌\n這份真情讓我死心塌地\n春風也不如難得有你\n哪怕再多苦也不分離\n把往事全部都藏心底\n就算老去也要永遠相依\n以爲這輩子就停在一地\n忽然懂了莫測的天意\n滿腹的心酸通通拋棄\n只想緊緊地依靠着你\n茫茫人海里偏偏是你\n換走了我半生的嘆息\n哪怕這世界充滿了猜忌\n這份真情讓我死心塌地\n春風也不如難得有你\n哪怕再多苦也不分離\n把往事全部都藏心底\n就算老去也要永遠相依\n茫茫人海里偏偏是你\n換走了我半生的嘆息\n哪怕這世界充滿了猜忌\n這份真情讓我死心塌地\n春風也不如難得有你\n哪怕再多苦也不分離\n把往事全部都藏心底\n就算老去也要永遠相依\n未經許可,不得翻唱或使用",
+  "status_code": 200,
+  "note": "Lyric text stored.",
   "error": "",
   "score": 78.0,
   "reasons": [
     "title 100 (難得有你 ~ 難得有你)"
   ],
-  "description_looks_like_lyrics": null,
+  "description_looks_like_lyrics": true,
   "channel": ""
 }

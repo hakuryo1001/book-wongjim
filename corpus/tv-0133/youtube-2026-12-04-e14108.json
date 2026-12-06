@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0133",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=AWZmdNjruHA",
+  "retrieved_at": "2026-12-04T15:01:32+00:00",
+  "sha256": "e141089dc0e84d2db81da20ead9dd837765028a1b10b1cc410d6dc361fc6d070",
+  "page_title": "劉錫明 - 胡漢夢 (TVB 書劍恩仇錄 1987 主題曲)",
+  "candidate_title": "劉錫明 - 胡漢夢 (TVB 書劍恩仇錄 1987 主題曲)",
+  "candidate_singer": "",
+  "query": "胡漢夢 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: 聽風的歌.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (劉錫明 - 胡漢夢 (TVB 書劍恩仇錄 1987 主題曲) ~ 胡漢夢)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "聽風的歌"
+}

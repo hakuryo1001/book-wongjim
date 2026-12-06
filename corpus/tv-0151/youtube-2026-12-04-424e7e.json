@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0151",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=6CqEQzmhkA4",
+  "retrieved_at": "2026-12-04T15:07:29+00:00",
+  "sha256": "643a82aaa6e426915da0e03eba665101d14d4719e53570edafdc3b2ccc81a197",
+  "page_title": "願世間有青天.....林子祥主唱",
+  "candidate_title": "願世間有青天.....林子祥主唱",
+  "candidate_singer": "",
+  "query": "願世間有青天 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (願世間有青天.....林子祥主唱 ~ 願世間有青天)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "過海:第二視頻"
+}

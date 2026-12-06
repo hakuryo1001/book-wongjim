@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0120",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=6NB196BwOR0",
+  "retrieved_at": "2026-12-04T15:12:09+00:00",
+  "sha256": "c3dcd1d9a9ccb31c2a7942d79825c69bd54cb395459943e6a3c50c31084a42fa",
+  "page_title": "我的中國心",
+  "candidate_title": "我的中國心",
+  "candidate_singer": "",
+  "query": "我的中國心 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: Roxy Rythm.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (我的中國心 ~ 我的中國心)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Roxy Rythm"
+}

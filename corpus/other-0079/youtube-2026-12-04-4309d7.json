@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0079",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=sO5qfjfuOWw",
+  "retrieved_at": "2026-12-04T15:11:31+00:00",
+  "sha256": "777430f8d789caf5b3a08ebda1a9160f2bfeb89385082f257c47a13a2c6de0f2",
+  "page_title": "什麼是永恆",
+  "candidate_title": "什麼是永恆",
+  "candidate_singer": "",
+  "query": "什麼是永恆 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (什麼是永恆 ~ 什麼是永恆)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Frances Yip - Topic"
+}

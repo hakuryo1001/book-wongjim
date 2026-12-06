@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0137",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=2667742478",
+  "retrieved_at": "2026-12-04T15:06:26+00:00",
+  "sha256": "a21ec6af1849ac899be5a6b283678cdaf6d62dfbe467d1caa486c961dcfc2098",
+  "page_title": "Goodbye",
+  "candidate_title": "Goodbye",
+  "candidate_singer": "yourbeagle",
+  "query": "忍著淚說Goodbye 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 62.0,
+  "reasons": [
+    "title 95 (Goodbye ~ 忍著淚說Goodbye)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

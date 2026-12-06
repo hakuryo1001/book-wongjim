@@ -1,22 +1,22 @@
 {
   "song_id": "tv-0128",
   "source": "joox",
-  "kind": "locator",
+  "kind": "text",
   "url": "https://www.joox.com/hk/single/H4NW3ktC4RcwNxT9ZgUxsg==",
-  "retrieved_at": "2026-12-04T09:34:13+00:00",
-  "sha256": "5748e868743e9762891ffac91141b8c4325dcd83d58012995d6f6d5fe4e695d3",
+  "retrieved_at": "2026-12-04T15:06:13+00:00",
+  "sha256": "cb107e15cd3d4b65442f2de0efe2d4515dc82d204e5cdca84e42fd3532a3c8fb",
   "page_title": "劍伴誰在 - 電視劇: 倚天屠龍記 主題曲",
   "candidate_title": "劍伴誰在 - 電視劇: 倚天屠龍記 主題曲",
   "candidate_singer": "梁朝偉",
   "query": "劍伴誰在 黃霑",
-  "text": null,
-  "status_code": null,
-  "note": "JOOX search hit. Lyric text was not stored.",
+  "text": "劍伴誰在 - 電視劇: 倚天屠龍記 主題曲 歌詞\n劍伴誰在 - 電視劇: 倚天屠龍記 主題曲 - 梁朝偉 (Tony Leung Chiu Wai)/梅豔芳 (Anita Mui)\n詞： 黃霑\n曲： 黎小田\n女：倚天劍何在\n男：寶刀出鞘期待\n女：期待劍開\n男：問滄茫大地上\n劍伴誰在\n爲你尋遍八方路\n想你心開\n女：心已隨風中笑影\n偷偷藏夢內\n迎入你全部豪放姿采\n合：不知你不知我\n誰武功厲害\n劍似龍劍似虹\n騰躍萬年萬代\n一招了千招了\n良將知良材\n以熱誠以熱愛\n衷心喝采\n男：望江湖七州四海\n劍在人在\n仗劍行遍八方路\n胸襟放開\n女：撫劍攜心中笑聲\n輕輕投夢內\n尋覓你全部流放的愛\n合：不知你不知我\n誰武功厲害\n劍似龍劍似虹\n騰躍萬年萬代\n一招了千招了\n良將知良材\n以熱誠以熱愛\n放盡異彩",
+  "status_code": 200,
+  "note": "Lyric text stored.",
   "error": "",
   "score": 78.0,
   "reasons": [
     "title 100 (劍伴誰在 ~ 劍伴誰在)"
   ],
-  "description_looks_like_lyrics": null,
+  "description_looks_like_lyrics": true,
   "channel": ""
 }

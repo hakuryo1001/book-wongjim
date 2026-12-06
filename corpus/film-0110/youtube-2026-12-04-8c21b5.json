@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0110",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=N5BtGptJJEc",
+  "retrieved_at": "2026-12-04T15:09:41+00:00",
+  "sha256": "8c21b51d0fb7fc5ba57d636e84f2d2f67a6a01f9c327c512ce3081103c1d4340",
+  "page_title": "道道道 +人間道",
+  "candidate_title": "道道道 +人間道",
+  "candidate_singer": "",
+  "query": "道道道 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: 2010mcboy.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (道道道 +人間道 ~ 道道道)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "2010mcboy"
+}

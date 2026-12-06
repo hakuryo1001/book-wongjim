@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0126",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=28854249",
+  "retrieved_at": "2026-12-04T15:06:23+00:00",
+  "sha256": "949f164c7280451d6b95b14a81778f9df5eead7c20b1bfe7b5fc392df12e142f",
+  "page_title": "逝水",
+  "candidate_title": "逝水",
+  "candidate_singer": "柳川和樹",
+  "query": "逝水 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (逝水 ~ 逝水)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

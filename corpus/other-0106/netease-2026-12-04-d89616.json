@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0106",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=2688640821",
+  "retrieved_at": "2026-12-04T15:06:23+00:00",
+  "sha256": "f5e68e0521a57a2ded537d3eea7d51b63d040848d85f950f78def16ead031b94",
+  "page_title": "可知道",
+  "candidate_title": "可知道",
+  "candidate_singer": "张德兰",
+  "query": "可知道 黃霑",
+  "text": "作曲 : 黄霑\n可知道逝去光阴过后无奈何弹指间人象花开花谢转得多风一过就会青春去尽人奈何明天到人在花间\n不是我世事什得千年泪千秋后问君又如何 人到它朝就如隔世今宵不管那明朝我可知道一切逝去不返\n过后无奈何只欢笑到此刻留下风中一份爱给我\n风一过就会青春去尽人奈何明天到人在花间不是我世事什得千年泪千秋后问君又如何 人到它朝就如\n隔世今宵不管那明朝我可知道一切逝去不返过后无奈何只欢笑到此刻留下风中一份爱给我明天到人\n在花间不是我",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (可知道 ~ 可知道)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

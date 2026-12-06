@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0148",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=3464824354",
+  "retrieved_at": "2026-12-04T15:06:06+00:00",
+  "sha256": "be3619f92c482d7c1ba5e9d97eb0342f43a6c466871e0e5743f1f4fd8edd70a8",
+  "page_title": "你你我我随缘曾邂逅（dj版）",
+  "candidate_title": "你你我我随缘曾邂逅（dj版）",
+  "candidate_singer": "屿风与你",
+  "query": "你你我我 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (你你我我随缘曾邂逅（dj版） ~ 你你我我)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

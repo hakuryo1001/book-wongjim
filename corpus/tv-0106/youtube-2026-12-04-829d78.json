@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0106",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=e0c7GQ4m6Xg",
+  "retrieved_at": "2026-12-04T14:54:20+00:00",
+  "sha256": "829d78b227aa0bfc58863da95b56427e6363d238b6fa842efd4b1d872095fe26",
+  "page_title": "甄妮(肯去承擔愛)電視劇射鵰英雄傳之東邪西毒插曲",
+  "candidate_title": "甄妮(肯去承擔愛)電視劇射鵰英雄傳之東邪西毒插曲",
+  "candidate_singer": "",
+  "query": "肯去承擔愛 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: Tiger Keung 制作樂園.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (甄妮(肯去承擔愛)電視劇射鵰英雄傳之東邪西毒插曲 ~ 肯去承擔愛)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Tiger Keung 制作樂園"
+}

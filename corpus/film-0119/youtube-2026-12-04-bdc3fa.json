@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0119",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=vCA5OnXp0XQ",
+  "retrieved_at": "2026-12-04T15:09:49+00:00",
+  "sha256": "bdc3fa9600c02690ef3661753b99d9d3203b793105ac5411111d92fd4b238afe",
+  "page_title": "一曲傳世鑄經典:《男兒當自強》 #aigc #音樂幕後 #男兒當自強 #黃飛鴻 #黃霑",
+  "candidate_title": "一曲傳世鑄經典:《男兒當自強》 #aigc #音樂幕後 #男兒當自強 #黃飛鴻 #黃霑",
+  "candidate_singer": "",
+  "query": "男兒當自強 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: Mark Serrano.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (一曲傳世鑄經典:《男兒當自強》 #aigc #音樂幕後 #男兒當自強 #黃飛鴻 #黃霑 ~ 男兒當自強)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Mark Serrano"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0145",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=JPMKGfKlPAU",
+  "retrieved_at": "2026-12-04T15:02:44+00:00",
+  "sha256": "49cba0af6fc96bbad61d75952d7652aef7e4376fab3e34f8f571be6e66a615a9",
+  "page_title": "江山如此多嬌•引無數英雄競折腰•數風流人物•還看今朝•沁園春•雪•毛澤東",
+  "candidate_title": "江山如此多嬌•引無數英雄競折腰•數風流人物•還看今朝•沁園春•雪•毛澤東",
+  "candidate_singer": "",
+  "query": "江山如此多嬌 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: 五月照.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (江山如此多嬌•引無數英雄競折腰•數風流人物•還看今朝•沁園春•雪•毛澤東 ~ 江山如此多嬌)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "五月照"
+}

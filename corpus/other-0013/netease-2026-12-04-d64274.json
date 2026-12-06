@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0013",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=1414244318",
+  "retrieved_at": "2026-12-04T15:06:11+00:00",
+  "sha256": "d6427487175951e03b01c35a882414c94eb68189f96accb0c3e4c7ef8ad4769e",
+  "page_title": "The Time Has Come",
+  "candidate_title": "The Time Has Come",
+  "candidate_singer": "Peter Roe",
+  "query": "The time has come for me to go 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 62.0,
+  "reasons": [
+    "title 95 (The Time Has Come ~ The time has come for me to go)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

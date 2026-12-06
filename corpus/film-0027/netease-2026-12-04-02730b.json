@@ -1,0 +1,23 @@
+{
+  "song_id": "film-0027",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=27904153",
+  "retrieved_at": "2026-12-04T15:05:50+00:00",
+  "sha256": "4a3e4815f7364de3a5585bb807f980fdd3e983ddb6adeecc09fce560379c1da8",
+  "page_title": "大丈夫",
+  "candidate_title": "大丈夫",
+  "candidate_singer": "宋雪莱",
+  "query": "大丈夫 黃霑",
+  "text": "宋雪莱-大丈夫\n一声长啸八方平日月留痕\n万里江山风雨路历史如轮\n金戈铁马百战胜笑傲征程\n壮志男儿英雄气叱咤乾坤\n大丈夫心向百姓大丈夫肩挑重任\n千金一诺家国情深万古传奇\n丰碑长存丰碑长存\n欢迎收听谢谢支持！\n一声长啸八方平日月留痕\n万里江山风雨路历史如轮\n金戈铁马百战胜笑傲征程\n壮志男儿英雄气叱咤乾坤\n大丈夫心向百姓\n大丈夫肩挑重任\n千金一诺家国情深万古传奇\n丰碑长存丰碑长存\n大丈夫心向百姓\n大丈夫肩挑重任\n千金一诺家国情深万古传奇\n丰碑长存丰碑长存",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (大丈夫 ~ 大丈夫)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

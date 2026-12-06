@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0187",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/fL_acLMFJRjlQtP07TBBqg==",
+  "retrieved_at": "2026-12-04T15:06:17+00:00",
+  "sha256": "5f7c91cf195ceca9fe6adb2ba6365b3ed456757383e62823178c5dea4336dd5f",
+  "page_title": "長恨歌 (Live)",
+  "candidate_title": "長恨歌 (Live)",
+  "candidate_singer": "鄧嶽章",
+  "query": "長恨歌 黃霑",
+  "text": null,
+  "status_code": 200,
+  "note": "Single page fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (長恨歌 ~ 長恨歌)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

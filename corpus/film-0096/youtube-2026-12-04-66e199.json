@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0096",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=MvlIaILJX4A",
+  "retrieved_at": "2026-12-04T15:09:24+00:00",
+  "sha256": "b8f2d86ccd3d104100f163ddc5ad8c3c4c688381d34c92c916e7560c308bea9f",
+  "page_title": "[1080P] 張德蘭 玫瑰玫瑰我愛你 (Live) - 當張德蘭遇上顧嘉輝演唱會 2012",
+  "candidate_title": "[1080P] 張德蘭 玫瑰玫瑰我愛你 (Live) - 當張德蘭遇上顧嘉輝演唱會 2012",
+  "candidate_singer": "",
+  "query": "玫瑰玫瑰我愛你 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 ([1080P] 張德蘭 玫瑰玫瑰我愛你 (Live) - 當張德蘭遇上顧嘉輝演唱會 2012 ~ 玫瑰玫瑰我愛你)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Wee Music"
+}

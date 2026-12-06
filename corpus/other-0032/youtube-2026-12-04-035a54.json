@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0032",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=OsmeBIpOKNI",
+  "retrieved_at": "2026-12-04T15:10:51+00:00",
+  "sha256": "82a86feed51f3b19f96545dbad270be2cc78e252f20487daf835f798ce7a395c",
+  "page_title": "關正傑【落葉勾起愛的夢 1978】(歌詞MV)(作曲：布施明)(填詞：黃霑)(Michael Kwan)",
+  "candidate_title": "關正傑【落葉勾起愛的夢 1978】(歌詞MV)(作曲：布施明)(填詞：黃霑)(Michael Kwan)",
+  "candidate_singer": "",
+  "query": "落葉勾起愛的夢 黃霑",
+  "text": "演唱：關正傑(Michael Kwan)\n作曲：布施明\n填詞：黃霑\n原曲：布施明-落葉が雪に\n落葉滿天勾起滿懷舊事\n舊事惹起千百種夢\n夢重叠我的千呼萬喚\n喚一聲 珍重\n重重夢也追不回舊事\n舊事是匆匆失去的夢\n夢像黃葉在晚風中飄落\n落到地上 失了蹤\n蹤跡不見再難找\n枉有千種愛的夢\n好似秋深百葉飄\n總飄不到你夢中\n縱有千思與萬想\n一切都失了影蹤",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (關正傑【落葉勾起愛的夢 1978】(歌詞MV)(作曲：布施明)(填詞：黃霑)(Michael Kwan) ~ 落葉勾起愛的夢)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "沿途有你 2"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0078",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=fxOvLMMbFcQ",
+  "retrieved_at": "2026-12-04T15:09:20+00:00",
+  "sha256": "3637f39c651445dd392bad801e5a56c8e7bc29588ef4af75f381963c51815f63",
+  "page_title": "[TV•POP] 奔向未來日子•張國榮 (TVB Official MV) 1987",
+  "candidate_title": "[TV•POP] 奔向未來日子•張國榮 (TVB Official MV) 1987",
+  "candidate_singer": "",
+  "query": "奔向未來日子 黃霑",
+  "text": "\"TV•POP\"系列為您送上昔日電視台播放過的各類音樂和流行曲。\n電影《英雄本色》的大賣，並未有延續至續集。1987年年底上映的《英雄本色II》，其主題曲《奔向未來日子》所屬的專輯《Virgin Snow》，是張國榮難得滯銷的專輯，而專輯中其他主打歌曲如《熱辣辣》、《想你》的流行程度亦給此前的大賣歌曲比下去。\n《奔向未來日子》(1987)\n收錄於張國榮《Virgin Snow》專輯\n曲:顧嘉煇\n詞:黃 霑\n編:顧嘉煇\n監:楊喬興/張國榮/梁榮駿\n唱:張國榮\n演:張國榮",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 ([TV•POP] 奔向未來日子•張國榮 (TVB Official MV) 1987 ~ 奔向未來日子)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "T Lai"
+}

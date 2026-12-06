@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0158",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=235129",
+  "retrieved_at": "2026-12-04T15:05:44+00:00",
+  "sha256": "53a7b5cdd9a22259481a52f01347bacfb0271c5465b97e9720a25924213269a8",
+  "page_title": "心箭",
+  "candidate_title": "心箭",
+  "candidate_singer": "关淑怡",
+  "query": "心箭 黃霑",
+  "text": "作词 : 黄霑\n作曲 : 草生\n在这日这刻 略作放任\n用眼神放一箭 穿开你心\n突袭突击突破进入\n我这箭只射心坎 是梦是醒是醉\n我不去问 是恨是爱 估且不去分\n是伤心 是欢欣 从没怨别人\n爱与不爱 自负责任\n用真心捉你的心\n是隔世 是千生 谁个去过问\n就靠自我这点真\n在这日这刻 略作放任\n用眼神放一箭 穿开你心\n突袭突击突破进入\n我这箭只射心坎 是梦是醒是醉\n我不去问 是恨是爱 估且不去分\n是伤心 是欢欣 从没怨别人\n爱与不爱 自负责任\n用真心捉你的心\n是隔世 是千生 谁个去过问\n就靠自我这点真\n用爱射你心 用爱杀阵 用眼放心箭\n创造缘份 用爱射我心\n用爱布阵 用眼放心箭 创造缘份",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (心箭 ~ 心箭)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

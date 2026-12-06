@@ -1,0 +1,23 @@
+{
+  "song_id": "other-0222",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=3458118145",
+  "retrieved_at": "2026-12-04T15:06:36+00:00",
+  "sha256": "7ceb61056aa5259d446e163bd3861c45ca3809a671232e282360d2e074239ace",
+  "page_title": "Blessing",
+  "candidate_title": "Blessing",
+  "candidate_singer": "DJ Zeng",
+  "query": "Blessing 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (Blessing ~ Blessing)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

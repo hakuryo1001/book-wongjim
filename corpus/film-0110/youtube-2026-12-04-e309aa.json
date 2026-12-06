@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0110",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=lvoNSaQ4rVg",
+  "retrieved_at": "2026-12-04T15:09:41+00:00",
+  "sha256": "733cb9c2a83e088177214db9497e43ceb42eb8c096845a4946a08aa81e3af9e9",
+  "page_title": "狂暴道道道 (道 remix )",
+  "candidate_title": "狂暴道道道 (道 remix )",
+  "candidate_singer": "",
+  "query": "道道道 黃霑",
+  "text": "這首歌距今已經23年，\n在此重新Remix過提升爽度以向兩位大師致敬，\n※ 原曲為：黃霑的\"道\" (滾石唱片)\n※ 剪輯的是電影倩女幽魂的燕赤霞的舞劍畫面\n※ 侵權請予以告知，謝謝。\n宅男郭子：http://facebook.com/GUOmusic",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (狂暴道道道 (道 remix ) ~ 道道道)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "郭晉豪"
+}

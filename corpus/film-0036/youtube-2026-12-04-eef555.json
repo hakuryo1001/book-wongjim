@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0036",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=OVByVsnZ1ps",
+  "retrieved_at": "2026-12-04T15:08:34+00:00",
+  "sha256": "eef55568c82b25cbe466085484cf074198bfbe81e8c3e2b54306e215687c3b60",
+  "page_title": "蕭芳芳　林亞珍（1978）",
+  "candidate_title": "蕭芳芳　林亞珍（1978）",
+  "candidate_singer": "",
+  "query": "林亞珍 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: Victor Wong.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (蕭芳芳 林亞珍（1978） ~ 林亞珍)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Victor Wong"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0001",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=Or8RGoUGLms",
+  "retrieved_at": "2026-12-04T15:07:48+00:00",
+  "sha256": "6d30551f285b42a45e5e6b0de96ffc57d260bfb6c329af2e25d1cb14bf9e0d21",
+  "page_title": "關正傑 惜別歌 1982",
+  "candidate_title": "關正傑 惜別歌 1982",
+  "candidate_singer": "",
+  "query": "惜別歌 黃霑",
+  "text": "***請各位關注此影片的朋友注意：此片是在1982年香港還未有CD的年代播出的，所以音質是黑膠質素，而且本頻道的影片全部是當年從電視或電台錄製的，從沒有欺騙是CD音質的！如要追求高音質的話，請自行買CD聽吧！關正傑首張CD是1983年的「關正傑雷射金曲」***\n《惜別歌》\n原曲：日本組合アリス(Alice) 的『惜別歌』\n曲 : 谷村新司\n詞 : 向雪懷\n隨緣去那管你是誰\n也不許留下你\n風不息搖曵燭光已滅\n化千愁萬緒\n花一簇含着一眶眼淚\n勸君泉下醉\n良朋個個捨我別離\n唯獨是留下我\n乾一杯來日當可聚\n醉擁泉下裡\n只擔心來日的孤墓\n野草誰來拔去\n只擔心來日的孤墓\n野草誰來拔去",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (關正傑 惜別歌 1982 ~ 惜別歌)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

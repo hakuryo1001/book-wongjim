@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0038",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=qSDx20glZAo",
+  "retrieved_at": "2026-12-04T15:08:35+00:00",
+  "sha256": "02e6d5bc0aefae1e823fdb98e6a215507ec7a5e0c8ad8703216c10f6bdc9565e",
+  "page_title": "油脂曱甴",
+  "candidate_title": "油脂曱甴",
+  "candidate_singer": "",
+  "query": "油脂曱甴 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (油脂曱甴 ~ 油脂曱甴)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "南虹 Nam Hong Official"
+}

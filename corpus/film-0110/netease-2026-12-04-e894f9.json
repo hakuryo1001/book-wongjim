@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0110",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=3368520310",
+  "retrieved_at": "2026-12-04T15:06:00+00:00",
+  "sha256": "5ce1fee465c304959f92c6fee7d2f48db2191d2e76b3db7e3fb397e911c79c6e",
+  "page_title": "道道道 (Cover 张学友)",
+  "candidate_title": "道道道 (Cover 张学友)",
+  "candidate_singer": "繁星.",
+  "query": "道道道 黃霑",
+  "text": "红尘世界\n一片雾茫茫\n觅道觅道自寻往\n千里步问谁好\n风里路是我前途\n沙急或似刀\n风也疯狂发怒\n令人皱眉低首\n冲入漫漫路\n全凭意志\n开展我命运谱\n迈着大步望前去\n走正路 定寻到\n找到道道道与自豪\n不怕风似快刀\n不怕沙尘障路\n少年汉莫低首\n相伴同求道\n茫茫世界\n开辟我红尘路\n日日大步踏前去\n终有日\n获成功 得到道道道\n与自豪",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (道道道 ~ 道道道)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

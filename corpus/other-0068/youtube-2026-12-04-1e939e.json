@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0068",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=b3qUdmMTKG0",
+  "retrieved_at": "2026-12-04T15:11:24+00:00",
+  "sha256": "8e2b324fba0759f7bafd945af88d64120a7c41850956fa9e0e82288ae6607430",
+  "page_title": "心裡有個謎",
+  "candidate_title": "心裡有個謎",
+  "candidate_singer": "",
+  "query": "心裡有個謎 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (心裡有個謎 ~ 心裡有個謎)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Roman Tam - Topic"
+}

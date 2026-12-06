@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0149",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=Pa_ghPL-7Mo",
+  "retrieved_at": "2026-12-04T15:12:28+00:00",
+  "sha256": "ecc52ba35e24e733ca244ed3ed47341c08b2c6801bb77dcbbdc3a04ab4c19e24",
+  "page_title": "《珍重》譚詠麟與您 UNFORGETTABLE「刻骨銘心」世界巡迴演唱會- 終極篇-情不變篇",
+  "candidate_title": "《珍重》譚詠麟與您 UNFORGETTABLE「刻骨銘心」世界巡迴演唱會- 終極篇-情不變篇",
+  "candidate_singer": "",
+  "query": "珍重 黃霑",
+  "text": "《珍重》\n作詞：黃霑\n作曲：三木\n編曲：入江純\n迷入癡癡深洞　迷在心的冰凍\n迷途是我背起幽幽夢\n留下是告別唇印　濃烈卻不可再親\n望風再講一聲珍重\n別了今宵情人明夜不再吻\n然後你像幻象伴我心中\n沒法解釋為何唇上一次次\n隨著我每次每次心跳動　珍重\n人迷入癡癡幽夢\n唇隨著每次而痛\n每一聲輕輕說出珍重",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (《珍重》譚詠麟與您 UNFORGETTABLE「刻骨銘心」世界巡迴演唱會- 終極篇-情不變篇 ~ 珍重)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "水晶蝦遊園地"
+}

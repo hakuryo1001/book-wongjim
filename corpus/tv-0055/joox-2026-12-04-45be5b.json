@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0055",
+  "source": "joox",
+  "kind": "text",
+  "url": "https://www.joox.com/hk/single/F9MeRmWf779+n0LlY5aEJw==",
+  "retrieved_at": "2026-12-04T15:05:43+00:00",
+  "sha256": "7f4e744b7a82e80343c89a2ba46021d17d47341144a6ff3b5c5ff72ac401076e",
+  "page_title": "美麗原野",
+  "candidate_title": "美麗原野",
+  "candidate_singer": "华语群星",
+  "query": "美麗原野 黃霑",
+  "text": "美麗原野 歌詞\n美麗原野 - 華語群星\n詞：黃霑\n曲：顧嘉煇\n美麗原野\n清風輕沁入我懷\n送我去帶我到大自然境界\n花迎人快樂笑\n鳥為我快樂叫\n今天真美麗開心晒\n美麗原野\n清幽景緻入我懷\n教我笑引我唱\n歡聲送入天涯\n白雲隨著快樂舞\n太陽陪著快樂照\n今天好似系新世界\n拋開悲傷拋去悶鬱\n一心將愁懷賣\n將清新美麗引入我心\n盡洗我俗骸\n美麗原野\n清風輕沁入我懷\n要我去要我到大自然境界\n笑眯眯我共你\n笑盈盈我共你\n身心都進入新世界\n美麗原野\n清風輕沁入我懷\n要我去要我到大自然境界\n笑眯眯我共你\n笑盈盈我共你\n身心都進入新世界",
+  "status_code": 200,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (美麗原野 ~ 美麗原野)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

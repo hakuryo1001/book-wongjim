@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0155",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=2777444",
+  "retrieved_at": "2026-12-04T15:06:07+00:00",
+  "sha256": "414bc7ef8a228fb728256abe4c3aebaae9324a2a7094001bcad1aad2417bcffc",
+  "page_title": "Long Ago (And Far Away)",
+  "candidate_title": "Long Ago (And Far Away)",
+  "candidate_singer": "Johnny Hartman",
+  "query": "好似舊時Long Ago 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 62.0,
+  "reasons": [
+    "title 95 (Long Ago ~ 好似舊時Long Ago)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

@@ -1,16 +1,182 @@
 [
   {
+    "title": "天堂",
+    "url": "https://music.163.com/song?id=1304883012",
+    "singer": "腾格尔",
+    "fingerprint": "aabbf0a94ea33e4c8a00dd1a8dd72b00705f28a7ab186521ab66eeb01ead93c3"
+  },
+  {
     "title": "天堂(PARADISE)",
     "url": "https://music.163.com/song?id=2138581932",
     "singer": "刘炫廷、马王HorseKing、叶尔林、Swang多雷、Hayrul海力",
-    "description_looks_like_lyrics": true,
-    "fingerprint": "8285ca3132ffa0509d978ec1edcf69ae5103d48355c641c5ddcbce183c1a338f"
+    "fingerprint": "d14342ac1c0eaa87795136a798fbe4f49564781bdc614373fab0858adeb3a88d"
   },
   {
     "title": "天堂 (Live)",
     "url": "https://music.163.com/song?id=537854721",
     "singer": "腾格尔",
-    "description_looks_like_lyrics": true,
-    "fingerprint": "c55af3df78c95bf50d431d28996e34a10b5b433c8eae64ae36eb3d10e7f28e16"
+    "fingerprint": "950f9c1fc0e07db0d7ceec88a57b9438dfd7e3e940c98bafb427aaa0f6f1df58"
+  },
+  {
+    "title": "天堂",
+    "url": "https://music.163.com/song?id=381933",
+    "singer": "唐朝乐队",
+    "fingerprint": "ff70849a62d02913caf44b9e2bccf3f906023d1e7f8dd7dbcc085fa4f16a7595"
+  },
+  {
+    "title": "天堂",
+    "url": "https://music.163.com/song?id=1902224374",
+    "singer": "腾格尔",
+    "fingerprint": "39aa03c9b3d967fb504af9e99096f53c67b15abac1f8a4cefb0326f022c50ce9"
+  },
+  {
+    "title": "天堂",
+    "url": "https://music.163.com/song?id=1956202977",
+    "singer": "腾格尔",
+    "fingerprint": "0bd212f922f0a616fec8aa53e8cadcf800a60d91e3c1947c6f14e6acdba8daa2"
+  },
+  {
+    "title": "天堂",
+    "url": "https://music.163.com/song?id=185755",
+    "singer": "张震岳",
+    "fingerprint": "ac77db87111dc0ba8c3cc60346ba83359e24f7fb4ff7b297f8742fd442e7084c"
+  },
+  {
+    "title": "天堂",
+    "url": "https://music.163.com/song?id=1911015566",
+    "singer": "腾格尔",
+    "fingerprint": "baed3cb282cd935e8215181f1c3f9fac472a317039715640db8979ddf104e64b"
+  },
+  {
+    "title": "天堂",
+    "url": "https://music.163.com/song?id=2117814245",
+    "singer": "腾格尔",
+    "fingerprint": "9e5dc5525dabd1b774acff32fe51197672efd1355e1096c9e801c34363d104ec"
+  },
+  {
+    "title": "傲气傲笑万重浪",
+    "url": "https://music.163.com/song?id=92608",
+    "singer": "黄霑",
+    "fingerprint": "c2f47d5aa618091219544589c31cba619c4be6869bd9eff209b3ccf3e269c624"
+  },
+  {
+    "title": "天堂",
+    "url": "https://music.163.com/song?id=85582",
+    "singer": "光良",
+    "fingerprint": "8c5cdcb34171b43d4eb8c4babbc9f5ac42ba5421a7d27eb0e3a690693912763c"
+  },
+  {
+    "title": "天堂",
+    "url": "https://music.163.com/song?id=5264837",
+    "singer": "腾格尔",
+    "fingerprint": "ddde9a67bc80c78c50e98c2e90c755e7327d87e4522ed1fbdf74e50500ddf23a"
+  },
+  {
+    "title": "天堂",
+    "url": "https://music.163.com/song?id=327815",
+    "singer": "郑华娟",
+    "fingerprint": "8243d1fb0ce76cc6404700f12e872778742a4312b148007de3f8157d42a16453"
+  },
+  {
+    "title": "流水浮灯",
+    "url": "https://music.163.com/song?id=92630",
+    "singer": "黄霑",
+    "fingerprint": "f4c4a71894b7174686af5468b007bdaef368d193e8d8c9621eb558e41f27694e"
+  },
+  {
+    "title": "英姿飒爽犹酣战",
+    "url": "https://music.163.com/song?id=92606",
+    "singer": "黄霑",
+    "fingerprint": "755d894aa9f6ff88ea252a624251c47685952373eff5fb71a58bff9ecef531ce"
+  },
+  {
+    "title": "思情",
+    "url": "https://music.163.com/song?id=92625",
+    "singer": "黄霑",
+    "fingerprint": "d85ca560bcd3b500013a3c7ae3000e05155c9d91c4e055499b6e7d36fc61f05a"
+  },
+  {
+    "title": "天堂  (Live版)",
+    "url": "https://music.163.com/song?id=3373842164",
+    "singer": "傲日其愣",
+    "fingerprint": "f48dbcb3f4768ecbc6ae2035e94ccc3f3323e1b00e8b9c065cef205639491adc"
+  },
+  {
+    "title": "佛光初现",
+    "url": "https://music.163.com/song?id=31721578",
+    "singer": "黄霑",
+    "fingerprint": "b07b1f11c1b7c1160c69f81be12f7b95a20b3052886c9fd38f6839d406988ea0"
+  },
+  {
+    "title": "索命梵音",
+    "url": "https://music.163.com/song?id=31721558",
+    "singer": "黄霑",
+    "fingerprint": "839452767daec6228867d570c554be2f5bef1f406d10b87eebe644d7d23fab79"
+  },
+  {
+    "title": "天堂 (Live版)",
+    "url": "https://music.163.com/song?id=2040836007",
+    "singer": "杨宗纬",
+    "fingerprint": "ed0afc615b7f7a292f6cec91155e16acd9a6323c20409aaa60260a44e094ec41"
+  },
+  {
+    "title": "道(粤语版)",
+    "url": "https://music.163.com/song?id=31721538",
+    "singer": "黄霑",
+    "fingerprint": "a7b315aa08917a68a64892b7a35946584d01057f9881395edf4e77d36a1a0db7"
+  },
+  {
+    "title": "十里平湖(电影版)",
+    "url": "https://music.163.com/song?id=31721568",
+    "singer": "黄霑",
+    "fingerprint": "3b432bf9e2e15ccbeee1de80b2df2149245efc406141e153e9765ad13d1f54c6"
+  },
+  {
+    "title": "道(国语版)",
+    "url": "https://music.163.com/song?id=31721535",
+    "singer": "黄霑",
+    "fingerprint": "14f5e0c3413e044b4ce79d2be29344232615c5dc0ee3f2de69d8d0dd9316c2a6"
+  },
+  {
+    "title": "天堂",
+    "url": "https://music.163.com/song?id=151200",
+    "singer": "腾格尔",
+    "fingerprint": "8a9dc821d7d71557ba87bc061def07ea89eed5e827f027cf1e2d89401992850f"
+  },
+  {
+    "title": "天堂",
+    "url": "https://music.163.com/song?id=151479",
+    "singer": "腾格尔",
+    "fingerprint": "e1c96bd74ddc6868fc446e4048fa83c448aa033d0263ad32a9c96a24ec73af62"
+  },
+  {
+    "title": "此恨绵绵",
+    "url": "https://music.163.com/song?id=92638",
+    "singer": "黄霑",
+    "fingerprint": "e3ab8c6afef9a38b719f65191daa9868237af7b4ae2d53589b7055cae8d785eb"
+  },
+  {
+    "title": "天堂 (Live)",
+    "url": "https://music.163.com/song?id=1814760746",
+    "singer": "胡海泉、魏大勋",
+    "fingerprint": "a69f741611b37f2115c7ddabfb9f411f98948727555cff54dc128a5a5ef95c32"
+  },
+  {
+    "title": "倩",
+    "url": "https://music.163.com/song?id=31721531",
+    "singer": "黄霑",
+    "fingerprint": "22d39bb9282074a0103ea0040a4fecfeb5f886197a4c3c3c6ca84be3177e8263"
+  },
+  {
+    "title": "十里平湖霜满天",
+    "url": "https://music.163.com/song?id=31721545",
+    "singer": "黄霑",
+    "fingerprint": "45af5bf2deec0a1041b3064ee09f0cbe19d9d516f596aa6b6eaae3701d1f1e4c"
+  },
+  {
+    "title": "初遇",
+    "url": "https://music.163.com/song?id=92629",
+    "singer": "黄霑",
+    "fingerprint": "0b8cc1347953cd270abdbd6bec7e8252e1965f27141704e8fd1dac8ee1ca2c34"
   }
 ]

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0192",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=exUTOK6ZNIM",
+  "retrieved_at": "2026-12-04T15:07:47+00:00",
+  "sha256": "655a76640161811657886a37956d2227c925ddc57552a998cdc3152db7569542",
+  "page_title": "馬浚偉 Steven Ma - 美麗緣份 主題曲音樂",
+  "candidate_title": "馬浚偉 Steven Ma - 美麗緣份 主題曲音樂",
+  "candidate_singer": "",
+  "query": "美麗緣份 黃霑",
+  "text": "TVB電視劇《金牌冰人》Better Halves 主題曲\n作曲：顧嘉輝\n填詞：黃霑\n演唱：馬浚偉\n真愛遇上真心  喜結美麗緣份\n花放並蒂  天公設計  認真相配合襯\n古語謂美妙婚姻(美妙婚姻)\n都結聚千世因(千世因)\n一對情侶  一生作伴侶  有因先會合襯\n快樂兩份  有困難也兩份分\n美夢變真  兩個人變一家親\n是同命鳥  像連理樹\n兩顆心互相牽引\n一個是好逑君子(系君子)\n一個是精彩女人(精彩女人)\n天撮合了  好壹對絕配  比鴛鴦更合襯\n(夫妻至親  一生兩份)",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (馬浚偉 Steven Ma - 美麗緣份 主題曲音樂 ~ 美麗緣份)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

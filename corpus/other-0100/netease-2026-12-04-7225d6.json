@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0100",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=519815359",
+  "retrieved_at": "2026-12-04T15:06:20+00:00",
+  "sha256": "6d2c9889f9b52565383bc121f9c121c34a5270edd9b8d11f92c61cd003e49496",
+  "page_title": "年少",
+  "candidate_title": "年少",
+  "candidate_singer": "老四叔",
+  "query": "年少 黃霑",
+  "text": "作词 : 刁云逸\n作曲 : 老四叔\nsolo:潇潇指弹\n风吹过静谧的村庄\n知了慵懒趴在树上\n院里摇椅悠悠的晃\n诉说着年轻的时光\n那时候我还没长大\n赤脚嬉戏在小河旁\n追着麦田飞舞的蝴蝶\n袅袅炊烟 点缀着夕阳\n我们悄然改变了模样\n生活锈刻着青涩的脸庞\n我们在时间下催促成长\n也在沿途岁月中迷惘\n我们奔向不同的远方\n平添着现实的重量\n儿时那一首动人的歌谣\n有谁还在轻轻唱\n城市里璀璨的灯光\n淹没了故乡的月亮\n光影里又模糊想起\n年少时纯真的愿望\n是什么压上了肩膀\n为什么摊开了手掌\n曾经那只美丽的蝴蝶\n是否还在小河旁\n我们悄然改变了模样\n生活锈刻着青涩的脸庞\n我们在时间下催促成长\n也在沿途岁月中迷惘\n我们奔向各自的远方\n平添着现实的重量\n儿时那一首动人的歌谣\n有谁还在轻轻唱\n儿时那一首动人的歌谣\n多想和你 一起唱",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (年少 ~ 年少)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0028",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=1AB4b5LQIXQ",
+  "retrieved_at": "2026-12-04T15:08:28+00:00",
+  "sha256": "c4b391efabea53bf30f6a22e6e6cac2d33f642c3c654aa1d0bea366e4c1afaf5",
+  "page_title": "問我 | 陳麗斯 | 粵語 | 高清 | 演唱版本",
+  "candidate_title": "問我 | 陳麗斯 | 粵語 | 高清 | 演唱版本",
+  "candidate_singer": "",
+  "query": "問我 黃霑",
+  "text": "問我\n主唱:陳麗斯\n作曲:黎小田\n作詞:黃霑\n..願我一生去到終結,無論歷盡幾許風波,我仍然能夠,講一聲我係我..\nStock footage provided by Vedan Media, downloaded from https://www.youtube.com/watch?v=uhP4H3io3Ys",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (問我 ~ 問我)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "啊比馬工作室  Ahbima Workshop"
+}

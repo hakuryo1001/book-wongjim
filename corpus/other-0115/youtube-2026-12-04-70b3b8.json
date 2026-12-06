@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0115",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=ZtY9TsdjGcs",
+  "retrieved_at": "2026-12-04T15:12:02+00:00",
+  "sha256": "70b3b8a2345e916f1c083e3a4dbc0f1cdd4b6e7c70c6c13dcb61127ccee615ec",
+  "page_title": "梅艷芳【珍珠指環的約誓 1983】(歌詞MV)(1080p)(作曲/填詞：黃霑)(Anita Mui)",
+  "candidate_title": "梅艷芳【珍珠指環的約誓 1983】(歌詞MV)(1080p)(作曲/填詞：黃霑)(Anita Mui)",
+  "candidate_singer": "",
+  "query": "珍珠指環的約誓 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: 沿途有你 2.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (梅艷芳【珍珠指環的約誓 1983】(歌詞MV)(1080p)(作曲/填詞：黃霑)(Anita Mui) ~ 珍珠指環的約誓)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "沿途有你 2"
+}

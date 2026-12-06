@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0070",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=kSou6nrhZqM",
+  "retrieved_at": "2026-12-04T15:11:37+00:00",
+  "sha256": "13fe39749015dadd9d40bd1db4830f1f1c44a755a91b05693983ea99774f9d0f",
+  "page_title": "❤♫ 鄧麗君 - 夜來香 (1978)",
+  "candidate_title": "❤♫ 鄧麗君 - 夜來香 (1978)",
+  "candidate_singer": "",
+  "query": "夜來香 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (❤♫ 鄧麗君 - 夜來香 (1978) ~ 夜來香)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "音樂無界"
+}

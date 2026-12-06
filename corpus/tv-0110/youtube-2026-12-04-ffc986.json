@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0110",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=C8v4kAIIQJQ",
+  "retrieved_at": "2026-12-04T14:56:11+00:00",
+  "sha256": "dd8378d0a644a82fb51bb385e3d30cd247eda321c592f858af6c9fa36ce55f25",
+  "page_title": "不信愛有罪...梅豔芳主唱",
+  "candidate_title": "不信愛有罪...梅豔芳主唱",
+  "candidate_singer": "",
+  "query": "不信愛有罪 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (不信愛有罪...梅豔芳主唱 ~ 不信愛有罪)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "過海:第二視頻"
+}

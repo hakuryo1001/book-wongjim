@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0185",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=t13aSiNYb34",
+  "retrieved_at": "2026-12-04T15:07:45+00:00",
+  "sha256": "31b6b8c78ce411bb059a9b5fbf7541d4cdf020b1ec27c7abee87ea14dc479189",
+  "page_title": "長恨歌(詩歌版)(二)  唐 白居易 驚破霓裳羽衣曲",
+  "candidate_title": "長恨歌(詩歌版)(二)  唐 白居易 驚破霓裳羽衣曲",
+  "candidate_singer": "",
+  "query": "霓裳羽衣 黃霑",
+  "text": "長恨歌 - 唐 白居易(2 of 4)\n緩歌慢舞凝絲竹，盡日君王看不足。\n漁陽鼙鼓動地來，驚破霓裳羽衣曲。\n九重城闕煙塵生，千乘萬騎西南行。\n翠華搖搖行復止，西出都門百餘里。\n六軍不發無奈何，宛轉蛾眉馬前死。\n花鈿委地無人收，翠翹金雀玉搔頭。\n君王掩面救不得，回看血淚相和流。\n黃埃散漫風蕭索，雲棧縈紆登劍閣。\n峨嵋山下少人行，旌旗無光日色薄。\n蜀江水碧蜀山青，聖主朝朝暮暮情。\n行宮見月傷心色，夜雨聞鈴腸斷聲。\n天旋地轉回龍馭，到此躊躇不能去。\n馬嵬坡下泥土中，不見玉顏空死處。\n君臣相顧盡沾衣，東望都門信馬歸。\"",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (長恨歌(詩歌版)(二) 唐 白居易 驚破霓裳羽衣曲 ~ 霓裳羽衣)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "CrazyMonkey (𤞚A)"
+}

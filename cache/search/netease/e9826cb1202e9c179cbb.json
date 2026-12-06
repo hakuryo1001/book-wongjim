@@ -3,14 +3,180 @@
     "title": "莫呼洛迦(粤)",
     "url": "https://music.163.com/song?id=92631",
     "singer": "辛晓琪",
-    "description_looks_like_lyrics": true,
-    "fingerprint": "1d1eb029fc1f01a05a0b69a930679623b1d434ee4bc2bb2a2f228e704c8abb9b"
+    "fingerprint": "6588006ffba4be3514efea8961796764e03f5c84619a85bd6dc01e638948e705"
   },
   {
     "title": "莫呼洛迦",
     "url": "https://music.163.com/song?id=307859",
     "singer": "辛晓琪",
-    "description_looks_like_lyrics": true,
-    "fingerprint": "c687996792712a1e3a92eb0dbb6b1e359a83d03818a1f2edefdd643727b243ed"
+    "fingerprint": "72e55ecf78108db6c10d09b8c8fb6caa27e52f8366b16689c40f9310fad48258"
+  },
+  {
+    "title": "傲气傲笑万重浪",
+    "url": "https://music.163.com/song?id=92608",
+    "singer": "黄霑",
+    "fingerprint": "c2f47d5aa618091219544589c31cba619c4be6869bd9eff209b3ccf3e269c624"
+  },
+  {
+    "title": "莫呼洛迦",
+    "url": "https://music.163.com/song?id=543965600",
+    "singer": "辛晓琪",
+    "fingerprint": "db9577687fb681442f3b8a5ee9a59adfe100dd8b1a4dfe30ec064dbef79c514e"
+  },
+  {
+    "title": "流水浮灯",
+    "url": "https://music.163.com/song?id=92630",
+    "singer": "黄霑",
+    "fingerprint": "f4c4a71894b7174686af5468b007bdaef368d193e8d8c9621eb558e41f27694e"
+  },
+  {
+    "title": "英姿飒爽犹酣战",
+    "url": "https://music.163.com/song?id=92606",
+    "singer": "黄霑",
+    "fingerprint": "755d894aa9f6ff88ea252a624251c47685952373eff5fb71a58bff9ecef531ce"
+  },
+  {
+    "title": "思情",
+    "url": "https://music.163.com/song?id=92625",
+    "singer": "黄霑",
+    "fingerprint": "d85ca560bcd3b500013a3c7ae3000e05155c9d91c4e055499b6e7d36fc61f05a"
+  },
+  {
+    "title": "佛光初现",
+    "url": "https://music.163.com/song?id=31721578",
+    "singer": "黄霑",
+    "fingerprint": "b07b1f11c1b7c1160c69f81be12f7b95a20b3052886c9fd38f6839d406988ea0"
+  },
+  {
+    "title": "索命梵音",
+    "url": "https://music.163.com/song?id=31721558",
+    "singer": "黄霑",
+    "fingerprint": "839452767daec6228867d570c554be2f5bef1f406d10b87eebe644d7d23fab79"
+  },
+  {
+    "title": "道(粤语版)",
+    "url": "https://music.163.com/song?id=31721538",
+    "singer": "黄霑",
+    "fingerprint": "a7b315aa08917a68a64892b7a35946584d01057f9881395edf4e77d36a1a0db7"
+  },
+  {
+    "title": "十里平湖(电影版)",
+    "url": "https://music.163.com/song?id=31721568",
+    "singer": "黄霑",
+    "fingerprint": "3b432bf9e2e15ccbeee1de80b2df2149245efc406141e153e9765ad13d1f54c6"
+  },
+  {
+    "title": "道(国语版)",
+    "url": "https://music.163.com/song?id=31721535",
+    "singer": "黄霑",
+    "fingerprint": "14f5e0c3413e044b4ce79d2be29344232615c5dc0ee3f2de69d8d0dd9316c2a6"
+  },
+  {
+    "title": "此恨绵绵",
+    "url": "https://music.163.com/song?id=92638",
+    "singer": "黄霑",
+    "fingerprint": "e3ab8c6afef9a38b719f65191daa9868237af7b4ae2d53589b7055cae8d785eb"
+  },
+  {
+    "title": "倩",
+    "url": "https://music.163.com/song?id=31721531",
+    "singer": "黄霑",
+    "fingerprint": "22d39bb9282074a0103ea0040a4fecfeb5f886197a4c3c3c6ca84be3177e8263"
+  },
+  {
+    "title": "初遇",
+    "url": "https://music.163.com/song?id=92629",
+    "singer": "黄霑",
+    "fingerprint": "0b8cc1347953cd270abdbd6bec7e8252e1965f27141704e8fd1dac8ee1ca2c34"
+  },
+  {
+    "title": "莫呼洛迦",
+    "url": "https://music.163.com/song?id=92619",
+    "singer": "辛晓琪",
+    "fingerprint": "8ecb735b86d29cf00e537b24e5a8e9c357ac146aca79ac6c5b38d7ec6a9c9522"
+  },
+  {
+    "title": "十里平湖霜满天",
+    "url": "https://music.163.com/song?id=31721545",
+    "singer": "黄霑",
+    "fingerprint": "45af5bf2deec0a1041b3064ee09f0cbe19d9d516f596aa6b6eaae3701d1f1e4c"
+  },
+  {
+    "title": "雨夜.兰若寺",
+    "url": "https://music.163.com/song?id=31721584",
+    "singer": "黄霑",
+    "fingerprint": "b05352ec72113b98b70d47a76b4b44b6aa6f39f198017babab9553168e6f5a3e"
+  },
+  {
+    "title": "识情",
+    "url": "https://music.163.com/song?id=92633",
+    "singer": "黄霑",
+    "fingerprint": "d550ea3fb9f70a549319196b34b5498974808e30f93d9a848bab1d16191f0c1d"
+  },
+  {
+    "title": "十里平湖(插曲)",
+    "url": "https://music.163.com/song?id=31721557",
+    "singer": "黄霑",
+    "fingerprint": "ad203e5479ab7ff297b05d159ae17829c359ebff4a51f3b72bedea01a6cc50c5"
+  },
+  {
+    "title": "抓一个温馨晚上(插曲)",
+    "url": "https://music.163.com/song?id=31721563",
+    "singer": "黄霑",
+    "fingerprint": "ad0e5e74c79466e066f118882ce204899fe09fde032d5af1f7635c20da0582c8"
+  },
+  {
+    "title": "迷",
+    "url": "https://music.163.com/song?id=31721580",
+    "singer": "黄霑",
+    "fingerprint": "4845d6231b5f772bdcf949e9cdd833d267a06bbe7d9f7ded618d4ef6e0379b95"
+  },
+  {
+    "title": "劫后余生",
+    "url": "https://music.163.com/song?id=31721572",
+    "singer": "黄霑",
+    "fingerprint": "5ca2c8653c1791b60443033c97d5902831b8fa04ecb86e07640932af2c313d94"
+  },
+  {
+    "title": "卷轴",
+    "url": "https://music.163.com/song?id=31721552",
+    "singer": "黄霑",
+    "fingerprint": "694b6c529c2871661562135a7a40cdb786e0ff4414afa8b1a9727fc3a1f966ec"
+  },
+  {
+    "title": "【二胡】莫呼洛迦",
+    "url": "https://music.163.com/song?id=440239202",
+    "singer": "永安二胡",
+    "fingerprint": "e51aac51c1f4f94829a26faf700d55139eac19b8d9c0a734c943ccd7413cda0b"
+  },
+  {
+    "title": "莫呼洛迦 (Live)",
+    "url": "https://music.163.com/song?id=1473633295",
+    "singer": "辛晓琪",
+    "fingerprint": "ade994a2577a378916334941f274aa74f5edf568d91521272a709aa9d8cd8d5b"
+  },
+  {
+    "title": "莫呼洛迦",
+    "url": "https://music.163.com/song?id=5280348",
+    "singer": "辛晓琪",
+    "fingerprint": "86c96cdbce37c5b27ff36c57b3628cbf6a6db3a7423a110539c0e96a0cee1406"
+  },
+  {
+    "title": "青蛇主题曲-莫呼洛迦 仪式电音改编",
+    "url": "https://music.163.com/song?id=3385290153",
+    "singer": "黑蓝魔水",
+    "fingerprint": "98c35e4f434fb066400dbb58b335b4859da542cefd133051498f2a347efd3aee"
+  },
+  {
+    "title": "莫呼洛迦",
+    "url": "https://music.163.com/song?id=26425170",
+    "singer": "辛晓琪",
+    "fingerprint": "fa95067cc731da369b631104754fadb4c2b650299781d8d81ad79a17ac556598"
+  },
+  {
+    "title": "莫呼洛迦",
+    "url": "https://music.163.com/song?id=1431111846",
+    "singer": "苏打虫",
+    "fingerprint": "4a00d1242ce648e6e567ecc113c72d2b1abd2fe8434e56bc70715fedf3923b08"
   }
 ]

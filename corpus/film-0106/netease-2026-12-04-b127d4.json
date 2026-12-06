@@ -1,0 +1,23 @@
+{
+  "song_id": "film-0106",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=2059801813",
+  "retrieved_at": "2026-12-04T15:06:00+00:00",
+  "sha256": "3f162b47209173e3d5833ac45edd1253bef75c1638c606e01545c59166acf8d4",
+  "page_title": "英雄出少年 (无线电视剧「英雄出少年」主题曲)",
+  "candidate_title": "英雄出少年 (无线电视剧「英雄出少年」主题曲)",
+  "candidate_singer": "关正杰",
+  "query": "英雄出少年 黃霑",
+  "text": "作词 : Wai Hung Tang\n作曲 : 顾嘉煇\n无负今朝少年时　去管多少不平事\n是与非尽在我心　冒生死　存情义\n悲我愿放下　苦我愿去尝　悲叹我自知\n山我愿去移　火我愿闯过　心内志难移\n无论几多次成败　要创一番英雄事\n历百险大步去闯　掷生死　留名字\n难移",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (英雄出少年 ~ 英雄出少年)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

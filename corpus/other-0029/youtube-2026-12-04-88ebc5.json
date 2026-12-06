@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0029",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=zxABkAq30P4",
+  "retrieved_at": "2026-12-04T15:10:53+00:00",
+  "sha256": "08f88b2a1b30f854dc04acca558cf60b327e8420d1c0870b7c05d79204294b1a",
+  "page_title": "心底的一句話",
+  "candidate_title": "心底的一句話",
+  "candidate_singer": "",
+  "query": "心底的一句話 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (心底的一句話 ~ 心底的一句話)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

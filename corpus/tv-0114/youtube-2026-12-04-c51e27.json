@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0114",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=eqbHmTYwKzA",
+  "retrieved_at": "2026-12-04T14:57:11+00:00",
+  "sha256": "c51e276ab0ee7fb834c7ec98b9c3dc1dd6ea7d9b3186ec9f99783c9022832d19",
+  "page_title": "ยุทธจักรชิงเจ้าบัลลังก์ : 不見我淚流\" (I Cannot See My Tears Flow)  ร้องโดย Michelle Pau",
+  "candidate_title": "ยุทธจักรชิงเจ้าบัลลังก์ : 不見我淚流\" (I Cannot See My Tears Flow)  ร้องโดย Michelle Pau",
+  "candidate_singer": "",
+  "query": "不見我淚流 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: Noi Chuleeporn (เย็นตาโฟเจ๊หน่อย).",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (ยุทธจักรชิงเจ้าบัลลังก์ : 不見我淚流\" (I Cannot See My Tears Flow) ร้องโดย Michelle Pau ~ 不見我淚流)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Noi Chuleeporn (เย็นตาโฟเจ๊หน่อย)"
+}

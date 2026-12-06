@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0186",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=mZyJ8N2Lt8g",
+  "retrieved_at": "2026-12-04T15:07:53+00:00",
+  "sha256": "df89cc5e004c3686608f351c22cbf9c944f0b4dc6292cd3964dfb482369b0d1b",
+  "page_title": "清平調  笛/黃淑靖",
+  "candidate_title": "清平調  笛/黃淑靖",
+  "candidate_singer": "",
+  "query": "清平調 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: 黃淑靖.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (清平調 笛/黃淑靖 ~ 清平調)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "黃淑靖"
+}

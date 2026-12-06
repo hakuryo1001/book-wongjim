@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0036",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=KtLV6Z6FprI",
+  "retrieved_at": "2026-12-04T15:08:34+00:00",
+  "sha256": "afcbcabe4ca10014c5f407b774a73a2692307aa9b1979787179a2a4aa234753f",
+  "page_title": "林亞珍 - 蕭芳芳",
+  "candidate_title": "林亞珍 - 蕭芳芳",
+  "candidate_singer": "",
+  "query": "林亞珍 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: timoyueo.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (林亞珍 ~ 林亞珍)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "timoyueo"
+}

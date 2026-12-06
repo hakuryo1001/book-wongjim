@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0186",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=gva-6M5Oz1Q",
+  "retrieved_at": "2026-12-04T15:07:53+00:00",
+  "sha256": "b1fe0d01e7b7c6e31d8d49268c6fd163754b9421afb3e5b57a1274c2cd00cc1d",
+  "page_title": "好妹妹樂隊-清平調",
+  "candidate_title": "好妹妹樂隊-清平調",
+  "candidate_singer": "",
+  "query": "清平調 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (好妹妹樂隊-清平調 ~ 清平調)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "恆吳"
+}

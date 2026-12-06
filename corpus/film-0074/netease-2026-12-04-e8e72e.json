@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0074",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=92401",
+  "retrieved_at": "2026-12-04T15:05:55+00:00",
+  "sha256": "fbf5f58d8b7ccbedc2da5e043b32d8e2394e354b6144aa2eb241e916a4670f01",
+  "page_title": "躲也躲不了",
+  "candidate_title": "躲也躲不了",
+  "candidate_singer": "叶蒨文",
+  "query": "躲也躲不了 黃霑",
+  "text": "作词 : 黄霑\n作曲 : 黄霑\n天在笑啊 花儿在飘\n大自然真奇妙\n人在笑啊 头儿在摇\n那满天花雨躲不了\n风儿在吹啊 那云儿飘\n天边响起歌谣\n花落花飞 云来云去\n要躲也躲不了\n啊… … 啊… …\n是多么美 是多么妙\n我怎么怎么忘得了\n天还在笑 花儿在飘\n这感觉真奇妙\n心中又想起 你教我的歌\n要躲也躲不了\n躲也躲不了 - 叶茜文（电影＂刀马旦＂主题曲）",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (躲也躲不了 ~ 躲也躲不了)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

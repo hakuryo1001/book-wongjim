@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0046",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=2Q5vlJPn6rg",
+  "retrieved_at": "2026-12-04T14:53:37+00:00",
+  "sha256": "1563686189d654aae9ee0319d4c8aa6d813514e0d6f473d9de50e67066d3c0e6",
+  "page_title": "汪明荃【愛你一生不夠多 1980】(歌詞MV)(1080p)(作曲：顧嘉煇)(填詞：黃霑)電視劇《京華春夢》插曲(Liza Wang)",
+  "candidate_title": "汪明荃【愛你一生不夠多 1980】(歌詞MV)(1080p)(作曲：顧嘉煇)(填詞：黃霑)電視劇《京華春夢》插曲(Liza Wang)",
+  "candidate_singer": "",
+  "query": "愛你一生不夠多 黃霑",
+  "text": "演唱：汪明荃(Liza Wang)\n作曲：顧嘉煇\n填詞：黃霑\n電視劇《京華春夢》插曲\n愛你一世一生 永遠都不分你共我\n到白首 倆心印 倆心相印就變一個\n要你心中加愛鎖 要你心裡永屬我\n愛情枷 痴心結 倆顆心繫作一個\n石能爛海會枯 愛堅不可破\n盟約諾言你不要負我 令痴心受折磨\n愛你一生不夠多 愛到他生也是你共我\n永聚首千生千世 心心相印就變一個",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (汪明荃【愛你一生不夠多 1980】(歌詞MV)(1080p)(作曲：顧嘉煇)(填詞：黃霑)電視劇《京華春夢》插曲(Liza Wang) ~ 愛你一生不夠多)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "沿途有你 2"
+}

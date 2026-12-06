@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0151",
+  "source": "joox",
+  "kind": "text",
+  "url": "https://www.joox.com/hk/single/pmMgc2ejMGorUujSZ4boBQ==",
+  "retrieved_at": "2026-12-04T15:06:09+00:00",
+  "sha256": "6b800cc578657dc4db607767c498b37685f59a8fba086c888ff119f252cc7020",
+  "page_title": "願世間有青天",
+  "candidate_title": "願世間有青天",
+  "candidate_singer": "林子祥",
+  "query": "願世間有青天 黃霑",
+  "text": "願世間有青天 歌詞\n願世間有青天 - 林子祥 (George Lam)\n詞：黃霑\n曲：楊秉忠\n願世間 有青天\n願天天也見太陽面\n熱紅我心 曬黑我臉\n教我在人世找美善\n混濁成河 處處污染\n退渾流 清風前線\n望紅日發誓 雄姿英發\n號召同路人\n為人類建樂園\n盡全部努力 丹心一片\n為乾坤 開拓新鮮\n就讓我心裏\n天天見青天\n願世間 有青天\n願天天也見太陽面\n熱紅我心 曬黑我臉\n教我在人世找美善\n掃盡塵寰 殺退污染\n領導潮流 清風並肩\n願同負責任 憑我誓言\n號召同路人\n為人類建樂園\n共同努力 同將心獻\n令乾坤 看盡笑臉\n就讓我心裏天天見青天",
+  "status_code": 200,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (願世間有青天 ~ 願世間有青天)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

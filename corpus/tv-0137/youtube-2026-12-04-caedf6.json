@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0137",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=kawQrjvHpGA",
+  "retrieved_at": "2026-12-04T15:07:05+00:00",
+  "sha256": "caedf638b9431eb7942c925c671e9a23979458eb6d99ec51b2e1e48116e842db",
+  "page_title": "《未了緣》名門 主題曲 1987 詞.黃霑 曲.黎小田 唱.呂方 Withered in the Wind 演.張兆輝、林俊賢、黎美嫻、、張衛健、毛舜筠、詹秉熙、岳華、黃允材、謝寧、秦沛",
+  "candidate_title": "《未了緣》名門 主題曲 1987 詞.黃霑 曲.黎小田 唱.呂方 Withered in the Wind 演.張兆輝、林俊賢、黎美嫻、、張衛健、毛舜筠、詹秉熙、岳華、黃允材、謝寧、秦沛",
+  "candidate_singer": "",
+  "query": "未了緣 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: 忘了!忘不了.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (《未了緣》名門 主題曲 1987 詞.黃霑 曲.黎小田 唱.呂方 Withered in the Wind 演.張兆輝、林俊賢、黎美嫻、、張衛健、毛舜筠、詹秉熙、岳華、黃允材、謝寧、秦沛 ~ 未了緣)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "忘了!忘不了"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0103",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=K0uhg27NWHQ",
+  "retrieved_at": "2026-12-04T15:09:45+00:00",
+  "sha256": "cdaa8fc117c7b3ae6e6dbb7fb2f10f49b0d6e518b09e8ed3c6d6a7638924b82f",
+  "page_title": "【超高无损音乐】倩女幽魂经典配乐-《十里平湖》动态音频可视化",
+  "candidate_title": "【超高无损音乐】倩女幽魂经典配乐-《十里平湖》动态音频可视化",
+  "candidate_singer": "",
+  "query": "十里平湖 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (【超高无损音乐】倩女幽魂经典配乐-《十里平湖》动态音频可视化 ~ 十里平湖)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "乐独乐读"
+}

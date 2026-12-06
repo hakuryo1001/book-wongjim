@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0067",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=gWcuzBseOsw",
+  "retrieved_at": "2026-12-04T15:11:18+00:00",
+  "sha256": "1d9f1f7f7797c9e06462968c155c6ead9309f1b8430a0f46c1a116b0481e1166",
+  "page_title": "歡笑全為你 - 羅文",
+  "candidate_title": "歡笑全為你 - 羅文",
+  "candidate_singer": "",
+  "query": "歡笑全為你 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: Patrick Tan.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (歡笑全為你 ~ 歡笑全為你)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Patrick Tan"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0125",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=u4aEOEnxXd0",
+  "retrieved_at": "2026-12-04T15:07:07+00:00",
+  "sha256": "2593a4dbd20d74afe3cebc0d29972466d45fbf00a027e52057079d4f04cb1bb4",
+  "page_title": "鄧瑞霞 留下我美夢",
+  "candidate_title": "鄧瑞霞 留下我美夢",
+  "candidate_singer": "",
+  "query": "留下我美夢 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (鄧瑞霞 留下我美夢 ~ 留下我美夢)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "經典名曲"
+}

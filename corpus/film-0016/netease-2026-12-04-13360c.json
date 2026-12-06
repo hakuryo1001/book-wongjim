@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0016",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=25645706",
+  "retrieved_at": "2026-12-04T15:05:47+00:00",
+  "sha256": "8e1fe08a86253daa0473edde2b79fbc2c266525ef944c02381c0c46cad320b34",
+  "page_title": "But I Love You",
+  "candidate_title": "But I Love You",
+  "candidate_singer": "Rain",
+  "query": "But I love you 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (But I Love You ~ But I love you)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

@@ -1,0 +1,23 @@
+{
+  "song_id": "film-0095",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=423227070",
+  "retrieved_at": "2026-12-04T15:05:58+00:00",
+  "sha256": "7a8e356ce65b5a795ea6a9373422970b8494e0e22296298396dfcbba81312dae",
+  "page_title": "焚心以火",
+  "candidate_title": "焚心以火",
+  "candidate_singer": "叶蒨文",
+  "query": "焚心以火 黃霑",
+  "text": "作词 : 黄沾\n作曲 : 黄沾/顾嘉辉\n焚心以火\n让火烧了我\n燃烧我心\n颂唱真爱劲歌\n人不顾身\n让痴心去扑火\n黄土地里\n活我真挚爱的歌\n情浓写我诗\n让千生千世都知我心\n万载千秋也知你心\n同享福祸\n焚心以火\n让爱烧我以火\n燃烧我心\n承担一切结果\n人不顾身\n让痴心去扑火\n黄土地里\n活我真挚爱的歌\n情浓写我诗\n让千生千世都知我心\n万载千秋也知你心\n同享福祸\n焚心以火\n让爱烧我以火\n燃烧我心\n承担一切结果",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (焚心以火 ~ 焚心以火)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

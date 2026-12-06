@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0076",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=bSjuGq-vIbs",
+  "retrieved_at": "2026-12-04T15:11:28+00:00",
+  "sha256": "02243890799eebf6a50685122c7f0f435c3ed687bbc42e9765abb01869fc6291",
+  "page_title": "葉德嫻 從前的我（1981）",
+  "candidate_title": "葉德嫻 從前的我（1981）",
+  "candidate_singer": "",
+  "query": "從前的我 黃霑",
+  "text": "從前的我　又天真又傻\n受夢所騙　嘗盡了苦果\n夢幻一去　絕對不可奈何\n剩下追悔　遺下了蹉跎\n你別以美夢欺我　美麗明天不清楚\n真心真意在今天　還直接得多\n現在的你　別再裝癡扮傻\n現在的我　無復昨天的我\n大碟：橋（1981）\n作曲：黃霑\n作詞：黃霑\n編曲：鮑比達",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (葉德嫻 從前的我（1981） ~ 從前的我)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Victor Wong"
+}

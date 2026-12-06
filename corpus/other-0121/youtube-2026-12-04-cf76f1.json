@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0121",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=6De2x0xb-l4",
+  "retrieved_at": "2026-12-04T15:12:00+00:00",
+  "sha256": "cf76f110bdef2af58be833584f0c0d680450335fbbb4fe795848de411544b701",
+  "page_title": "黃霑訪問張立基為唱片合約爭議平反丨王喜分析報道身邊人有否出賣張立基丨甄楚倩懷疑張立基屋企是否有鬼影響精神丨花弗新世界 黃霑 曾華倩",
+  "candidate_title": "黃霑訪問張立基為唱片合約爭議平反丨王喜分析報道身邊人有否出賣張立基丨甄楚倩懷疑張立基屋企是否有鬼影響精神丨花弗新世界 黃霑 曾華倩",
+  "candidate_singer": "",
+  "query": "是否 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: HK E News.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (黃霑訪問張立基為唱片合約爭議平反丨王喜分析報道身邊人有否出賣張立基丨甄楚倩懷疑張立基屋企是否有鬼影響精神丨花弗新世界 黃霑 曾華倩 ~ 是否)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "HK E News"
+}

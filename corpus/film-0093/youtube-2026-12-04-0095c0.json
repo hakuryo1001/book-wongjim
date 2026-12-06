@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0093",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=WGZNfOpUeEc",
+  "retrieved_at": "2026-12-04T15:09:24+00:00",
+  "sha256": "d617e9fa3c8482bb327d2d130b4d05bd047737be8cb71afd191a3e03d1a86d68",
+  "page_title": "情為何物b.rmvb",
+  "candidate_title": "情為何物b.rmvb",
+  "candidate_singer": "",
+  "query": "情為何物 黃霑",
+  "text": "女: 問世間 情為何物 教人生死相許\n男: 問世間 幾多有情人 終身挽手共此生\n女: 問世間 情為何物 愛 是苦澀也是甜\n男: 問世間 幾多有情人 孤單隻影過日辰\n女: 緣和份 原是水中月\n男: 情未到 始終滲不透\n合: 愛恨 原是早注定 沒法解釋是緣是債\n女: 夢化空 縱難如愿 此情不再嘆奈何\n男: 在世間 找不到癡心 一朝夢醒了無痕\n女: 問世間 情為何物 愛 是苦澀也是甜\n男: 問世間 幾多有情人 孤單隻影過日辰\n女: 緣和份 原是水中月\n男: 情未到 始終滲不透\n合: 愛恨 原是早注定 沒法解釋是緣是債\n女: 夢化空 縱難如愿 此情不再嘆奈何\n男: 在世間 找不到癡心 一朝夢醒了無痕\n合: 在世間 找不到癡心 一朝夢醒了無痕\nEnd",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (情為何物b.rmvb ~ 情為何物)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Tony Lee"
+}

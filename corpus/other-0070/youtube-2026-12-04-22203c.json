@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0070",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=6JpHeoFgblk",
+  "retrieved_at": "2026-12-04T15:11:37+00:00",
+  "sha256": "22203c0b631925cfe3c2cf0c704bcdb81817914e9636d8b2808cfd6588846dfe",
+  "page_title": "林子祥 徐小鳳  夜來香",
+  "candidate_title": "林子祥 徐小鳳  夜來香",
+  "candidate_singer": "",
+  "query": "夜來香 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: ksfb00.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (林子祥 徐小鳳 夜來香 ~ 夜來香)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "ksfb00"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0168",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=1311778102",
+  "retrieved_at": "2026-12-04T15:06:28+00:00",
+  "sha256": "ae76a80c60fa2aaca37da9e0530447f250f7e97aec7a9ddfb4fcb87199311119",
+  "page_title": "祝你聖誕快樂",
+  "candidate_title": "祝你聖誕快樂",
+  "candidate_singer": "Lynne Music Project",
+  "query": "祝你聖誕快樂 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (祝你聖誕快樂 ~ 祝你聖誕快樂)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

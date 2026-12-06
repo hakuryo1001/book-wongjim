@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0151",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=HbUtx9hluzs",
+  "retrieved_at": "2026-12-04T15:07:29+00:00",
+  "sha256": "8d74332c9423985e42b41b3b95311b56505ba7d3c4709e0ac082f454211599ee",
+  "page_title": "[TV•POP] 願世間有青天•林子祥《星光熠熠耀保良》1993.09.12 LIVE",
+  "candidate_title": "[TV•POP] 願世間有青天•林子祥《星光熠熠耀保良》1993.09.12 LIVE",
+  "candidate_singer": "",
+  "query": "願世間有青天 黃霑",
+  "text": "\"TV•POP\"系列為您送上昔日電視台播放過的各類音樂和流行曲。\n片段輯錄自TVB年度盛事《星光熠熠耀保良》(1993.09.12)\n司儀:鄭裕玲/陳百祥/陳淑蘭\n演出:林子祥/呂 方/杜德偉/張衛健/許志安/李克勤/鄭秀文/周慧敏/鄺美雲/彭 羚/王靖雯\n《願世間有青天》(1993)\n收錄於林子祥《'93創作歌集》專輯\n曲:楊秉忠\n詞:黃 霑\n編:鮑比達\n監:林子祥\n唱:林子祥",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 ([TV•POP] 願世間有青天•林子祥《星光熠熠耀保良》1993.09.12 LIVE ~ 願世間有青天)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "T Lai"
+}

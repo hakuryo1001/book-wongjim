@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0114",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=LoOVSMtstZY",
+  "retrieved_at": "2026-12-04T15:06:36+00:00",
+  "sha256": "a6e1cb2855e40f0e1756560421a1003080678224dcfa0047669b237f49d2ca66",
+  "page_title": "鮑翠薇〈不見我淚流〉封面MV｜娛樂唱片",
+  "candidate_title": "鮑翠薇〈不見我淚流〉封面MV｜娛樂唱片",
+  "candidate_singer": "",
+  "query": "不見我淚流 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: CROWN 娛樂音樂.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (鮑翠薇〈不見我淚流〉封面MV｜娛樂唱片 ~ 不見我淚流)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "CROWN 娛樂音樂"
+}

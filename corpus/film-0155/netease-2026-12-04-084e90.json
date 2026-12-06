@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0155",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=484733009",
+  "retrieved_at": "2026-12-04T15:06:07+00:00",
+  "sha256": "6e4b39db40cbbe2444f246558a98a413d0caafa1204abf7bd27ca2c94850cc3b",
+  "page_title": "Long Ago",
+  "candidate_title": "Long Ago",
+  "candidate_singer": "Miles Hardt",
+  "query": "好似舊時Long Ago 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 62.0,
+  "reasons": [
+    "title 95 (Long Ago ~ 好似舊時Long Ago)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

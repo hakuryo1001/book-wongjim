@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0026",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=qRA2Hms68FA",
+  "retrieved_at": "2026-12-04T15:10:54+00:00",
+  "sha256": "5f9a13c3b9eed4bf27361c71141603bfcd610a9c66271871c60b925d27e64a27",
+  "page_title": "許冠英【請你留一個夢 1977】(歌詞MV)(1080p)(作曲：許冠傑)(填詞：黃霑)(Ricky Hui)",
+  "candidate_title": "許冠英【請你留一個夢 1977】(歌詞MV)(1080p)(作曲：許冠傑)(填詞：黃霑)(Ricky Hui)",
+  "candidate_singer": "",
+  "query": "請你留一個夢 黃霑",
+  "text": "演唱：許冠英(Ricky Hui)\n作曲：許冠傑\n填詞：黃霑\n求你為我編一個美夢\n求你讓我擁你在心中\n明知會假總算是不虛空\n總好過從今再無夢\n求你為我織一個美夢\n能夠令我歡笑在心中\n違心也好總勝不關心\n總好過回憶也苦痛\n當初是我不會尋夢\n因此記憶充滿恨痛\n今天就請你給我留個幻夢\n好使我終此生永有甜夢\n求你為我編織個美夢\n明知會假總好過虛空\n違心也好總勝不關心\n因此請你留一個美夢\n當初是我不會尋夢\n因此記憶充滿恨痛\n今天就請你給我留個幻夢\n好使我終此生永有甜夢\n求你為我編織個美夢\n明知會假總好過虛空\n違心也好總勝不關心\n因此請你留一個美夢",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (許冠英【請你留一個夢 1977】(歌詞MV)(1080p)(作曲：許冠傑)(填詞：黃霑)(Ricky Hui) ~ 請你留一個夢)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "沿途有你 2"
+}

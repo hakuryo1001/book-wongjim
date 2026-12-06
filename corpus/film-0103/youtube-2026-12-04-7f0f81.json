@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0103",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=aS5vAoCOMHM",
+  "retrieved_at": "2026-12-04T15:09:45+00:00",
+  "sha256": "651b8140cbdd3b6052471796084fba55957064baacd3a0d94af0d8291e572f5e",
+  "page_title": "十里平湖霜滿天 倩女幽魂插曲 Classical Guitar Cover 2023.08.30 粵語 流行歌曲 香港 音樂 Cantonese Hong Kong Music 王祖賢 張國榮 黃霑",
+  "candidate_title": "十里平湖霜滿天 倩女幽魂插曲 Classical Guitar Cover 2023.08.30 粵語 流行歌曲 香港 音樂 Cantonese Hong Kong Music 王祖賢 張國榮 黃霑",
+  "candidate_singer": "",
+  "query": "十里平湖 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (十里平湖霜滿天 倩女幽魂插曲 Classical Guitar Cover 2023.08.30 粵語 流行歌曲 香港 音樂 Cantonese Hong Kong Music 王祖賢 張國榮 黃霑 ~ 十里平湖)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "tkviper"
+}

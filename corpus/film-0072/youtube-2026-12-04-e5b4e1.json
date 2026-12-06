@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0072",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=ekqFGdTI9gg",
+  "retrieved_at": "2026-12-04T15:09:03+00:00",
+  "sha256": "587028b28fe4ab43a6c69fec944386e97388ed48e76db29293b6ce3175ad76fe",
+  "page_title": "別離的無奈 - 梅艷芳 (cover by 瑪姬)",
+  "candidate_title": "別離的無奈 - 梅艷芳 (cover by 瑪姬)",
+  "candidate_singer": "",
+  "query": "別離的無奈 黃霑",
+  "text": "別離的無奈 - 梅艷芳 (電影 \"歌舞昇平\" 插曲)\n作詞：黃霑    作曲：林慕德    編曲：林慕德\n#  離是愛 是哀 心中怎放開\n人為愛避開 世事是無奈\n*  為你為你 難忍悲哀\n百般苦楚 皆因我愛\n為你為你 情意尚在\n也不想知 應不應該  *\n奉盡我痴心 卻得回感慨\n就共你分開 卻痴情未改\n此刻心坎中滿是無奈\nRepeat  *\n奉盡我真心 卻只餘感慨\n實在要分開 卻心藏熱愛\n可知在我心中 你是難被替代  #\nRepeat  #\n無奈",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (別離的無奈 ~ 別離的無奈)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Maggie瑪姬貓"
+}

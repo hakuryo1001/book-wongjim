@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0043",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=AFt4l7CzUU0",
+  "retrieved_at": "2026-12-04T15:08:40+00:00",
+  "sha256": "53191bf14ccfb910b9447bbffe1c13291b987f523fcb6670831f84556b418cbb",
+  "page_title": "辛尼哥哥 童星 Xin Ni Ge Ge Tong Xing - Do Re Me (Official Audio)",
+  "candidate_title": "辛尼哥哥 童星 Xin Ni Ge Ge Tong Xing - Do Re Me (Official Audio)",
+  "candidate_singer": "",
+  "query": "Do Re Me 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (辛尼哥哥 童星 Xin Ni Ge Ge Tong Xing - Do Re Me (Official Audio) ~ Do Re Me)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Life Records Chinese"
+}

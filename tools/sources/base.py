@@ -1,4 +1,4 @@
-"""Source adapters. Web adapters record where a text was found. They do not store lyric bodies."""
+"""Source adapters. A fetched lyric is stored when it belongs to the catalog song."""
 
 from __future__ import annotations
 

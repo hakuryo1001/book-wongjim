@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0077",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=8e9E8YkdxEQ",
+  "retrieved_at": "2026-12-04T15:09:11+00:00",
+  "sha256": "ea27b498f5c40b2b94fcbdedc965d47354d20b1009b6342be422b93f50a79694",
+  "page_title": "當年情 (Live in Hong Kong / 1989-1990)",
+  "candidate_title": "當年情 (Live in Hong Kong / 1989-1990)",
+  "candidate_singer": "",
+  "query": "當年情 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (當年情 ~ 當年情)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "張國榮 Leslie Cheung"
+}

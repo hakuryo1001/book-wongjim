@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0149",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=H1QmZuCPnas",
+  "retrieved_at": "2026-12-04T15:12:28+00:00",
+  "sha256": "df323a9641e00b1b173c95c200b3fc99def94dbf8c1919e374c2f811de9bfbe4",
+  "page_title": "珍重",
+  "candidate_title": "珍重",
+  "candidate_singer": "",
+  "query": "珍重 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (珍重 ~ 珍重)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "譚詠麟 Alan Tam"
+}

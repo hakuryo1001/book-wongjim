@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0183",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=vOYVjTe3VGo",
+  "retrieved_at": "2026-12-04T15:07:43+00:00",
+  "sha256": "49504518259d4edaa4e2a11794fd8c15d25a662eb6ecc7503917f24b6abeb0bd",
+  "page_title": "男兒再不負深情",
+  "candidate_title": "男兒再不負深情",
+  "candidate_singer": "",
+  "query": "男兒再不負深情 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (男兒再不負深情 ~ 男兒再不負深情)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "李蕙敏 Amanda Lee"
+}

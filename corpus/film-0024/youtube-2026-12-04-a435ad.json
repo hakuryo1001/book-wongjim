@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0024",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=VwhgPClqRgw",
+  "retrieved_at": "2026-12-04T15:08:33+00:00",
+  "sha256": "a435ad393d326a07952e9ead13e58c941c434592c406c5c92cc2ccdae6f70cea",
+  "page_title": "钟镇涛-今天我非常寂寞.flv",
+  "candidate_title": "钟镇涛-今天我非常寂寞.flv",
+  "candidate_singer": "",
+  "query": "今天我滿懷寂寞 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: km2090.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (钟镇涛-今天我非常寂寞.flv ~ 今天我非常寂寞)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "km2090"
+}

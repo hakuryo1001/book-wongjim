@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0118",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=E6sAe8hD6PY",
+  "retrieved_at": "2026-12-04T14:58:15+00:00",
+  "sha256": "eb9b0e42c1eee5fb4f99f9462b742c0e84f29d622141eeb27b130c1e0433f8cd",
+  "page_title": "雪山飛狐 (粵語中字)【呂方&關菊英】『雪山飛狐 The Flying Fox of Snowy Mountain (1985)』電視劇 主題曲 [TV drama program Edit] MV",
+  "candidate_title": "雪山飛狐 (粵語中字)【呂方&關菊英】『雪山飛狐 The Flying Fox of Snowy Mountain (1985)』電視劇 主題曲 [TV drama program Edit] MV",
+  "candidate_singer": "",
+  "query": "雪山飛狐 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (雪山飛狐 ~ 雪山飛狐)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Digital learning"
+}

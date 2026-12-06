@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0124",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=169431",
+  "retrieved_at": "2026-12-04T15:05:41+00:00",
+  "sha256": "5cc790ce54500f2b62eb7b5ef1a6ca000c15675ccc2457057fd3b4e8684fd9a1",
+  "page_title": "香港 香港",
+  "candidate_title": "香港 香港",
+  "candidate_singer": "夏韶声",
+  "query": "香港香港 黃霑",
+  "text": "作曲 : 夏韶声\n作词 : 刘卓辉\n又见天亮 狮子山上\n历遍风浪 饱经风霜\n想叫嚷 山顶的对象 仍在对岸\n香港每一天也一样\n幻想\n添马舰 翻天覆地\n旺角黑夜 不准嚣张\n在这岛上 不见不散 有命搏命\n香港每一天也一样 齿甲留香\n你有怨歌要唱 悲与伤\n我有我结他驳上 不打仗\n不假唱 不怯场\n没有枪 就算无奖 亦有你拍掌\n高攀 非富则贵 低踩 隔靴搔痒\n煲呔 一堆死结 大富翁 谁是偶像\n心里话 不想激扬\n或会分别 始终思乡\n又再扰攘 狮子山脚 这样那样\n香港每一天也一样",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (香港 香港 ~ 香港香港)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

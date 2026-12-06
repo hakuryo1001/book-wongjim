@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0068",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=1UMjzGeEapg",
+  "retrieved_at": "2026-12-04T15:11:24+00:00",
+  "sha256": "95d172f91cfc6f74ba018c9d4e51b4fa94f2d12e509e58d7371b70f625fc417c",
+  "page_title": "金曲重溫: 羅 文 心裡有個謎 1980 4K Remastered",
+  "candidate_title": "金曲重溫: 羅 文 心裡有個謎 1980 4K Remastered",
+  "candidate_singer": "",
+  "query": "心裡有個謎 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (金曲重溫: 羅 文 心裡有個謎 1980 4K Remastered ~ 心裡有個謎)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "金曲重溫 Golden songs"
+}

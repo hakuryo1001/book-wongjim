@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0137",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=1803536083",
+  "retrieved_at": "2026-12-04T15:06:25+00:00",
+  "sha256": "ac4c0902f98d4d748668a86b3bad797b9cebc4cb83f9ca989ecac96871309955",
+  "page_title": "Goodbye",
+  "candidate_title": "Goodbye",
+  "candidate_singer": "Yohee、Ak Benjamin",
+  "query": "忍著淚說Goodbye 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 62.0,
+  "reasons": [
+    "title 95 (Goodbye ~ 忍著淚說Goodbye)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

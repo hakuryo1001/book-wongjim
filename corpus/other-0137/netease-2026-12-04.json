@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0137",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=3371360187",
+  "retrieved_at": "2026-12-04T15:06:24+00:00",
+  "sha256": "cceaf6777b60046b0048ae38d9762ec145b253c17c663154a76db026aaf18a76",
+  "page_title": "Goodbye (Feat.TABLO) (feat. 타블로)",
+  "candidate_title": "Goodbye (Feat.TABLO) (feat. 타블로)",
+  "candidate_singer": "东海、TABLO",
+  "query": "忍著淚說Goodbye 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 62.0,
+  "reasons": [
+    "title 95 (Goodbye ~ 忍著淚說Goodbye)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

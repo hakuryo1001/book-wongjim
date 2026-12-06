@@ -1,0 +1,23 @@
+{
+  "song_id": "film-0027",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=92643",
+  "retrieved_at": "2026-12-04T15:05:50+00:00",
+  "sha256": "a680140fec9a484b65664716891eb164f167fac1625de3867433736a7ee49ce7",
+  "page_title": "大丈夫日记",
+  "candidate_title": "大丈夫日记",
+  "candidate_singer": "黄霑",
+  "query": "大丈夫 黃霑",
+  "text": "作词 : 黄霑\n作曲 : 黄霑\nVERY NICE VERY NICE\nOH VERY NICE\n大丈夫系我\nOH VERY NICE\n我爱右爱左\nYOU VERY NICE\n两便情同样爱\n两场逢源系我系一拍拖\n左右都拖\n两边穿梭\nOH VERY NICE\n大丈夫系你\nOH THANK YOU\n永远在拍拖\nOH VERY NICE\n日日黎缠我\n夜夜缠住我绝不失拖\n左右都拖\n分不清楚\nOH VERY NICE\n你对我实在系\nVERY NICE\nI LOVE YOU YOU LOVE ME\n真不错\n我爱你\nOH我爱你\nOH VERY NICE\n世界谐和 世界谐和\n大丈夫系我\nOH VERY NICE\n永远在拍拖\nOH VERY NICE\n自由神陪住我\n塔上凌云系我左右不分\n二话不说 卿卿我我\nOH VERY NICE\n你对我实在系\nVERY NICE\nI LOVE YOU YOU LOVE ME\n真不错\n我爱你\nOH我爱你\nOH VERY NICE\n世界谐和 世界谐和\n大丈夫系我\nOH VERY NICE\n永远在拍拖\nYOU VERY NICE\n自由神陪住我\n塔上凌云系我左右不分\n二话不说\n卿卿我我\nOH VERY NICE\nOH VERY NICE OH VERY NICE VERY NICE",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (大丈夫日记 ~ 大丈夫)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

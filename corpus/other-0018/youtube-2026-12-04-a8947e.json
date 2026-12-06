@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0018",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=AbT_JaP8Bs4",
+  "retrieved_at": "2026-12-04T15:10:40+00:00",
+  "sha256": "a8947ea5ce258d2279b71ba48dd4049825fb8d10cd89e6158213844e152e19fa",
+  "page_title": "特別有型 - 卡拉OK純音樂",
+  "candidate_title": "特別有型 - 卡拉OK純音樂",
+  "candidate_singer": "",
+  "query": "特別有型 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: Tracy小翠絲.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (特別有型 ~ 特別有型)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Tracy小翠絲"
+}

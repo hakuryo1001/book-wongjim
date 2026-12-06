@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0021",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=m6HRskASHSU",
+  "retrieved_at": "2026-12-04T14:52:40+00:00",
+  "sha256": "9e21659fbd07b971414c6084fb6fa28d2b953919f587d9d17d510adad95cecca",
+  "page_title": "《鑄情》盧家煌，梁碧玉 合唱 _盧家熾樂隊拍和",
+  "candidate_title": "《鑄情》盧家煌，梁碧玉 合唱 _盧家熾樂隊拍和",
+  "candidate_singer": "",
+  "query": "鑄情 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (《鑄情》盧家煌，梁碧玉 合唱 _盧家熾樂隊拍和 ~ 鑄情)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "粵曲交流網"
+}

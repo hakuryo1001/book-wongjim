@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0054",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=ALZ7JbKQIW0",
+  "retrieved_at": "2026-12-04T15:08:53+00:00",
+  "sha256": "c07d0fd77158929270cbaae879538b4d26e0489e9c5af05179f1d0652f928ac3",
+  "page_title": "魔術師 - covered by Spencer Yip 史賓莎  原唱: 梅艷芳",
+  "candidate_title": "魔術師 - covered by Spencer Yip 史賓莎  原唱: 梅艷芳",
+  "candidate_singer": "",
+  "query": "魔術師 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (魔術師 ~ 魔術師)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Sam Sara"
+}

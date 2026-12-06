@@ -1,22 +1,22 @@
 {
   "song_id": "tv-0185",
   "source": "joox",
-  "kind": "locator",
+  "kind": "text",
   "url": "https://www.joox.com/hk/single/DY9u8H7CesndI5noFSRNuQ==",
-  "retrieved_at": "2026-12-04T09:36:01+00:00",
-  "sha256": "72011a3353662618cb8b9a6cbd040c6278e9b0c69a98be7a5e6c95f5dca7edc2",
+  "retrieved_at": "2026-12-04T15:06:16+00:00",
+  "sha256": "5b0c10620ef45c1b21b32356a775d9a37e9526f11d536f430a8005d056fdd527",
   "page_title": "霓裳羽衣 (完整版)",
   "candidate_title": "霓裳羽衣 (完整版)",
   "candidate_singer": "李洪輝",
   "query": "霓裳羽衣 黃霑",
-  "text": null,
-  "status_code": null,
-  "note": "JOOX search hit. Lyric text was not stored.",
+  "text": "霓裳羽衣 (完整版) 歌詞\n霓裳羽衣\n作詞: 李洪輝\n作曲:AI\n演唱:AI\n裁了多少彩雲\n縫美你的心\n雲兒吐絲\n像風兒一樣輕\n拔了多少羽毛\n織醉你的情\n花兒紡紗\n像霧兒一樣明\n異域霓裳\n飛來衣上雲\n唱起歌兒也含情\n扮靚誰的倩影？\n絢麗霓裳\n拂過衣上春\n跳起舞兒真迷人\n看花誰的眼睛？\n拔了多少羽毛\n織醉你的情\n花兒紡紗\n像霧兒一樣明\n異域霓裳\n飛來衣上雲\n唱起歌兒也含情\n扮靚誰的倩影？\n絢麗霓裳\n拂過衣上春\n跳起舞兒真迷人\n看花誰的眼睛？",
+  "status_code": 200,
+  "note": "Lyric text stored.",
   "error": "",
   "score": 78.0,
   "reasons": [
     "title 100 (霓裳羽衣 ~ 霓裳羽衣)"
   ],
-  "description_looks_like_lyrics": null,
+  "description_looks_like_lyrics": true,
   "channel": ""
 }

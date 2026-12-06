@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0109",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=vpVU2UBvzis",
+  "retrieved_at": "2026-12-04T14:55:33+00:00",
+  "sha256": "1788a8c0da68cc9bf58fb068c117b4fceb755305ef73e3492a5eb86995543e13",
+  "page_title": "金曲重溫: 梅艷芳 交出我的心 1983 4K Remastered",
+  "candidate_title": "金曲重溫: 梅艷芳 交出我的心 1983 4K Remastered",
+  "candidate_singer": "",
+  "query": "交出我的心 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (金曲重溫: 梅艷芳 交出我的心 1983 4K Remastered ~ 交出我的心)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "金曲重溫 Golden songs"
+}

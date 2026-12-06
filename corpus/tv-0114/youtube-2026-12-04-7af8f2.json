@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0114",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=GEEtlskP-A4",
+  "retrieved_at": "2026-12-04T15:06:36+00:00",
+  "sha256": "7af8f28756b71ad9cefe0cb980cd8275b0d189c163d291a7553eaaed1e2bd8fb",
+  "page_title": "鮑翠薇: Can't See My Tears Flow (不見我淚流)  - OST - The Foundation 1984 (決戰玄武門) - English Translation",
+  "candidate_title": "鮑翠薇: Can't See My Tears Flow (不見我淚流)  - OST - The Foundation 1984 (決戰玄武門) - English Translation",
+  "candidate_singer": "",
+  "query": "不見我淚流 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: TVB English Song Translations.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (鮑翠薇: Can't See My Tears Flow (不見我淚流) - OST - The Foundation 1984 (決戰玄武門) - English Translation ~ 不見我淚流)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "TVB English Song Translations"
+}

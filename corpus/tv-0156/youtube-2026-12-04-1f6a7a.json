@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0156",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=ItrbxAJ94TM",
+  "retrieved_at": "2026-12-04T15:07:26+00:00",
+  "sha256": "1f6a7a58a19a5cfe7fc2e5df208a36ff2734f75102cbd89ebb79a04f190d9c24",
+  "page_title": "《梅花烙》主题曲《梅花三弄》",
+  "candidate_title": "《梅花烙》主题曲《梅花三弄》",
+  "candidate_singer": "",
+  "query": "梅花烙 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: 旋风影视.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (《梅花烙》主题曲《梅花三弄》 ~ 梅花烙)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "旋风影视"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0136",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=4w6TJas1vhA",
+  "retrieved_at": "2026-12-04T15:12:16+00:00",
+  "sha256": "1d343f39a1685ae1cee306fcbc8cbf85d3e4d26a27311da2782ff01711a820e5",
+  "page_title": "關正傑 *偎依黃昏裡* 一首觸動情感的好歌⋯",
+  "candidate_title": "關正傑 *偎依黃昏裡* 一首觸動情感的好歌⋯",
+  "candidate_singer": "",
+  "query": "偎依黃昏裡 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: 風吹草動28.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (關正傑 *偎依黃昏裡* 一首觸動情感的好歌⋯ ~ 偎依黃昏裡)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "風吹草動28"
+}

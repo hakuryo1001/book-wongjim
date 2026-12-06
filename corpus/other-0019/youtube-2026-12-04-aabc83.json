@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0019",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=aM4uWevbKp4",
+  "retrieved_at": "2026-12-04T15:10:45+00:00",
+  "sha256": "41dc94acea8c37ace860f5b8fb6952c8695ab463a169ff85980b6931d8a554fb",
+  "page_title": "世界真細小 - Twins, 梁洛施, Boy'z, 關智斌, 鄭希",
+  "candidate_title": "世界真細小 - Twins, 梁洛施, Boy'z, 關智斌, 鄭希",
+  "candidate_singer": "",
+  "query": "世界真細小 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (世界真細小 ~ 世界真細小)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "teamextream"
+}

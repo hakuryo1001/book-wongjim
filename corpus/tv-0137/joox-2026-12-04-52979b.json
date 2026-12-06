@@ -1,22 +1,22 @@
 {
   "song_id": "tv-0137",
   "source": "joox",
-  "kind": "locator",
+  "kind": "text",
   "url": "https://www.joox.com/hk/single/bk0QfQKAZU5EfkXmfs+Ztg==",
-  "retrieved_at": "2026-12-04T09:34:29+00:00",
-  "sha256": "52979b4f5cd7028d2079d4c1af908799110a3db480007822ab06bd530298661a",
+  "retrieved_at": "2026-12-04T15:06:04+00:00",
+  "sha256": "05fd0f14faa3aaaafb06a11ba8846aaed35192a5f80820bac8430df3252b698c",
   "page_title": "未了緣",
   "candidate_title": "未了緣",
   "candidate_singer": "倫永亮",
   "query": "未了緣 黃霑",
-  "text": null,
-  "status_code": null,
-  "note": "JOOX search hit. Lyric text was not stored.",
+  "text": "未了緣 歌詞\n未了緣 - 倫永亮 (Anthony Lun)\n詞：張兆鴻\n曲：張兆鴻\n編曲：趙增熹\n象是倦 但我心卻凌亂\n像做夢 但卻仿似能相見\n仍在試 延續這夢兒\n仍願試 延續這份緣\n無奈這個夢已飄散\n在瞬間消失眼前\n極混亂是我心卻難制止\n若日後讓我知道情不可以\n明白你 會延續你夢兒\n明白我 已不知打算\n明白你我像似天與地\n卻不可相牽\n童話一般的戀愛\n像已消失似煙\n如當中一雙主角\n沒法可一起上演\n留下我決意未改變\n留下我繼續上演未了緣\n求可否給我再演一次\n極混亂是我心卻難制止\n若日後讓我知道情不可以\n明白你 會延續你夢兒\n明白我 已不知打算\n明白你我像似天與地\n卻不可相牽\n童話一般的戀愛\n像已消失似煙\n如當中一雙主角\n沒法可一起上演\n留下我決意未改變\n留下我繼續上演未了緣\n求可否給我再演一次\n童話一般的戀愛\n像已消失似煙\n如當中一雙主角\n沒法可一起上演\n留下我決意未改變\n留下我繼續上演未了緣\n求可否給我再演一次\n未了緣\n求可否給我再演一次",
+  "status_code": 200,
+  "note": "Lyric text stored.",
   "error": "",
   "score": 78.0,
   "reasons": [
     "title 100 (未了緣 ~ 未了緣)"
   ],
-  "description_looks_like_lyrics": null,
+  "description_looks_like_lyrics": true,
   "channel": ""
 }

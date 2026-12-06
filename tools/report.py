@@ -7,7 +7,7 @@ import html
 import json
 from collections import Counter
 
-from common import DATA, OUT, load_songs
+from common import CATEGORY_TITLES, DATA, OUT, load_songs
 
 PRIMARY_HINTS = [
     "CASH 作品資料庫（作曲家及作詞家協會）核對署名",
@@ -133,7 +133,7 @@ td:nth-child(9), td:nth-child(10) {{ max-width: 28rem; word-break: break-all; }}
 <body>
 <h1>黃霑歌詞對校狀態</h1>
 <p>生成時間：{html.escape(generated_at)}。{html.escape(count_line)}。已有網上定位 {located} 首。</p>
-<p>網上結果只記錄出處，不把歌詞正文抄進庫。正文來自書稿，或你放到 <code>corpus/&lt;id&gt;/primary/</code> 的一手轉錄。</p>
+<p>屬於這首歌的歌詞會寫進庫。對不上這首歌的歌詞會丟掉。書稿和 <code>corpus/&lt;id&gt;/primary/</code> 的一手轉錄仍然算正文。</p>
 <h2>仍須對一手來源</h2>
 <ul>{hint_items}</ul>
 <table>
@@ -148,13 +148,79 @@ td:nth-child(9), td:nth-child(10) {{ max-width: 28rem; word-break: break-all; }}
     path.write_text(document, encoding="utf-8")
 
 
+def markdown_cell(value: str) -> str:
+    return (value or "").replace("|", "｜").replace("\n", " ")
+
+
+def missing_section(heading: str, pairs: list[tuple[dict, dict]]) -> list[str]:
+    lines = [f"## {heading}", ""]
+    for category in ("tv", "film", "other"):
+        group = [(song, row) for song, row in pairs if song.get("category") == category]
+        lines.append(f"### {CATEGORY_TITLES[category]}（{len(group)}）")
+        lines.append("")
+        lines.append("| 編號 | 年份 | 題名 | 原唱 | 網上定位 | 備註 |")
+        lines.append("| --- | --- | --- | --- | --- | --- |")
+        for song, row in group:
+            title = song.get("title") or ""
+            if song.get("from_note"):
+                title += "（備註題名）"
+            sources = []
+            for locator in row.get("locators") or []:
+                source = locator.get("source") or ""
+                if source and source not in sources:
+                    sources.append(source)
+            where = "、".join(sources) if sources else "—"
+            cells = [
+                song.get("id") or "",
+                str(song.get("year") or ""),
+                title,
+                song.get("singer") or "",
+                where,
+                song.get("notes") or "",
+            ]
+            lines.append("| " + " | ".join(markdown_cell(cell) for cell in cells) + " |")
+        lines.append("")
+    return lines
+
+
+def write_missing(path, songs: list[dict], comparison: dict) -> None:
+    by_id = comparison.get("songs") or {}
+    missing = []
+    for song in songs:
+        row = by_id.get(song["id"]) or {"status": "missing", "locators": []}
+        if (row.get("status") or "missing") == "missing":
+            missing.append((song, row))
+    located = [(song, row) for song, row in missing if row.get("locators")]
+    bare = [(song, row) for song, row in missing if not row.get("locators")]
+    generated = comparison.get("generated_at") or ""
+    lines = [
+        "# 未收歌詞",
+        "",
+        f"對照目錄 {len(songs)} 首與 {generated} 的比對結果。沒有正文的歌列在下面。網上頁面裡屬於這首歌的歌詞會計入正文。",
+        "",
+        "| 項目 | 首數 |",
+        "| --- | ---: |",
+        f"| 目錄 | {len(songs)} |",
+        f"| 已有正文 | {len(songs) - len(missing)} |",
+        f"| 沒有正文 | {len(missing)} |",
+        f"| 沒有正文，也沒有網上定位 | {len(bare)} |",
+        f"| 沒有正文，但有網上定位 | {len(located)} |",
+        "",
+    ]
+    lines.extend(missing_section("沒有正文，也沒有網上定位", bare))
+    lines.extend(missing_section("沒有正文，但有網上定位", located))
+    path.write_text("\n".join(lines).rstrip() + "\n", encoding="utf-8")
+
+
 def main() -> None:
     comparison = load_comparison()
-    table = rows(load_songs(), comparison)
+    songs = load_songs()
+    table = rows(songs, comparison)
     OUT.mkdir(parents=True, exist_ok=True)
     write_csv(OUT / "lyrics-status.csv", table)
     write_html(OUT / "lyrics-status.html", table, comparison.get("generated_at") or "")
-    print(f"wrote {len(table)} rows to out/lyrics-status.csv and out/lyrics-status.html")
+    write_missing(OUT / "missing.md", songs, comparison)
+    print(f"wrote {len(table)} rows to out/lyrics-status.csv, out/lyrics-status.html, and out/missing.md")
 
 
 if __name__ == "__main__":

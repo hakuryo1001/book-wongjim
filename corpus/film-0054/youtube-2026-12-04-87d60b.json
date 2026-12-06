@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0054",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=NVvEVsHt9NQ",
+  "retrieved_at": "2026-12-04T15:08:53+00:00",
+  "sha256": "544b526808af537eb8cdc8109fd91031e1fc0d71d1f614ff08623efe41da76ff",
+  "page_title": "《大魔術師》電影預告片",
+  "candidate_title": "《大魔術師》電影預告片",
+  "candidate_singer": "",
+  "query": "魔術師 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (《大魔術師》電影預告片 ~ 魔術師)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "sinchewichannel"
+}

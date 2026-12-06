@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0121",
+  "source": "joox",
+  "kind": "text",
+  "url": "https://www.joox.com/hk/single/u0SjYvxIIdpGf5zX3OAp1Q==",
+  "retrieved_at": "2026-12-04T15:05:57+00:00",
+  "sha256": "68543e7cc370ec7a5b793a729ac72cf557ee749ecedcdabca2a75d3616e66947",
+  "page_title": "柔情似水",
+  "candidate_title": "柔情似水",
+  "candidate_singer": "關正傑",
+  "query": "柔情似水 黃霑",
+  "text": "柔情似水 歌詞\n柔情似水 - 關正傑 (Michael Kwan)\n詞：黃霑\n曲：顧嘉煇\n柔情似水彎彎\n彎彎曲折繞心間\n湧出心底愛癡癡\n湧出幽夢無限\n但是世間千個山\n千山阻我盡情浪漫\n為許心底沁癡癡\n卻迫出我淚無限\n問問情是何物\n這邊心潮又傾泛\n那邊卻是羣山阻隔\n將美夢衝散\n柔情似水彎彎\n彎彎繞你心裏千千山\n可惜千山隔絕癡癡愛\n沁出只有淚無限\n問問情是何物\n這邊心潮又傾泛\n那邊卻是羣山阻隔\n將美夢衝散\n柔情似水彎彎\n彎彎繞你心裏千千山\n可惜千山隔絕癡癡愛\n沁出只有淚無限\n可惜千山隔絕癡癡愛\n沁出只有淚無限",
+  "status_code": 200,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (柔情似水 ~ 柔情似水)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

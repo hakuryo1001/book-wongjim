@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0222",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=rQYQzufznig",
+  "retrieved_at": "2026-12-04T15:13:10+00:00",
+  "sha256": "5f4c7406a101c4c4d4288fb369af767fd4ad0bd5c6c0cef286a7e639e8b7a5ba",
+  "page_title": "張敬軒 Blessing",
+  "candidate_title": "張敬軒 Blessing",
+  "candidate_singer": "",
+  "query": "Blessing 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (張敬軒 Blessing ~ Blessing)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "lasergirl710"
+}

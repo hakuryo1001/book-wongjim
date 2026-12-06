@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0142",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=0Az_E_v-Rlw",
+  "retrieved_at": "2026-12-04T15:12:20+00:00",
+  "sha256": "5fde764625a8c0be8aba2f00ae3a4479c77243cd5d4d1ff70568dc51dd86e111",
+  "page_title": "呂方 ~ 普通人【Music Video 】",
+  "candidate_title": "呂方 ~ 普通人【Music Video 】",
+  "candidate_singer": "",
+  "query": "普通人 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: 637 TWS.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (呂方 ~ 普通人【Music Video 】 ~ 普通人)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "637 TWS"
+}

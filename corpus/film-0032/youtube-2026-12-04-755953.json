@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0032",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=izq7YCfG2JM",
+  "retrieved_at": "2026-12-04T15:08:15+00:00",
+  "sha256": "755953ea7a55dbc228382b9cd43845c6c7000b1d3ed6370ff539486516ce76c0",
+  "page_title": "人生小配角 ( 電影茄哩啡主題曲 ) - 關正傑",
+  "candidate_title": "人生小配角 ( 電影茄哩啡主題曲 ) - 關正傑",
+  "candidate_singer": "",
+  "query": "人生小配角 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: dogkissgod.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (人生小配角 ~ 人生小配角)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "dogkissgod"
+}

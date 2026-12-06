@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0027",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=0OaKmUAlcPg",
+  "retrieved_at": "2026-12-04T15:08:38+00:00",
+  "sha256": "a66a6a75f326bf9d388533b0e804cf3bc60f7ad45b70785d4bf8ac605044d051",
+  "page_title": "大丈夫",
+  "candidate_title": "大丈夫",
+  "candidate_singer": "",
+  "query": "大丈夫 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (大丈夫 ~ 大丈夫)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Ricky Hui - Topic"
+}

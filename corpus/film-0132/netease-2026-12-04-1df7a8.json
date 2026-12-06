@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0132",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=24733074",
+  "retrieved_at": "2026-12-04T15:06:04+00:00",
+  "sha256": "fcaca7cd167509e615ccc82975a7055d74866e3f1992fb9d6f83f451ffaa6750",
+  "page_title": "Bicycle",
+  "candidate_title": "Bicycle",
+  "candidate_singer": "Memory Tapes",
+  "query": "愛的Bicycle 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 62.0,
+  "reasons": [
+    "title 95 (Bicycle ~ 愛的Bicycle)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

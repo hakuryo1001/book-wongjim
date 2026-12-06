@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0025",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=i4SDW1DPDf4",
+  "retrieved_at": "2026-12-04T15:10:46+00:00",
+  "sha256": "c9f7bf95c5cb48365fc7ed434b072b122532797703d3e1afad4f9c5a040305e1",
+  "page_title": "不要回頭看 \\ 林慧萍",
+  "candidate_title": "不要回頭看 \\ 林慧萍",
+  "candidate_singer": "",
+  "query": "不要回頭看 黃霑",
+  "text": "[ 不要回頭看 ]\n作曲 : 黃霑 / 演唱 : 林慧萍\n不要回頭看　不要回頭望\n我要你記著我　歡欣的微笑\n不要你　看到我流淚的臉龐\n不要回頭看　不要回頭望\n我要你記著　那從前的時光\n不要你知道　我現在的悲傷\n既然你再不能伴我身旁\n既然事情已變成這樣\n就請為我們匆匆的相遇\n永遠保存著美好的印象\n不要回頭看　不要回頭望\n我要你記著我　給你的快樂\n不要你知道你　留下的淒涼",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (不要回頭看 \\ 林慧萍 ~ 不要回頭看)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "小復刻"
+}

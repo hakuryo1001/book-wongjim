@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0141",
+  "source": "joox",
+  "kind": "text",
+  "url": "https://www.joox.com/hk/single/hO9fdIYDE3SrFCcffOvirg==",
+  "retrieved_at": "2026-12-04T15:06:07+00:00",
+  "sha256": "20571a875285103c47d33dadedbb05e33f94f27a7467e1dc524f62f980835148",
+  "page_title": "人間浪滔滔",
+  "candidate_title": "人間浪滔滔",
+  "candidate_singer": "萬木春樂隊",
+  "query": "浪滔滔 黃霑",
+  "text": "人間浪滔滔 歌詞\n「釋放你的音樂才華，AI作歌就選Vemus未音APP！」\n踏遍青山人未老\n縱酒長歌仰天笑\n滿腔熱血焚荒草\n鴻鵠之志世人曉\n哪怕千山路遙遙\n傲骨鋒芒衝雲霄\n何懼風雨路飄搖\n執長劍破塵囂\n歲月沉浮皆不擾\n初心滾燙未曾消\n一身桀驁隨風搖\n踏遍山河自逍遙\n歷盡人間浪滔滔\n壯志何曾減半毫\n胸懷山海與江潮\n少年志貫雲霄",
+  "status_code": 200,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (人間浪滔滔 ~ 浪滔滔)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0106",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=BSumk2kKLE0",
+  "retrieved_at": "2026-12-04T15:09:44+00:00",
+  "sha256": "1bb4694f0b63935fa3feb327dbec66ee57d67e02b01031baadca857c77dd1eaa",
+  "page_title": "英雄出少年-李龍基",
+  "candidate_title": "英雄出少年-李龍基",
+  "candidate_singer": "",
+  "query": "英雄出少年 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: Chris Wong.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (英雄出少年 ~ 英雄出少年)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Chris Wong"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0103",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=31721564",
+  "retrieved_at": "2026-12-04T15:05:58+00:00",
+  "sha256": "3c62c3311a540a6dfbff468dd8d216ce43485adbd1625060e326cdedd1360261",
+  "page_title": "十里平湖(野狼精简版)",
+  "candidate_title": "十里平湖(野狼精简版)",
+  "candidate_singer": "黄霑",
+  "query": "十里平湖 黃霑",
+  "text": "无论你是谁，能跟喜欢的人死在一起已经很幸福了\n我们再也分不开了\n我们再也不要分开，抱着我\n让我在外面，要吃先吃我\n十里平湖霜满天\n你没事吧，永远这样就好了\n寸寸青丝愁华年\n对月形单望相护\n只羡鸳鸯不羡仙",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (十里平湖 ~ 十里平湖)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0212",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=jriW5sR6MJg",
+  "retrieved_at": "2026-12-04T15:12:53+00:00",
+  "sha256": "bc4d76eed5511ed59d1e1a28f28e36da5e5b295b31be4b8ee1ad50eaea0ab91e",
+  "page_title": "這樣享受戀愛",
+  "candidate_title": "這樣享受戀愛",
+  "candidate_singer": "",
+  "query": "這樣享受戀愛 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (這樣享受戀愛 ~ 這樣享受戀愛)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Andy Hui 許志安"
+}

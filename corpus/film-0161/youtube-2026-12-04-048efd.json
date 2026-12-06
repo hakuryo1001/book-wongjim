@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0161",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=JPrBnGZWcd4",
+  "retrieved_at": "2026-12-04T15:10:19+00:00",
+  "sha256": "9e88a6e77ab3b968d255cd71f8a46b73c334ac95fff021716ddf96172492ce60",
+  "page_title": "陳琪 Angel Chan - 親親桃花 (CD Version)",
+  "candidate_title": "陳琪 Angel Chan - 親親桃花 (CD Version)",
+  "candidate_singer": "",
+  "query": "親親桃花 黃霑",
+  "text": "主唱：陳琪\n作詞：黄霑\n作曲：黄霑\n斜陽親親桃花\n桃林千千紅綺\n紅顏親親桃花\n每吻千千掛念\n尋尋啊那人啊\n覓覓那少年臉\n何時那笑盈盈身邊\n難重溫當年顫\n難忘當天桃花\n柔柔將歡顏顯\n紅紅胭脂霞彩\n吻我羞怯面\n濃濃暖暖愛\n全流向少年臉\n投懷向你盈盈身邊\n連連的心頭顫\n濃濃暖暖愛\n全流向少年臉\n投懷向你盈盈身邊\n連連的心頭顫",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (陳琪 Angel Chan - 親親桃花 (CD Version) ~ 親親桃花)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "wahwahlui"
+}

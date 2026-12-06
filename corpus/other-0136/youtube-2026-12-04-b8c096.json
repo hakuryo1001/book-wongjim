@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0136",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=TJRPYcEd-y4",
+  "retrieved_at": "2026-12-04T15:12:16+00:00",
+  "sha256": "b8c09653901bfbcc014f547eb1b357b69ee07a49b86b16e4f52a8dac4e055f4b",
+  "page_title": "偎依黃昏裡   關正傑〈歌手演唱版〉",
+  "candidate_title": "偎依黃昏裡   關正傑〈歌手演唱版〉",
+  "candidate_singer": "",
+  "query": "偎依黃昏裡 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: KaraOK4Ever.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (偎依黃昏裡 關正傑〈歌手演唱版〉 ~ 偎依黃昏裡)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "KaraOK4Ever"
+}

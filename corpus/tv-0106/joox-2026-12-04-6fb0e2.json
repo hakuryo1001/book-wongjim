@@ -1,22 +1,22 @@
 {
   "song_id": "tv-0106",
   "source": "joox",
-  "kind": "locator",
+  "kind": "text",
   "url": "https://www.joox.com/hk/single/LznmsRLJ8pdYuAYjwnOmRw==",
-  "retrieved_at": "2026-12-04T09:33:34+00:00",
-  "sha256": "6fb0e2e546b85b1f151038df316b3e147dd352631c6ac78cbe8ec9a74df87792",
+  "retrieved_at": "2026-12-04T15:05:48+00:00",
+  "sha256": "221cdbe6490bdf0f77f3421927f597957107a5a05c7ea2b69edd841a787e0e24",
   "page_title": "肯去承擔愛 (港風女聲版)",
   "candidate_title": "肯去承擔愛 (港風女聲版)",
   "candidate_singer": "嘉欣",
   "query": "肯去承擔愛 黃霑",
-  "text": null,
-  "status_code": null,
-  "note": "JOOX search hit. Lyric text was not stored.",
+  "text": "肯去承擔愛 (港風女聲版) 歌詞\n詞: 黃霑\n曲: 顧嘉煇\n早已明知對他的愛\n開始就不應該\n我卻願將一世交換\n他一次真意對待\n我是寧可拋去生命\n癡心決不願改\n爲了他甘心去忍受\n人間一切悲哀\n在我心中 這份濃情\n沒有東西能代\n肯去承擔愛的苦痛\n敢去面對未來\n我是寧願改我生命\n癡心也不願改\n爲了他甘心去忍受\n人間一切悲哀\n在我心中 這份濃情\n沒有東西能代\n肯去承擔愛的苦痛\n敢去面對未來\n我是寧願改我生命\n癡心也不願改",
+  "status_code": 200,
+  "note": "Lyric text stored.",
   "error": "",
   "score": 78.0,
   "reasons": [
     "title 100 (肯去承擔愛 ~ 肯去承擔愛)"
   ],
-  "description_looks_like_lyrics": null,
+  "description_looks_like_lyrics": true,
   "channel": ""
 }

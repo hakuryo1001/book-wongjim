@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0106",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=iX_Sq2glnTc",
+  "retrieved_at": "2026-12-04T15:06:03+00:00",
+  "sha256": "f4765cc8056420523992f31c5dcc44cace2944088e351b4a1da0c95bdba1a82e",
+  "page_title": "肯去承擔愛....童麗、王浩(男女合唱版)",
+  "candidate_title": "肯去承擔愛....童麗、王浩(男女合唱版)",
+  "candidate_singer": "",
+  "query": "肯去承擔愛 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: 過海:第二視頻.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (肯去承擔愛....童麗、王浩(男女合唱版) ~ 肯去承擔愛)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "過海:第二視頻"
+}

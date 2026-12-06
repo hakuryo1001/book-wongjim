@@ -1,22 +1,22 @@
 {
   "song_id": "tv-0187",
   "source": "joox",
-  "kind": "locator",
+  "kind": "text",
   "url": "https://www.joox.com/hk/single/xuExiKJNRddiRYWPo06NMg==",
-  "retrieved_at": "2026-12-04T09:36:04+00:00",
-  "sha256": "0c7fbab274cec916a68f25458eb2d5ffc62076aa7d1b4a4c7aa99391008c3626",
+  "retrieved_at": "2026-12-04T15:06:17+00:00",
+  "sha256": "d2d19f120dcbaa7f05fea6e5ca3983738170e5893eaeb48e1a5750b399a73f8c",
   "page_title": "長恨歌 (Live)",
   "candidate_title": "長恨歌 (Live)",
   "candidate_singer": "鄭秀文",
   "query": "長恨歌 黃霑",
-  "text": null,
-  "status_code": null,
-  "note": "JOOX search hit. Lyric text was not stored.",
+  "text": "長恨歌 (Live) 歌詞\n長恨歌 (Live) - 鄭秀文\n詞：林夕\n曲：梁基爵\n製作人：Fran 9\n我是蝴蝶流浪於花樣胸膛\n我沒重量要飛出這個弄堂\n我要情感還要一張雙人床成長\n年少輕狂誰也有可能來往\n恨歲月背叛\n往事都變成了災難遺憾\n恨人生的長廊\n一場熱鬧留下行李要自己承擔\n恨我的眼淚併發得我提心吊膽\n證明悲哀不是場虛幻\n愛情是我生存力量",
+  "status_code": 200,
+  "note": "Lyric text stored.",
   "error": "",
   "score": 78.0,
   "reasons": [
     "title 100 (長恨歌 ~ 長恨歌)"
   ],
-  "description_looks_like_lyrics": null,
+  "description_looks_like_lyrics": true,
   "channel": ""
 }

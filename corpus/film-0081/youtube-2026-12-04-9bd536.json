@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0081",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=zrUwTyi8Ylc",
+  "retrieved_at": "2026-12-04T15:09:15+00:00",
+  "sha256": "9d3a8a72c1de9e7e9e18cd5960f6a4fc8290e58cfcbcf6914d6314c4d8ef2f44",
+  "page_title": "[TV•POP] 黎明不要來•葉蒨文《霑沾自喜三十年》1995.03.19 LIVE",
+  "candidate_title": "[TV•POP] 黎明不要來•葉蒨文《霑沾自喜三十年》1995.03.19 LIVE",
+  "candidate_singer": "",
+  "query": "黎明不要來 黃霑",
+  "text": "\"TV•POP\"系列為您送上昔日電視台播放過的各類音樂和流行曲。\n片段輯錄自TVB綜藝節目《霑沾自喜三十年》(1995.03.19)\n演出:葉蒨文/黃 霑/鍾慧冰/羅家英/汪明荃/沈殿霞\n莎莉出席霑叔生日會暨入行三十年盛宴，現場獻唱霑叔創作的《倩女幽魂》電影主題曲，其間互相親吻。\n《黎明不要來》(1987)\n收錄於葉蒨文《祝福》專輯\n曲:黃 霑\n詞:黃 霑\n編:戴樂民\n唱:葉蒨文",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 ([TV•POP] 黎明不要來•葉蒨文《霑沾自喜三十年》1995.03.19 LIVE ~ 黎明不要來)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "T Lai"
+}

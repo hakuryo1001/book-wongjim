@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0185",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=2099580007",
+  "retrieved_at": "2026-12-04T15:05:47+00:00",
+  "sha256": "d184cd91412bf2dbd11cb739487505a5b30fe42a7c25e0d5209a1b1cb6b9087a",
+  "page_title": "霓裳羽衣 (古筝)",
+  "candidate_title": "霓裳羽衣 (古筝)",
+  "candidate_singer": "养生音乐盒",
+  "query": "霓裳羽衣 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (霓裳羽衣 ~ 霓裳羽衣)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

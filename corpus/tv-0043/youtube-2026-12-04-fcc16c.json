@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0043",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=h9MsmaI34uA",
+  "retrieved_at": "2026-12-04T15:06:20+00:00",
+  "sha256": "3ffd55cd93588173498ca19fc6f335374fc95065e604ea7f34712e1b6313e33e",
+  "page_title": "金曲重溫: 汪明荃 撲 蝶 1980 4K",
+  "candidate_title": "金曲重溫: 汪明荃 撲 蝶 1980 4K",
+  "candidate_singer": "",
+  "query": "撲蝶 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (金曲重溫: 汪明荃 撲 蝶 1980 4K ~ 撲蝶)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "金曲重溫 Golden songs"
+}

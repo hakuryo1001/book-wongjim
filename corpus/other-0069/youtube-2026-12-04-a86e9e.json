@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0069",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=5Xeg7H5FPxU",
+  "retrieved_at": "2026-12-04T15:11:33+00:00",
+  "sha256": "e3abfa5cc76d2bd096db74d089c727964f62788671486e53d0f144b571c7f7ea",
+  "page_title": "關正傑和葉蒨文一次難得的合唱《愛的音訊》",
+  "candidate_title": "關正傑和葉蒨文一次難得的合唱《愛的音訊》",
+  "candidate_singer": "",
+  "query": "愛的音訊 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (關正傑和葉蒨文一次難得的合唱《愛的音訊》 ~ 愛的音訊)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "shiraruhi"
+}

@@ -1,23 +1,23 @@
 {
   "song_id": "tv-0123",
   "source": "joox",
-  "kind": "locator",
+  "kind": "text",
   "url": "https://www.joox.com/hk/single/QtPEt7zggFPOeeuNVLeLQw==",
-  "retrieved_at": "2026-12-04T09:34:04+00:00",
-  "sha256": "b9514b8abbbcdded17a067a37e7bf1f100bba69e0aadbbde25d3a1542338b9b6",
+  "retrieved_at": "2026-12-04T15:05:58+00:00",
+  "sha256": "0319c09ef287299c657bfb0a70945885e8f232628614b9daa7c385a21eb6f220",
   "page_title": "八陣圖 (完整版)",
   "candidate_title": "八陣圖 (完整版)",
   "candidate_singer": "糰子哥和糰子姐",
   "query": "八陣圖 黃霑",
-  "text": null,
-  "status_code": null,
-  "note": "JOOX search hit. Lyric text was not stored.",
+  "text": "八陣圖 (完整版) 歌詞\n作詞 杜甫\n作曲 豆包\n功蓋三分國\n名成八陣圖\n江流石不轉\n遺恨失吞吳\n功蓋三分國\n名成八陣圖\n江流石不轉\n遺恨失吞吳\n功蓋三分國\n名成八陣圖\n江流石不轉\n遺恨失吞吳\n功蓋三分國\n名成八陣圖\n江流石不轉\n遺恨失吞吳",
+  "status_code": 200,
+  "note": "Lyric text stored.",
   "error": "",
   "score": 78.0,
   "reasons": [
     "title 100 (八陣圖 ~ 八陣圖)",
     "singer differs"
   ],
-  "description_looks_like_lyrics": null,
+  "description_looks_like_lyrics": true,
   "channel": ""
 }

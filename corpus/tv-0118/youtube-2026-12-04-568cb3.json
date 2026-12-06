@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0118",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=ymjP3qCQ6Ok",
+  "retrieved_at": "2026-12-04T14:58:31+00:00",
+  "sha256": "568cb338917f1e3841e85789f2753c1979d82e816ece2ba09bd6ac7c280e1310",
+  "page_title": "雪山飛狐/心語 呂方 關菊英",
+  "candidate_title": "雪山飛狐/心語 呂方 關菊英",
+  "candidate_singer": "",
+  "query": "雪山飛狐 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: tomoyo262.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (雪山飛狐 ~ 雪山飛狐)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "tomoyo262"
+}

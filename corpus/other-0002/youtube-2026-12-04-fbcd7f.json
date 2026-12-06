@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0002",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=tF_yFB7Y1vQ",
+  "retrieved_at": "2026-12-04T15:10:43+00:00",
+  "sha256": "fbcd7f3d629ffdb3cda5c73bca6e4c320e770aaad4e5d9e2eaf0b63d717007f2",
+  "page_title": "我要你忘了我：1968年-夏丹（歌詞）好歌聽出好心情",
+  "candidate_title": "我要你忘了我：1968年-夏丹（歌詞）好歌聽出好心情",
+  "candidate_singer": "",
+  "query": "我要你忘了我 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: Alan Kayangan.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (我要你忘了我：1968年-夏丹（歌詞）好歌聽出好心情 ~ 我要你忘了我)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Alan Kayangan"
+}

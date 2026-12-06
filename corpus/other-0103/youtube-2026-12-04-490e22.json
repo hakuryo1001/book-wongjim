@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0103",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=fCBDt0hh1S8",
+  "retrieved_at": "2026-12-04T15:11:48+00:00",
+  "sha256": "d8b86eb61ba484e29b20810e16c186a95c18771b104cc6fcf698467f423563e2",
+  "page_title": "梅艷芳  小天使",
+  "candidate_title": "梅艷芳  小天使",
+  "candidate_singer": "",
+  "query": "天使 黃霑",
+  "text": "誰個的臉蛋白透紅    誰個的笑面樂融融\n純潔的眉目盡相同    唯有愛的面容\n誰個可含淚露笑容   誰個可快樂像兒童\n誰滿心原諒及寬容    同以愛心熱情播送\n夢幻伴彩虹雲上舞動   小天使坐上絲絲清風\n無盡熱鬧歌謠攜著唱頌   把溫暖伴那歌聲遠送\n誰個的臉蛋白透紅    誰個的笑面樂融融\n純潔的眉目盡相同    唯有愛的面容\n夢幻伴彩虹雲上舞動   小天使坐上絲絲清風\n無盡熱鬧歌謠攜著唱頌   把溫暖伴那歌聲遠送\n夢幻伴彩虹雲上舞動   小天使坐上絲絲清風\n無盡熱鬧歌謠攜著唱頌   把溫暖伴那歌聲遠送",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (梅艷芳 小天使 ~ 天使)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Melody Lam (Lam Lam)"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0154",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=p80KfTajqQg",
+  "retrieved_at": "2026-12-04T15:07:25+00:00",
+  "sha256": "45f274441df186f8804a9b54d4b9919a33d577a5f60e9e2e406580fa0f254c9f",
+  "page_title": "鄭少秋   笑看風雲 無損音樂FLAC 歌詞LYRICS 純享",
+  "candidate_title": "鄭少秋   笑看風雲 無損音樂FLAC 歌詞LYRICS 純享",
+  "candidate_singer": "",
+  "query": "笑看風雲 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: MusicDelta.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (鄭少秋 笑看風雲 無損音樂FLAC 歌詞LYRICS 純享 ~ 笑看風雲)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "MusicDelta"
+}

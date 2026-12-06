@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0109",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=1E4Bg-oifEc",
+  "retrieved_at": "2026-12-04T15:06:42+00:00",
+  "sha256": "a27892a81bc498d04835781f469fdcf7a22911979051e26fcbf4a75909f29a0b",
+  "page_title": "流行經典50年 | 交出我的心 - 連詩雅",
+  "candidate_title": "流行經典50年 | 交出我的心 - 連詩雅",
+  "candidate_singer": "",
+  "query": "交出我的心 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (流行經典50年 | 交出我的心 - 連詩雅 ~ 交出我的心)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "TVB USA Official"
+}

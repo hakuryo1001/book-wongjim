@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0086",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=113070",
+  "retrieved_at": "2026-12-04T15:06:16+00:00",
+  "sha256": "4a2503a72048f743b7b32bb3a1e0be3847a33c42366efb7b80822a349b96c86a",
+  "page_title": "牡丹",
+  "candidate_title": "牡丹",
+  "candidate_singer": "罗文",
+  "query": "牡丹 黃霑",
+  "text": "作词 : 黄霑\n作曲 : 黄霑\n牡丹花开献上痴痴爱\n不管是应不应该\n见尽千花百般美貌\n未尝牡丹风韵可爱\n国色天香惹我倾心爱\n把一切闲花比下来\n百媚千娇多俏丽\n自然绝色令人爱\n多一抺艳姿就浓得太鲜艳\n多一瓣香便会减姿釆\n完全完美丽质天生谁及你\n一想见心花就开\n怪不得我会心醉\n管不了是应不应该\n我愿痴痴献出我生命\n算是做鬼都要尽情爱\n（音乐）\n多一抺艳姿就浓得太鲜艳\n多一瓣香便会减姿釆\n完全完美丽质天生谁及你\n一想见心花就开\n怪不得我会心醉\n管不了是应不应该\n我愿痴痴献出我生命\n算是做鬼都要尽情爱",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (牡丹 ~ 牡丹)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

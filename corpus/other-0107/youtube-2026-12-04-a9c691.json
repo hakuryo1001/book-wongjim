@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0107",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=TdG-aUHa9a0",
+  "retrieved_at": "2026-12-04T15:12:05+00:00",
+  "sha256": "1177efa0fdadae98743082f60e89ab05afb8798c9d8c23249c321a0f4b6a5945",
+  "page_title": "有誰知我此時情 (鷓鴣天) [粵] ～ 鄧麗君",
+  "candidate_title": "有誰知我此時情 (鷓鴣天) [粵] ～ 鄧麗君",
+  "candidate_singer": "",
+  "query": "有誰知我此時情 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (有誰知我此時情 ~ 有誰知我此時情)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "CiconneAnnaMae"
+}

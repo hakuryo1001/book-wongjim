@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0086",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=334247",
+  "retrieved_at": "2026-12-04T15:06:17+00:00",
+  "sha256": "06b067ad9354d4a26e0454475298b0ff1d0ac67e98816d9e21860f975ebd1bc3",
+  "page_title": "牡丹",
+  "candidate_title": "牡丹",
+  "candidate_singer": "甄妮",
+  "query": "牡丹 黃霑",
+  "text": "作词 : 孙仪\n作曲 : 汤尼\n牡丹 牡丹\n多少人为你怀念\n你像春天的女神\n把快乐散布到人间\n牡丹 牡丹\n多少人为你留恋\n你那高贵的气质\n象征着爱心永不变\n红红的脸 比花还娇艳\n甜甜的笑 比阳光温暖\n牡丹呀牡丹\n多么讨人喜欢\n一声羡慕 一句称赞\n人人都说 我爱牡丹\n牡丹呀牡丹\n多么讨人喜欢\n一声羡慕 一句称赞\n人人都说 我爱牡丹",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (牡丹 ~ 牡丹)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

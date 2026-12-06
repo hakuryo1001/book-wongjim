@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0042",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=3rCNNtdXGDs",
+  "retrieved_at": "2026-12-04T15:08:36+00:00",
+  "sha256": "80e69ba8e5dd889c774f615e0a125dcca7f66e345128794247dd2ef694453ee0",
+  "page_title": "甄妮 - 英雄無淚 (Sing-along)",
+  "candidate_title": "甄妮 - 英雄無淚 (Sing-along)",
+  "candidate_singer": "",
+  "query": "英雄無淚 黃霑",
+  "text": "Karaoke @ https://youtu.be/IU_060pkHFA\n1979無綫電視劇【英雄無淚】主題曲\n作曲：顧嘉輝 | 作詞: 黃霑 | 編曲: 顧嘉輝\n歌手: 甄妮\n收錄於1980年【祝福你】甄妮專輯",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (甄妮 - 英雄無淚 (Sing-along) ~ 英雄無淚)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Sing Along"
+}

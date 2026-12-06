@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0120",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=JHhdcA9dFdg",
+  "retrieved_at": "2026-12-04T14:58:49+00:00",
+  "sha256": "4d516ac7ef477f326210653cf688b2257e3d3dddfe9a19010bab9f378e728528",
+  "page_title": "大步上青雲 (粵語中字)【關正傑 Michael Kwan】『六指琴魔 The Possessed (1985)』OST 電視劇 片頭歌〘edited〙Music Video",
+  "candidate_title": "大步上青雲 (粵語中字)【關正傑 Michael Kwan】『六指琴魔 The Possessed (1985)』OST 電視劇 片頭歌〘edited〙Music Video",
+  "candidate_singer": "",
+  "query": "大步上青雲 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (大步上青雲 ~ 大步上青雲)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Digital learning"
+}

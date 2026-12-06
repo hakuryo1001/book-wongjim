@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0027",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=MCOYIWTT6gE",
+  "retrieved_at": "2026-12-04T15:10:44+00:00",
+  "sha256": "eb257ae1465e3f56543bd9f32b3269682076b48d6d6e9d07028543607f12cce9",
+  "page_title": "三個願望",
+  "candidate_title": "三個願望",
+  "candidate_singer": "",
+  "query": "三個願望 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (三個願望 ~ 三個願望)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "梁文音liangwenyin"
+}

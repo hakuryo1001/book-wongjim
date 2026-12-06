@@ -1,22 +1,22 @@
 {
   "song_id": "tv-0108",
   "source": "joox",
-  "kind": "locator",
+  "kind": "text",
   "url": "https://www.joox.com/hk/single/SIimp3XrLEUmLDvuaWbpUg==",
-  "retrieved_at": "2026-12-04T09:33:37+00:00",
-  "sha256": "481ba62eca115f5994b4305bf66dd368c33e6faffd81d7c9efebe6024edad75f",
+  "retrieved_at": "2026-12-04T15:05:49+00:00",
+  "sha256": "349254c9cf99f6224b65103d08d58d3e71aa9642da26514dcc8b789067b83ff0",
   "page_title": "千愁記舊情",
   "candidate_title": "千愁記舊情",
   "candidate_singer": "李羿慧",
   "query": "千愁記舊情 黃霑",
-  "text": null,
-  "status_code": null,
-  "note": "JOOX search hit. Lyric text was not stored.",
+  "text": "千愁記舊情 歌詞\n千愁記舊情-李羿慧\n作詞：黃霑\n作曲：顧嘉輝\n編曲：淦立康\n混音：淦立康\n製作人：劉志貴\n監製：淦立康\n沒有月 也不見星\n迷茫路伴孑影\n從此斯人失去\n剩我千愁記舊情\n紅日 再不會升\n熱心漸似冰\n從此星沉天際\n剩我低徊血淚凝\n日日伴隨 難再現\n夜夜叫喚 亦不應\n舊日笑面上的萬般千種親愛\n消失風中\n風卻未靜\n含淚訴不清\n問天未有聲\n何日再歡顏相見\n復得斯人說舊情\n日日伴隨 難再現\n夜夜叫喚 亦不應\n舊日笑面上的萬般千種親愛\n消失風中\n風卻未靜\n含淚訴不清\n問天未有聲\n何日再歡顏相見\n復得斯人說舊情",
+  "status_code": 200,
+  "note": "Lyric text stored.",
   "error": "",
   "score": 78.0,
   "reasons": [
     "title 100 (千愁記舊情 ~ 千愁記舊情)"
   ],
-  "description_looks_like_lyrics": null,
+  "description_looks_like_lyrics": true,
   "channel": ""
 }

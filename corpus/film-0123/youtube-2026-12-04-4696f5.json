@@ -3,20 +3,20 @@
   "source": "youtube",
   "kind": "locator",
   "url": "https://www.youtube.com/watch?v=ZkVlH8Pa10E",
-  "retrieved_at": "2026-12-04T09:17:57+00:00",
-  "sha256": "1ca970761069de3cf04e270b3023b2009e094a40aa42e7766918563fd8ee692d",
+  "retrieved_at": "2026-12-04T15:09:56+00:00",
+  "sha256": "4696f5cf218eb8f3ea8d1539a11083fbc65b68f4b21d17cbef9a12364dd50fdd",
   "page_title": "[TV•POP] 我愛上了英雄•陳松齡《樂壇笑爆鏡》1993.02.11",
   "candidate_title": "[TV•POP] 我愛上了英雄•陳松齡《樂壇笑爆鏡》1993.02.11",
   "candidate_singer": "",
   "query": "我愛上了英雄 黃霑",
   "text": null,
   "status_code": null,
-  "note": "description_looks_like_lyrics: yes. Channel: T Lai. Description text was not stored.",
+  "note": "Description fetched. Channel: T Lai.",
   "error": "",
   "score": 78.0,
   "reasons": [
     "title 99 ([TV•POP] 我愛上了英雄•陳松齡《樂壇笑爆鏡》1993.02.11 ~ 我愛上了英雄)"
   ],
-  "description_looks_like_lyrics": true,
+  "description_looks_like_lyrics": false,
   "channel": "T Lai"
 }

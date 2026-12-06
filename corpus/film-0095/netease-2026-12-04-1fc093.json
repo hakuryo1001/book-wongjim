@@ -1,0 +1,23 @@
+{
+  "song_id": "film-0095",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=3384000755",
+  "retrieved_at": "2026-12-04T15:05:59+00:00",
+  "sha256": "df10edd1ce75281d8543de90fddee54add84864e790c89d852769bbf35f81fae",
+  "page_title": "焚心以火 (Live)",
+  "candidate_title": "焚心以火 (Live)",
+  "candidate_singer": "雷佳",
+  "query": "焚心以火 黃霑",
+  "text": "作词 : 黄霑\n作曲 : 顾嘉煇/黄霑\n原唱 : 叶蒨文\n改编词 : 王海涛\n编曲 : 李超\n音乐总监 : 常石磊\n音响总监 : 何飚\n舞台总监 : 李柯\n乐队总监 : 郭一凡\n音乐设计 : 钟文\n制作人 : 常石磊\n混音 : 周天澈混音团队\n键盘 : 杨光\n萨克斯/长笛 : 杨源煜\n吉他 : 施梓楷/阿怪\n鼓 : 董梓元\n贝斯 : 田北禾\n和音 : 刘芳/王艺轩/宋豪\n弦乐 : 曜爆甘弦乐团\nPGM : 宋禹\n管弦配器 : 李超\n乐谱 : 彭华锐@牧雨音乐\n焚心以火 来燃亮远方\n为所有的 找寻家的流浪\n燃烧我吧 让我成为灵光\n千万里路 别踌躇别彷徨\n让万丈火光\n把重逢的眼睛都点亮\n让离别的脸庞都有家\n不散天涯\n焚心以火 让我亮满星河\n愿你入梦 枕着爱人的歌\n焚心以火 在真爱里复活\n只愿你心 在柔风里停泊\n让万丈火光\n把重逢的眼睛都点亮\n让离别的脸庞都有家\n不散天涯\n让万丈火光\n把重逢的眼睛都点亮\n让离别的脸庞都有家\n不散天涯\n焚心以火 在真爱里复活\n愿你醒来 枕着爱人的歌\n你正醒来 枕着爱人的歌",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (焚心以火 ~ 焚心以火)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

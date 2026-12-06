@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0156",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=1399694123",
+  "retrieved_at": "2026-12-04T15:06:07+00:00",
+  "sha256": "6888acec22be17c2845f9e6b1785b14c586a6fecb032977ab7c7b5d4a060e262",
+  "page_title": "哈哈哈 (LOL)",
+  "candidate_title": "哈哈哈 (LOL)",
+  "candidate_singer": "太妍",
+  "query": "哈哈哈 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (哈哈哈 ~ 哈哈哈)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

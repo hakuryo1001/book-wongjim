@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0149",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=153371",
+  "retrieved_at": "2026-12-04T15:06:28+00:00",
+  "sha256": "3ebf43aae6e2c51ebf68dddebedb658a44f13deaf0880e29e2bef95a874eb689",
+  "page_title": "珍重(Live)",
+  "candidate_title": "珍重(Live)",
+  "candidate_singer": "谭咏麟",
+  "query": "珍重 黃霑",
+  "text": "作词 : 黄霑\n作曲 : 三木たかし\n迷入痴痴深洞 迷在心的冰冻\n迷途是我背起幽幽梦\n留下是告别唇印 浓烈却不可再亲\n望风再讲一声珍重\n别了今宵 情人明夜不再吻\n然后你象幻象伴我心中\n没法解释 为何唇上一次次\n随着我每次每次心跳动\n珍重\n人迷入痴痴幽梦 唇随着每次而痛\n每一声轻轻说出珍重\n迷入痴痴深洞 迷在心的冰冻\n迷途是我背起幽幽梦\n留下是告别唇印 浓烈却不可再亲\n望风再讲一声珍重\n别了今宵 情人明夜不再吻\n然后你象幻象伴我心中\n没法解释 为何唇上一次次\n随着我每次每次心跳动\n珍重\n人迷入痴痴幽梦 唇随着每次而痛\n每一声轻轻说出珍重\n别了今宵 情人明夜不再吻\n然后你象幻象伴我心中\n没法解释 为何唇上一次次\n随着我每次每次心跳动\n珍重\n人迷入痴痴幽梦 唇随着每次而痛\n每一声轻轻说出珍重",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (珍重 ~ 珍重)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

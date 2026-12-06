@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0068",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=1421792105",
+  "retrieved_at": "2026-12-04T15:05:54+00:00",
+  "sha256": "8ba84b60b2433640ab59353c0ad87b6f43c7bf6f395ff7444b00d13df4b120b7",
+  "page_title": "英雄故事（翻自 悠木碧）",
+  "candidate_title": "英雄故事（翻自 悠木碧）",
+  "candidate_singer": "miri",
+  "query": "英雄故事 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (英雄故事 ~ 英雄故事)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0185",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=546542030",
+  "retrieved_at": "2026-12-04T15:05:46+00:00",
+  "sha256": "525c3dce96f7da73c92a01fdb7575251f5f26002b6208ad91f368c12dafc3f85",
+  "page_title": "霓裳羽衣",
+  "candidate_title": "霓裳羽衣",
+  "candidate_singer": "Sand",
+  "query": "霓裳羽衣 黃霑",
+  "text": "作词 : 无\n作曲 : Sand\n感谢购买Sand\n感谢支持原创\n专辑封面伴奏名\n打击盗版，偷伴奏会被下架\n私人订制可联系wx\nvx:jk18081208790\npeace & love",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (霓裳羽衣 ~ 霓裳羽衣)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

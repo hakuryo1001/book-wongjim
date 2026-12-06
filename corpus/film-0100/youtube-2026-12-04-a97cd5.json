@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0100",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=f3eqfS11pLI",
+  "retrieved_at": "2026-12-04T15:09:29+00:00",
+  "sha256": "624fd73bd3275efcaa70bc71a7dc69090ea726fba1749808733168148b448c31",
+  "page_title": "甄楚倩- 蒲公英之歌",
+  "candidate_title": "甄楚倩- 蒲公英之歌",
+  "candidate_singer": "",
+  "query": "蒲公英之歌 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (甄楚倩- 蒲公英之歌 ~ 蒲公英之歌)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Stanley NG"
+}

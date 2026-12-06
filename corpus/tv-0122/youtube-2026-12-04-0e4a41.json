@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0122",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=nlokOQHx77w",
+  "retrieved_at": "2026-12-04T14:59:13+00:00",
+  "sha256": "0e4a41e33f92cfa332a8b7a95c6b9d06d9c27707f4a8cbb72e4e05d71e7b23c9",
+  "page_title": "萬里心連心   呂方〈歌手演唱 HD版〉",
+  "candidate_title": "萬里心連心   呂方〈歌手演唱 HD版〉",
+  "candidate_singer": "",
+  "query": "萬里心連心 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: KaraOK4Ever.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (萬里心連心 呂方〈歌手演唱 HD版〉 ~ 萬里心連心)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "KaraOK4Ever"
+}

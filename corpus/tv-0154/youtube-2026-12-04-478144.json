@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0154",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=v4qH5wk28GI",
+  "retrieved_at": "2026-12-04T15:07:25+00:00",
+  "sha256": "e1ea4a22529eba98af861900761604ac658fa9387f2ba3467aa8853e4fcbdb41",
+  "page_title": "笑看風雲 (1994年電視劇《笑看風雲》主題曲)",
+  "candidate_title": "笑看風雲 (1994年電視劇《笑看風雲》主題曲)",
+  "candidate_singer": "",
+  "query": "笑看風雲 黃霑",
+  "text": "笑看風雲 (1994年電視劇《笑看風雲》主題曲)\n主唱：鄭少秋   作曲：徐嘉良   填詞：黃霑\n誰沒有一些 刻骨銘心事 誰能預計後果\n誰沒有一些 舊恨心魔 一點點沒心錯\n誰沒有一些 得不到的夢 誰人負你負我多\n誰願意解釋 為了什麼  一笑已經風雲過\n活得開心 心不記恨 為今天歡笑唱首歌\n任胸襟吸收新的快樂 在晚風中敞開心鎖\n誰願記滄桑匆匆往事 誰人是對是錯\n從沒有解釋為了什麼  一笑看風雲過",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (笑看風雲 ~ 笑看風雲)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Song Old"
+}

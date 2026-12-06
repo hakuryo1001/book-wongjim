@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0149",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=NX35jvNK-gw",
+  "retrieved_at": "2026-12-04T15:12:28+00:00",
+  "sha256": "badc5d9b9e7cac57b2bdb22bb6032abbf4740f0c4b0c62cb7951502aa02cf0c8",
+  "page_title": "珍重",
+  "candidate_title": "珍重",
+  "candidate_singer": "",
+  "query": "珍重 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (珍重 ~ 珍重)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Tony Juang"
+}

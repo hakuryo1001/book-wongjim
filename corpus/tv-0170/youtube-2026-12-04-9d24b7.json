@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0170",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=6y8GAELyRKE",
+  "retrieved_at": "2026-12-04T15:07:39+00:00",
+  "sha256": "9d24b78a4454440b006d321296037424135f373fe7419a6e4667b1f38b4f8d57",
+  "page_title": "問江山   鄭少秋〈歌手演唱 HD版〉",
+  "candidate_title": "問江山   鄭少秋〈歌手演唱 HD版〉",
+  "candidate_singer": "",
+  "query": "問江山 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: KaraOK4Ever.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (問江山 鄭少秋〈歌手演唱 HD版〉 ~ 問江山)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "KaraOK4Ever"
+}

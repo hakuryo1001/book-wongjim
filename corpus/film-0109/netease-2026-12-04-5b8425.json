@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0109",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=1443593840",
+  "retrieved_at": "2026-12-04T15:06:00+00:00",
+  "sha256": "5a90b4f4eb3eaf4b16f205a8ea7bd2cd2942d136e77020f3c52c19c681f9908f",
+  "page_title": "醉了（翻自 赵雷）",
+  "candidate_title": "醉了（翻自 赵雷）",
+  "candidate_singer": "民谣阿桃",
+  "query": "醉了 黃霑",
+  "text": "作词 : 赵雷\n作曲 : 赵雷\n总是觉得有一种没释放的力量\n憋在心里产生一种莫名的欢喜\n看不到 听不到\n听不到 看不到\n头顶上 已是乌云密布的天气\n我等待一场大雨淋湿我的身体\n也许我真的像你说的无可救药\n没有办法 我只能幻想安慰烦恼\n我的大脑 他在胡思乱想琢磨什么\n没有欲望 也没有一个明确方向\n像是在飞 醉的我都不知自己是谁\n行走的双腿 像是拖着一个重重傀儡\n我知道 我需要\n寂寞的人他无时无刻都需要\n没什么大不了\n这在生活中可不能缺少",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (醉了 ~ 醉了)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0069",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=noMVOBuFpEQ",
+  "retrieved_at": "2026-12-04T15:11:33+00:00",
+  "sha256": "f9e8a09e87ba7309ad12c41c9ad399385bdebcd8e7690e900394f2a9943961a3",
+  "page_title": "愛的音訊 - 關正傑",
+  "candidate_title": "愛的音訊 - 關正傑",
+  "candidate_singer": "",
+  "query": "愛的音訊 黃霑",
+  "text": "愛的音訊\n作詞：黃霑\n作曲：Ludwig Van Beethoven\n讓愛的音訊輕襯你我的歌聲響起\n為世間添上快樂美滿幸福共和平\n去驅散人類隔膜 更將種種紛爭變安寧\n令世間千百萬人永遠相親相愛敬\n快將那愛心傾出 獻出不分彼此百般情\n為世間千百萬人帶了解共和平\n願愛的音訊天天你我的心中響起\n願笑聲響遍地球你我永久多愛敬\n愛驅散人類隔膜 了解將紛爭變安寧\n用愛的音訊高唱美滿幸褔共和平\n讓愛的音訊輕襯你我的歌聲響起\n為世間添上快樂美滿幸福共和平",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (愛的音訊 ~ 愛的音訊)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "T F N"
+}

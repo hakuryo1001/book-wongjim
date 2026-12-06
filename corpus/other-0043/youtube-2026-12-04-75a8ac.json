@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0043",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=jY-zTimKmak",
+  "retrieved_at": "2026-12-04T15:11:16+00:00",
+  "sha256": "d95403f2aa95318d80a756d13239bbc2291fa8f5859b1e917fcf3bad02d1d138",
+  "page_title": "關菊英唱黃霑佳作 - 我是痴情無限",
+  "candidate_title": "關菊英唱黃霑佳作 - 我是痴情無限",
+  "candidate_singer": "",
+  "query": "我是痴情無限 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (關菊英唱黃霑佳作 - 我是痴情無限 ~ 我是痴情無限)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "p wong"
+}

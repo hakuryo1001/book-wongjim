@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0002",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=ULB-crof9OY",
+  "retrieved_at": "2026-12-04T15:10:43+00:00",
+  "sha256": "985ce9e389f4bbb7bb3800f92f522e22e28fc89924b6722b7a8b8ed83a3349df",
+  "page_title": "我要你忘了我 - 紫薇",
+  "candidate_title": "我要你忘了我 - 紫薇",
+  "candidate_singer": "",
+  "query": "我要你忘了我 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: DreamShanghai .",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (我要你忘了我 ~ 我要你忘了我)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "DreamShanghai "
+}

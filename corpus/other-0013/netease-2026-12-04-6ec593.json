@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0013",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=566909142",
+  "retrieved_at": "2026-12-04T15:06:11+00:00",
+  "sha256": "6ec59390be5d75043a0684dd9b9dcf997343b94719cb799d80b06df9833155a5",
+  "page_title": "The Time Has Come",
+  "candidate_title": "The Time Has Come",
+  "candidate_singer": "Bert Jansch",
+  "query": "The time has come for me to go 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 62.0,
+  "reasons": [
+    "title 95 (The Time Has Come ~ The time has come for me to go)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

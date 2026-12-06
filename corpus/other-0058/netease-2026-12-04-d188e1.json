@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0058",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=2116462752",
+  "retrieved_at": "2026-12-04T15:06:17+00:00",
+  "sha256": "d188e1b749b10062ad2823bd70d73db8ae0c82b2b336c764133d434904aa22f5",
+  "page_title": "祝福你",
+  "candidate_title": "祝福你",
+  "candidate_singer": "王雪晶、庄群施",
+  "query": "祝福你 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (祝福你 ~ 祝福你)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0068",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=Vo3ri-yqaMs",
+  "retrieved_at": "2026-12-04T15:11:24+00:00",
+  "sha256": "821132794cbdf18d08250eb7fe75ecaf60aafce9be1246fb073be136e37a4689",
+  "page_title": "心裡有個謎 (Live in Hong Kong / 1983)",
+  "candidate_title": "心裡有個謎 (Live in Hong Kong / 1983)",
+  "candidate_singer": "",
+  "query": "心裡有個謎 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (心裡有個謎 ~ 心裡有個謎)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Frances Yip - Topic"
+}

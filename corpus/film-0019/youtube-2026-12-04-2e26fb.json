@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0019",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=lHQGdocugmE",
+  "retrieved_at": "2026-12-04T15:08:05+00:00",
+  "sha256": "265f5a894bfd11d535865ad7d00550e282258227d8da02f57403f7cf604007d9",
+  "page_title": "大家樂(黑膠碟)~ 好學為福",
+  "candidate_title": "大家樂(黑膠碟)~ 好學為福",
+  "candidate_singer": "",
+  "query": "好學為福 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (大家樂(黑膠碟)~ 好學為福 ~ 好學為福)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": " 黑膠唱碟 Vinyl & CD "
+}

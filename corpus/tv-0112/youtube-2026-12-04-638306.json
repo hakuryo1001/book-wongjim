@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0112",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=A8vxJlr1pIE",
+  "retrieved_at": "2026-12-04T14:56:26+00:00",
+  "sha256": "54da95e104a2b610c3a68116a4bf942b2ea14652b3b0cc3c3f69ee5d08aff1be",
+  "page_title": "[TV•POP] 同途萬里人•羅文 (TVB Official MV) 1983",
+  "candidate_title": "[TV•POP] 同途萬里人•羅文 (TVB Official MV) 1983",
+  "candidate_singer": "",
+  "query": "同途萬里人 黃霑",
+  "text": "\"TV•POP\"系列為您送上昔日電視台播放過的各類音樂和流行曲。\n《同途萬里人》(1983)\n收錄於華星唱片《絲綢之路巡禮名曲集》專輯\n曲:喜多郎\n詞:黃 霑\n編:趙文海\n監:趙文海\n唱:羅 文",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 ([TV•POP] 同途萬里人•羅文 (TVB Official MV) 1983 ~ 同途萬里人)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "T Lai"
+}

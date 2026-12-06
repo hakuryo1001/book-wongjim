@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0103",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=Hi09tyxgECQ",
+  "retrieved_at": "2026-12-04T15:09:45+00:00",
+  "sha256": "74d93461836bfe7c22435a843c8477543a7251a705aaefde8421e739528983ba",
+  "page_title": "十里平湖霜满天-倩女幽魂2插曲.mp4",
+  "candidate_title": "十里平湖霜满天-倩女幽魂2插曲.mp4",
+  "candidate_singer": "",
+  "query": "十里平湖 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (十里平湖霜满天-倩女幽魂2插曲.mp4 ~ 十里平湖)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Joshua Von"
+}

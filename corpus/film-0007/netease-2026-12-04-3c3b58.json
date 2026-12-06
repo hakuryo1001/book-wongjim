@@ -1,0 +1,23 @@
+{
+  "song_id": "film-0007",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=2056050651",
+  "retrieved_at": "2026-12-04T15:05:46+00:00",
+  "sha256": "7a2e01a511c82ab70a5f4c8ae6a8877494182b5a569fd50c77c776c716d3dee6",
+  "page_title": "To Be A Man (Mega Remix)",
+  "candidate_title": "To Be A Man (Mega Remix)",
+  "candidate_singer": "Dax、The Mediary、Shane、Skywalker DaVinci、Kaveman Brown、Hailey Dayton、Ben Becker、Brutha Rick、Romeo ThaGreatwhite、Phix、Atlus",
+  "query": "To Be a Man 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (To Be A Man ~ To Be a Man)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

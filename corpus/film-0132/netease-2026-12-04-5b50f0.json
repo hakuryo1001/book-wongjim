@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0132",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=1317408317",
+  "retrieved_at": "2026-12-04T15:06:04+00:00",
+  "sha256": "5b50f0fabf830fc12ec0f09c27a96c137602e1bc00dad2c5ca68a74c14a63eaa",
+  "page_title": "Bicycle",
+  "candidate_title": "Bicycle",
+  "candidate_singer": "The Laurie Berkner Band",
+  "query": "愛的Bicycle 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 62.0,
+  "reasons": [
+    "title 95 (Bicycle ~ 愛的Bicycle)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0080",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=35090003",
+  "retrieved_at": "2026-12-04T15:05:56+00:00",
+  "sha256": "89f2afa48e9d5fe4769741fd2acfe98fbd6bab4af9dab52ef2ac56f613cec9a3",
+  "page_title": "道",
+  "candidate_title": "道",
+  "candidate_singer": "黄霑",
+  "query": "道 黃霑",
+  "text": "作词 : 黄霑\n作曲 : 黄霑\n编曲 : 戴乐民\n人 间 道!\n道道道道道道道道道道道道道道道~\n道可道非常道\n天道地道\n人道剑道\n黑道白道黄道赤道左道右道\n有道无道人人说道他非常道\n呸呸呸呸呸!胡说八道!\n生死有道\n盗亦有道\n哈哈哈哈哈~\n食道尿道(哈!)\n阴道阳道(嘿!)\n邪门歪道时来运到旁门左道生财有道\n摆我一道不能人道汪洋大盗横行霸道鬼哭神号豺狼当道(咈!)\n我自求我道\n我~   自求~   我道!\n道可道非常道\n天道地道\n人道剑道\n黑道白道黄道赤道左道右道\n有道无道人人说道他非常道\n呸呸呸呸呸!胡说八道!\n圣是有道\n盗亦有道\n哈哈哈哈哈~\n食道尿道(哈!)\n阴道阳道(嘿!)\n邪门歪道时来运到旁门左道生财有道\n摆我一道不能人道汪洋大盗横行霸道鬼哭神号豺狼当道(咈!)\n我自求我道\n我~   自求~\n我道!",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (道 ~ 道)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

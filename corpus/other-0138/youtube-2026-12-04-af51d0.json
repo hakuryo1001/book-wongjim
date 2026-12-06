@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0138",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=buvSotjr3d8",
+  "retrieved_at": "2026-12-04T15:12:23+00:00",
+  "sha256": "117df3c652ac5f3eaa5c18e1e60ea5d4855661ab7ca9999e8fc0e677de9f85b3",
+  "page_title": "中國夢",
+  "candidate_title": "中國夢",
+  "candidate_singer": "",
+  "query": "中國夢 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (中國夢 ~ 中國夢)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "獅子山下"
+}

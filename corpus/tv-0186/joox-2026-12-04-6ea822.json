@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0186",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/24uLuMx_hJGxPAHbwwDfnQ==",
+  "retrieved_at": "2026-12-04T15:06:16+00:00",
+  "sha256": "6ea822ea836a13a2463d3adf58da474215641ed721c9b316c16fb3b251dbb3cd",
+  "page_title": "清平調 (Live)",
+  "candidate_title": "清平調 (Live)",
+  "candidate_singer": "柳影虹",
+  "query": "清平調 黃霑",
+  "text": null,
+  "status_code": 200,
+  "note": "Single page fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (清平調 ~ 清平調)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

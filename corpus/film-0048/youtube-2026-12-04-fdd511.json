@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0048",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=cqoox0LhqH0",
+  "retrieved_at": "2026-12-04T15:08:57+00:00",
+  "sha256": "fdd5115100d07e9db2560099ba3223c52e72e31a998737c423c4eed49524eb8b",
+  "page_title": "My Lucky Stars '福星高照' 1985",
+  "candidate_title": "My Lucky Stars '福星高照' 1985",
+  "candidate_singer": "",
+  "query": "福星高照 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: Rocco D'Orazio.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (My Lucky Stars '福星高照' 1985 ~ 福星高照)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Rocco D'Orazio"
+}

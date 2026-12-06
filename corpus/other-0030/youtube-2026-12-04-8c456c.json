@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0030",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=mVTK2CC9vfQ",
+  "retrieved_at": "2026-12-04T15:10:56+00:00",
+  "sha256": "8c456cd8d1cff4f3ca9260af0292245709d17581d9abd6d84a7d22849b4efa4d",
+  "page_title": "請你留一個夢 ~ 許冠英  {王鍾剪報及劇照}",
+  "candidate_title": "請你留一個夢 ~ 許冠英  {王鍾剪報及劇照}",
+  "candidate_singer": "",
+  "query": "請你留一個夢 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: TAMMY.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (請你留一個夢 ~ 許冠英 {王鍾剪報及劇照} ~ 請你留一個夢)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "TAMMY"
+}

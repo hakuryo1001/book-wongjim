@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0038",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=OVf72_3QgBM",
+  "retrieved_at": "2026-12-04T15:08:35+00:00",
+  "sha256": "31ea85062e4644547911c13acec38ca18e897274826857e953fb79291d6e5ff4",
+  "page_title": "油脂曱甴1979年",
+  "candidate_title": "油脂曱甴1979年",
+  "candidate_singer": "",
+  "query": "油脂曱甴 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: Tony Tai.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (油脂曱甴1979年 ~ 油脂曱甴)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Tony Tai"
+}

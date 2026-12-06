@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0079",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=dALHpdWM1w4",
+  "retrieved_at": "2026-12-04T15:09:13+00:00",
+  "sha256": "8a5878e0a065952d8d9c6c3e3b7a392b2f24a61d25c93a642cdc05bce8990cf7",
+  "page_title": "倩女幽魂插曲：道道道(國語) 黃霑",
+  "candidate_title": "倩女幽魂插曲：道道道(國語) 黃霑",
+  "candidate_singer": "",
+  "query": "倩女幽魂 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (倩女幽魂插曲：道道道(國語) 黃霑 ~ 倩女幽魂)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "翔一の文化交流"
+}

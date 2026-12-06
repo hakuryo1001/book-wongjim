@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0183",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=Fek2jGkMx6o",
+  "retrieved_at": "2026-12-04T15:07:43+00:00",
+  "sha256": "96277d897bcb4b91ad155dc80c10132b9665626b22df3ff32f9334c225838772",
+  "page_title": "男兒再不負深情",
+  "candidate_title": "男兒再不負深情",
+  "candidate_singer": "",
+  "query": "男兒再不負深情 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: ilu6918.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (男兒再不負深情 ~ 男兒再不負深情)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "ilu6918"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0124",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=111330",
+  "retrieved_at": "2026-12-04T15:05:41+00:00",
+  "sha256": "c0910eb4ae56bde28ce4f9e13a52043ca01925495bf7ceec1fa5db772515a6c9",
+  "page_title": "香港香港",
+  "candidate_title": "香港香港",
+  "candidate_singer": "卢冠廷",
+  "query": "香港香港 黃霑",
+  "text": "编曲 : 戴乐民\n作词：黄沾\n作曲：卢冠廷\n编曲：罗迪\n有数百万梦和憧憬\n有你我的衷心期望\n这个美丽动人地方\n是我家的香港香港\n浅水湾夕照裡\n铜锣湾夜市裡\n洋溢我欢笑快乐清歌响朗\n香港仔共赤柱\n尖沙咀旺角里\n留下美妙事太多趟\n且掌握今朝时光\n让这小岛生色生香\n须知这动人地方\n是我长于斯的家乡\n愿用尽我爱\n愿用尽美意\n来为这家去争取好景况\n愿用汗建设\n愿用力奋斗\n明日快乐共你手创\n快快趁着潮流澎湃\n让这海港涌出芬芳\n须知这动人地方\n是我永久关心的故乡\n永远我愿吾家在香港",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (香港香港 ~ 香港香港)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

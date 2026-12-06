@@ -1,22 +1,22 @@
 {
   "song_id": "tv-0170",
   "source": "joox",
-  "kind": "locator",
+  "kind": "text",
   "url": "https://www.joox.com/hk/single/4vH799ZluiEkrQyU_jhPGQ==",
-  "retrieved_at": "2026-12-04T09:35:33+00:00",
-  "sha256": "9c175b1ad7b053d03b3d256cc4efe4f18f4c06af1b6888e2af555c1e660e1afc",
+  "retrieved_at": "2026-12-04T15:06:13+00:00",
+  "sha256": "2c740a183e539b536e1d7be692ded29a9bcb04f971384c9a25aa579bfd7d97d6",
   "page_title": "問江山（獨白版） (完整版)",
   "candidate_title": "問江山（獨白版） (完整版)",
   "candidate_singer": "莫加文",
   "query": "問江山 黃霑",
-  "text": null,
-  "status_code": null,
-  "note": "JOOX search hit. Lyric text was not stored.",
+  "text": "問江山（獨白版） (完整版) 歌詞\n問江山（獨白版）\n詞/曲/唱：莫加文\n編曲/製作：莫加文\n錄音/混縮：莫加文\n獨白：\n（人生苦短且匆忙\n來時歡喜去時悲\n人一出生都是往\n歸西那一天走去\n就看各自在人世\n間留下哪些痕跡）\n主歌1：\n時光一逝不回頭\n我與滄海化桑田\n朝陽落幕霞光美\n江山淺深風雨知\n主歌2：\n唯有人和物易衰\n獨有不見江山老\n江山是主人是客\n人走江山依然在\n副歌1：\n我問江山何時老\n江山問我何時閒\n江山不老我不閒\n閒時已與山共眠\n副歌2：\n我笑江山顏不變\n江山笑我已暮年\n人生苦短几十載\n匆匆忙忙過一生\n主歌2：\n唯有人和物易衰\n獨有不見江山老\n江山是主人是客\n人走江山依然在\n副歌1：\n我問江山何時老\n江山問我何時閒\n江山不老我不閒\n閒時已與山共眠\n副歌2：\n我笑江山顏不變\n江山笑我已暮年\n人生苦短几十載\n匆匆忙忙過一生\n副歌1：\n我問江山何時老\n江山問我何時閒\n江山不老我不閒\n閒時已與山共眠\n副歌2：\n我笑江山顏不變\n江山笑我已暮年\n人生苦短几十載\n匆匆忙忙過一生\n（感謝您的傾聽）",
+  "status_code": 200,
+  "note": "Lyric text stored.",
   "error": "",
   "score": 78.0,
   "reasons": [
     "title 100 (問江山 ~ 問江山)"
   ],
-  "description_looks_like_lyrics": null,
+  "description_looks_like_lyrics": true,
   "channel": ""
 }

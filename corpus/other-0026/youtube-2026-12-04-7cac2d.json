@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0026",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=bLaIXO_JuQY",
+  "retrieved_at": "2026-12-04T15:10:54+00:00",
+  "sha256": "a9d5dcf6010d5f6d2891d329fcee860a54dc4eb5279b3f0c2e951ea5ca620a34",
+  "page_title": "許冠英 請你留一個夢 结他,吉他講解 w Tabs 附六线谱",
+  "candidate_title": "許冠英 請你留一個夢 结他,吉他講解 w Tabs 附六线谱",
+  "candidate_singer": "",
+  "query": "請你留一個夢 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (許冠英 請你留一個夢 结他,吉他講解 w Tabs 附六线谱 ~ 請你留一個夢)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "K F James Lau"
+}

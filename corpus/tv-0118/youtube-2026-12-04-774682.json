@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0118",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=6_JrBTI6SBo",
+  "retrieved_at": "2026-12-04T15:07:04+00:00",
+  "sha256": "3cabffe5890d8b196a157e9ed2a767a6ba98c9dd23e32dc05fefd6cc10253fb2",
+  "page_title": "聶遠 -【傳說】雪山飛狐片尾曲",
+  "candidate_title": "聶遠 -【傳說】雪山飛狐片尾曲",
+  "candidate_singer": "",
+  "query": "雪山飛狐 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (聶遠 -【傳說】雪山飛狐片尾曲 ~ 雪山飛狐)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "小舟 潮"
+}

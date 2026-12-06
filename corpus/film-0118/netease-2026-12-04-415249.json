@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0118",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=1400070898",
+  "retrieved_at": "2026-12-04T15:06:01+00:00",
+  "sha256": "415249536bc3f69611efae8f1394daeff3c8e10321ca9ff3fdfd381a10b3de21",
+  "page_title": "男人的心",
+  "candidate_title": "男人的心",
+  "candidate_singer": "英明",
+  "query": "男人的心 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (男人的心 ~ 男人的心)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0142",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=uPgjZCWbCa0",
+  "retrieved_at": "2026-12-04T15:12:20+00:00",
+  "sha256": "9b9213156cb0e889df37536042ee80dc962fd3cd69b260c317b2f3a4c031537f",
+  "page_title": "呂方 - 普通人 [華] (Sing-along)",
+  "candidate_title": "呂方 - 普通人 [華] (Sing-along)",
+  "candidate_singer": "",
+  "query": "普通人 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (呂方 - 普通人 [華] (Sing-along) ~ 普通人)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Sing Along"
+}

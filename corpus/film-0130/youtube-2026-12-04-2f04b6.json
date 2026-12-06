@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0130",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=NrNNR6zpb0o",
+  "retrieved_at": "2026-12-04T15:09:56+00:00",
+  "sha256": "2f04b6aa682f69d155182914350cd5867d29c962bf12c6b6511b0418994c32ea",
+  "page_title": "天地醉 林靑霞",
+  "candidate_title": "天地醉 林靑霞",
+  "candidate_singer": "",
+  "query": "天地醉 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: virtuosa77.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (天地醉 林靑霞 ~ 天地醉)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "virtuosa77"
+}

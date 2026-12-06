@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0082",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=2067168840",
+  "retrieved_at": "2026-12-04T15:05:55+00:00",
+  "sha256": "0a96f9d27a12814737ba3c50976abe9d8fdb07b10ec376f1542f25e326a107a9",
+  "page_title": "朝花",
+  "candidate_title": "朝花",
+  "candidate_singer": "蛙池",
+  "query": "朝花 黃霑",
+  "text": "词 / 曲：金依依\n编曲：蛙池\n桃子树上结了果 表哥仰头吐唾沫\n我和树枝颤抖着 掉进了那条河\n雨水你啊你再大些落 天晴后就杀泥鳅\n妈妈寄回小汽车 是哪个抢走了？\n那个男人坐的中巴车 我迈步追不上了\n红眼睛的大灰鹅 伸长脖子等着我\n口袋里破了洞 糖果们都不见了\n梦里赤膊去上课 那么多人看着我\n请你多些想起我 多些抚摸可以么？\n冬天回家的时候 请你重新认识我\n我又学会一支歌 不唱给你可以么？\n泪被黑风吸干了 我变得更勇敢了\n演唱：金依依\n吉他：迪生、阿豪\n贝司：三丰\n鼓 / 打击乐：浩仔\n和声：迪生、阿豪、三丰",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (朝花 ~ 朝花)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

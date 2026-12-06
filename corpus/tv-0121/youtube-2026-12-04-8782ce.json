@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0121",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=XioXUmuqrXM",
+  "retrieved_at": "2026-12-04T15:06:47+00:00",
+  "sha256": "ac09591456f10be3fbe267311c948f119fe48be325179501f6f2d378bb3a01eb",
+  "page_title": "《六指琴魔》之《天龙八音》古琴演奏。黄霑老师的作品，既有豪情万丈也有柔情似水，唯不变的是洒脱。#古琴 #传统文化 #武侠 #六指琴魔",
+  "candidate_title": "《六指琴魔》之《天龙八音》古琴演奏。黄霑老师的作品，既有豪情万丈也有柔情似水，唯不变的是洒脱。#古琴 #传统文化 #武侠 #六指琴魔",
+  "candidate_singer": "",
+  "query": "柔情似水 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (《六指琴魔》之《天龙八音》古琴演奏。黄霑老师的作品，既有豪情万丈也有柔情似水，唯不变的是洒脱。#古琴 #传统文化 #武侠 #六指琴魔 ~ 柔情似水)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "之云 古琴"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0018",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=-dkkv3hyk8g",
+  "retrieved_at": "2026-12-04T15:10:40+00:00",
+  "sha256": "14f991ca1e41d0e08610920ceee0188050e9d5904ec2fa2e1986e61fe876e1f9",
+  "page_title": "李健莨 胡慧萍 - 特別有型 [Original Music Audio]",
+  "candidate_title": "李健莨 胡慧萍 - 特別有型 [Original Music Audio]",
+  "candidate_singer": "",
+  "query": "特別有型 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: Hong Yong Music 豐榮音樂.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (李健莨 胡慧萍 - 特別有型 [Original Music Audio] ~ 特別有型)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Hong Yong Music 豐榮音樂"
+}

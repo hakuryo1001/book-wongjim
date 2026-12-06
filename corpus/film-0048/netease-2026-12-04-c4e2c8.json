@@ -1,0 +1,23 @@
+{
+  "song_id": "film-0048",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=1884459033",
+  "retrieved_at": "2026-12-04T15:05:52+00:00",
+  "sha256": "7720dafb154604923fd038ced78a0927972abc3c7a6fa2a7abc9044549605e6e",
+  "page_title": "福星高照",
+  "candidate_title": "福星高照",
+  "candidate_singer": "M-Girls",
+  "query": "福星高照 黃霑",
+  "text": "作词 : 邓智彰\n作曲 : 陈国汶\n新年新年又来到 福星福星来高照\n都说好\n忽听门外响鞭炮哪 想是新年已来到\n要不是财神爷上了门哪 就是福星来高照\n财神上门 财神上门 福星高照 福星高照\n财神上门 财神上门 福星高照 福星高照\n乐在心中 喜上眉稍\n从此走上康庄大道\n新年新年又来到 福星福星来高照\n都说好\n忽听门外响鞭炮哪 想是新年已来到\n要不是财神爷上了门哪 就是福星来高照\n财神上门 财神上门 福星高照 福星高照\n财神上门 财神上门 福星高照 福星高照\n乐在心中 喜上眉稍\n从此走上康庄大道\n新年新年又来到 福星福星来高照\n都说好\n忽听门外响鞭炮哪 想是新年已来到\n要不是财神爷上了门哪 就是福星来高照\n财神上门 财神上门 福星高照 福星高照\n财神上门 财神上门 福星高照 福星高照\n乐在心中 喜上眉稍\n从此走上康庄大道\n新年新年又来到 福星福星来高照\n都说好",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (福星高照 ~ 福星高照)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

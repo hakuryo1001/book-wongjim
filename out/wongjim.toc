@@ -1,4 +1,0 @@
-\contentsline {chapter}{\numberline {1}電視相關}{2}{}%
-\contentsline {chapter}{\numberline {2}電影相關}{87}{}%
-\contentsline {chapter}{\numberline {3}其他}{126}{}%
-\contentsline {chapter}{\numberline {4}參與的配樂}{173}{}%

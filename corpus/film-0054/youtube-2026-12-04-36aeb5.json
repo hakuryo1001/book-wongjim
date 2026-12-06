@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0054",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=3qeyxR6KCAw",
+  "retrieved_at": "2026-12-04T15:08:53+00:00",
+  "sha256": "948722a930eeaeee7310ded47cb51e8990ffb66bd62887504723aead076f3ec8",
+  "page_title": "沒看過這麼厲害的魔術師！！！（百看不厭）",
+  "candidate_title": "沒看過這麼厲害的魔術師！！！（百看不厭）",
+  "candidate_singer": "",
+  "query": "魔術師 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (沒看過這麼厲害的魔術師！！！（百看不厭） ~ 魔術師)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "SHIHHAO LIN"
+}

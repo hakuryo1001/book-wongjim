@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0030",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=2SP-P0B3THs",
+  "retrieved_at": "2026-12-04T15:10:56+00:00",
+  "sha256": "3f843f6259604cce4933611034de21ecc193934ec73312ab8db266350f428995",
+  "page_title": "許冠英 Ricky Hui 請你留一個夢 - 结他/吉他弹唱",
+  "candidate_title": "許冠英 Ricky Hui 請你留一個夢 - 结他/吉他弹唱",
+  "candidate_singer": "",
+  "query": "請你留一個夢 黃霑",
+  "text": "許冠英 Ricky Hui 請你留一個夢 [结他/吉他弹唱]\nPlease Leave a Dream - Ricky Hui / Lyrics J Wong / 詞 : 黃霑\nComposed by Sam Hui / 曲 : 許冠傑\nSource: http://www.youtube.com/watch?v=uq9v7xoT2FE\nYoutube User: samweasleylco\n求你為我編一個美夢          求你讓我擁你在心中\n明知會假總算是不虛空      總好過從今再無夢\n求你為我織一個美夢         能夠令我歡笑在心中\n違心也好總勝不關心         總好過回憶也苦痛\n當初是我不會尋夢                  因此記憶充滿恨痛\n今天就請你給我留個幻夢       好使我終此生永有甜夢\n求你為我編織個美夢          明知會假總好過虛空\n違心也好總勝不關心          因此請你留一個美夢\n當初是我不會尋夢                 因此記憶充滿恨痛\n今天就請你給我留個幻夢      好使我終此生永有甜夢\n求你為我編織個美夢          明知會假總好過虛空\n違心也好總勝不關心          因此請你留一個美夢",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (許冠英 Ricky Hui 請你留一個夢 - 结他/吉他弹唱 ~ 請你留一個夢)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "K F James Lau"
+}

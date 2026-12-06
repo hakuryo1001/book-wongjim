@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0023",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=QzK60JxdgcY",
+  "retrieved_at": "2026-12-04T15:10:50+00:00",
+  "sha256": "821cfe779a3b109332f50045ac07238f83ca61b2bce215b5d7e9ad9fe8f6f3ef",
+  "page_title": "許冠英  懷念著你 邵氏美麗的明星",
+  "candidate_title": "許冠英  懷念著你 邵氏美麗的明星",
+  "candidate_singer": "",
+  "query": "懷念著你 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (許冠英 懷念著你 邵氏美麗的明星 ~ 懷念著你)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Sun Hok Hui"
+}

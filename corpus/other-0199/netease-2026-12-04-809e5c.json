@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0199",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=1975315466",
+  "retrieved_at": "2026-12-04T15:06:31+00:00",
+  "sha256": "809e5c610d3f1b01f3908348a0d4f836dea958d2c2a3ed7c6063dacd0afa2651",
+  "page_title": "相逢一笑",
+  "candidate_title": "相逢一笑",
+  "candidate_singer": "韩雷",
+  "query": "相逢一笑 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (相逢一笑 ~ 相逢一笑)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

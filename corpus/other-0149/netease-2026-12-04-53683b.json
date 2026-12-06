@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0149",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=4871701",
+  "retrieved_at": "2026-12-04T15:06:27+00:00",
+  "sha256": "0d6fc209f30f621db80b539a526235328a1893d3da2bb9cdf3ded01bd04b5dce",
+  "page_title": "珍重",
+  "candidate_title": "珍重",
+  "candidate_singer": "谭咏麟",
+  "query": "珍重 黃霑",
+  "text": "作词 : 黄霑\n作曲 : 三木\n迷入痴痴深洞\n迷在心的冰冻\n迷途是我背起幽幽梦\n留下是告别唇印\n浓洌却不可再亲\n望风再讲一声 珍重\n别了今宵\n情人明夜不再吻\n然后你像幻象伴我心中\n没法解释\n为何唇上一次次\n随着我 每次每次心跳动 珍重\n人迷入痴痴幽梦\n唇随着每字而痛\n每一声轻轻说出 珍重",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (珍重 ~ 珍重)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

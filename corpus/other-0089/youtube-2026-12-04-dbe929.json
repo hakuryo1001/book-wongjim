@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0089",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=2-T33yngJ5Y",
+  "retrieved_at": "2026-12-04T15:11:49+00:00",
+  "sha256": "84b17eb1bd474ac4da1e21169481d84ef9c9f325df71d9dd033a974322dd82f5",
+  "page_title": "仍然記得嗰一次 - 杜麗莎 1981",
+  "candidate_title": "仍然記得嗰一次 - 杜麗莎 1981",
+  "candidate_singer": "",
+  "query": "仍然記得嗰一次 黃霑",
+  "text": "曲 : 林子祥\n詞 : 黃霑\n編曲 : Chris Babida\n仍然記得嗰一次，風裡相依，仍然係一想起，人就響往神馳，冇見你經已成年，不再心痴，緣何在我心中，仍舊記得那一次?\n一早都知難失你，一生相思，但係舊事重會日日記起，你句句嘅說話，你種種眞心意，彷彿不失當初意(愛)義。\n仍然記得嗰一次，寫過一首詩，詩篇上每個字，洋溢了我情誼，冇見你經已成年，不再心痴，緣何在我心中，仍舊記那詩意?",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (仍然記得嗰一次 ~ 仍然記得嗰一次)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "ELISA CHUNG"
+}

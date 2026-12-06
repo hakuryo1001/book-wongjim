@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0047",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=_6d_V2oOFNI",
+  "retrieved_at": "2026-12-04T15:08:43+00:00",
+  "sha256": "dfabc8f15ac52460159e639c891ac989692867c513dd581b9fba0d0e6d9654ad",
+  "page_title": "彭健新《七彩老夫子》1981",
+  "candidate_title": "彭健新《七彩老夫子》1981",
+  "candidate_singer": "",
+  "query": "七彩老夫子 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: Bdc.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (彭健新《七彩老夫子》1981 ~ 七彩老夫子)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Bdc"
+}

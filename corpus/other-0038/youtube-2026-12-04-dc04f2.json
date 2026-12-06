@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0038",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=hKECr7WscXk",
+  "retrieved_at": "2026-12-04T15:11:01+00:00",
+  "sha256": "567a162559f31f5050366f4cdcdbe4dea689310f90a2c9bc8e7182d5887f7eee",
+  "page_title": "愛你一生",
+  "candidate_title": "愛你一生",
+  "candidate_singer": "",
+  "query": "愛你一生 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (愛你一生 ~ 愛你一生)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Ricky Hui - Topic"
+}

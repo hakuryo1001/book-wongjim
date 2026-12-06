@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0126",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=6myayLqV_pU",
+  "retrieved_at": "2026-12-04T15:06:59+00:00",
+  "sha256": "472528e10d85822922dcf183aa7ff22256e04f2b1ea0be08b1088a91af951edc",
+  "page_title": "甄妮: Don't Look Back in the Wind (風裡不回顧)  - The Return of Luk Siu Fung 1986 (陸小鳳之鳳舞九天)",
+  "candidate_title": "甄妮: Don't Look Back in the Wind (風裡不回顧)  - The Return of Luk Siu Fung 1986 (陸小鳳之鳳舞九天)",
+  "candidate_singer": "",
+  "query": "風裡不回顧 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: TVB English Song Translations.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (甄妮: Don't Look Back in the Wind (風裡不回顧) - The Return of Luk Siu Fung 1986 (陸小鳳之鳳舞九天) ~ 風裡不回顧)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "TVB English Song Translations"
+}

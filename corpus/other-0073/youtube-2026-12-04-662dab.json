@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0073",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=BQZfea9ueo4",
+  "retrieved_at": "2026-12-04T15:11:29+00:00",
+  "sha256": "662dab329b4063551535c0142a8f2ed5835de8a40c340136bae2456eb6c10426",
+  "page_title": "美夢 - 沈紅『總會不能相聚 你我卻還』【動態歌詞Lyrics】",
+  "candidate_title": "美夢 - 沈紅『總會不能相聚 你我卻還』【動態歌詞Lyrics】",
+  "candidate_singer": "",
+  "query": "美夢 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: Naomi Music.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (美夢 ~ 美夢)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Naomi Music"
+}

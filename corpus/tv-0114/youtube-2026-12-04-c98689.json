@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0114",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=Nqz8MXZbdoU",
+  "retrieved_at": "2026-12-04T14:57:18+00:00",
+  "sha256": "c9868947aa5d8391acecb6faa23a67c6d735e3f4c2d937d08d9c7ccff4cbcbe5",
+  "page_title": "鮑翠薇(不見我淚流)1984 電視劇-決戰玄武門-插曲～伴奏",
+  "candidate_title": "鮑翠薇(不見我淚流)1984 電視劇-決戰玄武門-插曲～伴奏",
+  "candidate_singer": "",
+  "query": "不見我淚流 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: Tiger Keung 制作樂園.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (鮑翠薇(不見我淚流)1984 電視劇-決戰玄武門-插曲～伴奏 ~ 不見我淚流)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Tiger Keung 制作樂園"
+}

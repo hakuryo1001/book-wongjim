@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0134",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=OXi49qGLg7U",
+  "retrieved_at": "2026-12-04T15:10:05+00:00",
+  "sha256": "6103886843510b74d16bd03f05d27fe586353c2c2d9d067bc1f1b15297788778",
+  "page_title": "15. 流光飛舞 粵語 陳淑華 Flowing Light (Cantonese Version) Sung by Chen Shuhua",
+  "candidate_title": "15. 流光飛舞 粵語 陳淑華 Flowing Light (Cantonese Version) Sung by Chen Shuhua",
+  "candidate_singer": "",
+  "query": "流光飛舞 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (15. 流光飛舞 粵語 陳淑華 Flowing Light (Cantonese Version) Sung by Chen Shuhua ~ 流光飛舞)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "如是觀 Such a View"
+}

@@ -1,22 +1,22 @@
 {
   "song_id": "tv-0046",
   "source": "joox",
-  "kind": "locator",
+  "kind": "text",
   "url": "https://www.joox.com/hk/single/wFEBj8U3fBL28uydjt7A3w==",
-  "retrieved_at": "2026-12-04T09:31:47+00:00",
-  "sha256": "9c9e920c37447462956bff44d3091e4d7671e5c609310163f8c754523f35b734",
+  "retrieved_at": "2026-12-04T15:05:43+00:00",
+  "sha256": "42b7c50061e7943fc7cacf432d0aaf525d6a77de6685937b383022d4fd11a7f7",
   "page_title": "愛你一生不夠多(深情版) (cover: 王志純)",
   "candidate_title": "愛你一生不夠多(深情版) (cover: 王志純)",
   "candidate_singer": "王志纯",
   "query": "愛你一生不夠多 黃霑",
-  "text": null,
-  "status_code": null,
-  "note": "JOOX search hit. Lyric text was not stored.",
+  "text": "愛你一生不夠多(深情版) (cover: 王志純) 歌詞\n演唱: 王志純\n愛你一世一生\n永遠都不分你共我\n到白首兩心印\n兩心相印就變一個\n要你心中加愛鎖\n要你心裡永屬我\n愛情枷痴心結\n兩顆心繫作一個\n石能爛海會枯\n愛堅不可破\n盟約諾言你不要負我\n令痴心受折磨\n愛你一生不夠多\n愛到他生也是你共我\n永聚首千生千世\n心心相印就變一個\n石能爛海會枯\n愛堅不可破\n盟約諾言你不要負我\n令痴心受折磨\n愛你一生不夠多\n愛到他生\n也是你共我永聚首\n千生千世\n心心相印就變一個\n未經許可,不得翻唱或使用",
+  "status_code": 200,
+  "note": "Lyric text stored.",
   "error": "",
   "score": 78.0,
   "reasons": [
     "title 100 (愛你一生不夠多 ~ 愛你一生不夠多)"
   ],
-  "description_looks_like_lyrics": null,
+  "description_looks_like_lyrics": true,
   "channel": ""
 }

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0114",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=z809eGFUmPc",
+  "retrieved_at": "2026-12-04T15:06:36+00:00",
+  "sha256": "7a26d0ec3e61bf810fa965c8f49deffaf46d9711ded4dcde13987fefca6f6c80",
+  "page_title": "不見我淚流    (原唱)   鮑翠薇   cover   by    Sandy      電視劇  :【決戰玄武門】插曲     附歌詞",
+  "candidate_title": "不見我淚流    (原唱)   鮑翠薇   cover   by    Sandy      電視劇  :【決戰玄武門】插曲     附歌詞",
+  "candidate_singer": "",
+  "query": "不見我淚流 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: SandyChoi珊珊音樂之旅.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (不見我淚流 ~ 不見我淚流)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "SandyChoi珊珊音樂之旅"
+}

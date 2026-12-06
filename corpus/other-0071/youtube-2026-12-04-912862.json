@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0071",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=QAJGb3gBaB0",
+  "retrieved_at": "2026-12-04T15:11:35+00:00",
+  "sha256": "5679a5098d61546729e90dea153f37210c7ad034d161f12b2d6d3d8abca461d3",
+  "page_title": "星夜星塵",
+  "candidate_title": "星夜星塵",
+  "candidate_singer": "",
+  "query": "星塵 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (星夜星塵 ~ 星塵)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "whitefreesia"
+}

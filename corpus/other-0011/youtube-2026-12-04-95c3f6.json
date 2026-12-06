@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0011",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=V47qQWhBHKs",
+  "retrieved_at": "2026-12-04T15:10:41+00:00",
+  "sha256": "0c637c049018f5dbf88ec26e717d861deb11cb84d70eb04244bb35918ed7ae3f",
+  "page_title": "愛你變成害你",
+  "candidate_title": "愛你變成害你",
+  "candidate_singer": "",
+  "query": "愛你變成害你 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (愛你變成害你 ~ 愛你變成害你)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "張偉文 - Topic"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0081",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=tk7MZlMkSrA",
+  "retrieved_at": "2026-12-04T15:09:15+00:00",
+  "sha256": "bb8b51d1f164da936c1c7b9265d05fb4e63b6e7a4c49649b7581f77ea398a91d",
+  "page_title": "Sally Yip 葉蒨文 黎明不要來",
+  "candidate_title": "Sally Yip 葉蒨文 黎明不要來",
+  "candidate_singer": "",
+  "query": "黎明不要來 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (Sally Yip 葉蒨文 黎明不要來 ~ 黎明不要來)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Hen Kee"
+}

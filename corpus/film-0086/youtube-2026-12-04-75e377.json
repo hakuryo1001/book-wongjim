@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0086",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=ITrTFK773Ww",
+  "retrieved_at": "2026-12-04T15:09:11+00:00",
+  "sha256": "3d7d00d00a4c2ee911d3637efe9df619f59f11c10c535b52221bc236cc3bf558",
+  "page_title": "劉美君　生活是怎樣的歌（1988）",
+  "candidate_title": "劉美君　生活是怎樣的歌（1988）",
+  "candidate_singer": "",
+  "query": "生活是怎樣的歌 黃霑",
+  "text": "大碟：Hit Mix (1988)\n作曲：黃霑\n作詞：黃霑\n編曲：戴樂民\n生活　是怎麼樣的歌\n有幾多聲笑　有幾次淚輕墮\n生活　是命裡風塵的歌\n種種的不由我　笑中有淚　奈何\n日與夜　匆匆過　火中舞\n海中飄　風雨中臥\n生活　伴著青春流過\n你我不需回顧　世間事奈何\n生活　是怎麼樣的歌\n有幾多聲笑　有幾次淚奈何\n日與夜　匆匆過　火中舞\n海中飄　風雨中臥\n生活　伴著青春流過\n你我不需回顧　世間事奈何\n世間事奈何　啊",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (劉美君 生活是怎樣的歌（1988） ~ 生活是怎樣的歌)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Victor Wong"
+}

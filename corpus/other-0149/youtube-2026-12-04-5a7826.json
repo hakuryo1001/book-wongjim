@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0149",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=fcXqzTr3BTk",
+  "retrieved_at": "2026-12-04T15:12:28+00:00",
+  "sha256": "5a78265f14a8ac8982aabc14406e270ee29a31e9bb940c74af8ed7a3730304cf",
+  "page_title": "梅艷芳 陳百强 今宵多珍重",
+  "candidate_title": "梅艷芳 陳百强 今宵多珍重",
+  "candidate_singer": "",
+  "query": "珍重 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: Kc Leung.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (梅艷芳 陳百强 今宵多珍重 ~ 珍重)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Kc Leung"
+}

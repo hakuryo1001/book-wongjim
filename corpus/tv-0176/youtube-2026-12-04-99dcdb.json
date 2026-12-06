@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0176",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=ctA9uwA7pNY",
+  "retrieved_at": "2026-12-04T15:07:38+00:00",
+  "sha256": "ce53172db7f66bdcdf94a0ec55e74046e28cbc82b0a26dc314ca935bdfd0f8ea",
+  "page_title": "鹿鼎記1998  片尾曲:頭頂一片天",
+  "candidate_title": "鹿鼎記1998  片尾曲:頭頂一片天",
+  "candidate_singer": "",
+  "query": "頭頂一片天 黃霑",
+  "text": "簡介:\n《頭頂一片天》是98版鹿鼎記的片尾曲，馬偉主唱。\n**********\n歌詞:\n頭頂一片天\n無限快意到目前\n微笑看看今朝天也從人願\n年輕的野心\n嘗試戰勝自然\n隨意試試身手\n接受挑戰\n但躍上了頂峰　心境已漸變\n從前無愁是我\n不似今年\n獨惜今天　難覓你再對面前\n贏盡了世界一切\n你卻不見\n但躍上了頂峰\n心境已漸變\n從前無愁是我\n不似今年\n獨惜今天　難覓你再對面前\n贏盡了世界一切\n你卻不見\n誰為我再獻真心不斷",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (鹿鼎記1998 片尾曲:頭頂一片天 ~ 頭頂一片天)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "小寶"
+}

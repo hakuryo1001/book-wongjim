@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0016",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=apDBQ2hguwE",
+  "retrieved_at": "2026-12-04T15:07:58+00:00",
+  "sha256": "a3a2276ac279a92fedd612e202ff1276018a5a1fa5add61fb26bfe5dea7e8586",
+  "page_title": "大家樂(黑膠碟)~ But I Love You",
+  "candidate_title": "大家樂(黑膠碟)~ But I Love You",
+  "candidate_singer": "",
+  "query": "But I love you 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (大家樂(黑膠碟)~ But I Love You ~ But I love you)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": " 黑膠唱碟 Vinyl & CD "
+}

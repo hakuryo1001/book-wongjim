@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0001",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=bxDux8UOZ34",
+  "retrieved_at": "2026-12-04T15:10:27+00:00",
+  "sha256": "d2e4f2af6ce9bb50852d8cd903d01d842c5827862e83240f12bcc874c6a9f1ad",
+  "page_title": "鐵血丹心（葉振棠張靜茵2018葉振棠友誼萬歲演唱會上表演）",
+  "candidate_title": "鐵血丹心（葉振棠張靜茵2018葉振棠友誼萬歲演唱會上表演）",
+  "candidate_singer": "",
+  "query": "友誼萬歲 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (鐵血丹心（葉振棠張靜茵2018葉振棠友誼萬歲演唱會上表演） ~ 友誼萬歲)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "wai seng lei"
+}

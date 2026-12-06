@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0138",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=VRlGcyeAFTg",
+  "retrieved_at": "2026-12-04T15:12:23+00:00",
+  "sha256": "3f9cbc2ff07cca17c7c83fd08db792de7a46e218728968f702c39479e30759c2",
+  "page_title": "中國夢_羅文金曲",
+  "candidate_title": "中國夢_羅文金曲",
+  "candidate_singer": "",
+  "query": "中國夢 黃霑",
+  "text": "羅文傳承記念金曲\n棠棠和你唱\n原唱：羅文\n作曲：趙文海\n填詞：黃霑\n我的夢和你的夢　每一個夢源自黃河\n五千年無數的渴望 在河中滔滔過\n那一個夢澎湃歡樂　那一個夢傾湧苦楚\n有幾回唐漢風範　讓同胞不受折磨\n那天我中國展步 何時睡獅吼響驚世歌\n沖天開覓向前路　巨龍揮出自我\n要中國人人見歡樂\n笑聲笑面長伴黃河\n五千年無數中國夢 內容始終一個\n要中國人人每一個做　自由樂暢幸福我",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (中國夢_羅文金曲 ~ 中國夢)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "棠歌寄意"
+}

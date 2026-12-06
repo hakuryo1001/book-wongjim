@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0097",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=5ig9DDLfn18",
+  "retrieved_at": "2026-12-04T15:09:25+00:00",
+  "sha256": "a949a7352a3998006e76c5209ec8257d72436eeeee4dd21c23e3f94ad02b8ae1",
+  "page_title": "人生隨緣前進，隨遇而安，隨心所欲，隨興自在就好，如若無緣擦肩而過，如若有緣必定相遇。",
+  "candidate_title": "人生隨緣前進，隨遇而安，隨心所欲，隨興自在就好，如若無緣擦肩而過，如若有緣必定相遇。",
+  "candidate_singer": "",
+  "query": "隨緣 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (人生隨緣前進，隨遇而安，隨心所欲，隨興自在就好，如若無緣擦肩而過，如若有緣必定相遇。 ~ 隨緣)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "觀察者"
+}

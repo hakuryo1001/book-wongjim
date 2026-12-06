@@ -1,0 +1,23 @@
+{
+  "song_id": "other-0142",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=2135643419",
+  "retrieved_at": "2026-12-04T15:06:25+00:00",
+  "sha256": "d622eb0234945dadbde2016ebdd34c9c0323cb6e0aab30c8d755643575dd4762",
+  "page_title": "普通人（长十郎半糖）",
+  "candidate_title": "普通人（长十郎半糖）",
+  "candidate_singer": "青春",
+  "query": "普通人 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (普通人 ~ 普通人)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

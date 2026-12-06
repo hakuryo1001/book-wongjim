@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0018",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=PD9yM4T1GV0",
+  "retrieved_at": "2026-12-04T15:10:40+00:00",
+  "sha256": "9b90f33a0a4c86a1a21b6eeda78a745c6cd8082ed807ad11d06f88cb639e041b",
+  "page_title": "李健茛 - 特別有型 [Original Music Video]",
+  "candidate_title": "李健茛 - 特別有型 [Original Music Video]",
+  "candidate_singer": "",
+  "query": "特別有型 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: 名將經典 Ming Jiang Classics.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (李健茛 - 特別有型 [Original Music Video] ~ 特別有型)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "名將經典 Ming Jiang Classics"
+}

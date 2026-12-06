@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0106",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=XNX2IupK2PQ",
+  "retrieved_at": "2026-12-04T15:09:44+00:00",
+  "sha256": "f5c3181a211c85b3f9046382cf4c05b1b2e313cf1ffc16588f73d00d23489de5",
+  "page_title": "關正傑【英雄出少年 1981】(歌詞MV)(1080p)(作曲：顧嘉煇)(填詞：鄧偉雄)電視劇《英雄出少年》主題曲(Michael Kwan)",
+  "candidate_title": "關正傑【英雄出少年 1981】(歌詞MV)(1080p)(作曲：顧嘉煇)(填詞：鄧偉雄)電視劇《英雄出少年》主題曲(Michael Kwan)",
+  "candidate_singer": "",
+  "query": "英雄出少年 黃霑",
+  "text": "演唱：關正傑(Michael Kwan)\n作曲：顧嘉煇\n填詞：鄧偉雄\n編曲：顧嘉煇\n電視劇《英雄出少年》主題曲\n無負今朝少年時 去管多少不平事\n是與非盡在我心 冒死生  存情義\n悲我願放下 苦我願去嘗 悲歡我自知\n山我願去移 火我願闖過 心內志難移\n無論幾多次成敗 要創一番英雄事\n歷百險大步去闖 擲死生  留名字",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (關正傑【英雄出少年 1981】(歌詞MV)(1080p)(作曲：顧嘉煇)(填詞：鄧偉雄)電視劇《英雄出少年》主題曲(Michael Kwan) ~ 英雄出少年)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "沿途有你 2"
+}

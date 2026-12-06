@@ -1,7 +1,8 @@
-"""JOOX search. Song pages are located. Lyric text is not stored."""
+"""JOOX search. The single page is opened and its lyric is stored when it is this song."""
 
 from __future__ import annotations
 
+import threading
 from urllib.parse import quote, urljoin
 
 from bs4 import BeautifulSoup
@@ -9,13 +10,14 @@ from bs4 import BeautifulSoup
 from common import sha256_text, utc_now
 from sources.base import Adapter, Candidate, FetchResult
 from sources.httputil import read_search_cache, write_search_cache
+from sources.page_text import html_lyric
 
 SEARCH = "https://www.joox.com/hk/search/{query}"
 
 
 class JooxAdapter(Adapter):
     name = "joox"
-    stores_text = False
+    stores_text = True
 
     def __init__(self, gate, refresh: bool = False):
         self.gate = gate
@@ -23,6 +25,7 @@ class JooxAdapter(Adapter):
         self.errors: list[str] = []
         self._fails = 0
         self.stopped = False
+        self._lock = threading.Lock()
 
     def search(self, song: dict) -> list[Candidate]:
         if self.stopped:
@@ -56,11 +59,16 @@ class JooxAdapter(Adapter):
         return found
 
     def _fail(self, message: str) -> None:
-        self.errors.append(message)
-        self._fails += 1
-        if self._fails >= 3 and not self.stopped:
-            self.stopped = True
-            self.errors.append("stopped: three JOOX lookups in a row failed")
+        with self._lock:
+            self.errors.append(message)
+            self._fails += 1
+            if self._fails >= 3 and not self.stopped:
+                self.stopped = True
+                self.errors.append("stopped: three JOOX lookups in a row failed")
+
+    def _ok(self) -> None:
+        with self._lock:
+            self._fails = 0
 
     def _search_query(self, query: str) -> list[dict] | None:
         response, error = self.gate.get(SEARCH.format(query=quote(query)))
@@ -70,7 +78,7 @@ class JooxAdapter(Adapter):
         if response.status_code >= 400:
             self._fail(f"{query}: HTTP {response.status_code}")
             return None
-        self._fails = 0
+        self._ok()
         soup = BeautifulSoup(response.text, "html.parser")
         rows = []
         seen: set[str] = set()
@@ -92,12 +100,24 @@ class JooxAdapter(Adapter):
         return rows
 
     def fetch(self, candidate: Candidate) -> FetchResult:
+        response, error = self.gate.get(candidate.url)
+        if response is None:
+            return FetchResult(url=candidate.url, retrieved_at=utc_now(), error=error or "")
+        if response.status_code >= 400:
+            return FetchResult(
+                url=response.url,
+                retrieved_at=utc_now(),
+                status_code=response.status_code,
+                error=f"HTTP {response.status_code}",
+            )
+        text = html_lyric(response.text)
         return FetchResult(
-            url=candidate.url,
+            url=response.url,
             retrieved_at=utc_now(),
-            sha256=candidate.fingerprint or sha256_text(candidate.url),
+            sha256=sha256_text(text or candidate.url),
             page_title=candidate.title,
-            text=None,
-            stores_text=False,
-            note="JOOX search hit. Lyric text was not stored.",
+            text=text or None,
+            stores_text=bool(text),
+            status_code=response.status_code,
+            note="Single page fetched.",
         )

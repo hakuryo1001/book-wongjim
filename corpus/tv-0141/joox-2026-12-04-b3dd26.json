@@ -1,22 +1,22 @@
 {
   "song_id": "tv-0141",
   "source": "joox",
-  "kind": "locator",
+  "kind": "text",
   "url": "https://www.joox.com/hk/single/iELFgegacWRUye8WRcdh0w==",
-  "retrieved_at": "2026-12-04T09:34:36+00:00",
-  "sha256": "b3dd26e62c423414589bf8f27613549773404658403254b084bed07ac2cef911",
+  "retrieved_at": "2026-12-04T15:06:04+00:00",
+  "sha256": "edcd3d7e51acfa0df6e5317b858023e3593cd5ee8ea72a7e4e54027d73f94600",
   "page_title": "倆倆相忘(浪滔滔人渺渺)",
   "candidate_title": "倆倆相忘(浪滔滔人渺渺)",
   "candidate_singer": "張雲羨",
   "query": "浪滔滔 黃霑",
-  "text": null,
-  "status_code": null,
-  "note": "JOOX search hit. Lyric text was not stored.",
+  "text": "倆倆相忘(浪滔滔人渺渺) 歌詞\n倆倆相忘(浪滔滔人渺渺)\n拈朵微笑的花\n想一番人世變換\n到頭來輸贏又何妨\n日與夜互消長\n富與貴難久長\n今早的容顏老於昨晚\n眉間放一字寬\n看一段人世風光\n誰不是把悲喜在嘗\n海連天走不完\n恩怨難計算 昨日非今日該忘\n浪滔滔人渺渺\n青春鳥飛去了\n縱然是千古風流浪裏搖\n風瀟瀟人渺渺\n快意刀山中草\n愛恨的百般滋味隨風飄\n眉間放一字寬\n看一段人世風光\n誰不是把悲喜在嘗\n海連天走不完\n恩怨難計算 昨日非今日該忘\n浪滔滔人渺渺\n青春鳥飛去了\n縱然是千古風流浪裏搖\n風瀟瀟人渺渺\n快意刀山中草\n愛恨的百般滋味隨風飄\n眉間放一字寬\n看一段人世風光\n誰不是把悲喜在嘗\n海連天走不完\n恩怨難計算 昨日非今日該忘",
+  "status_code": 200,
+  "note": "Lyric text stored.",
   "error": "",
   "score": 78.0,
   "reasons": [
     "title 99 (倆倆相忘(浪滔滔人渺渺) ~ 浪滔滔)"
   ],
-  "description_looks_like_lyrics": null,
+  "description_looks_like_lyrics": true,
   "channel": ""
 }

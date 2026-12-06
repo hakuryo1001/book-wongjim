@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0152",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=hvNC6hmiuSY",
+  "retrieved_at": "2026-12-04T15:07:34+00:00",
+  "sha256": "5432d1584d7a4729b1aa705ef907c7cc27553c845b262166f532ff11fb132701",
+  "page_title": "絕世絕招(94射鵰英雄傳主題曲tv版) 主唱張智霖,吳倩蓮",
+  "candidate_title": "絕世絕招(94射鵰英雄傳主題曲tv版) 主唱張智霖,吳倩蓮",
+  "candidate_singer": "",
+  "query": "絕世絕招 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: lung gor.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (絕世絕招 ~ 絕世絕招)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "lung gor"
+}

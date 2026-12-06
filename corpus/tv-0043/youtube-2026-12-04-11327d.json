@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0043",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=pckh2xtZrGo",
+  "retrieved_at": "2026-12-04T15:06:20+00:00",
+  "sha256": "11327d80b12f02bc984fa53060ec0428848e3b4ce3995936d29ad45ba92a84f0",
+  "page_title": "撲蝶1",
+  "candidate_title": "撲蝶1",
+  "candidate_singer": "",
+  "query": "撲蝶 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: chungnam2000.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (撲蝶1 ~ 撲蝶)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "chungnam2000"
+}

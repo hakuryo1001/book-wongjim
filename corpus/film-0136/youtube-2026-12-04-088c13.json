@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0136",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=f676VYgVZWw",
+  "retrieved_at": "2026-12-04T15:10:13+00:00",
+  "sha256": "088c13f57d46a18d728b827500b48384f158b481f1e5a8a1db45d14a0946059a",
+  "page_title": "【人生如此】 羅文 任達華 莊靜而 關詠荷 雪妮 吳章毅",
+  "candidate_title": "【人生如此】 羅文 任達華 莊靜而 關詠荷 雪妮 吳章毅",
+  "candidate_singer": "",
+  "query": "人生如此 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: HongKongLove香港年代李楚倫.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (【人生如此】 羅文 任達華 莊靜而 關詠荷 雪妮 吳章毅 ~ 人生如此)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "HongKongLove香港年代李楚倫"
+}

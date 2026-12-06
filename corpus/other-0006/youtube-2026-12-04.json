@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0006",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=j7xEswa0Ftw",
+  "retrieved_at": "2026-12-04T15:10:22+00:00",
+  "sha256": "3a712a343c7e04d54c7df18a33782a8b1e7ff188d71dac17b4a5037656a08c9c",
+  "page_title": "永遠不再愛",
+  "candidate_title": "永遠不再愛",
+  "candidate_singer": "",
+  "query": "永遠不再愛 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (永遠不再愛 ~ 永遠不再愛)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "張慧 - Topic"
+}

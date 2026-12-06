@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0103",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=OYR77UoDLp0",
+  "retrieved_at": "2026-12-04T15:09:45+00:00",
+  "sha256": "57456976b39c902be844c6da1cdc0d7ac0bf14720fb28808d50119e7b2786dab",
+  "page_title": "倩女幽魂人間道電影配樂《十里平湖》-純樂版+吟唱版（粵語、國語）",
+  "candidate_title": "倩女幽魂人間道電影配樂《十里平湖》-純樂版+吟唱版（粵語、國語）",
+  "candidate_singer": "",
+  "query": "十里平湖 黃霑",
+  "text": "十里平湖霜滿天\n寸寸青絲愁華年\n對月形單望相護\n只羨鴛鴦不羨仙",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (倩女幽魂人間道電影配樂《十里平湖》-純樂版+吟唱版（粵語、國語） ~ 十里平湖)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "山雪"
+}

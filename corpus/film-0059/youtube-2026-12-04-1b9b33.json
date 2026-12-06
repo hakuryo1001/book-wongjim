@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0059",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=q4IUZShj3LM",
+  "retrieved_at": "2026-12-04T15:08:47+00:00",
+  "sha256": "b0bb5c0cf0c18cc3c92be6f66e6ea1f1f6fac6f114f61101857491fa29274cce",
+  "page_title": "傾國傾城 (in Vegas)  曲：王正宇   詞：黃霑",
+  "candidate_title": "傾國傾城 (in Vegas)  曲：王正宇   詞：黃霑",
+  "candidate_singer": "",
+  "query": "傾國傾城 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (傾國傾城 ~ 傾國傾城)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "K W"
+}

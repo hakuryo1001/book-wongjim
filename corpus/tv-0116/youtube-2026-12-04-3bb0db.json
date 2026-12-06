@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0116",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=0H3qYy-vO4E",
+  "retrieved_at": "2026-12-04T14:57:47+00:00",
+  "sha256": "3bb0dbcf27ef361cd6aa7768ce9ceddfcb6de26566a58d5b1e917ac0df5f55bf",
+  "page_title": "張國榮 始終會行運 鹿鼎記",
+  "candidate_title": "張國榮 始終會行運 鹿鼎記",
+  "candidate_singer": "",
+  "query": "始終會行運 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: tomoyo262.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (張國榮 始終會行運 鹿鼎記 ~ 始終會行運)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "tomoyo262"
+}

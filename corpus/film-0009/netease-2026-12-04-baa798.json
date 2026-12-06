@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0009",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=450553119",
+  "retrieved_at": "2026-12-04T15:05:47+00:00",
+  "sha256": "baa79890a3a53a0672a9c41a2131f220c7f9fb359edfad9951a7ee9761496cb8",
+  "page_title": "The Way Of The Dragon (Titles)",
+  "candidate_title": "The Way Of The Dragon (Titles)",
+  "candidate_singer": "顾嘉煇",
+  "query": "The Way of the Dragon 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (The Way Of The Dragon ~ The Way of the Dragon)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

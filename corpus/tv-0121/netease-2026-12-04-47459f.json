@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0121",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=263049",
+  "retrieved_at": "2026-12-04T15:05:43+00:00",
+  "sha256": "cb58f592f811309bc273c59601476831b512f0ce0f9b64f9d57883645daf0820",
+  "page_title": "柔情似水",
+  "candidate_title": "柔情似水",
+  "candidate_singer": "李依娃",
+  "query": "柔情似水 黃霑",
+  "text": "柔情似水\n李烁\n纤云弄巧\n飞星传恨\n银汉迢迢暗度\n金风玉露一相逢\n便胜却人间无数\n柔情似水\n佳期如梦\n忍顾鹊桥归路\n两情若是，是久长时\n又岂在朝朝暮暮\n暮暮\n纤云弄巧\n飞星传恨\n银汉迢迢暗度\n金风玉露一相逢\n便胜却人间无数\n柔情似水\n佳期如梦\n忍顾鹊桥归路\n两情若是，是久长时\n又岂在朝朝暮暮\n柔情似水\n佳期如梦\n忍顾鹊桥归路\n两情若是，是久长时\n又岂在朝朝暮暮\n暮暮\n又岂在朝朝暮暮\n暮暮",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (柔情似水 ~ 柔情似水)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

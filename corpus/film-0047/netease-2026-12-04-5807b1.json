@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0047",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=3338871612",
+  "retrieved_at": "2026-12-04T15:05:51+00:00",
+  "sha256": "5807b1092de089672bfc08a727ba605aa6bf01f8e2fce1688d3e09b6e534a8cd",
+  "page_title": "七彩老夫子 (电影《七彩老夫子》主题曲)",
+  "candidate_title": "七彩老夫子 (电影《七彩老夫子》主题曲)",
+  "candidate_singer": "彭健新",
+  "query": "七彩老夫子 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (七彩老夫子 ~ 七彩老夫子)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

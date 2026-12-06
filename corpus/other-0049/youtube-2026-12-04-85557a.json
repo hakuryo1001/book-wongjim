@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0049",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=UnkwgRyHEp8",
+  "retrieved_at": "2026-12-04T15:11:03+00:00",
+  "sha256": "16875016f3454242377cc7af7f688d28f06a7001b41cf1aa08146329f48a4e55",
+  "page_title": "金曲妙韻歲月情 EP68a - MIHK高層淫魔專訪 1978 Y.M.C.A.--Village People 2000 假如真的再有約會--蔣嘉瑩 1979 YMCA好知己--林子祥",
+  "candidate_title": "金曲妙韻歲月情 EP68a - MIHK高層淫魔專訪 1978 Y.M.C.A.--Village People 2000 假如真的再有約會--蔣嘉瑩 1979 YMCA好知己--林子祥",
+  "candidate_singer": "",
+  "query": "YMCA好知己 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (金曲妙韻歲月情 EP68a - MIHK高層淫魔專訪 1978 Y.M.C.A.--Village People 2000 假如真的再有約會--蔣嘉瑩 1979 YMCA好知己--林子祥 ~ YMCA好知己)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "MIHK.tv_Youtube第一台"
+}

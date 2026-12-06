@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0119",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=bo17_GhPSC4",
+  "retrieved_at": "2026-12-04T15:12:12+00:00",
+  "sha256": "1251a3b781bd21488fb3e1c625f1c0243d72c67a69d8987b2d18163f9b6a2bd5",
+  "page_title": "寶玉成婚(音乐卡）",
+  "candidate_title": "寶玉成婚(音乐卡）",
+  "candidate_singer": "",
+  "query": "寶玉成婚 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (寶玉成婚 ~ 寶玉成婚)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Fung Leung"
+}

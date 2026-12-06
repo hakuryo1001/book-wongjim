@@ -1,9 +1,182 @@
 [
   {
+    "title": "六指琴魔",
+    "url": "https://music.163.com/song?id=27927916",
+    "singer": "黄霑",
+    "fingerprint": "d5f36f2859417f5c8724db6b9bbd048c826996c10481e902ab6c9d866e9e0191"
+  },
+  {
     "title": "Do Re Me",
     "url": "https://music.163.com/song?id=1868441765",
     "singer": "环星儿童合唱团",
-    "description_looks_like_lyrics": true,
-    "fingerprint": "8ba668eb69a150c7fe082a6654a2b87b402bf27277fa6e2625f0c01d074e1f7e"
+    "fingerprint": "14cb55866b7ceecac5cb7ed86e30364b2da0ed5ff1b0be1b950e42ad38060d07"
+  },
+  {
+    "title": "双飞燕",
+    "url": "https://music.163.com/song?id=34614003",
+    "singer": "张国荣、黄霑",
+    "fingerprint": "3a16739dbd0ff2bd934d68d60e98022623b64d21ae601b08c1e629e81ef49ee2"
+  },
+  {
+    "title": "做对相思燕",
+    "url": "https://music.163.com/song?id=28152211",
+    "singer": "黄霑、张国荣",
+    "fingerprint": "c8bfff2265a18b5334b3a6d08b428d6ee584bfaf6c2f7b9fbaecaeba44f94ea9"
+  },
+  {
+    "title": "迷",
+    "url": "https://music.163.com/song?id=31721580",
+    "singer": "黄霑",
+    "fingerprint": "4845d6231b5f772bdcf949e9cdd833d267a06bbe7d9f7ded618d4ef6e0379b95"
+  },
+  {
+    "title": "斗法",
+    "url": "https://music.163.com/song?id=92637",
+    "singer": "黄霑",
+    "fingerprint": "760776452a4ef265f3e206ef5431c18f14becb3d67946890074138132e4f988c"
+  },
+  {
+    "title": "佛光初现",
+    "url": "https://music.163.com/song?id=31721578",
+    "singer": "黄霑",
+    "fingerprint": "b07b1f11c1b7c1160c69f81be12f7b95a20b3052886c9fd38f6839d406988ea0"
+  },
+  {
+    "title": "索命梵音",
+    "url": "https://music.163.com/song?id=31721558",
+    "singer": "黄霑",
+    "fingerprint": "839452767daec6228867d570c554be2f5bef1f406d10b87eebe644d7d23fab79"
+  },
+  {
+    "title": "卷轴",
+    "url": "https://music.163.com/song?id=31721552",
+    "singer": "黄霑",
+    "fingerprint": "694b6c529c2871661562135a7a40cdb786e0ff4414afa8b1a9727fc3a1f966ec"
+  },
+  {
+    "title": "道",
+    "url": "https://music.163.com/song?id=109122",
+    "singer": "黄霑",
+    "fingerprint": "b3401f055f39f903829eec390dca51da3b8884bb5998a51f682189ceef2fa2be"
+  },
+  {
+    "title": "兰若寺",
+    "url": "https://music.163.com/song?id=31721555",
+    "singer": "黄霑",
+    "fingerprint": "963d6946e4cc9f594c25d6c174eba13ac8665b69914f86e1a10facb990175eb4"
+  },
+  {
+    "title": "道",
+    "url": "https://music.163.com/song?id=1826183914",
+    "singer": "黄霑",
+    "fingerprint": "8b50e2840415a845d9367935ed19581caeb65a0b9a8ef502226e72efadfde98a"
+  },
+  {
+    "title": "倩",
+    "url": "https://music.163.com/song?id=31721531",
+    "singer": "黄霑",
+    "fingerprint": "22d39bb9282074a0103ea0040a4fecfeb5f886197a4c3c3c6ca84be3177e8263"
+  },
+  {
+    "title": "劫后余生",
+    "url": "https://music.163.com/song?id=31721572",
+    "singer": "黄霑",
+    "fingerprint": "5ca2c8653c1791b60443033c97d5902831b8fa04ecb86e07640932af2c313d94"
+  },
+  {
+    "title": "道(国语版)",
+    "url": "https://music.163.com/song?id=31721535",
+    "singer": "黄霑",
+    "fingerprint": "14f5e0c3413e044b4ce79d2be29344232615c5dc0ee3f2de69d8d0dd9316c2a6"
+  },
+  {
+    "title": "意",
+    "url": "https://music.163.com/song?id=31721534",
+    "singer": "黄霑",
+    "fingerprint": "a5570fa9a562e5bdc16409ed0362f2af230815249d855d6071e754910e80ab0c"
+  },
+  {
+    "title": "情",
+    "url": "https://music.163.com/song?id=31721583",
+    "singer": "黄霑",
+    "fingerprint": "b9b9adf6d6837290f6bd46520d18c4cd1bba293b6e7011aaf08f2881c39df502"
+  },
+  {
+    "title": "傲气傲笑万重浪",
+    "url": "https://music.163.com/song?id=92608",
+    "singer": "黄霑",
+    "fingerprint": "c2f47d5aa618091219544589c31cba619c4be6869bd9eff209b3ccf3e269c624"
+  },
+  {
+    "title": "道(粤语版)",
+    "url": "https://music.163.com/song?id=31721538",
+    "singer": "黄霑",
+    "fingerprint": "a7b315aa08917a68a64892b7a35946584d01057f9881395edf4e77d36a1a0db7"
+  },
+  {
+    "title": "十里平湖(插曲)",
+    "url": "https://music.163.com/song?id=31721557",
+    "singer": "黄霑",
+    "fingerprint": "ad203e5479ab7ff297b05d159ae17829c359ebff4a51f3b72bedea01a6cc50c5"
+  },
+  {
+    "title": "思",
+    "url": "https://music.163.com/song?id=31721560",
+    "singer": "黄霑",
+    "fingerprint": "c0da6e513dc1ab8ac8fb7af8e04b32ec72a702bba840e27290a438a92331e135"
+  },
+  {
+    "title": "梁祝",
+    "url": "https://music.163.com/song?id=92505",
+    "singer": "吴奇隆",
+    "fingerprint": "05a7f42f1f4ceff8f477c2eb3fb96283ea08845c3b805552fc5d6c1f654b67d4"
+  },
+  {
+    "title": "雨夜.兰若寺",
+    "url": "https://music.163.com/song?id=31721584",
+    "singer": "黄霑",
+    "fingerprint": "b05352ec72113b98b70d47a76b4b44b6aa6f39f198017babab9553168e6f5a3e"
+  },
+  {
+    "title": "十里平湖(电影版)",
+    "url": "https://music.163.com/song?id=31721568",
+    "singer": "黄霑",
+    "fingerprint": "3b432bf9e2e15ccbeee1de80b2df2149245efc406141e153e9765ad13d1f54c6"
+  },
+  {
+    "title": "离",
+    "url": "https://music.163.com/song?id=31721537",
+    "singer": "黄霑",
+    "fingerprint": "3534234f5c8a7ba10958f167b89a8cad01548788a98f5f825a50c40d72b1216b"
+  },
+  {
+    "title": "正气山庄",
+    "url": "https://music.163.com/song?id=31721550",
+    "singer": "黄霑",
+    "fingerprint": "a15691e5b450c3aa57e131f5cb9ee2767145866651cc49bf8794d7b50fde6191"
+  },
+  {
+    "title": "十里平湖霜满天",
+    "url": "https://music.163.com/song?id=31721545",
+    "singer": "黄霑",
+    "fingerprint": "45af5bf2deec0a1041b3064ee09f0cbe19d9d516f596aa6b6eaae3701d1f1e4c"
+  },
+  {
+    "title": "醉",
+    "url": "https://music.163.com/song?id=31721561",
+    "singer": "黄霑",
+    "fingerprint": "c737d89da7baafb5569a14215a20219a8ddce191b6126b27a3f66e2ed59d96f3"
+  },
+  {
+    "title": "小卓",
+    "url": "https://music.163.com/song?id=31721592",
+    "singer": "黄霑",
+    "fingerprint": "75aa3017e03fd3a3ad027454218109e83b5378ad5ba50c88115c1aeb8de72e86"
+  },
+  {
+    "title": "法相",
+    "url": "https://music.163.com/song?id=31721588",
+    "singer": "黄霑",
+    "fingerprint": "5090163811987761fcb2a24f6f36914457819e5ec28df4f16d61c24c6dbd56fb"
   }
 ]

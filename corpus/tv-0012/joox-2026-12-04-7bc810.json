@@ -1,22 +1,22 @@
 {
   "song_id": "tv-0012",
   "source": "joox",
-  "kind": "locator",
+  "kind": "text",
   "url": "https://www.joox.com/hk/single/lLRzYfSRlFHg+l6oKqsdrw==",
-  "retrieved_at": "2026-12-04T09:30:48+00:00",
-  "sha256": "7bc8103bce754a8504da7fc7b73728d1ed578cdf53ee5a19543e9cdd02a17c9c",
+  "retrieved_at": "2026-12-04T15:05:42+00:00",
+  "sha256": "dba8fe0411948e71547631a1ffb58b73697cd9aabfa49be5c25238241a0060e7",
   "page_title": "好哥哥",
   "candidate_title": "好哥哥",
   "candidate_singer": "杨镜儒",
   "query": "好哥哥 黃霑",
-  "text": null,
-  "status_code": null,
-  "note": "JOOX search hit. Lyric text was not stored.",
+  "text": "好哥哥 歌詞\n好哥哥 - 楊鏡儒\n詞：談書宏\n曲：楊鏡儒\n山花很美 夜色讓人醉\n我們牽手在河邊 把那風吹\n就算有點冷 我也無所謂\n因為有你的懷抱 讓我依偎\n稻花很美 雲把月兒追\n你的愛就像潮水 把我包圍\n叫聲好哥哥 做你好妹妹\n你說這一世一生 只愛我一位\n你是我的好哥哥\n我是你的好妹妹\n我要把那最動聽的歌聲\n全部唱入你心扉\n你是我的好哥哥\n我是你的好妹妹\n我和你是最甜蜜的一對\n天涯海角都相隨\n稻花很美 雲把月兒追\n你的愛就像潮水 把我包圍\n叫聲好哥哥 做你好妹妹\n你說這一世一生 只愛我一位\n你是我的好哥哥\n我是你的好妹妹\n我要把那最動聽的歌聲\n全部唱入你心扉\n你是我的好哥哥\n我是你的好妹妹\n我和你是最甜蜜的一對\n天涯海角都相隨\n你是我的好哥哥\n我是你的好妹妹\n我要把那最動聽的歌聲\n全部唱入你心扉\n你是我的好哥哥\n我是你的好妹妹\n我和你是最甜蜜的一對\n天涯海角都相隨",
+  "status_code": 200,
+  "note": "Lyric text stored.",
   "error": "",
   "score": 78.0,
   "reasons": [
     "title 100 (好哥哥 ~ 好哥哥)"
   ],
-  "description_looks_like_lyrics": null,
+  "description_looks_like_lyrics": true,
   "channel": ""
 }

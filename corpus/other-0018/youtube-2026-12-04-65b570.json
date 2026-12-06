@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0018",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=_o00WIKw06s",
+  "retrieved_at": "2026-12-04T15:10:40+00:00",
+  "sha256": "65b5704f0d7aa84b7140d28905bd094d81e270310e6d317b91116a84df18e514",
+  "page_title": "黄霑向黄韻詩求婚 (留意MV尾段) 歌《特別有型》1974 唱.黄霑+華娃 詞.陸郎(黄霑) 曲改編.姚敏 原曲.採紅菱 片.光怪陸離1975",
+  "candidate_title": "黄霑向黄韻詩求婚 (留意MV尾段) 歌《特別有型》1974 唱.黄霑+華娃 詞.陸郎(黄霑) 曲改編.姚敏 原曲.採紅菱 片.光怪陸離1975",
+  "candidate_singer": "",
+  "query": "特別有型 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: 忘了!忘不了.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (黄霑向黄韻詩求婚 (留意MV尾段) 歌《特別有型》1974 唱.黄霑+華娃 詞.陸郎(黄霑) 曲改編.姚敏 原曲.採紅菱 片.光怪陸離1975 ~ 特別有型)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "忘了!忘不了"
+}

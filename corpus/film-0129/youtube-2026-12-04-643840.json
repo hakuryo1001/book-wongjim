@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0129",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=o9vrhlW-IHI",
+  "retrieved_at": "2026-12-04T15:09:59+00:00",
+  "sha256": "cec7109058b789f765f7b445cda47f105c6acb5d6823e753de9a4c646076c65d",
+  "page_title": "林青霞 - 只記今朝笑 / Only Remember Today's Laughter (by Brigitte Lin)",
+  "candidate_title": "林青霞 - 只記今朝笑 / Only Remember Today's Laughter (by Brigitte Lin)",
+  "candidate_singer": "",
+  "query": "只記今朝笑 黃霑",
+  "text": "1992年，電影《笑傲江湖 Ⅱ：東方不敗》主題曲\n=====================\n作詞：黃霑，作曲：黃霑\n=====================\n滄海一聲笑 ....\n白雲飄呀綠水搖，世界多逍遙；\n自由的風呀自在的鳥，今朝多歡笑。\n多麼地快樂，多麼地美妙，\n多麼地不得了。\n唱你的歌呀唱我的調，唱盡世間逍遙；\n是你是你，今朝多歡笑。\n心在飄呀身在搖，唱我逍遙調；\n快樂的人唱快樂的謠，聲聲都是歡笑。\n笑看呀滔滔潮，世界好逍遙；\n浮沉水浪至今，今朝多歡笑。\n多麼地快樂，多麼地美妙，\n多麼地不得了。",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (林青霞 - 只記今朝笑 / Only Remember Today's Laughter (by Brigitte Lin) ~ 只記今朝笑)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "shichwan"
+}

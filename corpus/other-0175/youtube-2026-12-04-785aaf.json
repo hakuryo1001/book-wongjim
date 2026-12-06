@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0175",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=ho6d0GBFiWQ",
+  "retrieved_at": "2026-12-04T15:12:46+00:00",
+  "sha256": "08dac1d86b588ad71eeccd826deca402de4bae8a4cb5bc3db26ac06ba8d3fb28",
+  "page_title": "陳美齡｜晨星｜忘憂草｜別了 Jolene",
+  "candidate_title": "陳美齡｜晨星｜忘憂草｜別了 Jolene",
+  "candidate_singer": "",
+  "query": "忘憂草 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (陳美齡｜晨星｜忘憂草｜別了 Jolene ~ 忘憂草)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "環星音樂 / 環星娛樂 WSM Music HK"
+}

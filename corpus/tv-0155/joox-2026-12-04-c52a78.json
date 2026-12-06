@@ -1,22 +1,22 @@
 {
   "song_id": "tv-0155",
   "source": "joox",
-  "kind": "locator",
+  "kind": "text",
   "url": "https://www.joox.com/hk/single/02oymcLrQgKJ7cteUQkBZQ==",
-  "retrieved_at": "2026-12-04T09:35:06+00:00",
-  "sha256": "c52a781668dc486b80891eb1c5efc400a0673b5b60a0fc9137e93243d2926339",
+  "retrieved_at": "2026-12-04T15:06:08+00:00",
+  "sha256": "8f3ff96d33e1e96c9f896c1711efbd8f705866cb96d0e3a43cf711dd3b6fe21f",
   "page_title": "浪蕩江山 (cover: 鄭少秋) (完整版)",
   "candidate_title": "浪蕩江山 (cover: 鄭少秋) (完整版)",
   "candidate_singer": "日明",
   "query": "浪蕩江山 黃霑",
-  "text": null,
-  "status_code": null,
-  "note": "JOOX search hit. Lyric text was not stored.",
+  "text": "浪蕩江山 (cover: 鄭少秋) (完整版) 歌詞\n浪蕩江山\n浪蕩江山似陣風\n翱翔海天似條龍\n大地芬芳看錦繡\n隨行行人笑聲中\n樂在心中笑在歌\n活著天天有奇逢\n紅塵之中轉一轉\n我轉得輕輕鬆鬆\n隨緣是我一刻千歡\n隨遇是我一舞三弄\n就讓我每一刻歡樂人生\n遊戲繽紛花雨中\n黃河綠柳紛紛招手\n紅霞白雪爭獻好夢\n就讓我每一刻歡樂人生\n陪你春秋花雨中\n浪蕩江山似陣風\n翱翔海天似條龍\n大地芬芳看錦繡\n隨行行人笑聲中\n樂在心中笑在歌\n活著天天有奇逢\n紅塵之中轉一轉\n我轉得輕輕鬆鬆\n隨緣是我一刻千歡\n隨遇是我一舞三弄\n就讓我每一刻歡樂人生\n遊戲繽紛花雨中\n黃河綠柳紛紛招手\n紅霞白雪爭獻好夢\n就讓我每一刻歡樂人生\n陪你春秋花雨中\n隨緣是我一刻千歡\n隨遇是我一舞三弄\n就讓我每一刻歡樂人生\n遊戲繽紛花雨中\n黃河綠柳紛紛招手\n紅霞白雪爭獻好夢\n就讓我每一刻歡樂人生\n陪你春秋花雨中\n未經許可,不得翻唱或使用",
+  "status_code": 200,
+  "note": "Lyric text stored.",
   "error": "",
   "score": 78.0,
   "reasons": [
     "title 100 (浪蕩江山 ~ 浪蕩江山)"
   ],
-  "description_looks_like_lyrics": null,
+  "description_looks_like_lyrics": true,
   "channel": ""
 }

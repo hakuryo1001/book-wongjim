@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0213",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=2VS_6IQ359Y",
+  "retrieved_at": "2026-12-04T15:12:51+00:00",
+  "sha256": "cfd610a303439cb9687ba2c4448c7f79a2a35f97d9d57541c6e821e2a9e4782b",
+  "page_title": "關之琳年輕時太不羈了，黃霑：「多情而善忘，我真要跟你握手了」",
+  "candidate_title": "關之琳年輕時太不羈了，黃霑：「多情而善忘，我真要跟你握手了」",
+  "candidate_singer": "",
+  "query": "握手 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (關之琳年輕時太不羈了，黃霑：「多情而善忘，我真要跟你握手了」 ~ 握手)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "娛兒樂"
+}

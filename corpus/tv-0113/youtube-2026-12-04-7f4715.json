@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0113",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=FjPy6UWGx3E",
+  "retrieved_at": "2026-12-04T14:56:55+00:00",
+  "sha256": "7f4715904b70d498915c171d934d613528ddab46a34125b556b94a2f3f228890",
+  "page_title": "鮑翠薇(夢裡幾番哀)TVB電視劇-決戰玄武門-主題曲1984",
+  "candidate_title": "鮑翠薇(夢裡幾番哀)TVB電視劇-決戰玄武門-主題曲1984",
+  "candidate_singer": "",
+  "query": "夢裡幾番哀 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: Tiger Keung 制作樂園.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (鮑翠薇(夢裡幾番哀)TVB電視劇-決戰玄武門-主題曲1984 ~ 夢裡幾番哀)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Tiger Keung 制作樂園"
+}

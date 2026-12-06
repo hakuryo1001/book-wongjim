@@ -1,0 +1,23 @@
+{
+  "song_id": "tv-0181",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/CYHMXrdkRxIeOdTJ3+D5Iw==",
+  "retrieved_at": "2026-12-04T15:06:17+00:00",
+  "sha256": "d3e126a2ffdacb4a7f59661f3031cd4c3eaff7d209a6fc47134247ee91cf0709",
+  "page_title": "大時代過客 (cover: 鄭少秋) (完整版)",
+  "candidate_title": "大時代過客 (cover: 鄭少秋) (完整版)",
+  "candidate_singer": "墨菲",
+  "query": "大時代過客 黃霑",
+  "text": null,
+  "status_code": 200,
+  "note": "Single page fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (大時代過客 ~ 大時代過客)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

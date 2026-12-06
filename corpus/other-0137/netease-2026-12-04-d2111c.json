@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0137",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=1813307737",
+  "retrieved_at": "2026-12-04T15:06:25+00:00",
+  "sha256": "83f10025c621c158734c1031e2d7391841fab8a59b30e63358f42d5962fb5833",
+  "page_title": "Goodbye",
+  "candidate_title": "Goodbye",
+  "candidate_singer": "EJel",
+  "query": "忍著淚說Goodbye 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 62.0,
+  "reasons": [
+    "title 95 (Goodbye ~ 忍著淚說Goodbye)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

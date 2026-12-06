@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0022",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=3332115430",
+  "retrieved_at": "2026-12-04T15:06:11+00:00",
+  "sha256": "317addd03721c895f1b9ce6235ba278b6a7b3a49c51bc72b70abc3f92c507721",
+  "page_title": "請你別再找我",
+  "candidate_title": "請你別再找我",
+  "candidate_singer": "你的阿强bb",
+  "query": "請你別再找我 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (請你別再找我 ~ 請你別再找我)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

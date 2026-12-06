@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0122",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=8FDbDHZsHRw",
+  "retrieved_at": "2026-12-04T15:09:52+00:00",
+  "sha256": "d6e86a90025cdb35182c567df859987d25aeb9953a95f46885237ff8ee56f2bd",
+  "page_title": "📽️開心做齣戲 (國語版)【黃霑 James Wong】「From Movie ''鹿鼎記 Royal Tramp''」(Movieclips Ver.)  Unofficial MV (Demo)",
+  "candidate_title": "📽️開心做齣戲 (國語版)【黃霑 James Wong】「From Movie ''鹿鼎記 Royal Tramp''」(Movieclips Ver.)  Unofficial MV (Demo)",
+  "candidate_singer": "",
+  "query": "開心做齣戲 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: Digital learning.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (📽️開心做齣戲 (國語版)【黃霑 James Wong】「From Movie ''鹿鼎記 Royal Tramp''」(Movieclips Ver.) Unofficial MV (Demo) ~ 開心做齣戲)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Digital learning"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0024",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=J2e9cOrGbGs",
+  "retrieved_at": "2026-12-04T15:10:58+00:00",
+  "sha256": "4b22592213fc94f4b4f92046be1354da9434a38b239551a1233b65abb2cdcc61",
+  "page_title": "ATV 1995 年【小飛俠】(阿童木 彩色版本1980年日本首播) OP片頭 + 間場畫 + 粵語配音少片段",
+  "candidate_title": "ATV 1995 年【小飛俠】(阿童木 彩色版本1980年日本首播) OP片頭 + 間場畫 + 粵語配音少片段",
+  "candidate_singer": "",
+  "query": "小飛俠 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: 動畫有情.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (ATV 1995 年【小飛俠】(阿童木 彩色版本1980年日本首播) OP片頭 + 間場畫 + 粵語配音少片段 ~ 小飛俠)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "動畫有情"
+}

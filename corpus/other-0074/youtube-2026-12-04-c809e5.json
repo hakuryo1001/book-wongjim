@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0074",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=EAOlC4haYm8",
+  "retrieved_at": "2026-12-04T15:11:23+00:00",
+  "sha256": "1ef283bf6336f737e38db92660b6351f97477f0dac4e3b5e56067399fff815c1",
+  "page_title": "葉德嫻 人生究竟乜事（1981）",
+  "candidate_title": "葉德嫻 人生究竟乜事（1981）",
+  "candidate_singer": "",
+  "query": "人生究竟乜事 黃霑",
+  "text": "作詞：黃霑\n作曲：黃霑\n編曲：鮑比達\n人生匆匆究竟乜事\n實在有沒有 有沒有意義\n人生點解有咁多事\n令得我共你 好似痴 好似痴\n日子 日子一日咁過\n你一生中又有幾天 真有意義\n人生種種究竟乜事\n令得我問你 你問我 邊個知",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (葉德嫻 人生究竟乜事（1981） ~ 人生究竟乜事)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Victor Wong"
+}

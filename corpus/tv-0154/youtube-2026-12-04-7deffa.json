@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0154",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=KeRuI_omEOQ",
+  "retrieved_at": "2026-12-04T15:07:25+00:00",
+  "sha256": "51deac8f0a4a80b4f672165b981609335e4f2315c7e9ab5f3f2e89725664247e",
+  "page_title": "鄭少秋〈笑看風雲〉MV｜娛樂唱片",
+  "candidate_title": "鄭少秋〈笑看風雲〉MV｜娛樂唱片",
+  "candidate_singer": "",
+  "query": "笑看風雲 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (鄭少秋〈笑看風雲〉MV｜娛樂唱片 ~ 笑看風雲)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "CROWN 娛樂音樂"
+}

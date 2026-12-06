@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0136",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=a99usjLpgI4",
+  "retrieved_at": "2026-12-04T15:12:16+00:00",
+  "sha256": "5ab61da45ffcc272c984b7e26906bb14345d2d9a5a49bc197f267a4c8fa64431",
+  "page_title": "偎依黃昏裡",
+  "candidate_title": "偎依黃昏裡",
+  "candidate_singer": "",
+  "query": "偎依黃昏裡 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (偎依黃昏裡 ~ 偎依黃昏裡)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Johnny Kwok"
+}

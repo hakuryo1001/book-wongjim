@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0121",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=zcYH7-rtAlc",
+  "retrieved_at": "2026-12-04T14:59:07+00:00",
+  "sha256": "87ffb9c6319f8374ee6907a94055e99ae58f003182556d27dbc10c92bb0224a8",
+  "page_title": "《柔情似水》 “Tender Like the Water\" 翻唱 In cover of Michael Kwan 1985。 这是一首顾/黄大师组合的沧海遗珠，唱不尽红尘多少愁绪，多少遗憾。",
+  "candidate_title": "《柔情似水》 “Tender Like the Water\" 翻唱 In cover of Michael Kwan 1985。 这是一首顾/黄大师组合的沧海遗珠，唱不尽红尘多少愁绪，多少遗憾。",
+  "candidate_singer": "",
+  "query": "柔情似水 黃霑",
+  "text": "「六指琴魔」插曲\n曲 : 顧嘉輝\n詞 : 黃霑\n原唱： 關正傑\n柔情似水彎彎\n彎彎曲折繞心間\n湧出心底愛痴痴\n湧出幽夢無限\n但是世間千個山\n千山阻我盡情浪漫\n未許心底沁痴痴\n却迫出我淚無限\n問問情是何物\n這邊心潮傾泛\n那邊卻是群山阻隔\n將美夢沖散\n柔情似水彎彎\n彎彎繞你心裡千千山\n可惜千山隔絕痴痴愛\n滲出只有淚無限\n#顧嘉輝 #黃霑 #關正傑",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (《柔情似水》 “Tender Like the Water\" 翻唱 In cover of Michael Kwan 1985。 这是一首顾/黄大师组合的沧海遗珠，唱不尽红尘多少愁绪，多少遗憾。 ~ 柔情似水)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "RIT"
+}

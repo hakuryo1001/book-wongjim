@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0180",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/Gl8u3c9aYRTH+ikPsG_E9A==",
+  "retrieved_at": "2026-12-04T15:06:17+00:00",
+  "sha256": "185ea2629cefd416775b3d2fdf8c9ae4931b168f6e6f6e6e060d749b47d53514",
+  "page_title": "一個人",
+  "candidate_title": "一個人",
+  "candidate_singer": "颜人中",
+  "query": "一個人 黃霑",
+  "text": null,
+  "status_code": 200,
+  "note": "Single page fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (一個人 ~ 一個人)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

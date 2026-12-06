@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0134",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=iK0jSKsCBZ8",
+  "retrieved_at": "2026-12-04T15:10:05+00:00",
+  "sha256": "48821b27de602759cb06003a424bc912d53cf15ad4cb21f1fc682b85d9c25f90",
+  "page_title": "陳淑樺 流光飛舞 粵語",
+  "candidate_title": "陳淑樺 流光飛舞 粵語",
+  "candidate_singer": "",
+  "query": "流光飛舞 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: tomoyo262.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (陳淑樺 流光飛舞 粵語 ~ 流光飛舞)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "tomoyo262"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0058",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=5279936",
+  "retrieved_at": "2026-12-04T15:06:16+00:00",
+  "sha256": "c109ca529abe1acdc04f36eb4cefd1fd517a9e11090a55c93de28d1d4a0e56d1",
+  "page_title": "祝福你",
+  "candidate_title": "祝福你",
+  "candidate_singer": "儿童合唱团",
+  "query": "祝福你 黃霑",
+  "text": "作词 : 黄沾\n作曲 : 顾嘉煇\n我地齐贺你\n大众祝福你\n你我添一岁等於添福气\n趣致又天真人人望你\n个个很开心系人都笑微微\n精叻又兼好运气\n爸妈爱护你\n先生教导你\n考试一次\n叻过一次细路哥\n个个佩服你\n我地齐贺你\n大众祝福你\n你我添一岁等於添福气\n趣致又天真人人望你\n个个很开心系人都笑微微\n精叻又兼好运气\n爸妈爱护你\n先生教导你\n考试一次\n叻过一次细路哥\n个个佩服你",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (祝福你 ~ 祝福你)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

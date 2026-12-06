@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0159",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=xaabU1wkWvU",
+  "retrieved_at": "2026-12-04T15:12:32+00:00",
+  "sha256": "11a905099c0c9e7ea6c351f1ac926fddc388dfb8f1673fb96a05fbb6d734e7c8",
+  "page_title": "青青河畔草",
+  "candidate_title": "青青河畔草",
+  "candidate_singer": "",
+  "query": "青青河畔草 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (青青河畔草 ~ 青青河畔草)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "神碟乐团 - Topic"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0024",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=a3UAiWn2tYQ",
+  "retrieved_at": "2026-12-04T15:08:33+00:00",
+  "sha256": "00d3907154e282498123259da3cac6bde6b5681a6d90d66d8cc2259af49e5ac8",
+  "page_title": "麗的電視 RTV 陳麗斯 今天我滿懷寂寞",
+  "candidate_title": "麗的電視 RTV 陳麗斯 今天我滿懷寂寞",
+  "candidate_singer": "",
+  "query": "今天我滿懷寂寞 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (麗的電視 RTV 陳麗斯 今天我滿懷寂寞 ~ 今天我滿懷寂寞)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Long Summer"
+}

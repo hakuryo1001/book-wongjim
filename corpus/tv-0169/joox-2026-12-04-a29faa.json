@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0169",
+  "source": "joox",
+  "kind": "text",
+  "url": "https://www.joox.com/hk/single/2bLQGo0rkkYHsJp0vv4urQ==",
+  "retrieved_at": "2026-12-04T15:06:12+00:00",
+  "sha256": "e9fa62d06bee46bcc7e230f040ac30e5dd9fbc4fe2b282186521d2b006643f24",
+  "page_title": "精彩故事",
+  "candidate_title": "精彩故事",
+  "candidate_singer": "羅文",
+  "query": "精彩故事 黃霑",
+  "text": "精彩故事 歌詞\n精彩故事 - 羅文 (Roman Tam)\n詞：黃霑\n曲：顧嘉煇\n浮生一生問你我有幾次\n同拍檔去演一出好故事\n明天今天浮世裏有幾次\n內心感到生命意義\n在悠悠長夜裏心意做句詩\n記你笑顏一抹胭脂\n回憶如何遇上當天的你又似\n好似冥冥之中有些天意\n共擁今天讓你我試一試\n留下精彩真實故事\n浮生一生問你我有幾次\n同拍檔去演一出好故事\n明天今天浮世裏有幾次\n內心感到生命意義\n在悠悠長夜裏將心意做句詩\n記你笑顏一抹胭脂\n回憶如何遇上當天的你又似\n好似冥冥之中有些天意\n共擁今天讓你我試一試\n留下精彩真實故事\n留下精彩真實故事\n留下精彩真實故事",
+  "status_code": 200,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (精彩故事 ~ 精彩故事)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

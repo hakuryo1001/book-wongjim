@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0086",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=3336931930",
+  "retrieved_at": "2026-12-04T15:06:18+00:00",
+  "sha256": "0e2857511fdab1a88c9b2a67bf7cca8b8d9200a0054eb0553fc6ac346bbbd60f",
+  "page_title": "牡丹",
+  "candidate_title": "牡丹",
+  "candidate_singer": "安徒生不是帅哥哥",
+  "query": "牡丹 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (牡丹 ~ 牡丹)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

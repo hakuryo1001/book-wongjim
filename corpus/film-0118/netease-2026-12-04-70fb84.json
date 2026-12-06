@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0118",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=495042167",
+  "retrieved_at": "2026-12-04T15:06:02+00:00",
+  "sha256": "d71a068eb404a6a7709415c5c7ccd23d6f0dbbf9787966403254820df8239e56",
+  "page_title": "男人的心",
+  "candidate_title": "男人的心",
+  "candidate_singer": "鞠红川",
+  "query": "男人的心 黃霑",
+  "text": "话在心里\n表面总是已无所谓\n手指的烟\n慢慢的熄灭\n闭上眼睛\n如过眼的云烟\n时光一转\n已过去几年\n男人难当\n他也会在深夜里流泪\n依然回味\n那过去的香味\n如今现在\n碰面只能擦肩\n对过去今天说一句再见\n阴天   雨天   我们街角遇见\n多想再回到从前   回到开始的起点\n我真得不知道这故事的结尾\n悲欢离合   世上没有完美\n只有回忆   才能回到过去\n睁开眼才发现\n这是场梦而已\n睁开眼才发现\n早已成为过去",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (男人的心 ~ 男人的心)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

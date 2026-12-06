@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0004",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=1394664658",
+  "retrieved_at": "2026-12-04T15:06:09+00:00",
+  "sha256": "a6d48f2f51769d952f41be3f23d543807904f8c45fd642731a80a64ab9433335",
+  "page_title": "Tears of Love (Bonus Track )",
+  "candidate_title": "Tears of Love (Bonus Track )",
+  "candidate_singer": "Danny Rayel",
+  "query": "Tears Of Love 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (Tears of Love ~ Tears Of Love)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

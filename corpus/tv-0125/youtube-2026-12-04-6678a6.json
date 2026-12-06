@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0125",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=1T6nlUFmrIM",
+  "retrieved_at": "2026-12-04T14:59:32+00:00",
+  "sha256": "1400f4bb4ef98570b82abeb9d59632380d591772af13ed4c4e10f4e314fc4405",
+  "page_title": "留下我美夢",
+  "candidate_title": "留下我美夢",
+  "candidate_singer": "",
+  "query": "留下我美夢 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (留下我美夢 ~ 留下我美夢)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Zhen Ni - Topic"
+}

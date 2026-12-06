@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0106",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/bnpyoxY9QOMe82g9E9Ah0g==",
+  "retrieved_at": "2026-12-04T15:05:50+00:00",
+  "sha256": "89104ad9411976bbe2b05dd2884cde7cb517ad854af0787b3fc0fb3e45e3642f",
+  "page_title": "肯去承擔愛 (黑膠版)",
+  "candidate_title": "肯去承擔愛 (黑膠版)",
+  "candidate_singer": "甄妮",
+  "query": "肯去承擔愛 黃霑",
+  "text": null,
+  "status_code": 200,
+  "note": "Single page fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (肯去承擔愛 ~ 肯去承擔愛)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

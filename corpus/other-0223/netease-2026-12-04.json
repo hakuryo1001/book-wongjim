@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0223",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=3460356881",
+  "retrieved_at": "2026-12-04T15:06:33+00:00",
+  "sha256": "fa9ee6590b2ed060ead0a9f750f1bfe9a41df7894467dc70f9cab59303098816",
+  "page_title": "少年夢想",
+  "candidate_title": "少年夢想",
+  "candidate_singer": "Taylor Chong",
+  "query": "少年夢想 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (少年夢想 ~ 少年夢想)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

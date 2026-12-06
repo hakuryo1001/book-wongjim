@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0114",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=TMNOA_rAkP8",
+  "retrieved_at": "2026-12-04T15:06:36+00:00",
+  "sha256": "f3d78e64213376a3114d232963538794929c010871f43306a227761c9b59b610",
+  "page_title": "1984決戰玄武門 黃日華剪輯(鮑翠薇-不見我淚流)",
+  "candidate_title": "1984決戰玄武門 黃日華剪輯(鮑翠薇-不見我淚流)",
+  "candidate_singer": "",
+  "query": "不見我淚流 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: 外星人3.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (1984決戰玄武門 黃日華剪輯(鮑翠薇-不見我淚流) ~ 不見我淚流)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "外星人3"
+}

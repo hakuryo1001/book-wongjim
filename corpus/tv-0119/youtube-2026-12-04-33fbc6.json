@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0119",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=B6ObcbrvCyY",
+  "retrieved_at": "2026-12-04T14:58:41+00:00",
+  "sha256": "c4e5b407a60c801f447704ea86c768f83b3c6f731e6de71a58ab43a6fc4ae6db",
+  "page_title": "心語 | 呂方 + 關菊英 | 粵語 | 高清 | 演唱版本",
+  "candidate_title": "心語 | 呂方 + 關菊英 | 粵語 | 高清 | 演唱版本",
+  "candidate_singer": "",
+  "query": "心語 黃霑",
+  "text": "心語\n主唱:關菊英,呂方\n作曲:顧家煇\n作詞:黃霑\n..雲深雪深山深處,我邀請你共住..\nStock footage provided by \"free 4k hd videos no copyright\" and \"sangabrieledol\", downloaded from https://www.youtube.com/watch?v=PJPgU7PJ7LU\nand https://www.youtube.com/watch?v=XkEONMCkGZM",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (心語 ~ 心語)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "啊比馬工作室  Ahbima Workshop"
+}

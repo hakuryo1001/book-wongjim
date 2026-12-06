@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0164",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=MlrslTEDbLw",
+  "retrieved_at": "2026-12-04T15:07:35+00:00",
+  "sha256": "70e33315a5fd5aead2297e1cceb24617fdcd838f9f9e5b63ce66a9baf847ca6c",
+  "page_title": "留香曲 (Live)",
+  "candidate_title": "留香曲 (Live)",
+  "candidate_singer": "",
+  "query": "留香曲 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (留香曲 ~ 留香曲)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Release - Topic"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0155",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=4BN-RgknjZY",
+  "retrieved_at": "2026-12-04T15:12:25+00:00",
+  "sha256": "6eefc9dba56f359bbf9564e43f852fb8fc7409e0844c4e005c87e2b13b2699dc",
+  "page_title": "神奇係我同你",
+  "candidate_title": "神奇係我同你",
+  "candidate_singer": "",
+  "query": "神奇係我同你 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (神奇係我同你 ~ 神奇係我同你)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Danny Chan - Topic"
+}

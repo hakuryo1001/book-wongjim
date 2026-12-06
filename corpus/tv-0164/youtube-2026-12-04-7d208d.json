@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0164",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=vY8ft2Hs5OU",
+  "retrieved_at": "2026-12-04T15:07:35+00:00",
+  "sha256": "c5c61531db707f9402a27d2ad94cba754d5194ce9b8d8896dfcf1af266b38648",
+  "page_title": "留香曲 | 鄭少秋 | 粵語 | 高清 | 伴唱版本 | 卡拉OK | KARAOKE | KTV",
+  "candidate_title": "留香曲 | 鄭少秋 | 粵語 | 高清 | 伴唱版本 | 卡拉OK | KARAOKE | KTV",
+  "candidate_singer": "",
+  "query": "留香曲 黃霑",
+  "text": "留香曲\n主唱:鄭少秋\n作曲:徐嘉良\n作詞:黃霑\n..留下每個吻印,沾上千種幽香,莫忘記你我結識一場..\nVideo background by Free No Copyright Video: https://www.youtube.com/@freenocopyrightvideo4163",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (留香曲 ~ 留香曲)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "啊比馬工作室  Ahbima Workshop"
+}

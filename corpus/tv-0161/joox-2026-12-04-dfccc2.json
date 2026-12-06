@@ -1,0 +1,23 @@
+{
+  "song_id": "tv-0161",
+  "source": "joox",
+  "kind": "text",
+  "url": "https://www.joox.com/hk/single/fGLGhqISMiKJQEqp+vcJGg==",
+  "retrieved_at": "2026-12-04T15:06:10+00:00",
+  "sha256": "ed2a04f2a7d26523e3406809c18de8f6eef8b916d8ab5a90fa7c3b47fa0abf45",
+  "page_title": "無悔愛你一生",
+  "candidate_title": "無悔愛你一生",
+  "candidate_singer": "李樂詩",
+  "query": "無悔愛你一生 黃霑",
+  "text": "無悔愛你一生 歌詞\n無悔愛你一生 - 李樂詩\n詞：黃霑\n曲：顧家輝\n笑聲笑聲滿載溫馨\n快樂發心內\n我心我心情如醉\n親親心中愛\n每一次都滿載溫馨\n暖入我體內\n每一次都情濃似醉\n快感永不變改\n明白有愛有家在\n承受冷暖也心開\n無論塌下半邊天\n都不變改\n從未有變過一日\n無悔愛你一生\n無悔奉上一生精彩\n笑聲笑聲滿載溫馨\n快樂發心內\n我心我心情如醉\n親親心中愛\n每一次都滿載溫馨\n暖入我體內\n每一次都情濃似醉\n快感永不變改\n明白有愛有家在\n承受冷暖也心開\n無論塌下半邊天\n都不變改\n從未有變過一日\n無悔愛你一生\n無悔奉上一生精彩\n從未有變過一日\n無悔愛你一生\n無悔奉上一生精彩",
+  "status_code": 200,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 93.0,
+  "reasons": [
+    "title 100 (無悔愛你一生 ~ 無悔愛你一生)",
+    "singer match"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

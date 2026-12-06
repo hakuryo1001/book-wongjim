@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0008",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=3261715",
+  "retrieved_at": "2026-12-04T15:05:48+00:00",
+  "sha256": "de720845ce7beaa24bf417b1c5c32029515780010aafe3078f54c16e0a593f39",
+  "page_title": "Fist Of Fury",
+  "candidate_title": "Fist Of Fury",
+  "candidate_singer": "Prince Jammy",
+  "query": "Fist of Fury 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (Fist Of Fury ~ Fist of Fury)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

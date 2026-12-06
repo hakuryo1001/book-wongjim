@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0107",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=pJsTaDaO_ao",
+  "retrieved_at": "2026-12-04T15:12:05+00:00",
+  "sha256": "0b6529066ad43973bd2135a8eae951f34b6bd19fe6464e4a8e3a63445ddad12e",
+  "page_title": "有誰知我此時情 Who Knows How I Feel Now 淡淡幽情 Light Exquisite Feeling 鄧麗君 Teresa Teng",
+  "candidate_title": "有誰知我此時情 Who Knows How I Feel Now 淡淡幽情 Light Exquisite Feeling 鄧麗君 Teresa Teng",
+  "candidate_singer": "",
+  "query": "有誰知我此時情 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (有誰知我此時情 Who Knows How I Feel Now 淡淡幽情 Light Exquisite Feeling 鄧麗君 Teresa Teng ~ 有誰知我此時情)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "HKships4TeresaTeng2"
+}

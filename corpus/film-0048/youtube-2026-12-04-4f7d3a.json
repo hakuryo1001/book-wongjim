@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0048",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=EvpTOS-3UiA",
+  "retrieved_at": "2026-12-04T15:08:57+00:00",
+  "sha256": "46caaade94b563d7ef30d1a10c2bac4d11bd1626aa3552fa1325e7ba60d8cbdc",
+  "page_title": "福星高照 (重制版)",
+  "candidate_title": "福星高照 (重制版)",
+  "candidate_singer": "",
+  "query": "福星高照 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (福星高照 ~ 福星高照)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Release - Topic"
+}

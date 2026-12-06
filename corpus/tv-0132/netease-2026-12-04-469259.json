@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0132",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=1828558422",
+  "retrieved_at": "2026-12-04T15:05:42+00:00",
+  "sha256": "9a7a779b0178f9cc0380d6a75611c390900bb1036c52e564c4d139985cd0185d",
+  "page_title": "昂首向天唱（cover：郑少秋）（翻自 郑少秋）",
+  "candidate_title": "昂首向天唱（cover：郑少秋）（翻自 郑少秋）",
+  "candidate_singer": "高義圖",
+  "query": "昂首向天唱 黃霑",
+  "text": "作词 : 无\n作曲 : 无\n踏沙吸露饮风霜\n觅取心上芬芳\n心似冰雪自洁兮\n超脱浊浪\n独醒非因众皆醉兮\n我只欣赏孤芳\n昂首向天　唱兮\n心声天际响\n狂歌千声当哭　唱兮\n山河向北望\n心潮泛家国兮　沧桑\n离骚倾尽哀九歌\n独取天问清腔\n风骨吐傲气兮\n心魄生香\n问天非因要天应兮\n要与日月分光\n投身向水　唱兮\n心声水里响\n狂歌一曲当哭　唱兮\n披怒发闯荡\n飘然过千里兮\n万重浪\n投身向水　唱兮\n心声水里响\n狂歌一曲当哭　唱兮\n披怒发闯荡\n飘然过千里兮 万重浪\n万重浪",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (昂首向天唱 ~ 昂首向天唱)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

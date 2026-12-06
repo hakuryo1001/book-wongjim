@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0118",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=zf9klWacrWc",
+  "retrieved_at": "2026-12-04T15:11:57+00:00",
+  "sha256": "ccbd977a555c0c545b82a8272f13d9f2fa68a79fc804c6fee005e46310d0a567",
+  "page_title": "想你開心",
+  "candidate_title": "想你開心",
+  "candidate_singer": "",
+  "query": "想你開心 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (想你開心 ~ 想你開心)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Roman Tam - Topic"
+}

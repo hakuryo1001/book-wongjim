@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0050",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=UOsnb8Aw_M0",
+  "retrieved_at": "2026-12-04T15:11:18+00:00",
+  "sha256": "a61b6173918ff49af09a3c0f6d73e8a8fb97cf3c3a79e22c61c9367bcda726ca",
+  "page_title": "金曲重溫: 羅 文 舊侶難忘 1979 4K Remastered",
+  "candidate_title": "金曲重溫: 羅 文 舊侶難忘 1979 4K Remastered",
+  "candidate_singer": "",
+  "query": "舊侶難忘 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (金曲重溫: 羅 文 舊侶難忘 1979 4K Remastered ~ 舊侶難忘)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "金曲重溫 Golden songs"
+}

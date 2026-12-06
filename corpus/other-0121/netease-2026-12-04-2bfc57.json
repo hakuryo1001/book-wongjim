@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0121",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=327435",
+  "retrieved_at": "2026-12-04T15:06:24+00:00",
+  "sha256": "61eb60b959642b461efe6ac24df918ca2b520eb7444d11726e6ee855829f8895",
+  "page_title": "是否",
+  "candidate_title": "是否",
+  "candidate_singer": "张艾嘉",
+  "query": "是否 黃霑",
+  "text": "作词 : 罗大佑\n作曲 : 罗大佑\n编曲 : 郑贵昶\n是否这次我将真的离开你\n是否这次我将不再哭\n是否这次我将一去不回头\n走向那条漫漫永无止境的路\n是否这次我已真的离开你\n是否泪水已干不再流\n是否应验了我曾说的那句话\n情到深处人孤独\n是否这次我将真的离开你\n是否这次我将不再哭\n是否这次我将一去不回头\n走向那条漫漫永无止境的路\n是否这次我已真的离开你\n是否泪水已干不再流\n是否应验了我曾说的那句话\n情到深处人孤独\n是否应验了我曾说的那句话\n情到深处人孤独",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (是否 ~ 是否)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

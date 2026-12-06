@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0164",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=pM9cPrDrhLg",
+  "retrieved_at": "2026-12-04T15:07:35+00:00",
+  "sha256": "291bf182867d4299c16aeb33e99892546db3ba9da66f3928f32ee1218b1d3049",
+  "page_title": "蕭亮（演唱）留香曲　顧嘉煇　曲；黃霑　詞．原唱　鄭少秋　粵語流行金曲　ｃｏｖｅｒｅｄ　ｂｙ　Ｒｏｂｅｒｔ　Ｘｉａｏ　Ｌｉａｎｇ",
+  "candidate_title": "蕭亮（演唱）留香曲　顧嘉煇　曲；黃霑　詞．原唱　鄭少秋　粵語流行金曲　ｃｏｖｅｒｅｄ　ｂｙ　Ｒｏｂｅｒｔ　Ｘｉａｏ　Ｌｉａｎｇ",
+  "candidate_singer": "",
+  "query": "留香曲 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (蕭亮（演唱）留香曲 顧嘉煇 曲；黃霑 詞．原唱 鄭少秋 粵語流行金曲 ｃｏｖｅｒｅｄ ｂｙ Ｒｏｂｅｒｔ Ｘｉａｏ Ｌｉａｎｇ ~ 留香曲)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "萧亮百艺网"
+}

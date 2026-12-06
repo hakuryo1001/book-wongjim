@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0012",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=BujlhHoyd_Q",
+  "retrieved_at": "2026-12-04T15:10:30+00:00",
+  "sha256": "d5dea24e16e1995defbf8046e7fb91666a407a152e35a7ef2f4bb411bb150564",
+  "page_title": "《白孃孃》33 誰能阻擋我的愛 (群眾前往雷峰塔)",
+  "candidate_title": "《白孃孃》33 誰能阻擋我的愛 (群眾前往雷峰塔)",
+  "candidate_singer": "",
+  "query": "誰能阻擋我的愛 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (《白孃孃》33 誰能阻擋我的愛 (群眾前往雷峰塔) ~ 誰能阻擋我的愛)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "jackng1987"
+}

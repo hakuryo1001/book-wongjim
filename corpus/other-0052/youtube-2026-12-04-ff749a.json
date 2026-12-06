@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0052",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=xex42MtVHhA",
+  "retrieved_at": "2026-12-04T15:11:03+00:00",
+  "sha256": "dab3a51bb892bcabe58b2e64ebd3a0dab4fb683228121ea581d745de5229d81b",
+  "page_title": "未算係錯",
+  "candidate_title": "未算係錯",
+  "candidate_singer": "",
+  "query": "未算係錯 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (未算係錯 ~ 未算係錯)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "George Lam - Topic"
+}

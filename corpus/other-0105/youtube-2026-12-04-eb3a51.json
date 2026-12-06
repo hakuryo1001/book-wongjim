@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0105",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=I2UOh_t4inI",
+  "retrieved_at": "2026-12-04T15:11:49+00:00",
+  "sha256": "695c1783353d8d70756f23bac137e390e06cc59af2f97dc38f57500522cb53f3",
+  "page_title": "[1982] 陳美齡 - 珍珠淚 (高音質重新上載)",
+  "candidate_title": "[1982] 陳美齡 - 珍珠淚 (高音質重新上載)",
+  "candidate_singer": "",
+  "query": "珍珠淚 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 ([1982] 陳美齡 - 珍珠淚 (高音質重新上載) ~ 珍珠淚)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Ken Cheung"
+}

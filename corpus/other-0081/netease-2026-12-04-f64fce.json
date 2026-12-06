@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0081",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=1942885780",
+  "retrieved_at": "2026-12-04T15:06:16+00:00",
+  "sha256": "f64fce2d4d4d44c07ae4677f35d8ec1b84334dc99261b5d0ac81c179d7ee7a1c",
+  "page_title": "明明是很简单的事 我却一件也做不到",
+  "candidate_title": "明明是很简单的事 我却一件也做不到",
+  "candidate_singer": "fragile",
+  "query": "明明是 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (明明是很简单的事 我却一件也做不到 ~ 明明是)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

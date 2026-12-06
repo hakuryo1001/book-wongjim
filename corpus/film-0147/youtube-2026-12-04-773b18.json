@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0147",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=4knghfDXp7I",
+  "retrieved_at": "2026-12-04T15:10:20+00:00",
+  "sha256": "f69ae80dfe3d3e625260eecb8ef1c80ae3ab1cb54792dcbbaa0d3e0404c7303c",
+  "page_title": "吴奇隆 Nicky Wu -《梁祝》粤语版 Music Video(电影梁祝主题曲)",
+  "candidate_title": "吴奇隆 Nicky Wu -《梁祝》粤语版 Music Video(电影梁祝主题曲)",
+  "candidate_singer": "",
+  "query": "梁祝 黃霑",
+  "text": "电影《梁祝》粤语版 主题曲\n梁祝\n演唱：吴奇隆\n作词：黄霑\n作曲：何占豪/陈钢\n编曲：雷颂德\n无言到面前　与君分杯水\n清中有浓意　流出心底醉\n不论冤或缘　莫说蝴蝶梦\n还你此生此世　　今生前世\n双双飞过万世千生去",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (吴奇隆 Nicky Wu -《梁祝》粤语版 Music Video(电影梁祝主题曲) ~ 梁祝)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Lin Karen"
+}

@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "title": "放下",
+    "url": "https://music.163.com/song?id=1396158588",
+    "singer": "沉默的塔尔森",
+    "fingerprint": "b27d32f092fc2d308a249accdf5fa62a06eb9635923d30342db649fd0965abd4"
+  },
+  {
+    "title": "你曾说你一直在",
+    "url": "https://music.163.com/song?id=3466803382",
+    "singer": "五音不全自言自语",
+    "fingerprint": "d0d7353ac8dd0adfa238b36714f1d00f8d801f0a09f2933fd5e6d5374e18af2c"
+  },
+  {
+    "title": "彩虹",
+    "url": "https://music.163.com/song?id=1851087077",
+    "singer": "Yan",
+    "fingerprint": "ad68373adef75149c27e9d28f9703077512ac837510feb3cfdac863bbd7dacc4"
+  }
+]

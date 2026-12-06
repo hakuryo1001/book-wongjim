@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0136",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=yXxnCysD3xI",
+  "retrieved_at": "2026-12-04T15:10:13+00:00",
+  "sha256": "a9d0312fa9151f4f34d7ccd7e1ffa40c19534e891554c9799d2442b90b48b253",
+  "page_title": "Roman Tam 羅文 - 人生如此(粵語版)",
+  "candidate_title": "Roman Tam 羅文 - 人生如此(粵語版)",
+  "candidate_singer": "",
+  "query": "人生如此 黃霑",
+  "text": "(ATV電視劇集\"暴雨燃燒\"主題曲)\n沒有你再不必有愛 愚弄孤單中的我\n沒有愛也不必有我 留在大地上折磨\n佔有過更損失得多 彷彿有循環因果 追憶總比平凡易過\n沒試過那知真正愛 無力再轉送別人\n沒愛過那知真正痛 原來面上沒傷痕\n我愛過跌得多麼深痛得多麼的放任 承受了令人亂了性的心\n人生如此 誰人心中不寂寞 偏偏找不到比我更自覺\n人生如此 誰人心中不寂寞 我卻要盡情共你去捕捉這種感覺\n一世的錯為了一次的對 為了不完全的故事 再愛你卻比終生不愛容易\n一世的冷為了一次的暖 為了一串舊事 要笑我笑我天生只有癡\n無奈愛你只得一次",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (Roman Tam 羅文 - 人生如此(粵語版) ~ 人生如此)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "BHT X Wmb"
+}

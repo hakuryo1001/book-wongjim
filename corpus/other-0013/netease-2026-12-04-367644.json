@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0013",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=1452752851",
+  "retrieved_at": "2026-12-04T15:06:11+00:00",
+  "sha256": "367644470e9868a63c7595b0ff9dda59695454ea2456d6f54093d452319a512b",
+  "page_title": "The Time Has Come (2015 Remaster)",
+  "candidate_title": "The Time Has Come (2015 Remaster)",
+  "candidate_singer": "Bert Jansch、John Renbourn",
+  "query": "The time has come for me to go 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 62.0,
+  "reasons": [
+    "title 95 (The Time Has Come ~ The time has come for me to go)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

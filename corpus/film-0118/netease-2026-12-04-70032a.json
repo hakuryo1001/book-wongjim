@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0118",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=1971532734",
+  "retrieved_at": "2026-12-04T15:06:01+00:00",
+  "sha256": "d9e91bcc5fe8f0b67bfd839341ccc671a7d4a8fbcfa8050a2995952bbd14428d",
+  "page_title": "男人的心",
+  "candidate_title": "男人的心",
+  "candidate_singer": "阿桑古卡",
+  "query": "男人的心 黃霑",
+  "text": "作词 : 佚名\n作曲 : 佚名\n我把洁白的哈达 献给 你\n你让山风 把它飘去哟\n轻轻的轻轻的\n让他随风飘去\n啊 姑娘 美丽的姑娘\n你 可知道男人的心\n你 可知道 男人 的心啊......\n喔 它比江河辽阔 啊......\n比那高山坚定\n你为什么 为什么 不把他珍惜\n我把绿松石耳环 献给你\n你把它 扔到江水里哟\n慢慢的慢慢的让它顺流漂去\n啊 姑娘  美丽的姑娘\n你可知道 男人的心\n你 可知道  男人 的心啊\n喔 它不怕山高水险 啊\n不怕狂风暴雨\n噢只怕你\n只怕 你 把 笑脸换成 泪滴",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (男人的心 ~ 男人的心)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0002",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=dX-6eMYifDE",
+  "retrieved_at": "2026-12-04T15:10:43+00:00",
+  "sha256": "b1a961d8ad8e7b80623c9670bd8887827f365afd22c280df4257ea4fefa53e08",
+  "page_title": "我要你忘了我 (夏丹)",
+  "candidate_title": "我要你忘了我 (夏丹)",
+  "candidate_singer": "",
+  "query": "我要你忘了我 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: macaenese5354.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (我要你忘了我 ~ 我要你忘了我)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "macaenese5354"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0206",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=258995",
+  "retrieved_at": "2026-12-04T15:06:31+00:00",
+  "sha256": "dd33fc5cb420742f0d63db56f54c2222e49421561183a194d5de0bd8ae73d3bb",
+  "page_title": "望你",
+  "candidate_title": "望你",
+  "candidate_singer": "黎瑞恩",
+  "query": "望你 黃霑",
+  "text": "作词 : 黃, 霑/顧, 嘉輝\n* 静静伴你　定定望你　不禁神儿荡\n静静让你望住我　将眼神释放\n春天望你　夏夜望你　都叫人神荡\n望罢让你望实我　仔细地看\n伴白云白雪　月或圆月缺\n只有你好看　沙中望你　风中望我　一看再看\n* 静静伴你　定定望你　不禁神儿荡\n静静让你望住我　将眼神释放\n春天望你　夏夜望你　都叫人神荡\n望罢让你望实我　仔细地看\n伴白云白雪　月或圆月缺\n只有你好看　沙中望你　风中望我　一看再看\n觅觅寻万里　但是还是你　只有你最好看\n越入神望你　现在凝望你　只有你耐看",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (望你 ~ 望你)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

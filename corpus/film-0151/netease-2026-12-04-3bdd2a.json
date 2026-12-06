@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0151",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=25638063",
+  "retrieved_at": "2026-12-04T15:06:06+00:00",
+  "sha256": "448fd4ac4a5ad8afa0d3caa45a4de299be7ce7d9f67b18dad50b380c6a0443a5",
+  "page_title": "垓下歌",
+  "candidate_title": "垓下歌",
+  "candidate_singer": "吉杰",
+  "query": "垓下歌 黃霑",
+  "text": "作词 : 史记\n作曲 : 吉杰\n垓下歌( 楚汉骄雄 插曲)\n曲：吉杰\n词：史记\n力拔山兮气盖世\n时不利兮骓不逝\n骓不逝兮可奈何\n虞兮虞兮奈若何\n力拔山兮气盖世\n时不利兮骓不逝\n骓不逝兮可奈何\n虞兮虞兮奈若何",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (垓下歌 ~ 垓下歌)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

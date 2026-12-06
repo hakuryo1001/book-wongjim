@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0163",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=FLcGV7iWwZE",
+  "retrieved_at": "2026-12-04T15:07:35+00:00",
+  "sha256": "e0feda76e4677e4e5072c0f4b108813ec2dbc90f73ed8ed35a7d02b0993e3ed9",
+  "page_title": "一生拖你手 - 郑少秋 Covered by 陳 光 (Tony)",
+  "candidate_title": "一生拖你手 - 郑少秋 Covered by 陳 光 (Tony)",
+  "candidate_singer": "",
+  "query": "一生拖你手 黃霑",
+  "text": "悠悠而歌我不知愁\n隨緣隨意配大氣候\n謝謝老天賜得好運\n紅塵內快活易求\n*怡然人生我心優悠\n人情濃淡笑面照舊\n就讓老天作好安排\n完全未去憂\n人生萬樣事\n事事如夢過去\n爭得幾多未願爭鬥\n人安樂自在\n未羨權威顯貴\n唯獨愛你我不肯放手\n啊 天天拖住手\n溫馨溫暖互流\n你是我的最大成就\n一生不強求\n寧願天天拖你手\n天天拖住手\nHappy 歡笑並頭\n快樂半生未盡童心\n一生不強求\n寧願一生拖你手\n經已夠",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (一生拖你手 ~ 一生拖你手)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "ss7943"
+}

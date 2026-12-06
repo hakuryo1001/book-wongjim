@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0079",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=186545",
+  "retrieved_at": "2026-12-04T15:05:57+00:00",
+  "sha256": "7f346533b5f1f8d8e4ab82d2887ff4467d21fb55810ed20f1b81ef48ec3a8f93",
+  "page_title": "倩女幽魂",
+  "candidate_title": "倩女幽魂",
+  "candidate_singer": "张国荣",
+  "query": "倩女幽魂 黃霑",
+  "text": "作词 : 黄霑\n作曲 : 黄霑\n编曲 : 戴乐民\n人生路 美梦似路长\n路里风霜 风霜扑面干\n红尘里 美梦有几多方向\n找痴痴梦幻中心爱\n路随人茫茫\n人生是 美梦与热望\n梦里依稀 依稀有泪光\n何从何去 去觅我心中方向\n风仿佛在梦中轻叹\n路和人茫茫\n人间路 快乐少年郎\n路里崎岖 崎岖不见阳光\n泥尘里 快乐有几多方向\n一丝丝梦幻般风雨\n路随人茫茫\n丝丝梦幻般风雨\n路随人茫茫",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (倩女幽魂 ~ 倩女幽魂)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0132",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=1439741086",
+  "retrieved_at": "2026-12-04T15:06:02+00:00",
+  "sha256": "4bd2031b9bcba69dcda9b8e979eaa5db5f0205670f5c0db33d719781d823c0dc",
+  "page_title": "Bicycle (from \"Secret\")",
+  "candidate_title": "Bicycle (from \"Secret\")",
+  "candidate_singer": "Michael Tai",
+  "query": "愛的Bicycle 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 62.0,
+  "reasons": [
+    "title 95 (Bicycle ~ 愛的Bicycle)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

@@ -1,0 +1,23 @@
+{
+  "song_id": "other-0159",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=1938494016",
+  "retrieved_at": "2026-12-04T15:06:27+00:00",
+  "sha256": "2dae089fccebcb71e885d8113b3a6f402a09792e28339110d011096240772961",
+  "page_title": "青青河畔草",
+  "candidate_title": "青青河畔草",
+  "candidate_singer": "魏汉文",
+  "query": "青青河畔草 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (青青河畔草 ~ 青青河畔草)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

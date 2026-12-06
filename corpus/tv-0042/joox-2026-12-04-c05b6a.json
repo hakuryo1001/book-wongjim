@@ -1,22 +1,22 @@
 {
   "song_id": "tv-0042",
   "source": "joox",
-  "kind": "locator",
+  "kind": "text",
   "url": "https://www.joox.com/hk/single/cvkWJmjOPXy0GB5jFmiFoA==",
-  "retrieved_at": "2026-12-04T09:31:40+00:00",
-  "sha256": "c05b6ad5a0361b1e9ccd2a2307b972ffeb4cb0f5042cabfc962e6919adb54b12",
+  "retrieved_at": "2026-12-04T15:05:57+00:00",
+  "sha256": "6d1af13899f2673c8c70f67bd488c0a0882f724f71af4a3d5f9a4521bb0576ca",
   "page_title": "今生不負愛 (cover: 汪明荃) (完整版)",
   "candidate_title": "今生不負愛 (cover: 汪明荃) (完整版)",
   "candidate_singer": "毅羲",
   "query": "今生不負愛 黃霑",
-  "text": null,
-  "status_code": null,
-  "note": "JOOX search hit. Lyric text was not stored.",
+  "text": "今生不負愛 (cover: 汪明荃) (完整版) 歌詞\n今生不負愛-翻唱：毅羲\n情在我的心中轉\n令我心裏泛起溫暖\n輕輕呼低低喚\n只知相聚有緣\n難道你是我今世冤\n或者你是我今生的怨\n我心中癡癡怨\n相依相聚長遠\n從那天與君初相識\n心裏就存美願\n願君永久也多珍惜\n今生不負愛戀\n無論你是今生冤\n或者我和你是有緣\n我心中癡癡願\n相依相聚長遠\n從那天與君初相識\n心裏就存美願\n願君永久也多珍惜\n今生不負愛戀\n無論你是今生冤\n或者我和你是有緣\n我心中癡癡願\n相依相聚長遠\n未經許可, 不得翻唱或使用",
+  "status_code": 200,
+  "note": "Lyric text stored.",
   "error": "",
   "score": 78.0,
   "reasons": [
     "title 100 (今生不負愛 ~ 今生不負愛)"
   ],
-  "description_looks_like_lyrics": null,
+  "description_looks_like_lyrics": true,
   "channel": ""
 }

@@ -3,20 +3,20 @@
   "source": "youtube",
   "kind": "locator",
   "url": "https://www.youtube.com/watch?v=K8SrU1ht7Lk",
-  "retrieved_at": "2026-12-04T09:20:32+00:00",
-  "sha256": "b00a14e02eb8b4108f798f15ee179c009a708f3b0d62e9f97982354591069ce9",
+  "retrieved_at": "2026-12-04T15:10:30+00:00",
+  "sha256": "3dbf22bdcfdd385846db7057187375abd09aae1028d51b15c39c36968f543c72",
   "page_title": "《白孃孃》26 誰能阻擋我的愛 (白素貞回程)",
   "candidate_title": "《白孃孃》26 誰能阻擋我的愛 (白素貞回程)",
   "candidate_singer": "",
   "query": "誰能阻擋我的愛 黃霑",
   "text": null,
   "status_code": null,
-  "note": "description_looks_like_lyrics: no. Description text was not stored.",
+  "note": "Page is not a lyric body.",
   "error": "",
   "score": 78.0,
   "reasons": [
     "title 99 (《白孃孃》26 誰能阻擋我的愛 (白素貞回程) ~ 誰能阻擋我的愛)"
   ],
   "description_looks_like_lyrics": false,
-  "channel": ""
+  "channel": "jackng1987"
 }

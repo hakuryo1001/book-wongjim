@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0103",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=pzL2qgfQqhs",
+  "retrieved_at": "2026-12-04T15:11:48+00:00",
+  "sha256": "3eec7ea9c98d7baad8028e3b80e643cafc2d01f1ec7a1d67b513b69138b448e4",
+  "page_title": "忘記他 MV 墮落天使 Fallen Angels Wong Kar Wai (1080p)",
+  "candidate_title": "忘記他 MV 墮落天使 Fallen Angels Wong Kar Wai (1080p)",
+  "candidate_singer": "",
+  "query": "天使 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (忘記他 MV 墮落天使 Fallen Angels Wong Kar Wai (1080p) ~ 天使)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Claudia"
+}

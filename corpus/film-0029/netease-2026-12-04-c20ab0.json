@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0029",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=1905734813",
+  "retrieved_at": "2026-12-04T15:05:48+00:00",
+  "sha256": "e2af9c852d408cc374959b4aaf591a12aac4d19a9faba5e942cafff5f1cad8d4",
+  "page_title": "昨夜今夜明夜",
+  "candidate_title": "昨夜今夜明夜",
+  "candidate_singer": "VYY.",
+  "query": "昨夜今夜明夜 黃霑",
+  "text": "作词 : VYY.\n作曲 : VYY.\n编曲 : Suzz Beatz\n雨天 空气中飘散昨夜情节\n放下吉他独自在晴天\n说不清雨滴打开心结 情怯\n今夜 黄昏日落下如此情节\n我甘愿今日浪费时间\n徘徊在雾气弥漫房间 见面\n忘记风中碳酸气泡破裂迷恋昨天\n忘记广厦楼影交错 形成千万间\n忘记 瞳孔 缩小过滤多余光线\n忘记桌上白雪堆积屋顶大雪纷飞\n忘记天使殉情殆尽 造物者落泪\n忘记 天堂 地狱阶梯秩序在分裂\n试图在救赎自己的过去瞬间\n虚妄在蓄养一个宇宙躲避视线\n静止在复合放逐不必要的一点\n一点一点\n试图在救赎自己的过去瞬间\n虚妄在蓄养一个宇宙躲视线\n静止在复合放逐不必要的一点\n雨天 空气中飘散昨夜情节\n说不清雨滴打开心结\n放下吉他独自在晴天\n今夜 黄昏日落下如此情节\n我甘愿今日浪费时间\n徘徊在雾气弥漫房间 跟你见面\n♡",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (昨夜今夜明夜 ~ 昨夜今夜明夜)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

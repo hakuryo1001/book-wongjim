@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0121",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=YbCrZyK3-fg",
+  "retrieved_at": "2026-12-04T14:59:03+00:00",
+  "sha256": "b2e6a7d4dfdedd0280c45f9b36adcc44cf3d09bd6b6e5c22b9444d2058228666",
+  "page_title": "倪匡《六指琴魔》1965 創作靈感 鄰國魔頭 妖琴一奏 愚民發狂 盲蟲應聲 低頭叩首 (歌《柔情似水》唱.關正傑 曲.顧嘉煇 詞.黄霑1985)",
+  "candidate_title": "倪匡《六指琴魔》1965 創作靈感 鄰國魔頭 妖琴一奏 愚民發狂 盲蟲應聲 低頭叩首 (歌《柔情似水》唱.關正傑 曲.顧嘉煇 詞.黄霑1985)",
+  "candidate_singer": "",
+  "query": "柔情似水 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (倪匡《六指琴魔》1965 創作靈感 鄰國魔頭 妖琴一奏 愚民發狂 盲蟲應聲 低頭叩首 (歌《柔情似水》唱.關正傑 曲.顧嘉煇 詞.黄霑1985) ~ 柔情似水)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "忘了!忘不了"
+}

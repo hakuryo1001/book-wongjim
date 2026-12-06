@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0126",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=YE-cXyFdeSo",
+  "retrieved_at": "2026-12-04T15:06:59+00:00",
+  "sha256": "b2db5fe6fcf203fe4ad1edcf7505e0d3468b200bf434173134edbbc7f389d3f7",
+  "page_title": "風裡不回顧 (甄妮版本)(粵語)(歌手演唱版)(懷舊金曲)",
+  "candidate_title": "風裡不回顧 (甄妮版本)(粵語)(歌手演唱版)(懷舊金曲)",
+  "candidate_singer": "",
+  "query": "風裡不回顧 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: jckaraok.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (風裡不回顧 ~ 風裡不回顧)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "jckaraok"
+}

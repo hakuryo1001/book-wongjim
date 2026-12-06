@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0145",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=Ns7MSJo-v9c",
+  "retrieved_at": "2026-12-04T15:10:09+00:00",
+  "sha256": "aaf5e4d71e633ee1cd6734ae5ce17b8f20bc85373d8de763c1a4e9e63df8e8e1",
+  "page_title": "黄飞鸿之铁鸡斗蜈蚣 主题曲 | 浪蕩江湖 | LAST HERO IN CHINA THEME SONG FULL VERSION",
+  "candidate_title": "黄飞鸿之铁鸡斗蜈蚣 主题曲 | 浪蕩江湖 | LAST HERO IN CHINA THEME SONG FULL VERSION",
+  "candidate_singer": "",
+  "query": "浪蕩江湖 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (黄飞鸿之铁鸡斗蜈蚣 主题曲 | 浪蕩江湖 | LAST HERO IN CHINA THEME SONG FULL VERSION ~ 浪蕩江湖)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "RoastyMyToasty"
+}

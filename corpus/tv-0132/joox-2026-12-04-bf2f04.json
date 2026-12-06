@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0132",
+  "source": "joox",
+  "kind": "text",
+  "url": "https://www.joox.com/hk/single/u1drb35Udpr3Q2RnS+ONBA==",
+  "retrieved_at": "2026-12-04T15:06:00+00:00",
+  "sha256": "2062a60bc30f68dc8693d878912bc0115264918f9223223d98a076e4090baab0",
+  "page_title": "昂首向天唱",
+  "candidate_title": "昂首向天唱",
+  "candidate_singer": "鄭少秋",
+  "query": "昂首向天唱 黃霑",
+  "text": "昂首向天唱 歌詞\n昂首向天唱 - 鄭少秋\n詞：黃霑\n曲：顧嘉煇\n踏沙吸露飲風霜\n覓取心上芬芳\n心似冰雪自潔兮\n超脫濁浪\n獨醒非因衆皆醉兮\n我只欣賞孤芳\n昂首向天唱兮\n心聲天際響\n狂歌千聲當哭唱兮\n山河向北望\n心潮泛家國兮滄桑\n離騷傾盡哀九歌\n獨取天問清腔\n風骨吐傲氣兮\n心魄生香\n問天非因要天應兮\n要與日月分光\n投身向水唱兮\n心聲水裏響\n狂歌一曲當哭唱兮\n披怒發闖蕩\n飄然過千里兮\n萬重浪\n投身向水唱兮\n心聲水裏響\n狂歌一曲當哭唱兮\n披怒發闖蕩\n飄然過千里兮\n萬重浪",
+  "status_code": 200,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (昂首向天唱 ~ 昂首向天唱)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

@@ -1,22 +1,22 @@
 {
   "song_id": "tv-0131",
   "source": "joox",
-  "kind": "locator",
+  "kind": "text",
   "url": "https://www.joox.com/hk/single/_wmA0h+C+2M33Wq9P7qL0A==",
-  "retrieved_at": "2026-12-04T09:34:18+00:00",
-  "sha256": "8055135870f600bd9b27d73b675d50d9e619bbd4d1d5e9b2da7cb4a2362d3881",
+  "retrieved_at": "2026-12-04T15:06:01+00:00",
+  "sha256": "0a82133ecfab46264e4cae0628ecd8af435c68cb16d85ab311cee5cbfce62d42",
   "page_title": "大地情 (伴奏)",
   "candidate_title": "大地情 (伴奏)",
   "candidate_singer": "哈達",
   "query": "大地情 黃霑",
-  "text": null,
-  "status_code": null,
-  "note": "JOOX search hit. Lyric text was not stored.",
+  "text": "大地情 (伴奏) 歌詞\n哈達 - 大地情\n作詞：哈達\n作曲：哈達\n編曲：Philharmonic culture\n混音：Philharmonic culture\n監製：Ayler吳逸軒\n製作人：Ayler吳逸軒\nOP：石家莊愛樂文化發展有限公司\n耕耘著你的春意\n描繪著你的美麗\n我們祖祖輩輩啊\n繁衍生息在這裡\n苦苦追求從古至今\n經歷了多少風風雨雨\n採擷了多少豐收的碩果\n創造了多少驚天的奇蹟\n大地啊 我生命的搖籃\n這是一片孕育希望的大地\n沐浴著你的晨曦\n滋潤著你的殷勤\n我們年年歲歲啊\n繁榮興旺在這裡\n甜甜擁有從秋至春\n經營著多少山山水水\n譜寫著多少嶄新的傳說\n編織著多少動人的故事\n大地啊 我生活的樂園\n這是一片超越夢想的大地\n譜寫著多少嶄新的傳說\n編織著多少動人的故事\n大地啊 我生活的樂園\n這是一片超越夢想的大地\n新大地",
+  "status_code": 200,
+  "note": "Lyric text stored.",
   "error": "",
   "score": 78.0,
   "reasons": [
     "title 100 (大地情 ~ 大地情)"
   ],
-  "description_looks_like_lyrics": null,
+  "description_looks_like_lyrics": true,
   "channel": ""
 }

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0065",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=WFLG3igUHJg",
+  "retrieved_at": "2026-12-04T15:08:56+00:00",
+  "sha256": "0c4d84ddaf0faa4614b386c09e527741e201a5445cbbd7a985e2eb8f0ddea761",
+  "page_title": "為你鍾情",
+  "candidate_title": "為你鍾情",
+  "candidate_singer": "",
+  "query": "為你鍾情 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (為你鍾情 ~ 為你鍾情)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "歌莉雅 - Topic"
+}

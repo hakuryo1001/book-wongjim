@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0063",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=q4q6EgfgeCQ",
+  "retrieved_at": "2026-12-04T15:11:26+00:00",
+  "sha256": "82b51d963010573b16e1b296b4de22dbc3e6b947056122f6592c90e8a42ccc09",
+  "page_title": "張學友 - 忘記他",
+  "candidate_title": "張學友 - 忘記他",
+  "candidate_singer": "",
+  "query": "忘記他 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (張學友 - 忘記他 ~ 忘記他)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "張學友 Jacky Cheung"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0139",
+  "source": "jgospel",
+  "kind": "text",
+  "url": "https://www.jgospel.net/c/2/30765/292/3986/%E8%91%89%E8%92%A8%E6%96%87-%E9%A6%AC%E6%B5%9A%E5%81%89-%E6%AD%A1%E7%AC%91%E4%B9%8B%E6%AD%8C.aspx",
+  "retrieved_at": "2026-12-04T18:35:48+00:00",
+  "sha256": "c7dd75e15fb21333fa626c4a1a4e302974c80b10b82b4025cd00fa1eb67f44a7",
+  "page_title": "歡笑之歌",
+  "candidate_title": "歡笑之歌",
+  "candidate_singer": "葉蒨文馬浚偉",
+  "query": "歡笑之歌",
+  "text": "女：梅花深處　笑語欣欣\n男：桃腮香裡　最醉人\n女：無厭地相看　望盡你千望\n男：望一生　看盡這一生\n女 : 梅花花影裡　吻吻親親\n男 : 情痴之一抱　已像永恆\n女 : 無悔又不厭　用盡我感受\n男 : 蕩進繽紛　烙下梅花印\n女 : 溫馨與激情的愛\n男 : 深深刻骨銘心　鑽進心坎\n女 : 是漫天花雨\n男 : 用青春鑄下烙印\n男 : 用青春鑄下烙印",
+  "status_code": 200,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (歡笑之歌 ~ 歡笑之歌)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

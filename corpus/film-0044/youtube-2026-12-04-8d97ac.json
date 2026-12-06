@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0044",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=5OJJtXZEIUg",
+  "retrieved_at": "2026-12-04T15:08:48+00:00",
+  "sha256": "248e65ccb2cd8d2ca91bad5df6ef6d79f913b716dbe1feb9c9f1f5f2955793e1",
+  "page_title": "雷安娜【舊夢不須記 1981】(歌詞MV)(HD)(作曲/填詞：黃霑)",
+  "candidate_title": "雷安娜【舊夢不須記 1981】(歌詞MV)(HD)(作曲/填詞：黃霑)",
+  "candidate_singer": "",
+  "query": "舊夢不須記 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (雷安娜【舊夢不須記 1981】(歌詞MV)(HD)(作曲/填詞：黃霑) ~ 舊夢不須記)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "沿途有你 2"
+}

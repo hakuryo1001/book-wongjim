@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0043",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=7m3vf1RI6dY",
+  "retrieved_at": "2026-12-04T15:11:16+00:00",
+  "sha256": "ad24b7cbb21035ff2c624c55039f628028c88ae357086edf16bc0fa758e89bc9",
+  "page_title": "我是痴情無限 關菊英",
+  "candidate_title": "我是痴情無限 關菊英",
+  "candidate_singer": "",
+  "query": "我是痴情無限 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (我是痴情無限 關菊英 ~ 我是痴情無限)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "shkk2"
+}

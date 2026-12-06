@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0042",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=3445577943",
+  "retrieved_at": "2026-12-04T15:06:15+00:00",
+  "sha256": "958af2e977b0a94acce038d8c2222df06353796c885b1057444f9c0c442a97a1",
+  "page_title": "我想",
+  "candidate_title": "我想",
+  "candidate_singer": "Kiyowo",
+  "query": "我想 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (我想 ~ 我想)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

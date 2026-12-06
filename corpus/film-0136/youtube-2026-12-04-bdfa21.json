@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0136",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=4MEFiWylSU0",
+  "retrieved_at": "2026-12-04T15:10:13+00:00",
+  "sha256": "9004bf3f9b7517efc1f91da1b3944e853f63045c0f920820c53d7a1f419269e0",
+  "page_title": "神雕侠侣 mv - 人生如此",
+  "candidate_title": "神雕侠侣 mv - 人生如此",
+  "candidate_singer": "",
+  "query": "人生如此 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (神雕侠侣 mv - 人生如此 ~ 人生如此)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "invisibledolphinbay7"
+}

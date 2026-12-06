@@ -1,22 +1,22 @@
 {
   "song_id": "tv-0169",
   "source": "joox",
-  "kind": "locator",
+  "kind": "text",
   "url": "https://www.joox.com/hk/single/oAS7gxi82rHuoH1ncWYffg==",
-  "retrieved_at": "2026-12-04T09:35:31+00:00",
-  "sha256": "75e994087aa08046e89e113a6879ca361cc660a4d0f8b3e684023a45f5019c13",
+  "retrieved_at": "2026-12-04T15:06:12+00:00",
+  "sha256": "06f1a7f3da791c3d0574a79f72ca678b6c9948ae9c005cfbbdfccad3b5a1b675",
   "page_title": "精彩故事 (完整版)",
   "candidate_title": "精彩故事 (完整版)",
   "candidate_singer": "第181秒",
   "query": "精彩故事 黃霑",
-  "text": null,
-  "status_code": null,
-  "note": "JOOX search hit. Lyric text was not stored.",
+  "text": "精彩故事 (完整版) 歌詞\n陽光灑在臉龐微笑如花常開\n快樂的旋律在空中迴旋不斷\n每一步都跳出心情的舞臺\n在這美好時刻我們共嬉戲擺\n清晨醒來窗外鳥語和煦\n新的一天昨日憂愁已拋去\n鏡子裡那自信滿滿的我\n準備迎接無限精彩故事\n手牽手我們走過四季風雨\n你的笑容是我最大依靠與支持\n讓世界變得溫暖又明亮\n因為有你悲傷也能變甜美",
+  "status_code": 200,
+  "note": "Lyric text stored.",
   "error": "",
   "score": 78.0,
   "reasons": [
     "title 100 (精彩故事 ~ 精彩故事)"
   ],
-  "description_looks_like_lyrics": null,
+  "description_looks_like_lyrics": true,
   "channel": ""
 }

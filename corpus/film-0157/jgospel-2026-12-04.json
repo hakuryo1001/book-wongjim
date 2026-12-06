@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0157",
+  "source": "jgospel",
+  "kind": "text",
+  "url": "https://www.jgospel.net/c/2/25640/292/3986/%E9%99%B3%E6%85%A7%E7%90%B3-%E6%98%AF%E4%B8%8D%E6%98%AF%E4%BD%A0-%E6%98%AF%E4%B8%8D%E6%98%AF%E4%BD%A0.aspx",
+  "retrieved_at": "2026-12-04T18:35:49+00:00",
+  "sha256": "ef5c673d10c97b2d2c63d12728a9879f4c92081880b6a7ece99ce9ddaebaaabc",
+  "page_title": "是不是你是不是你",
+  "candidate_title": "是不是你是不是你",
+  "candidate_singer": "陳慧琳",
+  "query": "是不是你 是不是你",
+  "text": "作曲：黃霑\n作詞：黃霑\n編曲：雷頌德\n監製：雷頌德\n是不是你　是不是你　讓身影到過夢中\n要不然為什麼　會想抱擁　抱擁\n但今日我　是不是我　白天像跳進夢中\n說千回　未問清楚　是愛？是你？是我？\n欲語還高歌　嘆我一生為矛盾弄\n不敢將當前美麗　抱進心中\n是不是對　是不是錯　在今天躍進夢中\n我該不該　悠悠一聲\nOh Please　抱擁　抱擁\nOh Please　抱擁　抱擁\n讓愛　活你　活我",
+  "status_code": 200,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (是不是你是不是你 ~ 是不是你 是不是你)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

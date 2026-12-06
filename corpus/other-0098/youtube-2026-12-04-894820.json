@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0098",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=lIzcA6kE_Uw",
+  "retrieved_at": "2026-12-04T15:11:53+00:00",
+  "sha256": "fe76e13881b5160037261950a943f37c38564dda293e976b08fdd09192419d2b",
+  "page_title": "童年",
+  "candidate_title": "童年",
+  "candidate_singer": "",
+  "query": "童年 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (童年 ~ 童年)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Terence Tsoi - Topic"
+}

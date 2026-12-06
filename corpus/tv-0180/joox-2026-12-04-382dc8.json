@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0180",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/XoSyptRNotLcpnVH1detHQ==",
+  "retrieved_at": "2026-12-04T15:06:17+00:00",
+  "sha256": "382dc876ac17ba325bd062c842976bd215a6f63abde8e3494fec92474c2ef830",
+  "page_title": "一個人 (Alone)",
+  "candidate_title": "一個人 (Alone)",
+  "candidate_singer": "王嘉爾",
+  "query": "一個人 黃霑",
+  "text": null,
+  "status_code": 200,
+  "note": "Single page fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (一個人 ~ 一個人)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

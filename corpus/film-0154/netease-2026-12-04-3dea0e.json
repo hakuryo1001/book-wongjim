@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0154",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=2158459828",
+  "retrieved_at": "2026-12-04T15:06:08+00:00",
+  "sha256": "3dea0eb3c45765a824f790b27d45ce86a63197b247500331adc97b75f65a6b9e",
+  "page_title": "粒粒皆辛苦",
+  "candidate_title": "粒粒皆辛苦",
+  "candidate_singer": "农夫",
+  "query": "粒粒皆辛苦 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (粒粒皆辛苦 ~ 粒粒皆辛苦)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

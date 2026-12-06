@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0026",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=l2uy8EbmmuA",
+  "retrieved_at": "2026-12-04T15:10:54+00:00",
+  "sha256": "78a41ec2ec8117208b6372cc378fadbe08ff9d405b6749aaa2f2de82a633eb05",
+  "page_title": "請你留一個夢",
+  "candidate_title": "請你留一個夢",
+  "candidate_singer": "",
+  "query": "請你留一個夢 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (請你留一個夢 ~ 請你留一個夢)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Chelsia Chan - Topic"
+}

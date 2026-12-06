@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0114",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=mFpC2jRjmIc",
+  "retrieved_at": "2026-12-04T15:06:36+00:00",
+  "sha256": "fb81674392dae6b813d4a604bfce3d36cc61ac5fc46d1167248f4e9cae7bb3f8",
+  "page_title": "鮑翠薇 Michelle Pau - 不見我淚流",
+  "candidate_title": "鮑翠薇 Michelle Pau - 不見我淚流",
+  "candidate_singer": "",
+  "query": "不見我淚流 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: Classic & Memorable.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (鮑翠薇 Michelle Pau - 不見我淚流 ~ 不見我淚流)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Classic & Memorable"
+}

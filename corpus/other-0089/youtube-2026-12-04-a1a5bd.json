@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0089",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=1x5YdMLoVZ0",
+  "retrieved_at": "2026-12-04T15:11:49+00:00",
+  "sha256": "a1a5bdd0b3a41e335e2333d949d41ec31e1ec92f35bdd8330d80f59c6bbe070a",
+  "page_title": "林子祥 ~ 仍然記得嗰一次【最愛接觸林子祥演唱會2001】",
+  "candidate_title": "林子祥 ~ 仍然記得嗰一次【最愛接觸林子祥演唱會2001】",
+  "candidate_singer": "",
+  "query": "仍然記得嗰一次 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: 637 TWS.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (林子祥 ~ 仍然記得嗰一次【最愛接觸林子祥演唱會2001】 ~ 仍然記得嗰一次)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "637 TWS"
+}

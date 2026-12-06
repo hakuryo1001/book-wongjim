@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0022",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=s9Sum2rQIP8",
+  "retrieved_at": "2026-12-04T15:08:04+00:00",
+  "sha256": "6584d920b805c06ed3c6a63c282a9fe1e0b655fa92dbdc561b21025360f220b9",
+  "page_title": "人靠衣裝",
+  "candidate_title": "人靠衣裝",
+  "candidate_singer": "",
+  "query": "人靠衣裝 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (人靠衣裝 ~ 人靠衣裝)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "The Wynners - Topic"
+}

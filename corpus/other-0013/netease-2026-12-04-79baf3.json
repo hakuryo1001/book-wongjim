@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0013",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=3381420219",
+  "retrieved_at": "2026-12-04T15:06:12+00:00",
+  "sha256": "79baf395242632e168acd50dbfa9f5e78bb10aa5033fc2c6d4b6fe6c86bd5e11",
+  "page_title": "THE TIME HAS COME",
+  "candidate_title": "THE TIME HAS COME",
+  "candidate_singer": "Casiopea",
+  "query": "The time has come for me to go 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 62.0,
+  "reasons": [
+    "title 95 (THE TIME HAS COME ~ The time has come for me to go)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

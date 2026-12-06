@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0100",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=1298733433",
+  "retrieved_at": "2026-12-04T15:06:21+00:00",
+  "sha256": "facf116e4530a6e61cd7bb41769d0817e6f913d8d4d39e3ead5a15bead81feb1",
+  "page_title": "年少",
+  "candidate_title": "年少",
+  "candidate_singer": "刘啸",
+  "query": "年少 黃霑",
+  "text": "作词 : 刘啸\n作曲 : 刘啸\n编曲/ MIDI/工程 /录音/ 缩混:刘沙\n又是个晴朗的早晨\n又是一次行色匆匆的远行\n也曾年少的你都忘了\n不远处旧日的风景\n看窗外的北京\n长街上那些忙碌又安静的背影\n也曾年少的你会懂的\n这路还有很远\n一路上雨不停\n那些梦中的往昔\n那么多平凡的岁月里\n有多少回忆还藏在你心底\n有多少渐渐随风远去\n春暖花开的年纪\n那一场无悔的爱情里\n那一次身不由己的远去\n和多年以后\n在人海里看到的\n那双笑中带泪的眼睛\n又是个雨后的黄昏\n长街上那些走走又停停的人影\n等春风慢慢化成秋雨\n只为你爱笑的眼睛\n要讲个故事给你听\n母带处理:全相彦\n企划营销：青春繁花",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (年少 ~ 年少)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

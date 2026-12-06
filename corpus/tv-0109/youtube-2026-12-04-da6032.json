@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0109",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=yvQEZTCs2Fw",
+  "retrieved_at": "2026-12-04T15:06:42+00:00",
+  "sha256": "c5cc81e448dce5c42064267ba0afd811a56ba73712e764dabef9e1181f7b4fd7",
+  "page_title": "【梅艳芳 Anita Mui】交出我的心 粤语（1983）",
+  "candidate_title": "【梅艳芳 Anita Mui】交出我的心 粤语（1983）",
+  "candidate_singer": "",
+  "query": "交出我的心 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (【梅艳芳 Anita Mui】交出我的心 粤语（1983） ~ 交出我的心)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "LJ-MN Music"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0058",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=2100708754",
+  "retrieved_at": "2026-12-04T15:05:53+00:00",
+  "sha256": "be1608e19add29c181a26b9cf0ef7009d7964ef7e4aacf99bf9fff58330bc861",
+  "page_title": "不夜城",
+  "candidate_title": "不夜城",
+  "candidate_singer": "温蒂漫步",
+  "query": "不夜城 黃霑",
+  "text": "作词 : 江杨顺言\n作曲 : 李曜如/江杨顺言\n当我知道不能再次放你走\n只留下我一个人的背影和落寞\n但我明白自己和你的不同\n别再这样下去我会让你 走\n呜  牵起 你我的手 逃离这个宇宙\n呜  别让你我的心 让他这样坠落\n呜  就让你我的心  赶快找到出口\n让我  让我  让我\n不再感到很寂寞\n当我知道不能再次放你走\n只留下我一个人的背影和落寞\n但我明白自己和你的不同\n别再这样下去我会让你 走\n呜 牵 起 你我的手 逃离这个宇宙\n呜  别让你我的心 让他这样坠落\n呜  就让你我的心  赶快找到出口\n让我 让我  让我\n不再感到很寂寞",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (不夜城 ~ 不夜城)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

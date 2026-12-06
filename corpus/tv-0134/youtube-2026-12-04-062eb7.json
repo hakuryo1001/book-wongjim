@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0134",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=UxVHppKnswE",
+  "retrieved_at": "2026-12-04T15:01:50+00:00",
+  "sha256": "8bca3367d11f571c4b2945dbef8df6d4bd56b639e083fae817337e404a80d414",
+  "page_title": "人類的錯 (關正傑版本)(粵語)(歌手演唱版)",
+  "candidate_title": "人類的錯 (關正傑版本)(粵語)(歌手演唱版)",
+  "candidate_singer": "",
+  "query": "人類的錯 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (人類的錯 ~ 人類的錯)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "jckaraok"
+}

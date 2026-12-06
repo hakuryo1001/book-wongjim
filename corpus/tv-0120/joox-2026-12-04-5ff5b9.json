@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0120",
+  "source": "joox",
+  "kind": "text",
+  "url": "https://www.joox.com/hk/single/vXY1tkpT6gQUeeTGSxX01w==",
+  "retrieved_at": "2026-12-04T15:05:56+00:00",
+  "sha256": "36c930bc44b195761b87f744bd965ac5ba295be1e36231a32bb75dd2cbb72668",
+  "page_title": "大步上青雲",
+  "candidate_title": "大步上青雲",
+  "candidate_singer": "關正傑",
+  "query": "大步上青雲 黃霑",
+  "text": "大步上青雲 歌詞\n大步上青雲 - 關正傑 (Michael Kwan)\n詞：黃霑\n曲：顧嘉煇\n大踏步上青雲\n在那碧空中印下繽紛\n沿着那天邊路\n留下我響遏千里琴音\n心印\n雲端刻出我英名\n電滋長我身\n響起寸心轟雷\n驚醒俗世遠近\n大踏步上青雲\n在那高空中印下足印\n雲上那光輝路\n留下我沖天驚世樂音\n新韻\n雲端刻出我英名\n電滋長我身\n響起寸心轟雷\n驚醒俗世遠近\n大踏步上青雲\n在那碧空中印下繽紛\n沿着那天邊路\n留下我響遏千里琴音\n心印\n留下我響遏千里琴音\n心印",
+  "status_code": 200,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (大步上青雲 ~ 大步上青雲)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

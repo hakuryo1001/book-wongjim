@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0199",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=3338474609",
+  "retrieved_at": "2026-12-04T15:06:32+00:00",
+  "sha256": "b90a54e9d51bdaddb8145937252e4a7d5f2a7b824f270b4a89a0f113bdc2f33e",
+  "page_title": "相逢一笑",
+  "candidate_title": "相逢一笑",
+  "candidate_singer": "艺辰",
+  "query": "相逢一笑 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (相逢一笑 ~ 相逢一笑)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

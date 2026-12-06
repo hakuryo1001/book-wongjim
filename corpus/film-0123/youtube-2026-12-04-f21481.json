@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0123",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=wSwO5xwADtU",
+  "retrieved_at": "2026-12-04T15:09:56+00:00",
+  "sha256": "f214815599be4dff9dd3858cb732b485215c7e4719da7943ae2ce4558d275690",
+  "page_title": "陳松齡–我愛上了英雄（粤語）",
+  "candidate_title": "陳松齡–我愛上了英雄（粤語）",
+  "candidate_singer": "",
+  "query": "我愛上了英雄 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: 黄文定.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (陳松齡–我愛上了英雄（粤語） ~ 我愛上了英雄)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "黄文定"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0057",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=85582",
+  "retrieved_at": "2026-12-04T15:05:54+00:00",
+  "sha256": "d02d5e4912b5bf904c464064f8df8d49f515baddff8002443f03d11fe5e83c64",
+  "page_title": "天堂",
+  "candidate_title": "天堂",
+  "candidate_singer": "光良",
+  "query": "天堂 黃霑",
+  "text": "作词 : 葛大为\n作曲 : 光良\n编曲 : 吴庆隆\n牵着你在 天空飞翔\n这样看世界 不一样\n有了你在身旁 笑的脸庞\n世界或许 就这么宽广\n忽然就忘记了 慌张\n人海之中 你最明亮\n无意间的影响 渐渐扩张\n你丰富我 生活感想\n何必 寻找所谓的天堂\n原来我 因为你\n不想再去流浪 情愿平凡\n不拥有一切 也无妨\n有了你在心上 依然是 天堂\n忽然就忘记了 慌张\n人海之中 你最明亮\n无意间的影响 渐渐扩张\n你丰富我 生活感想\n何必 寻找所谓的天堂\n原来我 因为你\n不想再去流浪 情愿平凡\n不拥有一切 也无妨\n有了你在心上 依然是 天堂\n何必 寻找所谓的天堂\n原来我 因为你\n不想再去流浪 情愿平凡\n不拥有一切 也无妨\n有了你在心上 已经是 天堂",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (天堂 ~ 天堂)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

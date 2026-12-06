@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0116",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=HnYWrDcTiHo",
+  "retrieved_at": "2026-12-04T15:06:52+00:00",
+  "sha256": "a65f581cb86d4e19e17a3d9ed6e7b190e3eef5fe32b3366cdfd7b1b4f4ff1da2",
+  "page_title": "張國榮 始終會行運 高清HQ",
+  "candidate_title": "張國榮 始終會行運 高清HQ",
+  "candidate_singer": "",
+  "query": "始終會行運 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: S.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (張國榮 始終會行運 高清HQ ~ 始終會行運)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "S"
+}

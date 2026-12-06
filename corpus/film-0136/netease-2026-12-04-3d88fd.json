@@ -1,0 +1,23 @@
+{
+  "song_id": "film-0136",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=434656725",
+  "retrieved_at": "2026-12-04T15:06:04+00:00",
+  "sha256": "3d88fdd92304c881de13aa14ff8a985c458d40355fd2c021f83471410955c1e3",
+  "page_title": "人生如此(That's all)",
+  "candidate_title": "人生如此(That's all)",
+  "candidate_singer": "Chyna",
+  "query": "人生如此 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (人生如此 ~ 人生如此)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

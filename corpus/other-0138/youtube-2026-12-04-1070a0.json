@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0138",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=3Vi60vWHh_c",
+  "retrieved_at": "2026-12-04T15:12:23+00:00",
+  "sha256": "804a92b6245a5459608b5a771171f33e538ee2964bfea9592d187700f9d63970",
+  "page_title": "中國夢(粵語版 。黄霑作品) 黃喜志主唱（MV視頻） 歡迎各位欣賞這首經典歌曲。謝謝❤️🤝💪🌷",
+  "candidate_title": "中國夢(粵語版 。黄霑作品) 黃喜志主唱（MV視頻） 歡迎各位欣賞這首經典歌曲。謝謝❤️🤝💪🌷",
+  "candidate_singer": "",
+  "query": "中國夢 黃霑",
+  "text": "中國夢(羅文原唱）粵語版(黄霑作品)\n我的夢和你的夢\n每一個源自黃河\n五仟年無數的渴望 在河中滔滔過\n那一個夢澎湃歡樂\n那一個平庸苦楚\n有幾回唐漢風範\n讓同胞不受折磨？\n那天我中國展步\n何時睡獅吼響驚世歌\n衝天開力向前路\n巨龍揮出自我\n要中國人人見歡樂\n笑聲笑面長伴黃河\n五仟年無數中國夢\n內容只有一個\n要中國人人 每一個做\n自由樂暢幸福我。",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (中國夢 ~ 中國夢)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Hoang Thierry 黃喜志🇹🇼"
+}

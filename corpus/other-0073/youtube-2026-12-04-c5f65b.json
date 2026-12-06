@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0073",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=kmuom53gZZk",
+  "retrieved_at": "2026-12-04T15:11:29+00:00",
+  "sha256": "c5f65b3a9655153ce3f661209a7722776d5327fd54791ff6bb801f6fec990f3a",
+  "page_title": "甄妮【留下我美夢 1986】(歌詞MV)(1080p)(作曲：顧嘉煇)(填詞：黃霑)電視劇《陸小鳳之鳳舞九天》主題曲",
+  "candidate_title": "甄妮【留下我美夢 1986】(歌詞MV)(1080p)(作曲：顧嘉煇)(填詞：黃霑)電視劇《陸小鳳之鳳舞九天》主題曲",
+  "candidate_singer": "",
+  "query": "美夢 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: 沿途有你 2.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (甄妮【留下我美夢 1986】(歌詞MV)(1080p)(作曲：顧嘉煇)(填詞：黃霑)電視劇《陸小鳳之鳳舞九天》主題曲 ~ 美夢)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "沿途有你 2"
+}

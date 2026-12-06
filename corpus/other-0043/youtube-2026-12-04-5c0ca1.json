@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0043",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=6b-V98UIrVo",
+  "retrieved_at": "2026-12-04T15:11:16+00:00",
+  "sha256": "ef1aad1ba13ff8f95822ac182a146d4d59b7e538af5bfc552d724cc2533f056a",
+  "page_title": "我是痴情無限",
+  "candidate_title": "我是痴情無限",
+  "candidate_singer": "",
+  "query": "我是痴情無限 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (我是痴情無限 ~ 我是痴情無限)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "李麗蕊 - Topic"
+}

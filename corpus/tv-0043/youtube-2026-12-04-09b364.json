@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0043",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=zi7dyvgA4q0",
+  "retrieved_at": "2026-12-04T14:53:15+00:00",
+  "sha256": "d1f9e3140154c6ee8c688fb7e03d03e1813e0803dfcbf78ca5cb03a634cdffa7",
+  "page_title": "撲蝶",
+  "candidate_title": "撲蝶",
+  "candidate_singer": "",
+  "query": "撲蝶 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (撲蝶 ~ 撲蝶)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "胡慧萍 - Topic"
+}

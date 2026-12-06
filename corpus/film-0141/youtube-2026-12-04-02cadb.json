@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0141",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=jdNnGn2phkE",
+  "retrieved_at": "2026-12-04T15:10:00+00:00",
+  "sha256": "c55985cc84e76cb7a746a0792af04ba0f99a11d333f78daffd4f567a73063a04",
+  "page_title": "張學友 - 青春心（1993《方世玉》主題曲）",
+  "candidate_title": "張學友 - 青春心（1993《方世玉》主題曲）",
+  "candidate_singer": "",
+  "query": "青春心 黃霑",
+  "text": "主題曲：〈青春心〉\n主唱：張學友\n作曲：黃霑　作詞：黃霑　編曲：奧金寶\n青春心 遼闊領域無限\n沒有高山不可攀\n萬里好似幾個灣\n挑戰極限 突破界限到無限\n有好本領顯我身手\n闖一關再一關\n活潑胸襟 敲開快樂空間\n自我自豪 憑自愛自然就燦爛\n青春心 任我七海飛翻\n在天空海闊之間\n讓美夢到無限\n青春心 任我七海飛翻\n在天空海闊之間\n讓美夢到無限 到無限",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (張學友 - 青春心（1993《方世玉》主題曲） ~ 青春心)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "c.moonson"
+}

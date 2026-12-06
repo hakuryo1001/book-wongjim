@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0067",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=-gNmCFCYVTM",
+  "retrieved_at": "2026-12-04T15:11:18+00:00",
+  "sha256": "ef84f35dd01fc2ce7d5eae563ce38b08c876c28e882db7eb9b84ff63c5fc55ec",
+  "page_title": "歡笑全為你",
+  "candidate_title": "歡笑全為你",
+  "candidate_singer": "",
+  "query": "歡笑全為你 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (歡笑全為你 ~ 歡笑全為你)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Roman Tam - Topic"
+}

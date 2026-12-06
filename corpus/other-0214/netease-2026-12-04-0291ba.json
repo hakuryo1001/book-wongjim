@@ -1,0 +1,23 @@
+{
+  "song_id": "other-0214",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=3449061062",
+  "retrieved_at": "2026-12-04T15:06:33+00:00",
+  "sha256": "fa1173205bb530035c84d4c11ec4d84fb75183609f7154a76dffa36955b03d1b",
+  "page_title": "我就是你的卓玛",
+  "candidate_title": "我就是你的卓玛",
+  "candidate_singer": "夏知秋",
+  "query": "我就是你的 黃霑",
+  "text": "我就是你的卓玛\n指尖轻轻摩挲转经筒的纹路\n云贴着雪峰鸟飞过山谷\n蹄声落进黄昏沉在河谷深处\n我静静遥望我就是你的卓玛\n风远远捎来你声声的呼唤\n层层山峦间经幡抖落惦念\n不求朝夕见面 不求年年相见\n愿你赶路时候一路吉祥相伴\n野花七彩斑斓开在玛尼堆边\n牛羊已归栏暮色挂帐檐\n草甸藏着旧约你我当年诺言\n日子很漫长我心意不曾消减\n缕缕高原风带走往日牵念\n雪峰比天高看遍世间聚散\n不必苦等重逢 不必困于心间\n愿你前路坦荡岁岁平安无难\n晚风悠悠吹不肯为谁留\n相逢短短如云影游漫\n旷野苍苍我独自静静守候\n万千心底念想随山川缓缓飘走\n缕缕高原风带走往日牵念\n雪峰比天高看遍世间聚散\n不必苦等重逢 不必困于心间\n愿你前路总坦荡岁岁平安无难\n你要记住我就是你的卓玛\n我就是你的卓玛",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (我就是你的卓玛 ~ 我就是你的)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

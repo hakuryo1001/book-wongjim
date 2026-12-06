@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0050",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=g0F5HogtuFw",
+  "retrieved_at": "2026-12-04T15:11:18+00:00",
+  "sha256": "61b4bc8fb9c96d1029ad4670d63ad01bfa32ea4c82bff49bc82f240b6e25957e",
+  "page_title": "舊侶難忘 | 羅文 | 粵語 | 高清 | 演唱版本",
+  "candidate_title": "舊侶難忘 | 羅文 | 粵語 | 高清 | 演唱版本",
+  "candidate_singer": "",
+  "query": "舊侶難忘 黃霑",
+  "text": "舊侶難忘\n主唱:羅文\n作曲:顧嘉煇\n作詞:黃霑\n..情痴心痴,卻是緣盡我今生..\nVideo background by Free Stock Footage: https://www.youtube.com/watch?v=BvvZN02HBSM",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (舊侶難忘 ~ 舊侶難忘)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "啊比馬工作室  Ahbima Workshop"
+}

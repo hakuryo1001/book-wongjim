@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0163",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=cL0IeKA7bAA",
+  "retrieved_at": "2026-12-04T15:07:35+00:00",
+  "sha256": "c33909bf4acbebbb7daa331371f17ac018a1d054d7e22e48600622e227e4c030",
+  "page_title": "Paulwongaaa 一生拖你手",
+  "candidate_title": "Paulwongaaa 一生拖你手",
+  "candidate_singer": "",
+  "query": "一生拖你手 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: Wong Kam Po Wong.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (Paulwongaaa 一生拖你手 ~ 一生拖你手)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Wong Kam Po Wong"
+}

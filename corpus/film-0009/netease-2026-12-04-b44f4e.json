@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0009",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=1820754768",
+  "retrieved_at": "2026-12-04T15:05:48+00:00",
+  "sha256": "b44f4e994af0dbb57381fef9588f2e92eeaf129831a65b7485fdf8f6ec58a381",
+  "page_title": "The way of the dragon",
+  "candidate_title": "The way of the dragon",
+  "candidate_singer": "爱音乐的三丈",
+  "query": "The Way of the Dragon 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (The way of the dragon ~ The Way of the Dragon)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

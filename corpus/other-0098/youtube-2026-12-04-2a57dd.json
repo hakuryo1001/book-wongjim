@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0098",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=m9guitYB1QA",
+  "retrieved_at": "2026-12-04T15:11:53+00:00",
+  "sha256": "2916b87f120523f7367bd6175f3e8c3910fa5930acb66c40ded8474b0946ad7d",
+  "page_title": "亮聲open《童年》粵語版 原唱：羅大佑、蔡國權【好聽!】",
+  "candidate_title": "亮聲open《童年》粵語版 原唱：羅大佑、蔡國權【好聽!】",
+  "candidate_singer": "",
+  "query": "童年 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (亮聲open《童年》粵語版 原唱：羅大佑、蔡國權【好聽!】 ~ 童年)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "亮聲OPEN粵語音樂頻道"
+}

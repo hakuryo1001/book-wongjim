@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0173",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=QDB1V20XtMQ",
+  "retrieved_at": "2026-12-04T15:12:48+00:00",
+  "sha256": "bd1b9b769e3234e47092fbd883ff6802260fa17e0a489c59e649b166d03d9d04",
+  "page_title": "劉緯民 + 薛家燕「TVB流行經典50年」- 遲來的愛",
+  "candidate_title": "劉緯民 + 薛家燕「TVB流行經典50年」- 遲來的愛",
+  "candidate_singer": "",
+  "query": "遲來的愛 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (劉緯民 + 薛家燕「TVB流行經典50年」- 遲來的愛 ~ 遲來的愛)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Winnie Shum"
+}

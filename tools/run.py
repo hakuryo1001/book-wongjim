@@ -1,16 +1,19 @@
 #!/usr/bin/env python3
 """Crawl, compare, and build the Wong Jim corpus.
 
-Web adapters store where a page was found. They do not copy lyric bodies.
-Text enters the corpus from the manuscript already in this project, or from
-files placed in corpus/<song-id>/primary/.
+A web hit is stored when it is this song's lyric. It is dropped only when the
+title or the lyric body is a different song. Manuscript text still comes from
+files placed in corpus/<song-id>/primary/ and from the book already in this project.
 """
 
 from __future__ import annotations
 
 import argparse
 import json
+import re
 import sys
+import threading
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -20,16 +23,19 @@ from compare import compare_all
 from extract_catalog import main as extract_main
 from matching import ACCEPT, REVIEW, score_match
 from report import main as report_main
+from sources.lyrics_flag import clean_lyric_text, lyric_verdict
+from sources.base import Candidate, FetchResult
 from sources.baidu import BaiduAdapter
 from sources.book_manual import BookManualAdapter
 from sources.httputil import HostGate
+from sources.jgospel import JgospelAdapter
 from sources.joox import JooxAdapter
 from sources.kkbox import KkboxAdapter
 from sources.manual import ManualAdapter
 from sources.mojim import MojimAdapter
 from sources.netease import NeteaseAdapter
 from sources.wikipedia import WikipediaAdapter
-from sources.youtube import YoutubeAdapter
+from sources.youtube import YoutubeAdapter, video_id
 from build_tex import build
 
 WEB = {
@@ -39,12 +45,26 @@ WEB = {
     "kkbox": KkboxAdapter,
     "manual": ManualAdapter,
     "youtube": YoutubeAdapter,
+    "jgospel": JgospelAdapter,
     "joox": JooxAdapter,
     "netease": NeteaseAdapter,
 }
 
+_io_lock = threading.Lock()
+_print_lock = threading.Lock()
+
+
+def announce(line: str) -> None:
+    with _print_lock:
+        print(line, flush=True)
+
 
 def write_record(song: dict, source: str, candidate, result, score: float, reasons: list[str]) -> str:
+    with _io_lock:
+        return _write_record(song, source, candidate, result, score, reasons)
+
+
+def _write_record(song: dict, source: str, candidate, result, score: float, reasons: list[str]) -> str:
     folder = CORPUS / song["id"]
     folder.mkdir(parents=True, exist_ok=True)
     record = {
@@ -82,6 +102,73 @@ def write_record(song: dict, source: str, candidate, result, score: float, reaso
     return "wrote"
 
 
+def stored_candidates(song_id: str, source: str) -> list[Candidate]:
+    folder = CORPUS / song_id
+    if not folder.exists():
+        return []
+    found = []
+    seen: set[str] = set()
+    for path in sorted(folder.glob(f"{source}-*.json")):
+        try:
+            old = json.loads(path.read_text(encoding="utf-8"))
+        except json.JSONDecodeError:
+            continue
+        url = old.get("url") or ""
+        if not url or url in seen:
+            continue
+        seen.add(url)
+        found.append(
+            Candidate(
+                title=old.get("page_title") or old.get("candidate_title") or "",
+                url=url,
+                singer=old.get("candidate_singer") or "",
+                channel=old.get("channel") or "",
+                source=source,
+                query=old.get("query") or "",
+            )
+        )
+    return found
+
+
+def missing_song_ids() -> set[str]:
+    path = OUT / "missing.md"
+    if path.exists():
+        ids = set(re.findall(r"\b((?:tv|film|other)-\d+)\b", path.read_text(encoding="utf-8")))
+        if ids:
+            return ids
+    comparison = DATA / "comparison.json"
+    if not comparison.exists():
+        raise SystemExit("out/missing.md has no song ids and data/comparison.json is missing")
+    doc = json.loads(comparison.read_text(encoding="utf-8"))
+    return {sid for sid, row in (doc.get("songs") or {}).items() if row.get("status") == "missing"}
+
+
+def take_lyric(song: dict, catalog: list[dict], candidate, result) -> str:
+    """Store the body, keep a locator, or drop a different song. Returns the band."""
+    if not (result.text or "").strip():
+        result.text = None
+        result.stores_text = False
+        candidate.looks_like_lyrics = False
+        if not result.note and not result.error:
+            result.note = "No lyric text on the page."
+        return "locator"
+    verdict = lyric_verdict(song, result.text, catalog)
+    if verdict == "wrong":
+        return "wrong"
+    if verdict == "chrome":
+        result.text = None
+        result.stores_text = False
+        candidate.looks_like_lyrics = False
+        result.note = "Page is not a lyric body."
+        return "locator"
+    result.text = clean_lyric_text(result.text)
+    result.stores_text = True
+    result.sha256 = sha256_text(result.text)
+    candidate.looks_like_lyrics = True
+    result.note = "Lyric text stored."
+    return "lyric"
+
+
 def merge_review(new_items: list[dict], replaced: set[tuple[str, str]]) -> None:
     path = DATA / "needs_review.json"
     old_items = []
@@ -92,11 +179,90 @@ def merge_review(new_items: list[dict], replaced: set[tuple[str, str]]) -> None:
     path.write_text(json.dumps(doc, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
-def crawl(source_names: list[str], categories: set[str] | None, limit: int, delay: float, refresh: bool) -> None:
+def lookup_description(texts: dict[str, str], url: str) -> str:
+    if url in texts:
+        return texts[url]
+    found = video_id(url)
+    if found and found in texts:
+        return texts[found]
+    if found:
+        return texts.get("https://www.youtube.com/watch?v=" + found, "")
+    return ""
+
+
+def song_candidates(adapter, song: dict, source: str) -> list[Candidate]:
+    candidates = list(adapter.search(song))
+    seen = {item.url for item in candidates}
+    for extra in stored_candidates(song["id"], source):
+        if extra.url not in seen:
+            candidates.append(extra)
+            seen.add(extra.url)
+    return candidates
+
+
+def score_candidates(song: dict, candidates: list[Candidate]) -> tuple[list[tuple], list[tuple]]:
+    scored = []
+    rejected = []
+    for candidate in candidates:
+        score, reasons = score_match(
+            song,
+            title=candidate.title,
+            singer=candidate.singer,
+            year=candidate.year,
+        )
+        if score < REVIEW:
+            rejected.append((score, candidate))
+            continue
+        scored.append((score, reasons, candidate))
+    return scored, rejected
+
+
+def fetched_results(adapter, scored: list[tuple]) -> list[tuple]:
+    if hasattr(adapter, "fetch_descriptions"):
+        texts = adapter.fetch_descriptions([candidate.url for _score, _reasons, candidate in scored])
+        rows = []
+        for score, reasons, candidate in scored:
+            description = lookup_description(texts, candidate.url)
+            channel = f" Channel: {candidate.channel}." if candidate.channel else ""
+            result = FetchResult(
+                url=candidate.url,
+                retrieved_at=utc_now(),
+                sha256=sha256_text(description or candidate.url),
+                page_title=candidate.title,
+                text=description or None,
+                stores_text=bool(description),
+                note=f"Description fetched.{channel}",
+            )
+            rows.append((score, reasons, candidate, result))
+        return rows
+    rows = []
+    for score, reasons, candidate in scored:
+        try:
+            result = adapter.fetch(candidate)
+        except Exception as exc:
+            result = FetchResult(url=candidate.url, retrieved_at=utc_now(), error=str(exc))
+        rows.append((score, reasons, candidate, result))
+    return rows
+
+
+def crawl(
+    source_names: list[str],
+    categories: set[str] | None,
+    limit: int,
+    delay: float,
+    refresh: bool,
+    missing_only: bool,
+    workers: int,
+) -> None:
     ensure_dirs()
-    songs = load_songs()
+    catalog = load_songs()
+    songs = catalog
     if categories:
         songs = [song for song in songs if song["category"] in categories]
+    if missing_only:
+        wanted = missing_song_ids()
+        songs = [song for song in songs if song["id"] in wanted]
+        print(f"missing songs: {len(songs)}", flush=True)
     if limit:
         songs = songs[:limit]
     review: list[dict] = []
@@ -105,8 +271,10 @@ def crawl(source_names: list[str], categories: set[str] | None, limit: int, dela
     log_path.parent.mkdir(parents=True, exist_ok=True)
 
     def log(event: dict) -> None:
-        with log_path.open("a", encoding="utf-8") as handle:
-            handle.write(json.dumps(event, ensure_ascii=False) + "\n")
+        line = json.dumps(event, ensure_ascii=False) + "\n"
+        with _io_lock:
+            with log_path.open("a", encoding="utf-8") as handle:
+                handle.write(line)
 
     if "book-manual" in source_names:
         adapter = BookManualAdapter(load_songs())
@@ -142,75 +310,91 @@ def crawl(source_names: list[str], categories: set[str] | None, limit: int, dela
         merge_review(review, replaced)
         return
 
-    gate = HostGate(delay=delay)
-    for name in web_names:
+    gate = HostGate(delay=delay, workers=workers)
+    slots = threading.Semaphore(max(1, workers))
+    pool_size = max(1, workers)
+
+    def run_source(name: str) -> None:
         adapter = WEB[name](gate, refresh=refresh)
-        accepted_n = 0
-        review_n = 0
-        for index, song in enumerate(songs, start=1):
-            if index == 1 or index % 25 == 0:
-                print(f"{name}: {index}/{len(songs)} {song['title']}", flush=True)
-            replaced.add((song["id"], name))
+        if isinstance(adapter, YoutubeAdapter):
+            adapter.slots = slots
+        total = len(songs)
+
+        def one(index: int, song: dict) -> tuple[int, int, int]:
+            with _io_lock:
+                replaced.add((song["id"], name))
+            lyric_n = 0
+            locator_n = 0
+            wrong_n = 0
             try:
-                candidates = adapter.search(song)
+                candidates = song_candidates(adapter, song, name)
             except Exception as exc:  # keep one site from aborting the category
                 log({"song": song["id"], "source": name, "error": str(exc)})
-                continue
-            scored = []
-            for candidate in candidates[:20]:
-                score, reasons = score_match(
-                    song,
-                    title=candidate.title,
-                    singer=candidate.singer,
-                    year=candidate.year,
-                )
-                scored.append((score, reasons, candidate))
-            scored.sort(key=lambda item: item[0], reverse=True)
-            accepted = [item for item in scored if item[0] >= ACCEPT][: getattr(adapter, "max_stored", 3)]
-            if len(accepted) >= 2 and accepted[0][0] - accepted[1][0] < 8:
-                review.append(
-                    {
-                        "song_id": song["id"],
-                        "title": song["title"],
-                        "source": name,
-                        "reason": "ambiguous accept",
-                        "candidates": [
-                            {"title": item[2].title, "url": item[2].url, "score": item[0]}
-                            for item in accepted
-                        ],
-                    }
-                )
-            for score, reasons, candidate in accepted:
-                result = adapter.fetch(candidate)
-                write_record(song, name, candidate, result, score, reasons)
-                accepted_n += 1
+                announce(f"{name}: {index}/{total} {song['title']}")
+                return 0, 0, 0
+            scored, rejected = score_candidates(song, candidates)
+            for score, candidate in rejected:
+                wrong_n += 1
                 log(
                     {
                         "song": song["id"],
                         "source": name,
-                        "band": "accept",
+                        "band": "wrong-title",
+                        "score": score,
+                        "url": candidate.url,
+                        "title": candidate.title,
+                    }
+                )
+            try:
+                results = fetched_results(adapter, scored)
+            except Exception as exc:
+                log({"song": song["id"], "source": name, "error": str(exc)})
+                announce(f"{name}: {index}/{total} {song['title']}")
+                return lyric_n, locator_n, wrong_n
+            for score, reasons, candidate, result in results:
+                band = take_lyric(song, catalog, candidate, result)
+                if band == "wrong":
+                    wrong_n += 1
+                    log(
+                        {
+                            "song": song["id"],
+                            "source": name,
+                            "band": "wrong-lyric",
+                            "score": score,
+                            "url": result.url or candidate.url,
+                            "title": candidate.title,
+                        }
+                    )
+                    continue
+                write_record(song, name, candidate, result, score, reasons)
+                if band == "lyric":
+                    lyric_n += 1
+                else:
+                    locator_n += 1
+                log(
+                    {
+                        "song": song["id"],
+                        "source": name,
+                        "band": band,
                         "score": score,
                         "url": result.url or candidate.url,
                         "error": result.error,
                     }
                 )
-            for score, reasons, candidate in scored:
-                if REVIEW <= score < ACCEPT:
-                    review_n += 1
-                    review.append(
-                        {
-                            "song_id": song["id"],
-                            "title": song["title"],
-                            "source": name,
-                            "candidate_title": candidate.title,
-                            "url": candidate.url,
-                            "score": score,
-                            "reasons": reasons,
-                        }
-                    )
+            announce(f"{name}: {index}/{total} {song['title']}")
+            return lyric_n, locator_n, wrong_n
+
+        with ThreadPoolExecutor(max_workers=pool_size) as pool:
+            totals = list(pool.map(lambda pair: one(pair[0], pair[1]), list(enumerate(songs, start=1))))
+        lyric_n = sum(item[0] for item in totals)
+        locator_n = sum(item[1] for item in totals)
+        wrong_n = sum(item[2] for item in totals)
         for message in getattr(adapter, "errors", []):
             log({"source": name, "error": message})
-        print(f"{name}: accepted {accepted_n}, review {review_n}, songs {len(songs)}")
+        announce(f"{name}: lyrics {lyric_n}, locators {locator_n}, wrong {wrong_n}, songs {len(songs)}")
+
+    with ThreadPoolExecutor(max_workers=max(1, len(web_names))) as pool:
+        list(pool.map(run_source, web_names))
 
     merge_review(review, replaced)
 
@@ -220,11 +404,17 @@ def parse_args(argv: list[str]) -> argparse.Namespace:
     sub = parser.add_subparsers(dest="cmd", required=True)
     sub.add_parser("extract")
     crawl_parser = sub.add_parser("crawl")
-    crawl_parser.add_argument("--source", action="append", help="book-manual, mojim, wikipedia, baidu, kkbox, manual")
+    crawl_parser.add_argument(
+        "--source",
+        action="append",
+        help="book-manual, mojim, wikipedia, baidu, kkbox, manual, youtube, joox, netease, jgospel",
+    )
     crawl_parser.add_argument("--category", action="append", choices=("tv", "film", "other"))
     crawl_parser.add_argument("--limit", type=int, default=0)
     crawl_parser.add_argument("--delay", type=float, default=3.5)
     crawl_parser.add_argument("--refresh", action="store_true")
+    crawl_parser.add_argument("--missing", action="store_true", help="only songs listed in out/missing.md")
+    crawl_parser.add_argument("--workers", type=int, default=8, help="songs at once per source, and in-flight requests per host")
     sub.add_parser("compare")
     sub.add_parser("report")
     sub.add_parser("build")
@@ -239,7 +429,7 @@ def main(argv: list[str] | None = None) -> None:
     elif args.cmd == "crawl":
         names = args.source or ["book-manual", *WEB.keys()]
         categories = set(args.category) if args.category else None
-        crawl(names, categories, args.limit, args.delay, args.refresh)
+        crawl(names, categories, args.limit, args.delay, args.refresh, args.missing, max(1, args.workers))
     elif args.cmd == "compare":
         compare_all()
     elif args.cmd == "report":

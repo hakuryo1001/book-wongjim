@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0185",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=BiG7XEEA9Ms",
+  "retrieved_at": "2026-12-04T15:07:45+00:00",
+  "sha256": "e7eb6b206fbef43a6a68614ee73bc6911daf9da807db66307e44ff47c38fccc5",
+  "page_title": "李蕙敏, 丁菲飛 - 霓裳羽衣 (《楊貴妃》插曲)",
+  "candidate_title": "李蕙敏, 丁菲飛 - 霓裳羽衣 (《楊貴妃》插曲)",
+  "candidate_singer": "",
+  "query": "霓裳羽衣 黃霑",
+  "text": "曲、詞：黃霑\n李：花飛處，天香入懷抱，月影隨人步。\n碧空星星燦，恰似含情回望眼，尚帶癡癡一笑向風舞。\n合：未語彷彿早已傾心訴。\n李：霓為裳，羽做衣，翠袖玉臂招展意，似夢聚散不可等閒度。\n丁：良辰易過，紅顏易老，知否美麗時光匆匆過，匆匆快樂時光追不到。\n合：花飛處，盡情與飛花舞。",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (李蕙敏, 丁菲飛 - 霓裳羽衣 (《楊貴妃》插曲) ~ 霓裳羽衣)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "MusicBeyondLimits"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0187",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/RyRhmMcsB4+huOgj6Fh5Ag==",
+  "retrieved_at": "2026-12-04T15:06:17+00:00",
+  "sha256": "4ef11614387402cdb316d6145012bcea456750a631c4e9f88765e8683948562e",
+  "page_title": "長恨歌 (Live)",
+  "candidate_title": "長恨歌 (Live)",
+  "candidate_singer": "鄭秀文",
+  "query": "長恨歌 黃霑",
+  "text": null,
+  "status_code": 200,
+  "note": "Single page fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (長恨歌 ~ 長恨歌)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

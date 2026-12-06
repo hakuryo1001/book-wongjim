@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0158",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=Du-w__RMvIU",
+  "retrieved_at": "2026-12-04T15:12:25+00:00",
+  "sha256": "f6df65c16182798dfd00cfc580ceade3927c9129e3b0c3d7a59a4c9cb0c4e44b",
+  "page_title": "同心攜手",
+  "candidate_title": "同心攜手",
+  "candidate_singer": "",
+  "query": "同心攜手 黃霑",
+  "text": "同心攜手\n詞：黃霑　　　曲：黃霑\n朋友同心攜手，權益同追同有！\n同你同得同享，同把心聲透！\n同生世上，人權你我都應該有！\n民主與自由，人人都應該擁有！\n朋友同心攜手，權益同追同有。\n同你同得同享，同把心聲透！",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (同心攜手 ~ 同心攜手)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Ka Keung Fung"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0065",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=oGlWdu91ZnI",
+  "retrieved_at": "2026-12-04T15:08:56+00:00",
+  "sha256": "23ccbdbeceb0636ba591d6f5013b26210c923d9f517aa207f614530348256e72",
+  "page_title": "歌莉雅 Gloria Tang - 為你鍾情 (Gloria - Our Moments) [Official Audio]",
+  "candidate_title": "歌莉雅 Gloria Tang - 為你鍾情 (Gloria - Our Moments) [Official Audio]",
+  "candidate_singer": "",
+  "query": "為你鍾情 黃霑",
+  "text": "為你鍾情\n作曲：王正宇　填詞：黃霑　編曲：Tommy Chan　監製：何鈞源\n為你鍾情　傾我至誠\n請你珍藏　這份情\n從未對人　傾訴秘密\n一生首次盡吐心聲\n望你應承　給我証明\n此際心弦　有共鳴\n然後對人　公開心情\n用那金指環做証\n* 對我講一聲終於肯接受\n以後同用你的姓\n對我講一聲　I Do　I Do\n願意一世讓我高興\n為你鍾情　傾我至誠\n請你珍藏　這份情\n然後百年　終你一生\n用那真心痴愛來做証 *\n(Repeat *)",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (歌莉雅 Gloria Tang - 為你鍾情 (Gloria - Our Moments) [Official Audio] ~ 為你鍾情)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Musicnext Media Division"
+}

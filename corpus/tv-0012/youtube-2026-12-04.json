@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0012",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=uIM14LVdpC0",
+  "retrieved_at": "2026-12-04T14:52:33+00:00",
+  "sha256": "b17840e9d023244fd5d8eb1854785bc7ded76c8a02d8b9a46b882ceddd52da59",
+  "page_title": "【金庸影视歌曲017】76版神雕-好哥哥-韦秀娴",
+  "candidate_title": "【金庸影视歌曲017】76版神雕-好哥哥-韦秀娴",
+  "candidate_singer": "",
+  "query": "好哥哥 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (【金庸影视歌曲017】76版神雕-好哥哥-韦秀娴 ~ 好哥哥)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "戏说当年"
+}

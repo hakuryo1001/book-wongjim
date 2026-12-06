@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0206",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=3387520804",
+  "retrieved_at": "2026-12-04T15:06:33+00:00",
+  "sha256": "5448d273a63353a5c63cc6ed750dbf4c5de40c5140acc7c1b3cd79eb87fe605a",
+  "page_title": "望你",
+  "candidate_title": "望你",
+  "candidate_singer": "DJ金木",
+  "query": "望你 黃霑",
+  "text": "我多想触碰天边的月光\n恰似你温柔清澈的目光\n纵然此生无缘相守身旁\n你依旧是我心底的向往\n望啊望天边的月光\n亮啊亮温柔的目光\n梦里与你共度一地芬芳\n多想踏遍山海向你前往\n我多想留住山间的清风\n恰似你温柔婉转的笑容\n就算今生不能朝夕相拥\n我愿化作星光为你相送\n望啊望山间的清风\n吹啊吹难忘的笑容\n这份深情刻在岁月之中\n甘愿跨越风雨把你相拥\n望啊望山间的清风\n吹啊吹难忘的笑容\n这份深情刻在岁月之中\n甘愿跨越风雨把你相拥\n甘愿跨越风雨把你相拥\n把你相拥",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (望你 ~ 望你)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

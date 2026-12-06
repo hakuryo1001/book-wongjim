@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0180",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/nLh8rGwrAhf_584GStKwJg==",
+  "retrieved_at": "2026-12-04T15:06:17+00:00",
+  "sha256": "125150c8b2d239ed9bcd5fd6e08affb7b98ad624ffe3a98d24a0268ac839fcf2",
+  "page_title": "一個人",
+  "candidate_title": "一個人",
+  "candidate_singer": "陳曉東",
+  "query": "一個人 黃霑",
+  "text": null,
+  "status_code": 200,
+  "note": "Single page fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (一個人 ~ 一個人)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

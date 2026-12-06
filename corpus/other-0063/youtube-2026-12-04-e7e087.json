@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0063",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=yG7VqX0CCkE",
+  "retrieved_at": "2026-12-04T15:11:26+00:00",
+  "sha256": "c4e503c6504b0d8dec8bd6241e219626f22ac05de080fd06dc3ded06430ca007",
+  "page_title": "鄧麗君【忘記他 1980】(歌詞MV)(1080p)(作曲/填詞：黃霑)(Teresa Teng)",
+  "candidate_title": "鄧麗君【忘記他 1980】(歌詞MV)(1080p)(作曲/填詞：黃霑)(Teresa Teng)",
+  "candidate_singer": "",
+  "query": "忘記他 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (鄧麗君【忘記他 1980】(歌詞MV)(1080p)(作曲/填詞：黃霑)(Teresa Teng) ~ 忘記他)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "沿途有你 2"
+}

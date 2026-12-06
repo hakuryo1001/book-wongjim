@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0195",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=544184874",
+  "retrieved_at": "2026-12-04T15:06:32+00:00",
+  "sha256": "b52d1b38d9c8f55a92e7ec56a5a15f1ca025503352221c927c260202cae89e4f",
+  "page_title": "回家",
+  "candidate_title": "回家",
+  "candidate_singer": "罗布桑珠",
+  "query": "回家 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (回家 ~ 回家)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0002",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=hvjQl4L0X_0",
+  "retrieved_at": "2026-12-04T15:10:43+00:00",
+  "sha256": "2cb9d220a414a26b9f572519afc531b8ca3c7ebb32514379170903735e56b55e",
+  "page_title": "《我要你忘了我》1970年代香港復古情懷MV｜管弦編曲｜千恩萬愛從此變了錯｜ I Want You to Forget Me |1970s Hong Kong Vintage MV",
+  "candidate_title": "《我要你忘了我》1970年代香港復古情懷MV｜管弦編曲｜千恩萬愛從此變了錯｜ I Want You to Forget Me |1970s Hong Kong Vintage MV",
+  "candidate_singer": "",
+  "query": "我要你忘了我 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: Soulful Synthetic.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (《我要你忘了我》1970年代香港復古情懷MV｜管弦編曲｜千恩萬愛從此變了錯｜ I Want You to Forget Me |1970s Hong Kong Vintage MV ~ 我要你忘了我)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Soulful Synthetic"
+}

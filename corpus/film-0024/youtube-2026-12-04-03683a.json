@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0024",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=VyHqHQrZ7_4",
+  "retrieved_at": "2026-12-04T15:08:33+00:00",
+  "sha256": "03683a4823164c27ef25141d8757c81b825c6d1d6568a4b32f17c6dd0ed00e74",
+  "page_title": "今天我非常寂寞[1987] - 钟镇涛",
+  "candidate_title": "今天我非常寂寞[1987] - 钟镇涛",
+  "candidate_singer": "",
+  "query": "今天我滿懷寂寞 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: Patrick Tan.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (今天我非常寂寞[1987] - 钟镇涛 ~ 今天我非常寂寞)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Patrick Tan"
+}

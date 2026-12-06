@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0112",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=1I1ZrEIOLNI",
+  "retrieved_at": "2026-12-04T15:09:44+00:00",
+  "sha256": "c32c187f2b2945d8282355fba82ab088179854af101facd1de1dfa796e342a9b",
+  "page_title": "絕美女人半夜攔路，道士卻一眼看出，這是一頭千年狐狸精，奇幻",
+  "candidate_title": "絕美女人半夜攔路，道士卻一眼看出，這是一頭千年狐狸精，奇幻",
+  "candidate_singer": "",
+  "query": "狐狸精 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (絕美女人半夜攔路，道士卻一眼看出，這是一頭千年狐狸精，奇幻 ~ 狐狸精)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "前哥說影"
+}

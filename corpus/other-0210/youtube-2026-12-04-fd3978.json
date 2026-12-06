@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0210",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=Ih6Fl7p2RXU",
+  "retrieved_at": "2026-12-04T15:12:50+00:00",
+  "sha256": "da7c6654a9b2b822d6d3b94f46a05d80f174bbdacc607390cf213856367f2abe",
+  "page_title": "喇沙書院中文校歌 La Salle College Chinese School Song (80th Anniversary Version)",
+  "candidate_title": "喇沙書院中文校歌 La Salle College Chinese School Song (80th Anniversary Version)",
+  "candidate_singer": "",
+  "query": "喇沙書院中文校歌 黃霑",
+  "text": "La Salle College School Song (Chinese Version)\nLyrics By: James Wong Jum Sum\nMusic arrangement and composition: Romeo Diaz\nMillenium version directed by: Perry Chiu\nNew version directed by: Karkiu Tang, Harry Ng\nLyrics:\n1.\n豪情少年敢為敢作\n一身朝氣心向上\n人行正途艱危不怕\n我會盡心全力幹\n重唱:\n有幸做好喇沙書院友\n重遇我往昔同窗\n不管天陰天晴日\n我地齊聲將此曲唱\n2.\n云云教壇書堂精舍\n各有當世好印象\n唯從有成英雄榜看\n母校突出人共仰\n3.\n抬頭對長空求指引\n放眼高闊天際望\n昂昂志朝彩雲深處\n與母校青雲共上\n4.\n同門友誼因時俱進\n當天歡笑不變樣\n良朋滿堂欣然相對\n母校校歌來合唱",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (喇沙書院中文校歌 La Salle College Chinese School Song (80th Anniversary Version) ~ 喇沙書院中文校歌)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "La Salle College Campus TV"
+}

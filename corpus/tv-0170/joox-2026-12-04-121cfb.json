@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0170",
+  "source": "joox",
+  "kind": "text",
+  "url": "https://www.joox.com/hk/single/3wkIaTyYLO3q5nuAH4wAxQ==",
+  "retrieved_at": "2026-12-04T15:06:12+00:00",
+  "sha256": "2754d4667d76c92ce1318aeecbb53342a3d5b026abbf3e407454670d8ec71cc0",
+  "page_title": "問江山 (Live)",
+  "candidate_title": "問江山 (Live)",
+  "candidate_singer": "鄭少秋",
+  "query": "問江山 黃霑",
+  "text": "問江山 (Live) 歌詞\n問江山 (Live) - 鄭少秋\n詞：泰康\n曲：徐嘉良\n問江山\n誰在決定我命運\n是否青天主宰我地緣份\n面對江山\n人在世上難逃命運\n亦知道每一分愛是緣份\n盡我心我心\n管不了未來去問\n是這一份緣\n使我情不自禁\n望向江山\n全是愛完全沒有恨\n在這一生\n愛她一次便無憾\n盡我心我心\n管不了未來去問\n是這一份緣\n使我情不自禁\n望向江山\n全是愛完全沒有恨\n在這一生\n愛她一次便無憾",
+  "status_code": 200,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (問江山 ~ 問江山)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

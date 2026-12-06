@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0084",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=TJr11sP0ORs",
+  "retrieved_at": "2026-12-04T15:09:16+00:00",
+  "sha256": "eac6979a10cb5c75fd58a805c10c4f74b18788fab809b769f0a152602cf3142c",
+  "page_title": "鍾鎮濤 ~  讓一切隨風【Music Video 】",
+  "candidate_title": "鍾鎮濤 ~  讓一切隨風【Music Video 】",
+  "candidate_singer": "",
+  "query": "讓一切隨風 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: 637 TWS.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (鍾鎮濤 ~ 讓一切隨風【Music Video 】 ~ 讓一切隨風)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "637 TWS"
+}

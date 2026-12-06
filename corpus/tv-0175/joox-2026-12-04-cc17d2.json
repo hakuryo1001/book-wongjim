@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0175",
+  "source": "joox",
+  "kind": "text",
+  "url": "https://www.joox.com/hk/single/2AV0LjEqCadpXdps9dl5Ww==",
+  "retrieved_at": "2026-12-04T15:06:13+00:00",
+  "sha256": "3902e1640e392b97edec576d8c9a4a5d2126e5821b1cc7aa19a7e7176b71ef92",
+  "page_title": "無盡是大地",
+  "candidate_title": "無盡是大地",
+  "candidate_singer": "黎瑞恩",
+  "query": "無盡是大地 黃霑",
+  "text": "無盡是大地 歌詞\n無盡是大地 - 黎瑞恩\n無盡是大地 迷住探索的人\n凝望着浩瀚 彷彿有我的根\n無盡是大地 留住了我心神\n人生深呼吸 依稀醉了幾分\n讓沙衝擊我身\n在這一刻裏活\n我實在無憾\n讓風吹開我心\n為我歡欣歲月\n積一生快感\n無盡是大地 迷住探索的人\n凝望着浩瀚 彷彿有我的根\n無盡是大地 留住了我心神\n人生深呼吸 依稀醉了幾分\n讓沙衝擊我身 在這一刻裏活\n我實在無憾\n讓風吹開我心 為我歡欣歲月\n積一生快感\n面對大江山 讓女兒歌聲\n熱我心 熱我心",
+  "status_code": 200,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (無盡是大地 ~ 無盡是大地)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

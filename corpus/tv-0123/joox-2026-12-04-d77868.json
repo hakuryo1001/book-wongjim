@@ -1,0 +1,23 @@
+{
+  "song_id": "tv-0123",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/VHjwXz0P2n33rYssRGol5g==",
+  "retrieved_at": "2026-12-04T15:06:00+00:00",
+  "sha256": "d778689014a657ca9de4e837e644f4e980b00f22808f1bb870065070b9e139ac",
+  "page_title": "053 八陣圖 The Eight-Fold Formation",
+  "candidate_title": "053 八陣圖 The Eight-Fold Formation",
+  "candidate_singer": "Mumu 沐木",
+  "query": "八陣圖 黃霑",
+  "text": null,
+  "status_code": 200,
+  "note": "Single page fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (053 八陣圖 The Eight-Fold Formation ~ 八陣圖)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

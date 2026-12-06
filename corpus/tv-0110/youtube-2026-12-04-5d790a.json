@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0110",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=2w0xkLAPx0s",
+  "retrieved_at": "2026-12-04T14:56:15+00:00",
+  "sha256": "68927603cb96c5741b49ec70a43903f238b6dd52a8e5e441e00cde008fe117c4",
+  "page_title": "不信愛有罪",
+  "candidate_title": "不信愛有罪",
+  "candidate_singer": "",
+  "query": "不信愛有罪 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (不信愛有罪 ~ 不信愛有罪)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "羅敏莊 - Topic"
+}

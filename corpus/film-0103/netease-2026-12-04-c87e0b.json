@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0103",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=2050436124",
+  "retrieved_at": "2026-12-04T15:06:00+00:00",
+  "sha256": "a6dbafcca99056ea4dd763b0cd385e4926dd31596a791878c2422c148b2cccee",
+  "page_title": "十里平湖 伴奏",
+  "candidate_title": "十里平湖 伴奏",
+  "candidate_singer": "王德亮（dl w）",
+  "query": "十里平湖 黃霑",
+  "text": "作词 : 王德亮（dl w）\n作曲 : 王德亮（dl w）\n编曲 : 王德亮（dl w）\n十里平湖",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (十里平湖 伴奏 ~ 十里平湖)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

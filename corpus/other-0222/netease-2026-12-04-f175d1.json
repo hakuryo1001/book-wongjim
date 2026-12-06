@@ -1,0 +1,23 @@
+{
+  "song_id": "other-0222",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=32477879",
+  "retrieved_at": "2026-12-04T15:06:35+00:00",
+  "sha256": "095523d64948438b90a3794befe635dd608a6fbc01b9ea6995baa825f10e93ee",
+  "page_title": "blessing",
+  "candidate_title": "blessing",
+  "candidate_singer": "FictionJunction",
+  "query": "Blessing 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (blessing ~ Blessing)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

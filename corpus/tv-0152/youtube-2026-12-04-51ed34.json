@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0152",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=fMdY8VXIc20",
+  "retrieved_at": "2026-12-04T15:07:34+00:00",
+  "sha256": "51ed34137c93c9e51be8180dcd9d6f1c71a09251479f250ccf21c7490226b2d0",
+  "page_title": "《絕世絕招》(吳倩蓮 張智霖合唱)",
+  "candidate_title": "《絕世絕招》(吳倩蓮 張智霖合唱)",
+  "candidate_singer": "",
+  "query": "絕世絕招 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: Lok.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (《絕世絕招》(吳倩蓮 張智霖合唱) ~ 絕世絕招)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Lok"
+}

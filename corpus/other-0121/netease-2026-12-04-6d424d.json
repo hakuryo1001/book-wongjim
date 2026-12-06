@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0121",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=228822",
+  "retrieved_at": "2026-12-04T15:06:25+00:00",
+  "sha256": "6ee5bb151021851f6be616078d67ae8db483587a7872a1bd01e3643f09215d7b",
+  "page_title": "是否",
+  "candidate_title": "是否",
+  "candidate_singer": "邓丽君",
+  "query": "是否 黃霑",
+  "text": "作词 : 林煌坤\n作曲 : 猪俣公章\n在辽阔青草地\n没有你在一起\n独自在草原上\n叫我多么无依\n你呀你 真叫我难思忆\n你的爱像一个谜\n你的诺言是否忘记\n你爱心是否转移\n往日的浓情蜜语\n只剩下片片回忆\n野花它在为我把头儿低\n流水它为我叹息\n在辽阔青草地\n没有你在一起\n独自在草原上\n叫我多么无依\n你呀你 真叫我难思忆\n你的爱像一个谜\n你的诺言是否忘记\n你爱心是否转移\n往日的浓情蜜语\n只剩下片片回忆\n野花它在为我把头儿低\n流水它为我叹息\n你呀你 真叫我难思忆\n你的爱像一个谜\n你的诺言是否忘记\n你爱心是否转移\n往日的浓情蜜语\n只剩下片片回忆\n野花它在为我把头儿低\n流水它为我叹息",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (是否 ~ 是否)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0068",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=yQEyFCm9adc",
+  "retrieved_at": "2026-12-04T15:11:24+00:00",
+  "sha256": "a256fe85b32603e3a1831c399799dfe364ceafd4c6281daf6c6d6628ae817a54",
+  "page_title": "羅文【心裡有個謎 1980】(歌詞MV)(填詞：黃霑)(作曲：VAN BEETHOVEN LUDWIG)(Roman Tam)",
+  "candidate_title": "羅文【心裡有個謎 1980】(歌詞MV)(填詞：黃霑)(作曲：VAN BEETHOVEN LUDWIG)(Roman Tam)",
+  "candidate_singer": "",
+  "query": "心裡有個謎 黃霑",
+  "text": "演唱：羅文(Roman Tam)\n作曲：VAN BEETHOVEN LUDWIG\n填詞：黃霑\n心裡心裡有個謎 難解難計\n心裡心裡呢個謎 藏在心底\n呢個呢個心裡謎 完全係圍住你\n呢個呢個心裡謎 長令我入迷\n熱愛之花 在我心中 開出璀燦 發出美麗\n為你相思 為你著迷 我深心裡 愛得美麗\n請你請你解那謎 莫再將情懷閉\n開放心裡俾我迷 迷盡一世",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (羅文【心裡有個謎 1980】(歌詞MV)(填詞：黃霑)(作曲：VAN BEETHOVEN LUDWIG)(Roman Tam) ~ 心裡有個謎)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "沿途有你 2"
+}

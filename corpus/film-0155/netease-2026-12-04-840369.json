@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0155",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=509098190",
+  "retrieved_at": "2026-12-04T15:06:08+00:00",
+  "sha256": "2130582e1d6d1ea53faefce2bcd1f31196f8f78710a38a2e9811e451eef78340",
+  "page_title": "Long Ago",
+  "candidate_title": "Long Ago",
+  "candidate_singer": "Lilith Is Gone、Mad Kelly",
+  "query": "好似舊時Long Ago 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 62.0,
+  "reasons": [
+    "title 95 (Long Ago ~ 好似舊時Long Ago)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0058",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=j5y5bWKeYGU",
+  "retrieved_at": "2026-12-04T15:11:20+00:00",
+  "sha256": "e2ac25770a4cd21af5cf436b23d21a70a5b960ed22cbc5acbb5c202e4519b17b",
+  "page_title": "曹永廉、李思捷、黃智賢、唐文龍、麥長青【祝福你】2023 新年歌曲",
+  "candidate_title": "曹永廉、李思捷、黃智賢、唐文龍、麥長青【祝福你】2023 新年歌曲",
+  "candidate_singer": "",
+  "query": "祝福你 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: 曹永廉 Raymond Cho Fanpage.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (曹永廉、李思捷、黃智賢、唐文龍、麥長青【祝福你】2023 新年歌曲 ~ 祝福你)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "曹永廉 Raymond Cho Fanpage"
+}

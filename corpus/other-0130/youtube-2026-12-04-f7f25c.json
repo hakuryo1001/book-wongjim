@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0130",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=mf41MpcUdsw",
+  "retrieved_at": "2026-12-04T15:12:08+00:00",
+  "sha256": "426b63f4a047e6f76fc9805f6f7c68d6130db2ee2bf4fa6f40e0b14a38f48944",
+  "page_title": "男人女人 (重制版)",
+  "candidate_title": "男人女人 (重制版)",
+  "candidate_singer": "",
+  "query": "男人女人 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (男人女人 ~ 男人女人)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "余天 - Topic"
+}

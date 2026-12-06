@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0134",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=I-AynpTG3Ok",
+  "retrieved_at": "2026-12-04T15:01:52+00:00",
+  "sha256": "26bb176444411cb9472f1505d269c07ef5d9c140858d7d944da5fed1720b5f1c",
+  "page_title": "人類的錯 (原唱：關正傑) | 曲：顧嘉煇 詞：黃霑 | 當下Cover 018",
+  "candidate_title": "人類的錯 (原唱：關正傑) | 曲：顧嘉煇 詞：黃霑 | 當下Cover 018",
+  "candidate_singer": "",
+  "query": "人類的錯 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (人類的錯 ~ 人類的錯)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "當下音樂 ccmusichk"
+}

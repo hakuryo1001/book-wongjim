@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0170",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=ovEqGsMe1PY",
+  "retrieved_at": "2026-12-04T15:12:45+00:00",
+  "sha256": "97a5bf18849722888ca3b6d21f8cb391854f5826ab97d0d1e95a2a73d695b9cf",
+  "page_title": "方伊琪   紅燭淚",
+  "candidate_title": "方伊琪   紅燭淚",
+  "candidate_singer": "",
+  "query": "紅燭淚 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: Ronald cheng.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (方伊琪 紅燭淚 ~ 紅燭淚)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Ronald cheng"
+}

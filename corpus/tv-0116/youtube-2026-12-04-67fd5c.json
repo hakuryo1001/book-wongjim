@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0116",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=gEgrfKKOdBo",
+  "retrieved_at": "2026-12-04T14:58:00+00:00",
+  "sha256": "67fd5cf7b7d361f3f6b67c77ace4b641aad73826b10ef8008d1f610673f1b435",
+  "page_title": "張國榮 - 始終會行運 (TVB 1984 鹿鼎記 主題曲)",
+  "candidate_title": "張國榮 - 始終會行運 (TVB 1984 鹿鼎記 主題曲)",
+  "candidate_singer": "",
+  "query": "始終會行運 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: 聽風的歌.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (張國榮 - 始終會行運 (TVB 1984 鹿鼎記 主題曲) ~ 始終會行運)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "聽風的歌"
+}

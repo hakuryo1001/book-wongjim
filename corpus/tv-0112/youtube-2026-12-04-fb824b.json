@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0112",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=hBIKiw-heag",
+  "retrieved_at": "2026-12-04T14:56:22+00:00",
+  "sha256": "9c4825353de8e5f4dc83d096d1e05cf534b25cf8d471fdc51f9aafbdccd78a03",
+  "page_title": "羅文【同途萬里人 1983】(歌詞MV)(1080p)(作曲：喜多郎)(填詞：黃霑)電視片集《絲綢之路》主題曲(Roman Tam)",
+  "candidate_title": "羅文【同途萬里人 1983】(歌詞MV)(1080p)(作曲：喜多郎)(填詞：黃霑)電視片集《絲綢之路》主題曲(Roman Tam)",
+  "candidate_singer": "",
+  "query": "同途萬里人 黃霑",
+  "text": "演唱：羅文(Roman Tam)\n作曲：喜多郎\n填詞：黃霑\n電視片集《絲綢之路》主題曲\n天蒼蒼  山隱隱  茫茫途路\n沙灰灰　雪素素  白白野草\n深深思　細細看　共覓盛唐瀚浩\n戈壁灘  沙丘間  聽聽漢風\n邊關中　野照裡  認認宋土\n找心根　我與你　共覓面前大道\n互伴上前路　同攜尋正道\n願共你同去踏開新絲路\n叫同行萬里人　邁步莫怕惡風高\n我相信　同行萬里途\n合力自會行對路　憑著龍傳下的勇\n展實力  覓我遙遠中國路\n叫同途萬里人　邁步莫怕旱海滔滔\n以無限堅忍　用全力自創長遠大道\n憑著　龍遺留下的愛\n開辟萬歲千秋中國路",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (羅文【同途萬里人 1983】(歌詞MV)(1080p)(作曲：喜多郎)(填詞：黃霑)電視片集《絲綢之路》主題曲(Roman Tam) ~ 同途萬里人)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "沿途有你 2"
+}

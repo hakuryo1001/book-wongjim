@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0123",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=cxk0dtfgfTQ",
+  "retrieved_at": "2026-12-04T15:09:56+00:00",
+  "sha256": "7539cbb94bdc9b867a55f4b41856b21b5d49b556556315065cac77981e6c0c52",
+  "page_title": "我愛上了英雄 (英雄地 主題曲) 主唱 陳松齡",
+  "candidate_title": "我愛上了英雄 (英雄地 主題曲) 主唱 陳松齡",
+  "candidate_singer": "",
+  "query": "我愛上了英雄 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: 楊靖.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (我愛上了英雄 ~ 我愛上了英雄)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "楊靖"
+}

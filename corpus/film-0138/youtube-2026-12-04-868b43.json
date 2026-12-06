@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0138",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=cmDR1BhA7Mw",
+  "retrieved_at": "2026-12-04T15:10:08+00:00",
+  "sha256": "260b012d658defdda1f76aa2786e297f754aac84b2b683704e71c22301032bb8",
+  "page_title": "留戀 / 鄭少秋& 陳松齡",
+  "candidate_title": "留戀 / 鄭少秋& 陳松齡",
+  "candidate_singer": "",
+  "query": "留戀 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (留戀 ~ 留戀)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "ya lim"
+}

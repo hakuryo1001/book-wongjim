@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0041",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=qsNp4-TNlVs",
+  "retrieved_at": "2026-12-04T15:08:41+00:00",
+  "sha256": "423e0260e4accd5b8a792a5be9d0ba530f462d1454b881495363dd02805ffbe8",
+  "page_title": "The Sword (名劍) by Adam Cheng (鄭少秋) - The Sword 1980 (名劍)",
+  "candidate_title": "The Sword (名劍) by Adam Cheng (鄭少秋) - The Sword 1980 (名劍)",
+  "candidate_singer": "",
+  "query": "名劍 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (The Sword (名劍) by Adam Cheng (鄭少秋) - The Sword 1980 (名劍) ~ 名劍)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "TVB English Song Translations"
+}

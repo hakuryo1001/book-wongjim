@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0071",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=Z4xiJlTFF2A",
+  "retrieved_at": "2026-12-04T15:11:35+00:00",
+  "sha256": "31e44eab9f0a3b0fe9e789c49403931ec751855a008b7a26f50b99a1a0d8371c",
+  "page_title": "星夜星塵 陳潔靈 原唱：陳潔靈｜情牽輝黃經典演唱會2023｜紅磡香港體育館",
+  "candidate_title": "星夜星塵 陳潔靈 原唱：陳潔靈｜情牽輝黃經典演唱會2023｜紅磡香港體育館",
+  "candidate_singer": "",
+  "query": "星塵 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (星夜星塵 陳潔靈 原唱：陳潔靈｜情牽輝黃經典演唱會2023｜紅磡香港體育館 ~ 星塵)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "陳詠恆"
+}

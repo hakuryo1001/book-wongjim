@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0073",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=1T6nlUFmrIM",
+  "retrieved_at": "2026-12-04T15:11:29+00:00",
+  "sha256": "6678a66dfe2f10c41ef3116a2db96ace4a50b8ed8f00a38e1c37191f8f785b9d",
+  "page_title": "留下我美夢",
+  "candidate_title": "留下我美夢",
+  "candidate_singer": "",
+  "query": "美夢 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: Zhen Ni - Topic.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (留下我美夢 ~ 美夢)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Zhen Ni - Topic"
+}

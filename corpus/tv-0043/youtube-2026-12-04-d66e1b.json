@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0043",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=8WKz8L4TIj8",
+  "retrieved_at": "2026-12-04T14:53:17+00:00",
+  "sha256": "740e431b33197f0f075df01c7fe27a7e70419c19814a0396fe9474a404724dbb",
+  "page_title": "汪明荃〈撲蝶〉封面MV｜娛樂唱片",
+  "candidate_title": "汪明荃〈撲蝶〉封面MV｜娛樂唱片",
+  "candidate_singer": "",
+  "query": "撲蝶 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (汪明荃〈撲蝶〉封面MV｜娛樂唱片 ~ 撲蝶)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "CROWN 娛樂音樂"
+}

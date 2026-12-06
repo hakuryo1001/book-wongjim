@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0029",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=UOti92irVus",
+  "retrieved_at": "2026-12-04T15:10:53+00:00",
+  "sha256": "f6395e240e60c5d19ae599dcc00961a40fb4d0ebfb21881b746f62a5236dc593",
+  "page_title": "陳秋霞【心底的一句話 1978】(歌詞MV)(作曲：顧嘉煇)(填詞：黃霑)(Chelsia Chan)",
+  "candidate_title": "陳秋霞【心底的一句話 1978】(歌詞MV)(作曲：顧嘉煇)(填詞：黃霑)(Chelsia Chan)",
+  "candidate_singer": "",
+  "query": "心底的一句話 黃霑",
+  "text": "演唱：陳秋霞(Chelsia Chan)\n作曲：顧嘉煇\n填詞：黃霑\n望見風中花的笑\n望見海邊山的美\n心底裡便有一句話\n輕輕湧起\n在那花的春光裡\n在那山的秋色裡\n心底暖着的一句話\n使我痴痴醉\n從那一天偶遇你\n內心底響起\n那悠悠一句說話\n完全關於你\n願這歌聲輕輕送\n在這風中輕輕去\n將我這內心一句話\n吹到你心裡",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (陳秋霞【心底的一句話 1978】(歌詞MV)(作曲：顧嘉煇)(填詞：黃霑)(Chelsia Chan) ~ 心底的一句話)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

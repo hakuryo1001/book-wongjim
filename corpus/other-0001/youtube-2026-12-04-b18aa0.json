@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0001",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=zD9wJDTYKaY",
+  "retrieved_at": "2026-12-04T15:10:27+00:00",
+  "sha256": "b18aa068ea8986e43e68ebaef395412e3b8ceca90965dd744406cc2400abc8ad",
+  "page_title": "勤哥榮休之友誼萬歲篇",
+  "candidate_title": "勤哥榮休之友誼萬歲篇",
+  "candidate_singer": "",
+  "query": "友誼萬歲 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: simonyungyung.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (勤哥榮休之友誼萬歲篇 ~ 友誼萬歲)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "simonyungyung"
+}

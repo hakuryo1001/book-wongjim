@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0195",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=25896403",
+  "retrieved_at": "2026-12-04T15:06:31+00:00",
+  "sha256": "51fa23baa5955fa6ba7fdba1a9fd421a0c02e5044a7cca12f124b120305e557f",
+  "page_title": "回家",
+  "candidate_title": "回家",
+  "candidate_singer": "Kenny G",
+  "query": "回家 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (回家 ~ 回家)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0121",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=1340001861",
+  "retrieved_at": "2026-12-04T15:06:23+00:00",
+  "sha256": "8c914413670a10b7cd411d1ed9646236c51dffd6e8d910dd84b4fad78895a3d4",
+  "page_title": "是否 (Live)",
+  "candidate_title": "是否 (Live)",
+  "candidate_singer": "齐豫",
+  "query": "是否 黃霑",
+  "text": "Program : 屠颖\n作词 : 罗大佑\n钢琴 : 屠颖\n作曲 : 罗大佑\n编曲 : 屠颖/刘琪\n制作人 : 屠颖\n原唱 : 邓丽君\n是否 这次我将真的离开你\n是否 这次我将不再哭\n是否 这次我将一去不回头\n走向那条漫漫永无止境的路\n是否 这次我已真的离开你\n是否 泪水已干不再流\n是否 应验了我曾说的那句话\n情到深处人孤独\n多少次的寂寞挣扎在心头\n只为挽回我将远去的脚步\n多少次我忍住胸口的泪水\n只是为了告诉我自己\n我不在乎\n是否 这次我已真的离开你\n是否 泪水已干不再流\n是否 应验了我曾说的那句话\n情到深处人\n是否 这次我已真的离开你\n是否 泪水已干不再流\n是否 应验了我曾说的那句话\n情到深处人孤独\n多少次的寂寞挣扎在心头\n只为挽回我将远去的脚步\n多少次我忍住胸口的泪水\n只是为了告诉我自己\n我不在乎\n我将春天付给了你\n将冬天留给我自己\n我将你的背影留给我自己\n却将自己给了你",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (是否 ~ 是否)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

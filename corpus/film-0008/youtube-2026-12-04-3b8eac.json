@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0008",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=mdgPK8DYCzA",
+  "retrieved_at": "2026-12-04T15:07:58+00:00",
+  "sha256": "3b8eacc81dac50fd73d4e44157fd6fc8e15b99ddd29782c7691159444046ad3f",
+  "page_title": "Donnie Yen fist of fury main song [精武英雄]",
+  "candidate_title": "Donnie Yen fist of fury main song [精武英雄]",
+  "candidate_singer": "",
+  "query": "Fist of Fury 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: 강성원.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (Donnie Yen fist of fury main song [精武英雄] ~ Fist of Fury)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "강성원"
+}

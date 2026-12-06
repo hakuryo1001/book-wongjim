@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0107",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=Eap-nSmvFFo",
+  "retrieved_at": "2026-12-04T14:54:51+00:00",
+  "sha256": "33c98e3e9c468cac0e114e46927d95369eb5c5df136dcdff402c72e7b5682436",
+  "page_title": "甄妮 Jenny Tseng and 羅文 Roman Tam - Classics Medley: 鐵血丹心, 一生有意義 and 世間始終你好 1984 Studio Dub",
+  "candidate_title": "甄妮 Jenny Tseng and 羅文 Roman Tam - Classics Medley: 鐵血丹心, 一生有意義 and 世間始終你好 1984 Studio Dub",
+  "candidate_singer": "",
+  "query": "世間始終你好 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: 無敵是甄妮!.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (甄妮 Jenny Tseng and 羅文 Roman Tam - Classics Medley: 鐵血丹心, 一生有意義 and 世間始終你好 1984 Studio Dub ~ 世間始終你好)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "無敵是甄妮!"
+}

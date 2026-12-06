@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0053",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=20N1mVT154g",
+  "retrieved_at": "2026-12-04T15:11:03+00:00",
+  "sha256": "5a1afa9022562bc35aae404491b4ffd502121047b55ff8aa4bf14ca8293821fe",
+  "page_title": "銘心戀",
+  "candidate_title": "銘心戀",
+  "candidate_singer": "",
+  "query": "銘心戀 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (銘心戀 ~ 銘心戀)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Roman Tam - Topic"
+}

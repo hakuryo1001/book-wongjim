@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0047",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=2015306326",
+  "retrieved_at": "2026-12-04T15:05:51+00:00",
+  "sha256": "135b529d2052617a120dcaf9668f2e6e92762009b3c7b09d0d5e03f2bca0cf92",
+  "page_title": "七彩老夫子",
+  "candidate_title": "七彩老夫子",
+  "candidate_singer": "佚名",
+  "query": "七彩老夫子 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (七彩老夫子 ~ 七彩老夫子)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

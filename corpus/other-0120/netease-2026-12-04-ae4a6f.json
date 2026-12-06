@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0120",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=195373",
+  "retrieved_at": "2026-12-04T15:06:22+00:00",
+  "sha256": "55150ff99062ce1d9f35b3cd51aaf63950fa02e3349102650a7d9d1ae4c84ea3",
+  "page_title": "我的中國心",
+  "candidate_title": "我的中國心",
+  "candidate_singer": "张明敏",
+  "query": "我的中國心 黃霑",
+  "text": "作词 : 黄霑\n作曲 : 王福齡/黄霑\n编曲 : 吴智强\n河山只在我梦萦\n祖国已多年未亲近\n可是不管怎样也改变不了\n我的中国心\n洋装虽然穿在身\n我心依然是中国心\n我的祖先早已把我的一切\n烙上中国印\n长江 长城 黄山 黄河\n在我心中重千斤\n无论何时 无论何地\n心中一样亲\n流在心里的血\n澎湃着中华的声音\n就算身在他乡也改变不了\n我的中国心\n长江 长城 黄山 黄河\n在我心中重千斤\n无论何时 无论何地\n心中一样亲\n流在心里的血\n澎湃着中华的声音\n就算身在他乡也改变不了\n我的中国心",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (我的中國心 ~ 我的中國心)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

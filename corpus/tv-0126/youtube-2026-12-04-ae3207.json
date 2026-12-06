@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0126",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=FPDP3vZQtr0",
+  "retrieved_at": "2026-12-04T15:06:59+00:00",
+  "sha256": "ae32074153f8662fcb8a891a2956fa23e7f333181f30f339db25bb49c501b59b",
+  "page_title": "金曲重溫: 甄妮 風裡不回顧 1986 4K Remastered",
+  "candidate_title": "金曲重溫: 甄妮 風裡不回顧 1986 4K Remastered",
+  "candidate_singer": "",
+  "query": "風裡不回顧 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: 金曲重溫 Golden songs.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (金曲重溫: 甄妮 風裡不回顧 1986 4K Remastered ~ 風裡不回顧)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "金曲重溫 Golden songs"
+}

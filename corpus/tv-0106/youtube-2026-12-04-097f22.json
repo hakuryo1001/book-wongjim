@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0106",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=PRzft4P7vIs",
+  "retrieved_at": "2026-12-04T15:06:03+00:00",
+  "sha256": "097f227b0dc99ab49068d5ccb2eadc2e8e37bad7697444f3a620ef70cf62026c",
+  "page_title": "《甄妮》- Cantopop《肯去承擔愛》聲影重修 - 1983年電視劇《射雕英雄傳》插曲, 楊康與穆念慈一段剪輯 - 早已明知對他的愛 開始就不應該",
+  "candidate_title": "《甄妮》- Cantopop《肯去承擔愛》聲影重修 - 1983年電視劇《射雕英雄傳》插曲, 楊康與穆念慈一段剪輯 - 早已明知對他的愛 開始就不應該",
+  "candidate_singer": "",
+  "query": "肯去承擔愛 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: 求敗.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (《甄妮》- Cantopop《肯去承擔愛》聲影重修 - 1983年電視劇《射雕英雄傳》插曲, 楊康與穆念慈一段剪輯 - 早已明知對他的愛 開始就不應該 ~ 肯去承擔愛)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "求敗"
+}

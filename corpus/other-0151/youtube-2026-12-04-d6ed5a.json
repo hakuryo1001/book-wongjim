@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0151",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=5xck3Ux-CS0",
+  "retrieved_at": "2026-12-04T15:12:24+00:00",
+  "sha256": "d587377ca5ede8947f090c6c148dae724f1f061444d752c62b512ae50586c830",
+  "page_title": "夜長無夢",
+  "candidate_title": "夜長無夢",
+  "candidate_singer": "",
+  "query": "夜長無夢 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (夜長無夢 ~ 夜長無夢)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Paula Tsui - Topic"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0002",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=KvKKY31qAuo",
+  "retrieved_at": "2026-12-04T15:10:43+00:00",
+  "sha256": "f1736d7492f1e713083dccd69fada7aaadcaeb7600dcabaa3100d34e25dbceb3",
+  "page_title": "費玉清 我要你忘了我",
+  "candidate_title": "費玉清 我要你忘了我",
+  "candidate_singer": "",
+  "query": "我要你忘了我 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: CC Cheung.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (費玉清 我要你忘了我 ~ 我要你忘了我)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "CC Cheung"
+}

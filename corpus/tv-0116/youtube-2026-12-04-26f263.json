@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0116",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=J9jLrS7DID4",
+  "retrieved_at": "2026-12-04T14:57:45+00:00",
+  "sha256": "4816ac850f94aab5c57814c61c06d747757734b582d09dc9d5c54f5098838f55",
+  "page_title": "1984年劉德華與梁朝偉合唱: 始終會行運",
+  "candidate_title": "1984年劉德華與梁朝偉合唱: 始終會行運",
+  "candidate_singer": "",
+  "query": "始終會行運 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (1984年劉德華與梁朝偉合唱: 始終會行運 ~ 始終會行運)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "mlyda"
+}

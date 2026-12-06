@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0058",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=-X-sjVXS4VU",
+  "retrieved_at": "2026-12-04T15:11:20+00:00",
+  "sha256": "a82f66f1ce41d4701964b6a41e4e540a926ba45d730ea46cc1e6cf6ac1b10dd0",
+  "page_title": "祝福你",
+  "candidate_title": "祝福你",
+  "candidate_singer": "",
+  "query": "祝福你 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: 劉珺兒 Evon Low Official.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (祝福你 ~ 祝福你)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "劉珺兒 Evon Low Official"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0049",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=mkYu6iMeS9A",
+  "retrieved_at": "2026-12-04T15:11:03+00:00",
+  "sha256": "7f944e24bbd146ac2e9921ff735a2b6acfa0884026180e508130f32811ef735a",
+  "page_title": "林子祥《YMCA好知己》+原曲Village People《YMCA》",
+  "candidate_title": "林子祥《YMCA好知己》+原曲Village People《YMCA》",
+  "candidate_singer": "",
+  "query": "YMCA好知己 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (林子祥《YMCA好知己》+原曲Village People《YMCA》 ~ YMCA好知己)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "PEWMUSIC"
+}

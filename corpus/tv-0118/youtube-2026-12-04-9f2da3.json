@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0118",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=Qgk17LEXrCo",
+  "retrieved_at": "2026-12-04T14:58:34+00:00",
+  "sha256": "9f2da3e68a568fe799f9299e1d56f059b0c7ddedabc8214fc8770b651cca9794",
+  "page_title": "20230607 5 雪山飛狐主題曲  作詞：黃霑作曲：顧家輝演唱：關菊英& 呂方  6分45秒",
+  "candidate_title": "20230607 5 雪山飛狐主題曲  作詞：黃霑作曲：顧家輝演唱：關菊英& 呂方  6分45秒",
+  "candidate_singer": "",
+  "query": "雪山飛狐 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel:  朝踏あさふますらむ.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (20230607 5 雪山飛狐主題曲 作詞：黃霑作曲：顧家輝演唱：關菊英& 呂方 6分45秒 ~ 雪山飛狐)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": " 朝踏あさふますらむ"
+}

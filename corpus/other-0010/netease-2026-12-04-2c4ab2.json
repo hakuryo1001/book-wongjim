@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0010",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=1406993817",
+  "retrieved_at": "2026-12-04T15:06:10+00:00",
+  "sha256": "f7955bad6ef971363549ac0923275e3d9535f924688bc9061c3e774c944ddffd",
+  "page_title": "恭喜你",
+  "candidate_title": "恭喜你",
+  "candidate_singer": "刘珺儿",
+  "query": "恭喜你 黃霑",
+  "text": "作词 : 佚名\n作曲 : 佚名\n恭喜你 恭喜你\n大家新年添 新禧\n赚钱多多 笑嘻 嘻\n买屋买 田又买 地\n恭喜 贺喜\n喜上加喜庆双喜\n更祝 每年 获厚利\n恭喜你 恭喜你\n大家新年 喜欢 欣\n吉星拱 照 永安 心\n无 忧无愁又无恨\n恭喜 贺喜\n喜上加喜最开心\n有丁 有财又有 运\n恭 喜你  恭喜你\n合家欢快真 开心\n健康金躯 养身心\n种福 降祥又够 运\n恭喜 贺喜\n恭喜诸君应手得 心\n有丁有财又有 运\n恭喜 贺喜\n恭贺 诸君 永安康\n五福 降 临运气 旺\n恭喜你 恭喜你\n大家新年添 新禧\n赚钱多多 笑 嘻嘻\n买屋买田 又买 地\n恭喜 贺喜\n喜上加喜庆双喜\n更祝 每年 获厚利\n恭喜你恭喜你\n恭祝 新年好风光\n寿比天高永安康\n五福 降 临运气 旺\n恭喜 贺喜\n恭贺 诸君  永 安康\n有丁有财 运 气旺\n有丁有财 运气旺",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (恭喜你 ~ 恭喜你)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

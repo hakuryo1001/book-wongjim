@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0008",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=1304963445",
+  "retrieved_at": "2026-12-04T15:05:46+00:00",
+  "sha256": "47bf7d47aed63e3f04508d7a91101f2534ca618dc3b95baa4672a8a00516c7e6",
+  "page_title": "Fist of Fury",
+  "candidate_title": "Fist of Fury",
+  "candidate_singer": "Immediate Music",
+  "query": "Fist of Fury 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (Fist of Fury ~ Fist of Fury)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

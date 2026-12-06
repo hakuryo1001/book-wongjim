@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0016",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=1385408875",
+  "retrieved_at": "2026-12-04T15:06:10+00:00",
+  "sha256": "0f6bb30d0e82934b788fe5c1e82db65bdac9b8ba532e2aa103e9d48ac5564525",
+  "page_title": "Sunday",
+  "candidate_title": "Sunday",
+  "candidate_singer": "NEFFEX",
+  "query": "好彩又到Sunday 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 62.0,
+  "reasons": [
+    "title 95 (Sunday ~ 好彩又到Sunday)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

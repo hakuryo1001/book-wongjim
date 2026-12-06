@@ -1,22 +1,22 @@
 {
   "song_id": "tv-0118",
   "source": "joox",
-  "kind": "locator",
+  "kind": "text",
   "url": "https://www.joox.com/hk/single/RCXMaVRL0fk95MihA8WKHw==",
-  "retrieved_at": "2026-12-04T09:33:54+00:00",
-  "sha256": "e20cccc203fa4bfab7fb6c0a3957ea101c6485ed9e5ef2bad26f9f729e04e5b5",
+  "retrieved_at": "2026-12-04T15:05:55+00:00",
+  "sha256": "a0fe218e357683193f209afc1730ba756309b822868cf4bc99f1cfb43b017c6e",
   "page_title": "雪山飛狐",
   "candidate_title": "雪山飛狐",
   "candidate_singer": "徐小明",
   "query": "雪山飛狐 黃霑",
-  "text": null,
-  "status_code": null,
-  "note": "JOOX search hit. Lyric text was not stored.",
+  "text": "雪山飛狐 歌詞\n雪山飛狐\n作詞：黃霑\n作曲：顧嘉輝\n男：放眼望千山雪海\n我有夢在雲外\n見世上冷漠人似冰封\n笑問熱血何在\n女：人間一向多風霜\n同心冰雪亦無礙\n男：豪氣生溫解凍\n將冰雪為你改\n女：攜手心裡引春風\n同心春就在\n男：蜜意深心舒暖\n將歡笑為你開\n女：雪山裡不知清冷\n男：只知兩情相愛\n女：傾我熱愛\n男：傾我熱血愛\n合：將冰凍俗世改\n女：攜手千里雪山飛\n同心飛進白雲內\n男：和你相通心意\n男女：飛出萬里雪海\n合：追蹤美夢雲外\nRepeat",
+  "status_code": 200,
+  "note": "Lyric text stored.",
   "error": "",
   "score": 78.0,
   "reasons": [
     "title 100 (雪山飛狐 ~ 雪山飛狐)"
   ],
-  "description_looks_like_lyrics": null,
+  "description_looks_like_lyrics": true,
   "channel": ""
 }

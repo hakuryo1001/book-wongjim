@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0098",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=ulV9Kqmfykc",
+  "retrieved_at": "2026-12-04T15:09:33+00:00",
+  "sha256": "2d1916b088afbb279e1dbc691bffb56e0f22926e10487d11d0ea9d6cd0f6b2fa",
+  "page_title": "至尊無上 《電影 至尊無上》主題曲 by Alan Tong  原唱 ： 譚詠麟",
+  "candidate_title": "至尊無上 《電影 至尊無上》主題曲 by Alan Tong  原唱 ： 譚詠麟",
+  "candidate_singer": "",
+  "query": "至尊無上 黃霑",
+  "text": "作曲：黃霑    填詞：黃霑\n億千千次對 億千次錯 自己進賬\n浮生我有願跳越尋常 騰躍萬丈\n為愛情 為友情 原是至尊無上\n但點解 問點解 何解偏偏要我深夜心傷\n而億千千次愛 億千次怨 未分賬\n人虧我欠世界上是尋常 同你分享\n是愛情 是友情 全是至尊無上\n但點解 問點解 人生偏偏要我註明份量\n是前緣和孽債我欠他\n不情無情處要你原諒\n心(中)在唱 (眼)淚在淌\n億千千個結 億千把鎖 全心扣上\n平生我際遇確是未尋常 全靠力量\n又愛情 又友情 同是至尊無上\n但點解 問點解 人生偏偏要你不能分享\n是前緣和孽債我欠他\n不情無情處要你原諒\n心(中)在唱 (眼)淚在淌\n心在唱 淚在淌",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (至尊無上 《電影 至尊無上》主題曲 by Alan Tong 原唱 ： 譚詠麟 ~ 至尊無上)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "芝士味Alan ( Alan Tong )"
+}

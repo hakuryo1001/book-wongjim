@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0023",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=NqaP20b-N4M",
+  "retrieved_at": "2026-12-04T15:08:07+00:00",
+  "sha256": "032af9ddc87f8ff1e4f18e8af7d44ec0bf08b41b36c9fe9fde64bb6a40265f96",
+  "page_title": "投向青山綠水",
+  "candidate_title": "投向青山綠水",
+  "candidate_singer": "",
+  "query": "投向青山綠水 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (投向青山綠水 ~ 投向青山綠水)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Wau Wau - Topic"
+}

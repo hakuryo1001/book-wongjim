@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0019",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=Ya82Ahsdccg",
+  "retrieved_at": "2026-12-04T15:10:45+00:00",
+  "sha256": "c6b68e3617af0325ef81a7e1acfc36474cc9c91caf50008cfc33f44e60ff45d7",
+  "page_title": "世界真細小(黑膠唱片錄音版1978年) - 文志兒童合唱團",
+  "candidate_title": "世界真細小(黑膠唱片錄音版1978年) - 文志兒童合唱團",
+  "candidate_singer": "",
+  "query": "世界真細小 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: 我的70年代懷想歌集.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (世界真細小 ~ 世界真細小)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "我的70年代懷想歌集"
+}

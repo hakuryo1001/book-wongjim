@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0086",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=WmO9ugGvnmc",
+  "retrieved_at": "2026-12-04T15:11:44+00:00",
+  "sha256": "af28c62cbbc6b65efda98ce484a9ccc3048dc467d725d1225692d1b20125423c",
+  "page_title": "牡丹 羅文 1981",
+  "candidate_title": "牡丹 羅文 1981",
+  "candidate_singer": "",
+  "query": "牡丹 黃霑",
+  "text": "曲：黃霑\n詞：黃霑\n牡丹花下獻上癡癡愛，不管是應不應該，見盡千花百般美貌，未像牡丹風韻可愛。\n國色天香惹我傾心愛，把一切閑花比下來，百媚千嬌最多俏麗，自然絕色一見令人愛。\n多一抹胭脂，就濃得太鮮豔，多一瓣香，便會減姿彩，完全完美，麗質天生誰及你，一相見心花就開。\n怪不得我會心醉，管不了是應不應該，我願癡癡獻出我生命，算是做鬼都要盡情愛。\n多一抹胭脂，就濃得太鮮豔，多一瓣香，便會減姿彩，完全完美，麗質天生誰及你，一相見心花就開。\n怪不得我會心醉，管不了是應不應該，我願癡癡獻出我生命，算是做鬼都要盡情愛。",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (牡丹 羅文 1981 ~ 牡丹)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "K Tsoi"
+}

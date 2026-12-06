@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0157",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=9lEa5nhdLms",
+  "retrieved_at": "2026-12-04T15:07:23+00:00",
+  "sha256": "ee52ba2655b63cd26e85e59ec311d1b51560c362f46a008634b540b7b6856bb6",
+  "page_title": "梅花三弄之紅塵故事 | 王傑 | 粵語 | 高清 | 演唱版本",
+  "candidate_title": "梅花三弄之紅塵故事 | 王傑 | 粵語 | 高清 | 演唱版本",
+  "candidate_singer": "",
+  "query": "梅花三弄之紅塵故事 黃霑",
+  "text": "梅花三弄之紅塵故事\n主唱:王傑\n作曲:陳志遠\n作詞:黃霑\n..莫笑今夕雪中梅,弄月隨晚風動..\nStock footage by pixabay, downloaded from https://pixabay.com/videos/",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (梅花三弄之紅塵故事 ~ 梅花三弄之紅塵故事)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "啊比馬工作室  Ahbima Workshop"
+}

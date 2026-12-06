@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0008",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=1364745748",
+  "retrieved_at": "2026-12-04T15:05:46+00:00",
+  "sha256": "06b031f9452b7b31b30f8de6f84b687ee9b80fa4629b72df0d64ac4ab9800799",
+  "page_title": "Fist of Fury (fight theme)",
+  "candidate_title": "Fist of Fury (fight theme)",
+  "candidate_singer": "Wilson Robinson",
+  "query": "Fist of Fury 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (Fist of Fury ~ Fist of Fury)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

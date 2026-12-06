@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0073",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=RA4TzMJvKls",
+  "retrieved_at": "2026-12-04T15:11:29+00:00",
+  "sha256": "3c207b9fb5337891297a8c73d1d8f6be41b8e3005beaa4b17f84d55f7ed98279",
+  "page_title": "葉德嫻【美夢 1981】(歌詞MV)(1080p)(作曲/填詞：黃霑)",
+  "candidate_title": "葉德嫻【美夢 1981】(歌詞MV)(1080p)(作曲/填詞：黃霑)",
+  "candidate_singer": "",
+  "query": "美夢 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: 沿途有你 2.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (葉德嫻【美夢 1981】(歌詞MV)(1080p)(作曲/填詞：黃霑) ~ 美夢)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "沿途有你 2"
+}

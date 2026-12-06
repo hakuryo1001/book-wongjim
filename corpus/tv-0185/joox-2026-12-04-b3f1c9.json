@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0185",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/FY3MdOdxiW3v7sti3Y3NbA==",
+  "retrieved_at": "2026-12-04T15:06:16+00:00",
+  "sha256": "b3f1c918f3228056504df8a1c2381f88ae4da1b79916881331209b6ec0448d0a",
+  "page_title": "霓裳羽衣 (完整版)",
+  "candidate_title": "霓裳羽衣 (完整版)",
+  "candidate_singer": "苏星婕",
+  "query": "霓裳羽衣 黃霑",
+  "text": null,
+  "status_code": 200,
+  "note": "Single page fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (霓裳羽衣 ~ 霓裳羽衣)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

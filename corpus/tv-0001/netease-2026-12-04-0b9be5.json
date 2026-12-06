@@ -1,0 +1,23 @@
+{
+  "song_id": "tv-0001",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=349957",
+  "retrieved_at": "2026-12-04T14:52:09+00:00",
+  "sha256": "42aa5d2cd01958cf5dbbc9a69dd701a51b9cc0d4c243d9c062d78bd78a98b53a",
+  "page_title": "黛綠年華",
+  "candidate_title": "黛綠年華",
+  "candidate_singer": "蔡咪咪",
+  "query": "黛綠年華 黃霑",
+  "text": "作词 : 田雨\n作曲 : 李潔心\n不是我不懂情意\n谢谢你对我好意\n小小的年纪要多努力\n将来才有幸福甜蜜\n妈妈说爱情是个谜\n爸爸说谈爱要仔细\n你要是爱我\n你就要帮我\n不要把时光错过\n不是我不懂情意\n谢谢你对我好意\n小小的年纪要多努力\n将来才有幸福甜蜜",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (黛綠年華 ~ 黛綠年華)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

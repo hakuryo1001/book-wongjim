@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0034",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=t9TOguNfssw",
+  "retrieved_at": "2026-12-04T15:08:28+00:00",
+  "sha256": "1b5d6b315e57ad507b9afbc38fffa273fa909c9c7392a4469ae8a8ed80a99e0b",
+  "page_title": "羅文 - 死亡遊戲 (現場)",
+  "candidate_title": "羅文 - 死亡遊戲 (現場)",
+  "candidate_singer": "",
+  "query": "死亡遊戲 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: 文次郎.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (羅文 - 死亡遊戲 (現場) ~ 死亡遊戲)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "文次郎"
+}

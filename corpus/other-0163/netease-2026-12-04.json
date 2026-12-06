@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0163",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=2658412490",
+  "retrieved_at": "2026-12-04T15:06:27+00:00",
+  "sha256": "d506e5c2f242b7ec64e68514df0a6c64d9e71f6a18dc9461861b995be53b6173",
+  "page_title": "又到聖誕",
+  "candidate_title": "又到聖誕",
+  "candidate_singer": "Hanna",
+  "query": "又到聖誕 黃霑",
+  "text": "嘩！\n又到聖誕 趁又到聖誕\n勁有恩典 與你一起作戰\n有福同享 互相勵勉\n趁又到聖誕 人就要嘆下\n食下瞓下 放個開心嘅假\n普天同慶 倒數十下〜\n要將冷漠嘅世代\n也拋到大腦外\n要珍惜抱擁是現在\n實有好嘢繼續來！\n未有更改 神無敵嘅愛\n幻化祝福 要開心滿載\n耶穌嚟到 漫天是愛\n希望快樂唔止聖誕\n聖誕快樂 天天快樂",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (又到聖誕 ~ 又到聖誕)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0008",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=TuMn-fHbl6U",
+  "retrieved_at": "2026-12-04T15:07:58+00:00",
+  "sha256": "2bfd44508e7b27150145300e8ba1cf6b2f13943f679293b6ac927048322879f5",
+  "page_title": "Fist of Fury | 'No Dogs Allowed' (HD) - Bruce Lee | MIRAMAX",
+  "candidate_title": "Fist of Fury | 'No Dogs Allowed' (HD) - Bruce Lee | MIRAMAX",
+  "candidate_singer": "",
+  "query": "Fist of Fury 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (Fist of Fury ~ Fist of Fury)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Miramax"
+}

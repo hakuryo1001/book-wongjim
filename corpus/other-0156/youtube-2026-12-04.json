@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0156",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=d_NSrFtFjuk",
+  "retrieved_at": "2026-12-04T15:12:23+00:00",
+  "sha256": "0ed30374092d14ab5d84947107c5f602edb5ffe5b5671ae5233927423d17100c",
+  "page_title": "程琳(黑膠碟)~ 我常有一個夢",
+  "candidate_title": "程琳(黑膠碟)~ 我常有一個夢",
+  "candidate_singer": "",
+  "query": "我常有一個夢 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (程琳(黑膠碟)~ 我常有一個夢 ~ 我常有一個夢)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": " 黑膠唱碟 Vinyl & CD "
+}

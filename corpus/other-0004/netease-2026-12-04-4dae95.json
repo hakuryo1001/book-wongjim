@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0004",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=3346421118",
+  "retrieved_at": "2026-12-04T15:06:09+00:00",
+  "sha256": "4dae9527075220c452972a08711269df7654ccae936e5c8474e2d1d56a532194",
+  "page_title": "Tears of Love（泪眼）",
+  "candidate_title": "Tears of Love（泪眼）",
+  "candidate_singer": "Fugee、Erhu Girl、Lofi Girl",
+  "query": "Tears Of Love 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (Tears of Love ~ Tears Of Love)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

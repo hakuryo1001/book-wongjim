@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0069",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=5-2nYdNEwNE",
+  "retrieved_at": "2026-12-04T15:11:33+00:00",
+  "sha256": "70d228328ab3b250a12142a6b632f19d2d20eaa6938d7843d8fa62a7e6f943cf",
+  "page_title": "愛的音訊",
+  "candidate_title": "愛的音訊",
+  "candidate_singer": "",
+  "query": "愛的音訊 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (愛的音訊 ~ 愛的音訊)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Patrick James - Topic"
+}

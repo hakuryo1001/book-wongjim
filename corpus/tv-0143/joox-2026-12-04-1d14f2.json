@@ -1,23 +1,23 @@
 {
   "song_id": "tv-0143",
   "source": "joox",
-  "kind": "locator",
+  "kind": "text",
   "url": "https://www.joox.com/hk/single/RV6CJ_gP3jqyCad2QQQTcw==",
-  "retrieved_at": "2026-12-04T09:34:39+00:00",
-  "sha256": "1d14f2d089bfb50e7c7fd106a1ed07ec430103cdd825dff30f8c429552224948",
+  "retrieved_at": "2026-12-04T15:06:05+00:00",
+  "sha256": "011ecf563990adf3ce5de899d57d0fbf6c104ae1cd98f6fbc51634df59967b6a",
   "page_title": "還有明天 (cover: 鄺美雲) (完整版)",
   "candidate_title": "還有明天 (cover: 鄺美雲) (完整版)",
   "candidate_singer": "粵韻妙妙",
   "query": "還有明天 黃霑",
-  "text": null,
-  "status_code": null,
-  "note": "JOOX search hit. Lyric text was not stored.",
+  "text": "還有明天 (cover: 鄺美雲) (完整版) 歌詞\n粵韻妙妙 - 還有明天\n作 詞：黃    霑\n作 曲：林敏怡\n為明日想一想\n拋開心裡一切憂傷\n昨天消逝就由他去\n仍然明日有陽光\n別留住心傷\n過去事再不記不想\n笑一笑讓恨愁飄散\n從前無謂回首望\n拆去你內心高牆\n待我來為你開心窗\n送快樂入心間我攜你手\n一起嚮明天看\n別留住心傷\n過去事再不記不想\n笑一笑讓恨愁飄散\n從前無謂回首望\n拆去你內心高牆\n待我來為你開心窗\n送快樂入心間我攜你手\n一起嚮明天看\n拆去你內心高牆\n待我來為你開心窗\n送快樂入心間我攜你手\n一起嚮明天看",
+  "status_code": 200,
+  "note": "Lyric text stored.",
   "error": "",
   "score": 78.0,
   "reasons": [
     "title 100 (還有明天 ~ 還有明天)",
     "singer differs"
   ],
-  "description_looks_like_lyrics": null,
+  "description_looks_like_lyrics": true,
   "channel": ""
 }

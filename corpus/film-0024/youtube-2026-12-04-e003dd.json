@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0024",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=ln461NQlfhg",
+  "retrieved_at": "2026-12-04T15:08:33+00:00",
+  "sha256": "e003ddb116b77027e6ac828d25b21fb75091d301076e56ba923dbdddc94bcd8f",
+  "page_title": "今天我非常寂寞 主唱 鍾鎮濤",
+  "candidate_title": "今天我非常寂寞 主唱 鍾鎮濤",
+  "candidate_singer": "",
+  "query": "今天我滿懷寂寞 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: 楊靖.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (今天我非常寂寞 主唱 鍾鎮濤 ~ 今天我非常寂寞)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "楊靖"
+}

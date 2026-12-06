@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0086",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=EVUAd96zu4w",
+  "retrieved_at": "2026-12-04T15:11:44+00:00",
+  "sha256": "a5c6080f8f0adf49e0436c2bc9aa471e8f26f0ed7595d128fdbcfa9af8e320ac",
+  "page_title": "羅文 春之卉 红棉 梅 牡丹 含笑 山茶紫荆 2022 Roman Tam Spring Flowers",
+  "candidate_title": "羅文 春之卉 红棉 梅 牡丹 含笑 山茶紫荆 2022 Roman Tam Spring Flowers",
+  "candidate_singer": "",
+  "query": "牡丹 黃霑",
+  "text": "羅文 卉\n红棉 梅 牡丹 含笑 山茶 紫荆\n1981年發佈的作品\n羅文是首位以花卉為主題，出版概念唱片的歌手，在這張專輯的作品以詠物為主題，优雅詩意般的歌詞，结合中西樂器的编曲，創新前衛的風格，是當時香港流行樂壇罕見重視統一的專輯，這專輯成為八十年代中文最經典的唱片！\n紅棉  作詞：鄭國江  作曲：鐘肇峰\n梅  作詞：黃霑  作曲：鍾肇峰\n牡丹  作詞：黃霑  作曲：黃霑\n含笑  作詞：鄭國江  作曲：趙文海\n山茶  作詞 詹惠風  作曲 沈其昌\n紫荊  作詞 林振強  作曲 鍾肇峰",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (羅文 春之卉 红棉 梅 牡丹 含笑 山茶紫荆 2022 Roman Tam Spring Flowers ~ 牡丹)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "真愛珍藏羅文 Love Roman Music"
+}

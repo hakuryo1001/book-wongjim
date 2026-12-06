@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0112",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=tBC6rZnyPbc",
+  "retrieved_at": "2026-12-04T15:09:44+00:00",
+  "sha256": "8bab5e327f0e33527f0352a85315c22a79110a9069ced56c2e103ca1e165cb02",
+  "page_title": "狐狸精唔易做 |《今夜不設防S4》03 - 文素、葉子媚 | Celebrity Talk Show S4 | ATV",
+  "candidate_title": "狐狸精唔易做 |《今夜不設防S4》03 - 文素、葉子媚 | Celebrity Talk Show S4 | ATV",
+  "candidate_singer": "",
+  "query": "狐狸精 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (狐狸精唔易做 |《今夜不設防S4》03 - 文素、葉子媚 | Celebrity Talk Show S4 | ATV ~ 狐狸精)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "ATV 亞洲電視"
+}

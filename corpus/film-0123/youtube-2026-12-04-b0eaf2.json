@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0123",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=Sey7hxhXPYU",
+  "retrieved_at": "2026-12-04T15:09:56+00:00",
+  "sha256": "b0eaf24425609f8e7f198c796d3c05626b6fdaa24aed8e5385bffed2fc0b6a17",
+  "page_title": "[TV•POP] 我愛上了英雄•陳松齡《歡樂今宵》1993.01.22",
+  "candidate_title": "[TV•POP] 我愛上了英雄•陳松齡《歡樂今宵》1993.01.22",
+  "candidate_singer": "",
+  "query": "我愛上了英雄 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: T Lai.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 ([TV•POP] 我愛上了英雄•陳松齡《歡樂今宵》1993.01.22 ~ 我愛上了英雄)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "T Lai"
+}

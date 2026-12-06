@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0157",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=1932452201",
+  "retrieved_at": "2026-12-04T15:06:27+00:00",
+  "sha256": "b8579b49567bf8d6be33cc8f45afa32363720383e3d76d034ae8438f1adbaa9f",
+  "page_title": "忘情 (5)",
+  "candidate_title": "忘情 (5)",
+  "candidate_singer": "南巷清风",
+  "query": "忘情 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (忘情 ~ 忘情)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

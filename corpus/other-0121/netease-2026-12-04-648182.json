@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0121",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=109292",
+  "retrieved_at": "2026-12-04T15:06:23+00:00",
+  "sha256": "741c7368d9b336bc4530d19e97d216ac5909233ee50842e1384be61e6cc2dc00",
+  "page_title": "是否",
+  "candidate_title": "是否",
+  "candidate_singer": "罗大佑",
+  "query": "是否 黃霑",
+  "text": "作词 : 罗大佑\n作曲 : 罗大佑\n是否 这次我将真的 离开 你\n是否 这次我将 不再哭\n是否 这次我将一去 不回头\n走向那条 漫漫 永无止境 的 路\n是否 这次我已真 的离开你\n是否泪水已干 不再流\n是否 应验了我曾说的那句 话\n情到深处人 孤独\n多少次的寂寞 挣扎在 心头\n只为挽回我将远去的脚步\n多少 次我忍住胸口的 泪水\n只是为了告诉我自己\n我不在乎\n是否 这次我已真的离开 你\n是否 泪水已干不再 流\n是否 应验了我曾说的 那句话\n情到深处人 孤独\n多少次 的寂寞挣扎在 心头\n只为挽回 我将远去 的脚步\n多少次我忍住胸口的泪水\n只是为了告诉我自己\n我不在乎\n是否这次我已真的 离开 你\n是否 泪水已干不再 流\n是否 应验了我曾说 的 那句话\n情到深处人 孤独",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (是否 ~ 是否)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

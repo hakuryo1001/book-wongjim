@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0116",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=-hQZgr-aGQg",
+  "retrieved_at": "2026-12-04T14:57:57+00:00",
+  "sha256": "eb18d01da9e6721126811a11c32150c1ebec32a0c3da41c2f09e7a92e930c09c",
+  "page_title": "[粵語 張無忌版] #羅文 #張國榮 始終會行運 #黃霑 #顧嘉輝 1984 鹿鼎記 梁朝偉音色偏移/#aicover/#gemini",
+  "candidate_title": "[粵語 張無忌版] #羅文 #張國榮 始終會行運 #黃霑 #顧嘉輝 1984 鹿鼎記 梁朝偉音色偏移/#aicover/#gemini",
+  "candidate_singer": "",
+  "query": "始終會行運 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 ([粵語 張無忌版] #羅文 #張國榮 始終會行運 #黃霑 #顧嘉輝 1984 鹿鼎記 梁朝偉音色偏移/#aicover/#gemini ~ 始終會行運)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Trinity music"
+}

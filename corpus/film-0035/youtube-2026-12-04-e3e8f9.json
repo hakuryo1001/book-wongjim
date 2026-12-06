@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0035",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=YveXn35RbhM",
+  "retrieved_at": "2026-12-04T15:08:32+00:00",
+  "sha256": "e3e8f9d949569fae3eccee6746da3523453bbf1c88879597dc755c27ed5126ba",
+  "page_title": "雄樂館 : 不可以逃避 26.06.14",
+  "candidate_title": "雄樂館 : 不可以逃避 26.06.14",
+  "candidate_singer": "",
+  "query": "不可以逃避 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: MyKaraSongs.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (雄樂館 : 不可以逃避 26.06.14 ~ 不可以逃避)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "MyKaraSongs"
+}

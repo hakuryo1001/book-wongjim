@@ -1,0 +1,23 @@
+{
+  "song_id": "tv-0181",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/OI9wTEPi1oC9ilT1K3W6rg==",
+  "retrieved_at": "2026-12-04T15:06:17+00:00",
+  "sha256": "1502a28f339f3bd3d40d8f4022a5632124f1e314ccfb63bd408c6d92da71001e",
+  "page_title": "大時代過客 (cover: 鄭少秋) (完整版)",
+  "candidate_title": "大時代過客 (cover: 鄭少秋) (完整版)",
+  "candidate_singer": "青風哥",
+  "query": "大時代過客 黃霑",
+  "text": null,
+  "status_code": 200,
+  "note": "Single page fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (大時代過客 ~ 大時代過客)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

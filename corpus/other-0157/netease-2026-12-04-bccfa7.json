@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0157",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=2635803847",
+  "retrieved_at": "2026-12-04T15:06:27+00:00",
+  "sha256": "bccfa743cb1b724f2f770862b29affc01d558e66dfe5f5428c79750edac9375a",
+  "page_title": "忘情",
+  "candidate_title": "忘情",
+  "candidate_singer": "毛阿敏",
+  "query": "忘情 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (忘情 ~ 忘情)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

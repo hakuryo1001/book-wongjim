@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0125",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=Fp49VaaS7c4",
+  "retrieved_at": "2026-12-04T14:59:36+00:00",
+  "sha256": "35ae61bb65b6b5b101d77c9a50a369377978d0d77d9a8886e65b14f3fc6c52e9",
+  "page_title": "金曲重溫: 甄妮 留下我美夢 1986 4K Remastered",
+  "candidate_title": "金曲重溫: 甄妮 留下我美夢 1986 4K Remastered",
+  "candidate_singer": "",
+  "query": "留下我美夢 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (金曲重溫: 甄妮 留下我美夢 1986 4K Remastered ~ 留下我美夢)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "金曲重溫 Golden songs"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0024",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=28781072",
+  "retrieved_at": "2026-12-04T15:05:49+00:00",
+  "sha256": "ffa8b106ae294ecaf8ea7a6c375ef5f746534b24a7e3b36d905e5eab399a8ecf",
+  "page_title": "今天我非常寂寞",
+  "candidate_title": "今天我非常寂寞",
+  "candidate_singer": "陈慧娴",
+  "query": "今天我滿懷寂寞 黃霑",
+  "text": "今天我满怀寂寞\n今天我满怀空虚\n在我心里万千郁结\n孤寂苦苦相追\n驱不散心头寂寞\n赶不去心内空虚\n难理心绪 难解心中结\n苦闷似影长随\n昔日相聚欢笑\n共对无挂无虑\n他朝一旦别去\n那日重会再聚\n空有衷情万丈\n空有关怀千句\n无语相看 无声相对\n今日我心里有泪",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (今天我非常寂寞 ~ 今天我非常寂寞)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

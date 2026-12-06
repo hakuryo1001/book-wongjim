@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0069",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=7yqxI4UeNN8",
+  "retrieved_at": "2026-12-04T15:09:13+00:00",
+  "sha256": "eb3296239e31eb07c2175967bfa4f6cf90ef8c05d55df2132fe16c7bf4105f8e",
+  "page_title": "[TV•POP] 邁向新一天•沈殿霞/譚炳文/顏國樑/甘國衛/莊文清/盧敏儀/李龍基/廖啟智/陳安瑩《歡樂今宵》1989.12.30",
+  "candidate_title": "[TV•POP] 邁向新一天•沈殿霞/譚炳文/顏國樑/甘國衛/莊文清/盧敏儀/李龍基/廖啟智/陳安瑩《歡樂今宵》1989.12.30",
+  "candidate_singer": "",
+  "query": "邁向新一天 黃霑",
+  "text": "\"TV•POP\"系列為您送上昔日電視台播放過的各類音樂和流行曲。\n片段輯錄自TVB綜藝節目《歡樂今宵》(1989.12.30)\n演出:沈殿霞/譚炳文/顏國樑/甘國衛/莊文清/盧敏儀/李龍基/廖啟智/陳安瑩\n充滿陰霾的1989年即將過去，八十年代最後一集《歡樂今宵》全體藝員大合唱《邁向新一天》，放低過去，迎接美好將來。\n《邁向新一天》(1985)\n原唱:梅艷芳/李中浩\n曲:林慕德\n詞:黃 霑\n唱:《歡樂今宵》群星",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 ([TV•POP] 邁向新一天•沈殿霞/譚炳文/顏國樑/甘國衛/莊文清/盧敏儀/李龍基/廖啟智/陳安瑩《歡樂今宵》1989.12.30 ~ 邁向新一天)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "T Lai"
+}

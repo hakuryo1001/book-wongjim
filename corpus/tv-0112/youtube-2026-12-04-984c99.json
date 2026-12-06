@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0112",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=lcltfO-oM50",
+  "retrieved_at": "2026-12-04T14:56:35+00:00",
+  "sha256": "984c998f96a981fc8793e55fef801cd04e794725ba1ce2a09ab5445d45fd9ef4",
+  "page_title": "陳柏宇 Jason Chan - 同途萬里人【羅文．傅承20周年全城紀念演唱會】2022.10.15",
+  "candidate_title": "陳柏宇 Jason Chan - 同途萬里人【羅文．傅承20周年全城紀念演唱會】2022.10.15",
+  "candidate_singer": "",
+  "query": "同途萬里人 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: Moon Light.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (陳柏宇 Jason Chan - 同途萬里人【羅文．傅承20周年全城紀念演唱會】2022.10.15 ~ 同途萬里人)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Moon Light"
+}

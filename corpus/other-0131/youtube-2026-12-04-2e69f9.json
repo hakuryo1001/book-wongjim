@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0131",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=3-P0Uk2HN0Y",
+  "retrieved_at": "2026-12-04T15:12:08+00:00",
+  "sha256": "2e69f9e4017b5130572d42fc252c9a3aebb3bd05f599e65d1d12be37cde12d90",
+  "page_title": "請你留步",
+  "candidate_title": "請你留步",
+  "candidate_singer": "",
+  "query": "請你留步 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: Frances Yip - Topic.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (請你留步 ~ 請你留步)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Frances Yip - Topic"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0102",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=ReoL1xJl3KU",
+  "retrieved_at": "2026-12-04T15:09:37+00:00",
+  "sha256": "db252d1741991e45ac40b341e5cb199b859f2c563bab89cb846e7b5441b77632",
+  "page_title": "曾慶瑜 - 抓一個溫馨晚上",
+  "candidate_title": "曾慶瑜 - 抓一個溫馨晚上",
+  "candidate_singer": "",
+  "query": "抓一個溫馨晚上 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (曾慶瑜 - 抓一個溫馨晚上 ~ 抓一個溫馨晚上)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Pax Law"
+}

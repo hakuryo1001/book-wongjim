@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0124",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=alSOlQ8oY4E",
+  "retrieved_at": "2026-12-04T15:12:04+00:00",
+  "sha256": "93f96f6436e2c4f6da11d73dd993da8ce39882190c714c25e373276077869006",
+  "page_title": "有你喜歡我",
+  "candidate_title": "有你喜歡我",
+  "candidate_singer": "",
+  "query": "有你喜歡我 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (有你喜歡我 ~ 有你喜歡我)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Lowell Lo 盧冠廷"
+}

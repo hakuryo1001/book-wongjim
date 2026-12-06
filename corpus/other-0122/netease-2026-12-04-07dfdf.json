@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0122",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=92586",
+  "retrieved_at": "2026-12-04T15:06:22+00:00",
+  "sha256": "07dfdf4a6ffba9dc6a181e2585f290d401ba1b0f1d2ec0a516bb111b565de430",
+  "page_title": "子夜歌",
+  "candidate_title": "子夜歌",
+  "candidate_singer": "黄霑",
+  "query": "子夜歌 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (子夜歌 ~ 子夜歌)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

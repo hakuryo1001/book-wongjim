@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0154",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=X1BWFjvh4w4",
+  "retrieved_at": "2026-12-04T15:10:15+00:00",
+  "sha256": "5f5783ed5c45283b4613afe65106239e5f21513d2c0fec311bc004ce2e49feb3",
+  "page_title": "粒粒皆辛苦！米的一生全紀錄　直擊稻米→米粒過程超繁瑣｜TVBS新聞｜擠看看",
+  "candidate_title": "粒粒皆辛苦！米的一生全紀錄　直擊稻米→米粒過程超繁瑣｜TVBS新聞｜擠看看",
+  "candidate_singer": "",
+  "query": "粒粒皆辛苦 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (粒粒皆辛苦！米的一生全紀錄 直擊稻米→米粒過程超繁瑣｜TVBS新聞｜擠看看 ~ 粒粒皆辛苦)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "TVBS NEWS"
+}

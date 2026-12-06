@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0008",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=9LGNuSgNIpY",
+  "retrieved_at": "2026-12-04T15:10:25+00:00",
+  "sha256": "c839388ddcd89936eaccbd2a514ab9c8446f8332a780321db5911f2653d0eca9",
+  "page_title": "全心全意地愛你",
+  "candidate_title": "全心全意地愛你",
+  "candidate_singer": "",
+  "query": "全心全意愛你 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: 蘇貞昌.",
+  "error": "",
+  "score": 62.0,
+  "reasons": [
+    "title 92 (全心全意地愛你 ~ 全心全意愛你)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "蘇貞昌"
+}

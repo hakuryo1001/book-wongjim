@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0138",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=3t4B4Z6Ny_I",
+  "retrieved_at": "2026-12-04T15:12:23+00:00",
+  "sha256": "3a15c35b2d86ba8a97f2b9041355736497fe62f0c188318fee7d4cd546380873",
+  "page_title": "中國夢 ---- 羅文",
+  "candidate_title": "中國夢 ---- 羅文",
+  "candidate_singer": "",
+  "query": "中國夢 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: Yiu Chan.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (中國夢 ~ 中國夢)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Yiu Chan"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0106",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=DNgdNtzm-3Y",
+  "retrieved_at": "2026-12-04T15:11:49+00:00",
+  "sha256": "5af6d6d06b2f2cf3c38293c73e4c473e68653d952ff1fe72737f0d2c768dce02",
+  "page_title": "張德蘭【可知道 1983】(歌詞MV)(1080p)(作曲/填詞：黃霑)(Teresa Cheung)",
+  "candidate_title": "張德蘭【可知道 1983】(歌詞MV)(1080p)(作曲/填詞：黃霑)(Teresa Cheung)",
+  "candidate_singer": "",
+  "query": "可知道 黃霑",
+  "text": "演唱：張德蘭(Teresa Cheung)\n作曲：黃霑\n填詞：黃霑\n編曲：周啟生\n可知道 逝去光陰過後無奈何\n彈指間 人像花開花謝轉得多\n風一過 就會青春去盡人奈何\n明天到 人在花間不是我\n世事怎得千年慮 千秋後問君又如何\n人到他朝就如隔世 今宵不管那明朝我\n可知道一切 逝去不返過後無奈何\n且歡笑渡此刻 留下風中一份愛給我\n明天到 人在花間不是我",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (張德蘭【可知道 1983】(歌詞MV)(1080p)(作曲/填詞：黃霑)(Teresa Cheung) ~ 可知道)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "沿途有你 2"
+}

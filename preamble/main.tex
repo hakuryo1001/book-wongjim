@@ -24,6 +24,8 @@
 
 \newfontfamily{\jczPMingLiU}{JyutcitziWithPMingLiURegular}[Path = ../fonts/, Extension = .ttf]
 % This has the best rendition for latin characters 
+% Text font, as in the other books: the Jyutcitzi glyphs are private-use
+% characters in this file, and xeCJK does not send those to a CJK family.
 \newfontfamily{\jcz}{JyutcitziWithSourceHanSerifTCRegular}[Path = ../fonts/, Extension = .ttf]
 \newfontfamily{\batang}{batang}[Path = ../fonts/, Extension = .ttf]
 \newCJKfontfamily\koreanfont{Batang}[Path = ../fonts/, Extension = .ttf]
@@ -75,11 +77,15 @@
 \usepackage[table,xcdraw]{xcolor}
 % 
 
-% Load ruby package for furigana (Ruby text)
+% Same ruby setup as the other Jyutcitzi books (fonts-and-ruby.tex):
+% 7pt gloss, and a small negative gap. The package default is 0.4em, which is too small.
 \usepackage{ruby}
-% \renewcommand{\ruby}[2]{%
-%   \ruby{\jcz{#1}}{\jcz{#2}}%
-% }
+\newcommand{\rubyfont}{\fontsize{7}{36}\selectfont}
+\renewcommand{\rubysep}{-0.35ex}
+\makeatletter
+\expandafter\let\expandafter\origRuby\csname ruby \endcsname
+\renewcommand{\ruby}[2]{\origRuby{#1}{{\rubyfont #2}}}
+\makeatother
 
 
 % *-----------------------------------------------------------------------*
@@ -102,12 +108,21 @@
 
 % * * * Now for the table of contents
 \renewcommand{\contentsname}{目錄} % Traditional Chinese characters for "Contents"
-\setcounter{secnumdepth}{0} % no numbering for sections 
+\setcounter{secnumdepth}{0} % no numbering for sections
+\setcounter{tocdepth}{1} % chapters, and each song title recorded as a section
 % Increase chapter title size in TOC
 \usepackage{tocloft} % For customizing table of contents
 \renewcommand{\cftchapfont}{\Large\bfseries} % Large and bold chapter titles
 \renewcommand{\cftchappagefont}{\Large\bfseries} % Large and bold page numbers
 \renewcommand{\cftchapnumwidth}{3em} % Adjust the width for chapter numbers (increase the space)
+
+% Song titles are unnumbered section lines: body size, a small indent, dotted leaders.
+\renewcommand{\cftsecfont}{\normalsize}
+\renewcommand{\cftsecpagefont}{\normalsize}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+\setlength{\cftsecindent}{1.5em}
+\setlength{\cftsecnumwidth}{0em}
+\setlength{\cftbeforesecskip}{0.2em}
 
 % Custom chapter numbering in the TOC with Soochow numerals
 \renewcommand{\cftchapleader}{\cftdotfill{\cftsecdotsep}} % Dotted line between chapter and page number
@@ -194,3 +209,16 @@
 
 % Command for centered asterisk separators
 \newcommand{\separator}{\begin{center}* * *\end{center}}
+
+\input{styles/song.tex}
+
+% Chapter running head is the chapter title, without uppercasing Chinese.
+% Each song sets the right-hand mark to its own title.
+\renewcommand{\chaptermark}[1]{\markboth{#1}{}}
+\renewcommand{\sectionmark}[1]{}
+
+\usepackage[hidelinks]{hyperref}
+% Bookmarks keep the base character. The furigana stays on the page.
+\pdfstringdefDisableCommands{%
+  \def\ruby#1#2{#1}%
+}

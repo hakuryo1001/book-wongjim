@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0065",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=k7qvrXKQUsI",
+  "retrieved_at": "2026-12-04T15:08:56+00:00",
+  "sha256": "e976b59b60b34b3b4a231615c3f18b8578dabc81e759e466f388a5954a50fa3d",
+  "page_title": "為你鍾情 (Live 88)",
+  "candidate_title": "為你鍾情 (Live 88)",
+  "candidate_singer": "",
+  "query": "為你鍾情 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (為你鍾情 ~ 為你鍾情)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "張國榮 Leslie Cheung"
+}

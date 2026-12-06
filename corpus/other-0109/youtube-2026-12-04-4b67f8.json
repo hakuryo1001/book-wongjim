@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0109",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=SfJk0GPBF4I",
+  "retrieved_at": "2026-12-04T15:11:59+00:00",
+  "sha256": "d0d60788b08900fed7483bf5ba90b06e53a16f33e840db05f4687eb9c591fbaa",
+  "page_title": "鄧麗君 a6-遇見舊情人 KL-1264 歌林唱片 漫步人生路 遇見你 有誰知我此時情 33rpm LP",
+  "candidate_title": "鄧麗君 a6-遇見舊情人 KL-1264 歌林唱片 漫步人生路 遇見你 有誰知我此時情 33rpm LP",
+  "candidate_singer": "",
+  "query": "遇見舊情人 黃霑",
+  "text": "鄧麗君 a6-遇見舊情人 KL-1264 歌林唱片 漫步人生路 遇見你 有誰知我此時情 33rpm LP\n鄧麗君\n遇見舊情人\n作詞：黃霑\n作曲：黃霑\n遇見舊情人，人叢內眼光接近，欲語終無言，唯憑眼睛探問。\n面對舊時人，離情正想再問，又見身旁人，盈盈笑殷勤。\n怕令你突然失態，我驀然轉身，靜靜在街角下，偷偷看你走近。\n只見舊情人，回頭望四邊遠近，就似找從前，從前別了的人。\n怕令你突然失態，我驀然轉身，靜靜在街角下，偷偷看你走近。\n只見舊情人，回頭望四邊遠近，就似找從前，從前別了的人。來親。",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (鄧麗君 a6-遇見舊情人 KL-1264 歌林唱片 漫步人生路 遇見你 有誰知我此時情 33rpm LP ~ 遇見舊情人)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "音樂黑膠"
+}

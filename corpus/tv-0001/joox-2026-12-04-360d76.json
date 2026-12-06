@@ -1,0 +1,23 @@
+{
+  "song_id": "tv-0001",
+  "source": "joox",
+  "kind": "text",
+  "url": "https://www.joox.com/hk/single/sLWeT_BVs0gF9cCOhBxsbg==",
+  "retrieved_at": "2026-12-04T15:05:58+00:00",
+  "sha256": "3e5f9ae3040e56c64e6ca9948dd988353c70e57982b75ebe9785f2f8b5a4126f",
+  "page_title": "黛綠年華",
+  "candidate_title": "黛綠年華",
+  "candidate_singer": "蔡咪咪",
+  "query": "黛綠年華 黃霑",
+  "text": "黛綠年華 歌詞\n黛綠年華 - 蔡咪咪\n詞：田雨\n曲：李潔心\n不是我不懂情意\n謝謝你對我好意\n小小的年紀要多努力\n將來纔有幸福甜蜜\n媽媽說愛情是個謎\n爸爸說談愛要仔細\n你要是愛我\n你就要幫我\n不要把時光錯過\n不是我不懂情意\n謝謝你對我好意\n小小的年紀要多努力\n將來纔有幸福甜蜜\n不是我不懂情意\n謝謝你對我好意\n小小的年紀要多努力\n將來纔有幸福甜蜜\n媽媽說愛情是個謎\n爸爸說談愛要仔細\n你要是愛我\n你就要幫我\n不要把時光錯過\n不是我不懂情意\n謝謝你對我好意\n小小的年紀要多努力\n將來纔有幸福甜蜜\n不是我不懂情意\n謝謝你對我好意\n小小的年紀要多努力\n將來纔有幸福甜蜜\n媽媽說愛情是個謎\n爸爸說談愛要仔細\n你要是愛我\n你就要幫我\n不要把時光錯過\n不是我不懂情意\n謝謝你對我好意\n小小的年紀要多努力\n將來纔有幸福甜蜜\n將來纔有幸福甜蜜\n將來纔有幸福甜蜜",
+  "status_code": 200,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (黛綠年華 ~ 黛綠年華)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0106",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=1397662195",
+  "retrieved_at": "2026-12-04T15:06:21+00:00",
+  "sha256": "fac4325816e82c4055dc8406f14624a24824fa5f5c6038ef357eee77acd18806",
+  "page_title": "你可知道我爱谁",
+  "candidate_title": "你可知道我爱谁",
+  "candidate_singer": "邓丽君",
+  "query": "可知道 黃霑",
+  "text": "作词 : 尔英\n作曲 : 古月\n你可知道我爱谁\n心上人是哪一位\n比你温柔一千倍\n比他可爱一万倍\n一点儿也不虚伪\n受到了创伤不流泪\n爱的路上不徘徊\n像激流中的鱼儿永远不气馁\n真叫人敬佩\n你可知道我爱谁\n心上人是哪一位\n比你温柔一千倍\n比他可爱一万倍\n一点儿也不虚伪\n受到了创伤不流泪\n爱的路上不徘徊\n像激流中的鱼儿永远不气馁\n真叫人敬佩\n真叫人敬佩\n真叫人敬佩",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (你可知道我爱谁 ~ 可知道)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

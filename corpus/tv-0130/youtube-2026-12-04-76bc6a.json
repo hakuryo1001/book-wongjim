@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0130",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=te_qJnHZ6C0",
+  "retrieved_at": "2026-12-04T15:01:01+00:00",
+  "sha256": "262027e873c54d5b378b9b63cc5be2f6d19c00eef017ca21e2726b6c41d167df",
+  "page_title": "1986 TVB【倚天屠龍記】插曲-《心隨流水遠》-主唱:梅艷芳、梁朝偉（主演:梁朝偉、鄧萃雯、黎美嫻）",
+  "candidate_title": "1986 TVB【倚天屠龍記】插曲-《心隨流水遠》-主唱:梅艷芳、梁朝偉（主演:梁朝偉、鄧萃雯、黎美嫻）",
+  "candidate_singer": "",
+  "query": "心隨流水遠 黃霑",
+  "text": "TVB The Heaven Sword and the Dragon Saber OST《心隨流水遠》 Heart Drifting With the Flow\n作詞、作曲：黃霑\n主唱：梅艷芳、梁朝偉\n風雲一轉\n心隨流水飄遠\n我隨緣碧波上\n讓心浪輕捲\n因緣思怨\n都隨湖海飄遠\n我隨漁舟一葉\n和自在結緣\n望海鳥高飛　清風在耳邊勸\n泛舟去覓你我自由\n遂我心頭願\n江湖恩怨　都隨流水飄遠\n我浮沉煙波內\n和甜夢結緣",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (1986 TVB【倚天屠龍記】插曲-《心隨流水遠》-主唱:梅艷芳、梁朝偉（主演:梁朝偉、鄧萃雯、黎美嫻） ~ 心隨流水遠)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "歲月如歌565"
+}

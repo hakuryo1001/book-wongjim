@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0078",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=mtUPp6yysDI",
+  "retrieved_at": "2026-12-04T15:09:20+00:00",
+  "sha256": "40554080996697b02d4033b1d44fdb8c0274bab68865b9aa3d24e46b43d296b0",
+  "page_title": "張國榮1988演唱會～奔向未來日子",
+  "candidate_title": "張國榮1988演唱會～奔向未來日子",
+  "candidate_singer": "",
+  "query": "奔向未來日子 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: Wind Cheung (windcheung77).",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (張國榮1988演唱會～奔向未來日子 ~ 奔向未來日子)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Wind Cheung (windcheung77)"
+}

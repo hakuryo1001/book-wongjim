@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0127",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=6s41X6Eiu1c",
+  "retrieved_at": "2026-12-04T15:00:23+00:00",
+  "sha256": "80f189984e5ca70287d13342f6daa0db45cba3c131c4e46dc81360f3a4c4f690",
+  "page_title": "甄妮  留下我美夢 雲上創前路 1986",
+  "candidate_title": "甄妮  留下我美夢 雲上創前路 1986",
+  "candidate_singer": "",
+  "query": "雲上創前路 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (甄妮 留下我美夢 雲上創前路 1986 ~ 雲上創前路)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "jennytvbest"
+}

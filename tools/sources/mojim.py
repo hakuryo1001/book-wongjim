@@ -1,4 +1,4 @@
-"""魔鏡歌詞網 search. Saves result titles and URLs, never the lyric page body."""
+"""魔鏡歌詞網 search. The lyric block is stored when it is this song's lyric."""
 
 from __future__ import annotations
 
@@ -7,16 +7,17 @@ from urllib.parse import quote, urljoin
 
 from bs4 import BeautifulSoup
 
-from common import sha256_bytes, utc_now
+from common import sha256_text, utc_now
 from sources.base import Adapter, Candidate, FetchResult
 from sources.httputil import HostGate, read_search_cache, write_search_cache
+from sources.page_text import html_lyric
 
 SEARCH_URL = "https://mojim.com/search?q={query}"
 
 
 class MojimAdapter(Adapter):
     name = "mojim"
-    stores_text = False
+    stores_text = True
 
     def __init__(self, gate: HostGate, refresh: bool = False):
         self.gate = gate
@@ -78,21 +79,23 @@ class MojimAdapter(Adapter):
     def fetch(self, candidate: Candidate) -> FetchResult:
         response, error = self.gate.get(candidate.url)
         if response is None:
-            return FetchResult(url=candidate.url, retrieved_at=utc_now(), error=error, stores_text=False)
-        digest = sha256_bytes(response.content[:1_500_000])
-        note = (
-            "Locator only. The lyric body from this site was not written into the corpus. "
-            "Transcribe from a primary source into corpus/<id>/primary/."
-        )
+            return FetchResult(url=candidate.url, retrieved_at=utc_now(), error=error or "")
         if response.status_code >= 400:
-            note = f"HTTP {response.status_code}. " + note
+            return FetchResult(
+                url=response.url,
+                retrieved_at=utc_now(),
+                status_code=response.status_code,
+                error=f"HTTP {response.status_code}",
+            )
+        html = response.content[:1_500_000].decode(response.encoding or "utf-8", errors="replace")
+        text = html_lyric(html)
         return FetchResult(
             url=response.url,
             retrieved_at=utc_now(),
-            sha256=digest,
+            sha256=sha256_text(text or candidate.url),
             page_title=candidate.title,
-            text=None,
-            stores_text=False,
+            text=text or None,
+            stores_text=bool(text),
             status_code=response.status_code,
-            note=note,
+            note="Lyric page fetched.",
         )

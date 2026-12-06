@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0138",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=s6OMMljUaWA",
+  "retrieved_at": "2026-12-04T15:12:23+00:00",
+  "sha256": "78a54d2b7281acb683508f32034aba7f9e0672d8d6e89e200ff151750b32e412",
+  "page_title": "羅文 Roman Tam - 中國夢 ( Live 1996 )",
+  "candidate_title": "羅文 Roman Tam - 中國夢 ( Live 1996 )",
+  "candidate_singer": "",
+  "query": "中國夢 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: Oldies 70s, 80s, 90s Chinese Videos.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (羅文 Roman Tam - 中國夢 ( Live 1996 ) ~ 中國夢)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Oldies 70s, 80s, 90s Chinese Videos"
+}

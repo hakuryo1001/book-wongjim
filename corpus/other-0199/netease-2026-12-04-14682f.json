@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0199",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=139669",
+  "retrieved_at": "2026-12-04T15:06:30+00:00",
+  "sha256": "5d5c5df98684c7a24849336bf38b51b9176da19250b95ac546430d011230af62",
+  "page_title": "相逢一笑",
+  "candidate_title": "相逢一笑",
+  "candidate_singer": "庞龙",
+  "query": "相逢一笑 黃霑",
+  "text": "作词 : 二水\n作曲 : 韓雷\n万水自有群山绕\n人生相逢一笑\n万事如轻舟\n烦恼随风飘\n疾风如雨势如刀\n却折不断劲草\n只有天知晓\n数平凡逍遥\n岸边桃花在笑\n百花深处去听箫\n一生浮名\n一笑恩怨全消\n相见不如相逢一笑\n对月当歌纵横上云霄\n成功失败也好\n得失不重要\n相见不如相逢一笑\n但求欢乐在今朝\n冷暖是非\n忘掉共醉今宵\n岸边桃花在笑\n百花深处去听箫\n一生浮名\n一笑恩怨全消\n相见不如相逢一笑\n对月当歌纵横上云霄\n成功失败也好\n得失不重要\n相见不如相逢一笑\n但求欢乐在今朝\n冷暖是非\n忘掉共醉今宵\n啦啦啦啦啦啦啦啦......\n啦啦啦啦啦啦啦......\n啦啦啦啦啦啦......\n啦啦啦啦啦......\n相见不如相逢一笑\n但求欢乐在今朝\n冷暖是非\n忘掉共醉今宵",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (相逢一笑 ~ 相逢一笑)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

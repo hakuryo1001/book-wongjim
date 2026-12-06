@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0026",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=JuuJ-tg2lDc",
+  "retrieved_at": "2026-12-04T15:08:22+00:00",
+  "sha256": "cd53869d3ba8fc73f2e5dfbb052d294569022041773859fed4be005e28b14967",
+  "page_title": "張德蘭 點解手牽手 (Live) - 顧嘉煇大師經典演唱會 2012",
+  "candidate_title": "張德蘭 點解手牽手 (Live) - 顧嘉煇大師經典演唱會 2012",
+  "candidate_singer": "",
+  "query": "點解手牽手 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: YY Music World.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (張德蘭 點解手牽手 (Live) - 顧嘉煇大師經典演唱會 2012 ~ 點解手牽手)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "YY Music World"
+}

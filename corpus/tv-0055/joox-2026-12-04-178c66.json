@@ -1,22 +1,22 @@
 {
   "song_id": "tv-0055",
   "source": "joox",
-  "kind": "locator",
+  "kind": "text",
   "url": "https://www.joox.com/hk/single/GZlRl1VwV53vFZMeKDKD5g==",
-  "retrieved_at": "2026-12-04T09:32:02+00:00",
-  "sha256": "178c66029e1ef974ab63e346dc32663c2338d44e502341db3aa68a0b98bbfc71",
+  "retrieved_at": "2026-12-04T15:05:44+00:00",
+  "sha256": "02ff3511ac1f647344678eb2ab139b103a0906525e81932df245efadb8893ef1",
   "page_title": "美麗原野 (cover: 汪明荃) (完整版)",
   "candidate_title": "美麗原野 (cover: 汪明荃) (完整版)",
   "candidate_singer": "靖筱",
   "query": "美麗原野 黃霑",
-  "text": null,
-  "status_code": null,
-  "note": "JOOX search hit. Lyric text was not stored.",
+  "text": "美麗原野 (cover: 汪明荃) (完整版) 歌詞\n美麗原野清風輕沁入我懷\n送我去帶我到大自然境界\n花迎人快樂笑鳥為我快樂叫\n今天真美麗開心晒\n美麗原野清幽景緻入我懷\n教我笑引我唱歡聲送入天涯\n白雲隨著快樂舞太陽陪著快樂照\n今天好似系新世界\n拋開悲傷拋去悶鬱\n一心將愁懷賣\n將清新美麗引入我心\n盡洗我俗骸\n美麗原野清風輕沁入我懷\n要我去要我到大自然境界\n笑眯眯我共你笑盈盈我共你\n身心都進入新世界\n美麗原野清風輕沁入我懷\n要我去要我到大自然境界\n笑眯眯我共你笑盈盈我共你\n身心都進入新世界\n未經許可,不得翻唱或使用",
+  "status_code": 200,
+  "note": "Lyric text stored.",
   "error": "",
   "score": 78.0,
   "reasons": [
     "title 100 (美麗原野 ~ 美麗原野)"
   ],
-  "description_looks_like_lyrics": null,
+  "description_looks_like_lyrics": true,
   "channel": ""
 }

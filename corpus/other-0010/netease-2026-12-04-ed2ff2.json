@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0010",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=337333",
+  "retrieved_at": "2026-12-04T15:06:11+00:00",
+  "sha256": "48a780ac5e2eb4f86b175f2040c06d50fbbbb4970f56c190bf5f50dafd21ad1f",
+  "page_title": "恭喜你",
+  "candidate_title": "恭喜你",
+  "candidate_singer": "张曼莉",
+  "query": "恭喜你 黃霑",
+  "text": "恭喜你 恭喜你\n大家新年添新禧\n赚钱多多 笑嘻嘻\n买屋买田又买地\n恭喜 贺喜\n喜上加喜庆双喜\n更祝每年 获厚利\n恭喜你 恭喜你\n大家新年喜欢欣\n吉星拱照永安心\n无忧无愁又无恨\n恭喜 贺喜\n喜上加喜最开心\n有丁 有财又有运\n恭喜你 恭喜你\n合家欢快真开心\n健康争取养身心\n种福降祥又够运\n恭喜 贺喜\n恭贺诸君应手得心\n有丁有财又有运\n恭喜你 恭喜你\n合家欢快真开心\n健康争取养身心\n种福降祥又够运\n恭喜 贺喜\n恭贺诸君应手得心\n有丁有财又有运\n恭喜 贺喜\n恭贺诸君永安康\n五福降临运气旺",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (恭喜你 ~ 恭喜你)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

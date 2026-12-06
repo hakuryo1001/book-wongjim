@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0193",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=VqNet-kEPio",
+  "retrieved_at": "2026-12-04T15:07:55+00:00",
+  "sha256": "1909628834e8acb3a78279cf617a62914dd0c26ad9d06e20bcc45009d65773a8",
+  "page_title": "真愛是苦味 （cover 劉德華）",
+  "candidate_title": "真愛是苦味 （cover 劉德華）",
+  "candidate_singer": "",
+  "query": "真愛是苦味 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (真愛是苦味 ~ 真愛是苦味)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "UMO45"
+}

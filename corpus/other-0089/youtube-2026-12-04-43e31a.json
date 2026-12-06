@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0089",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=lp6GC7w7AxU",
+  "retrieved_at": "2026-12-04T15:11:49+00:00",
+  "sha256": "7dffd33c76adfa53c57d37115a8213f1c4e4ea2a95a07c9bf347e50fbccc8ab1",
+  "page_title": "仍然記得嗰一次 林子祥 作詞 黃霑  杜麗莎 acoustic cover",
+  "candidate_title": "仍然記得嗰一次 林子祥 作詞 黃霑  杜麗莎 acoustic cover",
+  "candidate_singer": "",
+  "query": "仍然記得嗰一次 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (仍然記得嗰一次 林子祥 作詞 黃霑 杜麗莎 acoustic cover ~ 仍然記得嗰一次)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Natalis Music Channel"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0025",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=In7UK4xZugE",
+  "retrieved_at": "2026-12-04T15:08:10+00:00",
+  "sha256": "d96daaffa51a9066dd6cd5a6da4547106b0b9a2933bfb5741290ae0d813afdbe",
+  "page_title": "S - P - Y - SPY  （原曲：《l-o-v-e love》）",
+  "candidate_title": "S - P - Y - SPY  （原曲：《l-o-v-e love》）",
+  "candidate_singer": "",
+  "query": "L-O-V-E Love 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (S - P - Y - SPY （原曲：《l-o-v-e love》） ~ L-O-V-E Love)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Michael"
+}

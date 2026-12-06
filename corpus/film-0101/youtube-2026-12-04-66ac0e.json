@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0101",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=h_Ut9GXW54Y",
+  "retrieved_at": "2026-12-04T15:09:37+00:00",
+  "sha256": "bf6c6fc7c0307fbc020069f3b55b0393033feb6a0283d6ddfa84ae617cd7c4a3",
+  "page_title": "人間道 誰明霑叔心 倩女幽魂 插曲密碼《不許紅日教人分開》《大地舊日江山 怎麼會變血海滔滔》",
+  "candidate_title": "人間道 誰明霑叔心 倩女幽魂 插曲密碼《不許紅日教人分開》《大地舊日江山 怎麼會變血海滔滔》",
+  "candidate_singer": "",
+  "query": "人間道 黃霑",
+  "text": "人間道\n詞：黃霑\n曲：黃霑\n編曲：戴樂民\n唱：張學友\n自尋路　望前路　自由人間道\n山與水　走了幾多未去數\n千條路　都導返家鄉路\n望盡儘是青山　青山處處雨急風高\n故園路　竟是走不盡長路\n道人道　道神道　自求人間道\n妖也好　魔也好　都道最好\n少年怒　天地鬼哭神號\n＊大地舊日江山　怎麼會變血海滔滔\n故園路　怎麼竟是不歸路\n重唱　＊\n驚問世間　怎麼儘是無道",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (人間道 誰明霑叔心 倩女幽魂 插曲密碼《不許紅日教人分開》《大地舊日江山 怎麼會變血海滔滔》 ~ 人間道)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "忘了!忘不了"
+}

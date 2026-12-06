@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0108",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=IsuuFyymFd0",
+  "retrieved_at": "2026-12-04T15:06:18+00:00",
+  "sha256": "5a536ada2b8104c2fdd6d21362659c7577fe35f32fcea8e85d72f771eb9e9125",
+  "page_title": "千愁記舊情 (無線電視劇[射鵰英雄傳之華山論劍]插曲)",
+  "candidate_title": "千愁記舊情 (無線電視劇[射鵰英雄傳之華山論劍]插曲)",
+  "candidate_singer": "",
+  "query": "千愁記舊情 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (千愁記舊情 ~ 千愁記舊情)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Roman Tam - Topic"
+}

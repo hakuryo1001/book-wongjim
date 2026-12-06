@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0050",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=f2eVKerhWsc",
+  "retrieved_at": "2026-12-04T15:11:18+00:00",
+  "sha256": "562ad7644d7dffe8832603d0606079d955d67c210acbf2ceab5bd66f9c175c4e",
+  "page_title": "三少爺的劍  舊侶難忘 羅文",
+  "candidate_title": "三少爺的劍  舊侶難忘 羅文",
+  "candidate_singer": "",
+  "query": "舊侶難忘 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: Waichuen Lai.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (三少爺的劍 舊侶難忘 羅文 ~ 舊侶難忘)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Waichuen Lai"
+}

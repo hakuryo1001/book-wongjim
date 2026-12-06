@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0016",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=lR3IZwQiHhg",
+  "retrieved_at": "2026-12-04T15:10:35+00:00",
+  "sha256": "711c314b6e15b8aedc81742182652278c81de3b77251bc0afe6b947df72b5459",
+  "page_title": "小米Mila🎤《如果陽光/好彩又到Sunday/天才與白痴》與你共聚音樂分享 Youtube Live第257 集 2023.04.06",
+  "candidate_title": "小米Mila🎤《如果陽光/好彩又到Sunday/天才與白痴》與你共聚音樂分享 Youtube Live第257 集 2023.04.06",
+  "candidate_singer": "",
+  "query": "好彩又到Sunday 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (小米Mila🎤《如果陽光/好彩又到Sunday/天才與白痴》與你共聚音樂分享 Youtube Live第257 集 2023.04.06 ~ 好彩又到Sunday)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "wpw star"
+}

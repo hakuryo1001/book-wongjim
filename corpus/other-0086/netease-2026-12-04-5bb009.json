@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0086",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=1320122646",
+  "retrieved_at": "2026-12-04T15:06:17+00:00",
+  "sha256": "5bb00933673903d94c89eedac7760799283add7756f4a165dccdfe2e187eeee8",
+  "page_title": "牡丹",
+  "candidate_title": "牡丹",
+  "candidate_singer": "陈怡婷",
+  "query": "牡丹 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (牡丹 ~ 牡丹)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0054",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=yn9TaxIEqVs",
+  "retrieved_at": "2026-12-04T15:11:10+00:00",
+  "sha256": "5c6916b7b0aad058912c285f695d4defd8221794085471d0f78c030e7dc4a6aa",
+  "page_title": "Medley  - 喜氣洋洋 / 愛到你發狂 (Live in Hong Kong / 1986)",
+  "candidate_title": "Medley  - 喜氣洋洋 / 愛到你發狂 (Live in Hong Kong / 1986)",
+  "candidate_singer": "",
+  "query": "愛到你發狂 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (Medley - 喜氣洋洋 / 愛到你發狂 (Live in Hong Kong / 1986) ~ 愛到你發狂)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "譚詠麟 Alan Tam"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0004",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=2756331651",
+  "retrieved_at": "2026-12-04T15:06:11+00:00",
+  "sha256": "8529a09de8e9f920df4c56bc0c60b8b24631ebd80e94ca7e23d2ae1f68bde5c1",
+  "page_title": "Tears Of Love",
+  "candidate_title": "Tears Of Love",
+  "candidate_singer": "moxiel",
+  "query": "Tears Of Love 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (Tears Of Love ~ Tears Of Love)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

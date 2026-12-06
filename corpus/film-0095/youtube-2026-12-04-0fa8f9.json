@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0095",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=VAwKayWpHJs",
+  "retrieved_at": "2026-12-04T15:09:40+00:00",
+  "sha256": "0fa8f9ae7809bb018900296b3b34da92752fb698f8d11adf75b7d5704da8f265",
+  "page_title": "葉蒨文 - 焚心以火 HD 1080p",
+  "candidate_title": "葉蒨文 - 焚心以火 HD 1080p",
+  "candidate_singer": "",
+  "query": "焚心以火 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: QAF HK.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (葉蒨文 - 焚心以火 HD 1080p ~ 焚心以火)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "QAF HK"
+}

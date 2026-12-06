@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0103",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=ZKN0m-W2laI",
+  "retrieved_at": "2026-12-04T15:09:45+00:00",
+  "sha256": "43829f19757be54478878fc93ec164d67a420714b6d8efd8415107db8760bace",
+  "page_title": "十里平湖霜滿天",
+  "candidate_title": "十里平湖霜滿天",
+  "candidate_singer": "",
+  "query": "十里平湖 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (十里平湖霜滿天 ~ 十里平湖)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "小依 音樂坊"
+}

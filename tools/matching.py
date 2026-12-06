@@ -46,6 +46,11 @@ def title_similarity(query: str, candidate: str) -> float:
         return 99.0
     if len(left) <= 2 or len(right) <= 2:
         return 0.0
+    # 寧願給你欺騙 and 寧願被你欺騙 are the same title. A one-character
+    # change on a longer title stays in the same band as an exact title.
+    # A two-character title never takes this path.
+    if _one_character_apart(left, right):
+        return 99.0
     ratio = float(fuzz.ratio(left, right))
     if min(len(left), len(right)) <= 4:
         return ratio
@@ -53,6 +58,15 @@ def title_similarity(query: str, candidate: str) -> float:
         partial = float(fuzz.partial_ratio(left, right))
         ratio = max(ratio, partial * 0.95)
     return ratio
+
+
+def _one_character_apart(left: str, right: str) -> bool:
+    if min(len(left), len(right)) < 4 or abs(len(left) - len(right)) > 1:
+        return False
+    if len(left) == len(right):
+        return sum(a != b for a, b in zip(left, right)) == 1
+    longer, shorter = (left, right) if len(left) > len(right) else (right, left)
+    return any(longer[:index] + longer[index + 1 :] == shorter for index in range(len(longer)))
 
 
 def best_title_similarity(queries: list[str], targets: list[str]) -> tuple[float, str, str]:

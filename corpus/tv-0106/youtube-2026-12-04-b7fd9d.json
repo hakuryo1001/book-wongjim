@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0106",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=dD4WO47J5ko",
+  "retrieved_at": "2026-12-04T14:54:16+00:00",
+  "sha256": "b7fd9de3887f4afdb2d2e8959935f22b3f773c9a2e5393646881bab89fb9777d",
+  "page_title": "射鵰英雄傳 之 肯去承擔愛",
+  "candidate_title": "射鵰英雄傳 之 肯去承擔愛",
+  "candidate_singer": "",
+  "query": "肯去承擔愛 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: okman397.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (射鵰英雄傳 之 肯去承擔愛 ~ 肯去承擔愛)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "okman397"
+}

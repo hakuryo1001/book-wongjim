@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0173",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/fuJyW9F+AGEvl_quydBqIg==",
+  "retrieved_at": "2026-12-04T15:06:14+00:00",
+  "sha256": "ba4255322a5692d2dee9f680e94f1f656510a946a5a969dd12114c995b37cc13",
+  "page_title": "難得有你 (完整版)",
+  "candidate_title": "難得有你 (完整版)",
+  "candidate_singer": "淺夏",
+  "query": "難得有你 黃霑",
+  "text": null,
+  "status_code": 200,
+  "note": "Single page fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (難得有你 ~ 難得有你)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

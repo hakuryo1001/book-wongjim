@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0035",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=439076407",
+  "retrieved_at": "2026-12-04T15:05:50+00:00",
+  "sha256": "9f3ffa367ffba3181081ab890a738776ff36cd367f353e026a66372118d73348",
+  "page_title": "不可以逃避",
+  "candidate_title": "不可以逃避",
+  "candidate_singer": "温拿乐队",
+  "query": "不可以逃避 黃霑",
+  "text": "作词 : 黄沾\n作曲 : Poul Dehnhardt/Torben Lendager\n宁愿我遗忘\n再不想起你\n愿我一世都不必记起\n宁愿要寂寞\n也不想起你\n但我心里偏偏记起\n天天挂念\n从一声风里叹喟\n从一首诗中佳句\n内心中都会 都会记起\n从一句亲切说话\n从一点温馨关注\n内心中思忆起\n不可以逃避\n原是要遗忘\n再不想起你\n但我心里偏偏记起\n难令我忘怀\n永远想起你\n在我心里天天记起\n天天挂念\n从一声风里叹喟\n从一首诗中佳句\n内心中都会 都会记起\n从一句亲切说话\n从一点温馨关注\n内心中思忆起\n不可以逃避\n从一声风里叹喟\n从一首诗中佳句\n内心中都会 都会记起\n从一句亲切说话\n从一点温馨关注\n内心中思忆起\n不可以逃避",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (不可以逃避 ~ 不可以逃避)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

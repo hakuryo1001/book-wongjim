@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0163",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=nWYclAjIXIE",
+  "retrieved_at": "2026-12-04T15:12:33+00:00",
+  "sha256": "7940e114806bbb25863a848ab8b2bdefa118deeaf1fc3ed07c3303aa7513f537",
+  "page_title": "“又到聖誕” · Cantonese Christmas Song￼",
+  "candidate_title": "“又到聖誕” · Cantonese Christmas Song￼",
+  "candidate_singer": "",
+  "query": "又到聖誕 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (“又到聖誕” · Cantonese Christmas Song￼ ~ 又到聖誕)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Three Pear 三梨"
+}

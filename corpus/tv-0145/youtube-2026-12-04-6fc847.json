@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0145",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=R5vC61NHPEE",
+  "retrieved_at": "2026-12-04T15:02:45+00:00",
+  "sha256": "6fc8473137cee2073bcbf9e63219d0573aac8c0e3c69940b694d2b60640a14bb",
+  "page_title": "小倪妮 ~ 《江山如此多嬌》",
+  "candidate_title": "小倪妮 ~ 《江山如此多嬌》",
+  "candidate_singer": "",
+  "query": "江山如此多嬌 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: MPOP新劍俠傳奇.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (小倪妮 ~ 《江山如此多嬌》 ~ 江山如此多嬌)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "MPOP新劍俠傳奇"
+}

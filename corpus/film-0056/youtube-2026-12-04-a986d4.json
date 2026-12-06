@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0056",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=jz98dX9v8jA",
+  "retrieved_at": "2026-12-04T15:09:04+00:00",
+  "sha256": "c6af7ffca42621394f7f273b47417357b80f2810bfab1d3cf14eb00b94b5860c",
+  "page_title": "[1080P60FPS] 葉蒨文 晚風 (Live) @2025-10-10 - 林子祥 x 葉蒨文「白頭到老」演唱會 - “WE ARE ONE” Concert 2025",
+  "candidate_title": "[1080P60FPS] 葉蒨文 晚風 (Live) @2025-10-10 - 林子祥 x 葉蒨文「白頭到老」演唱會 - “WE ARE ONE” Concert 2025",
+  "candidate_singer": "",
+  "query": "晚風 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 ([1080P60FPS] 葉蒨文 晚風 (Live) @2025-10-10 - 林子祥 x 葉蒨文「白頭到老」演唱會 - “WE ARE ONE” Concert 2025 ~ 晚風)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Coda Wong"
+}

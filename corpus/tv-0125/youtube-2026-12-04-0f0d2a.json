@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0125",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=0OkNb-Y1tKU",
+  "retrieved_at": "2026-12-04T15:07:07+00:00",
+  "sha256": "0f0d2aab8a6f5fa779c282bc4fa382c82dd49d0609c630e5102ebb6fbce90e75",
+  "page_title": "留下我美夢",
+  "candidate_title": "留下我美夢",
+  "candidate_singer": "",
+  "query": "留下我美夢 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: Cclam108 lam.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (留下我美夢 ~ 留下我美夢)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Cclam108 lam"
+}

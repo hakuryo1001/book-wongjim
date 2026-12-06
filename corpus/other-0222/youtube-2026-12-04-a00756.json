@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0222",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=n769TbKsT3M",
+  "retrieved_at": "2026-12-04T15:13:10+00:00",
+  "sha256": "a00756e7221bb81c5741d7e59a77b71e1c72d5dc4c6196475fc013bb1e22c010",
+  "page_title": "張敬軒 Hins Cheung - Blessing",
+  "candidate_title": "張敬軒 Hins Cheung - Blessing",
+  "candidate_singer": "",
+  "query": "Blessing 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: Live Hins.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (張敬軒 Hins Cheung - Blessing ~ Blessing)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Live Hins"
+}

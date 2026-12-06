@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0071",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=Tti2ZX35L_4",
+  "retrieved_at": "2026-12-04T15:11:35+00:00",
+  "sha256": "de290b6e3ada859468483727d36a06550c6bc5d0de4f2ea1cb98f0a7fa5ff89a",
+  "page_title": "《星塵》葉德嫻/ 作詞：黃霑 /.作曲：出門英 //小米MILA Live Cover(206)集:與你共聚 音樂分享🎤",
+  "candidate_title": "《星塵》葉德嫻/ 作詞：黃霑 /.作曲：出門英 //小米MILA Live Cover(206)集:與你共聚 音樂分享🎤",
+  "candidate_singer": "",
+  "query": "星塵 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: 求歌🍀.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (《星塵》葉德嫻/ 作詞：黃霑 /.作曲：出門英 //小米MILA Live Cover(206)集:與你共聚 音樂分享🎤 ~ 星塵)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "求歌🍀"
+}

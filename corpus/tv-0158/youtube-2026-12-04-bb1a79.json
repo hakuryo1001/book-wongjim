@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0158",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=wSruzUEhPjk",
+  "retrieved_at": "2026-12-04T15:07:22+00:00",
+  "sha256": "5f21bce484c940525f1a7aa8c3122002b6e4d16ea6b36344bdc865e878b756bd",
+  "page_title": "心箭",
+  "candidate_title": "心箭",
+  "candidate_singer": "",
+  "query": "心箭 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (心箭 ~ 心箭)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "關淑怡 Shirley Kwan"
+}

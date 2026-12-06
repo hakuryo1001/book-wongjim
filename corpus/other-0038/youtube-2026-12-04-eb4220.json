@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0038",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=7CEcBbbpIB8",
+  "retrieved_at": "2026-12-04T15:11:01+00:00",
+  "sha256": "135b23463a6adc7e2512016607c99d247ff33c35be5bcff0ee7f41dd666e47ad",
+  "page_title": "汪明荃【愛你一生一世】(歌詞MV)(1080p)(作曲：顧嘉煇)(填詞：黃霑)電視劇《京華春夢》插曲(Liza Wang)",
+  "candidate_title": "汪明荃【愛你一生一世】(歌詞MV)(1080p)(作曲：顧嘉煇)(填詞：黃霑)電視劇《京華春夢》插曲(Liza Wang)",
+  "candidate_singer": "",
+  "query": "愛你一生 黃霑",
+  "text": "演唱：汪明荃(Liza Wang)\n作曲：顧嘉煇\n填詞：黃霑\n電視劇《京華春夢》插曲\n愛你一世一生　永遠都不分你共我\n到白首　兩心印　兩心相印就變一個\n要你心中加愛鎖　要你心裡永屬我\n愛情枷　癡心結　兩顆心繫作一個\n石能爛　海會枯　愛堅不可破\n盟約諾言你不要負我\n令癡心受折磨　愛你一生不夠多\n愛到他生也是你共我\n石能爛　海會枯　愛堅不可破\n盟約諾言你不要負我\n令癡心受折磨　愛你一生不夠多\n愛到他生也是你共我　永聚首\n千生千世　心心相印就變一個",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (汪明荃【愛你一生一世】(歌詞MV)(1080p)(作曲：顧嘉煇)(填詞：黃霑)電視劇《京華春夢》插曲(Liza Wang) ~ 愛你一生)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "沿途有你 2"
+}

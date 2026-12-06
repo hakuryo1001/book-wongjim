@@ -1,0 +1,23 @@
+{
+  "song_id": "film-0136",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=112451",
+  "retrieved_at": "2026-12-04T15:06:04+00:00",
+  "sha256": "db064f8ee574a30580b5133c30032009706859870d77002166a2b34a4c125f2b",
+  "page_title": "人生如此",
+  "candidate_title": "人生如此",
+  "candidate_singer": "罗文",
+  "query": "人生如此 黃霑",
+  "text": "作词 : 梁伟文\n作曲 : 徐日勤\n编曲 : 徐日勤\n制作人 : 顾嘉煇\n（ATV暴雨燃烧主题曲）\n没有你 再不必有爱\n愚弄孤单中的我\n没有爱 也不必有我\n留在大地上折磨\n占有过 更损失的多\n仿佛也循环因果\n醉仍 总未平凡而过\n没试过 哪知真正痛\n无力再转送别人\n没爱过 哪知真正痛\n原来面上没伤痕\n爱上过 跌得多么深\n痛得多么的放任\n承受了令人乱了性的心\n人生如此\n谁人心中不寂寞\n偏偏找不到比我更自觉\n人生如此\n谁人心中不寂寞\n我却要尽情共你去捕捉\n这种感觉\n一世的错 为了一次的对\n为了不完全的故事\n再爱你 却比终生不爱 容易\n一世的冷 为了一次的暖\n为了一串旧事\n要笑我 笑我天生只有痴\n无奈爱上你 只得一次",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (人生如此 ~ 人生如此)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

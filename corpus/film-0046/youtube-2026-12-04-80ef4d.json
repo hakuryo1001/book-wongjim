@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0046",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=ynKV-zdctKg",
+  "retrieved_at": "2026-12-04T15:08:42+00:00",
+  "sha256": "bbf49f81d5b3517e562343a5cd201cefa5bf3dcd3b12bb60aa80cdc3d42f577f",
+  "page_title": "邊緣人(電影'邊緣人'主題曲)  -  主唱 :  溫拿    Theme from \"Man On The Brink\"",
+  "candidate_title": "邊緣人(電影'邊緣人'主題曲)  -  主唱 :  溫拿    Theme from \"Man On The Brink\"",
+  "candidate_singer": "",
+  "query": "邊緣人 黃霑",
+  "text": "邊緣人\n(電影'邊緣人'主題曲)\nTheme from \"Man On The Brink\"  by The Wynners  1981\n作詞：黃霑　 作曲：顧家輝\n主唱 :  溫拿\n刀邊槍邊幾次險\n枕邊身邊幾次願\n得失悲歡苦我\n心裡便剪也亂理還亂\n衝出幾多險境\n跨出多少心願\n忍得幾番風和雨\n方算是此路我踏完\n回想一生似苛暴\n刀鋒口我力向上完\n戰戰兢兢心裡痛楚\n沿途淚血痕伴我轉\n誰不想一世轟與烈\n可惜我早己力竭成團\n前途是那一片迷惘\n只有萬嘆千怨\n1981",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (邊緣人 ~ 邊緣人)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Nuage555"
+}

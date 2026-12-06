@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0148",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=1905962598",
+  "retrieved_at": "2026-12-04T15:06:08+00:00",
+  "sha256": "62aece76115237119201ef6174dcb1ecbb7aa457c9beaf4d999a83ffb5261289",
+  "page_title": "你你我我",
+  "candidate_title": "你你我我",
+  "candidate_singer": "精彩生活",
+  "query": "你你我我 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (你你我我 ~ 你你我我)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0095",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=hB_5mdj8Ekk",
+  "retrieved_at": "2026-12-04T15:09:40+00:00",
+  "sha256": "1d958d14bdd196b6061db3c482ceaa6c39bb6dce7f1126d22a31d3057b82c0db",
+  "page_title": "學者靈芝黃霑·獅子山下演唱會 焚心以火 葉蒨文",
+  "candidate_title": "學者靈芝黃霑·獅子山下演唱會 焚心以火 葉蒨文",
+  "candidate_singer": "",
+  "query": "焚心以火 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (學者靈芝黃霑·獅子山下演唱會 焚心以火 葉蒨文 ~ 焚心以火)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "sallyyeh gosallygo"
+}

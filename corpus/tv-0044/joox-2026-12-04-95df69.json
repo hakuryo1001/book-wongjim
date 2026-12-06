@@ -1,22 +1,22 @@
 {
   "song_id": "tv-0044",
   "source": "joox",
-  "kind": "locator",
+  "kind": "text",
   "url": "https://www.joox.com/hk/single/duHKQPt5xMZUapS4critsg==",
-  "retrieved_at": "2026-12-04T09:31:43+00:00",
-  "sha256": "95df69af7f84639582743139006eb95590ea5b68677bd69732b87907f24fa2d8",
+  "retrieved_at": "2026-12-04T15:05:40+00:00",
+  "sha256": "bea94c984861189b770540b7d80b0b66b7cd87a8c86e3123785f565b22ca52b0",
   "page_title": "等郎歸 (cover: 汪明荃) (完整版)",
   "candidate_title": "等郎歸 (cover: 汪明荃) (完整版)",
   "candidate_singer": "周懷君",
   "query": "等郎歸 黃霑",
-  "text": null,
-  "status_code": null,
-  "note": "JOOX search hit. Lyric text was not stored.",
+  "text": "等郎歸 (cover: 汪明荃) (完整版) 歌詞\n等郎歸-汪明荃\n等郎歸\n望郎歸\n黃昏等到月暗夜殘\n倚窗望你歸\n深宵人未還\n盟誓變空言\n隨風消散\n繡枕鴛鴦仍然在\n獨惜早沾上淚斑斑\n難道愛越癡就怨越濃\n癡心愛到頭來亦當閒\n等郎歸\n望郎歸\n無盡呀哀愁\n無語深嘆\n繡枕鴛鴦仍然在\n獨惜早沾上淚斑斑\n難道愛越癡就怨越濃\n癡心愛到頭來亦當閒\n等郎歸\n望郎歸\n無盡呀哀愁\n無語深嘆\n未經許可,不得翻唱或使用",
+  "status_code": 200,
+  "note": "Lyric text stored.",
   "error": "",
   "score": 78.0,
   "reasons": [
     "title 100 (等郎歸 ~ 等郎歸)"
   ],
-  "description_looks_like_lyrics": null,
+  "description_looks_like_lyrics": true,
   "channel": ""
 }

@@ -1,22 +1,22 @@
 {
   "song_id": "tv-0137",
   "source": "joox",
-  "kind": "locator",
+  "kind": "text",
   "url": "https://www.joox.com/hk/single/ZcveItzpHitjUZPiiiMpng==",
-  "retrieved_at": "2026-12-04T09:34:29+00:00",
-  "sha256": "9b8f419a8bdc9353e9755391d752b8adebdab93a1b76aa9ba50ab0334e12eb74",
+  "retrieved_at": "2026-12-04T15:06:03+00:00",
+  "sha256": "10e4868f1fba847fdbc33e92b0c9445d8217b4f815cba64b293b91d237cc7cdf",
   "page_title": "未了緣 (完整版)",
   "candidate_title": "未了緣 (完整版)",
   "candidate_singer": "讙欣",
   "query": "未了緣 黃霑",
-  "text": null,
-  "status_code": null,
-  "note": "JOOX search hit. Lyric text was not stored.",
+  "text": "未了緣 (完整版) 歌詞\n你住在我心裏好多年\n像春天的花兒開了好多遍\n若不是爲了與你手相牽\n我怎會把愛字寫成萬語千言\n如今歲月把滄桑貼上了我的臉\n你卻依然不在我身邊\n是甚麼讓你突然發生了改變\n留下我一個人傷心欲絕\n我日夜把記憶翻了千萬遍\n不知該如何了卻這塵緣\n我從沒問過自己是否看錯了眼\n只怪當初的誓言太過於沉甸\n如果來生我們還能再遇見\n你是否還能抽到那個籤\n不知你還要住在我心裏多少年\n像幸福的花兒不知謝\n若不是爲了與你把手牽\n我怎會把愛字寫成萬語千言\n如今歲月把滄桑貼上了我的臉\n你依舊沒能回到我身邊\n是甚麼讓你斷絕了這條感情線\n留下我一個人傷心欲絕\n我日夜把記憶翻了千萬遍\n不知該如何了卻這塵緣\n我從沒問過自己是否看錯了眼\n只怪當初的誓言太過於沉甸\n如果來生我們還能再遇見\n你是否還能抽到那個籤",
+  "status_code": 200,
+  "note": "Lyric text stored.",
   "error": "",
   "score": 78.0,
   "reasons": [
     "title 100 (未了緣 ~ 未了緣)"
   ],
-  "description_looks_like_lyrics": null,
+  "description_looks_like_lyrics": true,
   "channel": ""
 }

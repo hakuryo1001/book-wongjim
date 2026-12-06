@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0014",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=Da3qpmQPi2I",
+  "retrieved_at": "2026-12-04T15:10:28+00:00",
+  "sha256": "c765979b1fad0a3966048d39857f20fe26377b4f25e612db792d15ed6883dc24",
+  "page_title": "謎",
+  "candidate_title": "謎",
+  "candidate_singer": "",
+  "query": "謎 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (謎 ~ 謎)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Kelly Chen 陳慧琳"
+}

@@ -2,18 +2,20 @@
 
 from __future__ import annotations
 
+import threading
 from urllib.parse import quote, urljoin
 
 from bs4 import BeautifulSoup
 
-from common import sha256_bytes, utc_now
+from common import sha256_text, utc_now
 from sources.base import Adapter, Candidate, FetchResult
 from sources.httputil import HostGate, read_search_cache, write_search_cache
+from sources.page_text import html_lyric
 
 
 class KkboxAdapter(Adapter):
     name = "kkbox"
-    stores_text = False
+    stores_text = True
 
     def __init__(self, gate: HostGate, refresh: bool = False):
         self.gate = gate
@@ -21,6 +23,7 @@ class KkboxAdapter(Adapter):
         self.errors: list[str] = []
         self._empty_pages = 0
         self.stopped = False
+        self._lock = threading.Lock()
 
     def search(self, song: dict) -> list[Candidate]:
         if self.stopped:
@@ -75,27 +78,38 @@ class KkboxAdapter(Adapter):
         if not rows:
             self._note_failure(f"{query}: no song links in the HTML (page is likely client-rendered)")
         else:
-            self._empty_pages = 0
+            with self._lock:
+                self._empty_pages = 0
         return rows
 
     def _note_failure(self, message: str) -> None:
-        self.errors.append(message)
-        self._empty_pages += 1
-        if self._empty_pages >= 3 and not self.stopped:
-            self.stopped = True
-            self.errors.append("stopped: three lookups in a row found nothing")
+        with self._lock:
+            self.errors.append(message)
+            self._empty_pages += 1
+            if self._empty_pages >= 3 and not self.stopped:
+                self.stopped = True
+                self.errors.append("stopped: three lookups in a row found nothing")
 
     def fetch(self, candidate: Candidate) -> FetchResult:
         response, error = self.gate.get(candidate.url)
         if response is None:
-            return FetchResult(url=candidate.url, retrieved_at=utc_now(), error=error, stores_text=False)
+            return FetchResult(url=candidate.url, retrieved_at=utc_now(), error=error or "")
+        if response.status_code >= 400:
+            return FetchResult(
+                url=response.url,
+                retrieved_at=utc_now(),
+                status_code=response.status_code,
+                error=f"HTTP {response.status_code}",
+            )
+        html = response.content[:1_500_000].decode(response.encoding or "utf-8", errors="replace")
+        text = html_lyric(html)
         return FetchResult(
             url=response.url,
             retrieved_at=utc_now(),
-            sha256=sha256_bytes(response.content[:1_500_000]),
+            sha256=sha256_text(text or candidate.url),
             page_title=candidate.title,
-            text=None,
-            stores_text=False,
+            text=text or None,
+            stores_text=bool(text),
             status_code=response.status_code,
-            note="Locator only. KKBOX lyric text was not copied into the corpus.",
+            note="Song page fetched.",
         )

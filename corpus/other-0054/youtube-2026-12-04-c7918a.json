@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0054",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=9FurmnZbHr8",
+  "retrieved_at": "2026-12-04T15:11:10+00:00",
+  "sha256": "c7db1483c354a8d2f3550e65eec0f6aca9c15e27112e74577805511afc36326f",
+  "page_title": "愛到你發狂",
+  "candidate_title": "愛到你發狂",
+  "candidate_singer": "",
+  "query": "愛到你發狂 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (愛到你發狂 ~ 愛到你發狂)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "譚詠麟 Alan Tam"
+}

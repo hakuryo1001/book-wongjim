@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0095",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=t3hqYPaKlAg",
+  "retrieved_at": "2026-12-04T14:54:06+00:00",
+  "sha256": "61b1689110a0b80ee2cd6cb66cf7a6b9cccc31f8dd1dbac2830d01f5b6fbca6f",
+  "page_title": "汪明荃〈百樣愛千重憂〉封面MV｜娛樂唱片",
+  "candidate_title": "汪明荃〈百樣愛千重憂〉封面MV｜娛樂唱片",
+  "candidate_singer": "",
+  "query": "百樣愛千重憂 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (汪明荃〈百樣愛千重憂〉封面MV｜娛樂唱片 ~ 百樣愛千重憂)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

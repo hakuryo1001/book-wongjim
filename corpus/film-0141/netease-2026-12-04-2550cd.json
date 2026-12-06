@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0141",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=2603425646",
+  "retrieved_at": "2026-12-04T15:06:05+00:00",
+  "sha256": "2550cd116d4e58b1c7ed0c3cb679b9af11609cfef97fdf49c77395a58044dbca",
+  "page_title": "青春心向党(合唱版)",
+  "candidate_title": "青春心向党(合唱版)",
+  "candidate_singer": "九里之声",
+  "query": "青春心 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (青春心向党(合唱版) ~ 青春心)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

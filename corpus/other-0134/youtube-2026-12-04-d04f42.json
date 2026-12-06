@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0134",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=WljvT2Yn64c",
+  "retrieved_at": "2026-12-04T15:12:13+00:00",
+  "sha256": "ff7d9011fe6d58cf0609e9ababb81eccef6a13f2a7eb0a8388a8f10759e5926d",
+  "page_title": "情盡於此",
+  "candidate_title": "情盡於此",
+  "candidate_singer": "",
+  "query": "情盡於此 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (情盡於此 ~ 情盡於此)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Frances Yip - Topic"
+}

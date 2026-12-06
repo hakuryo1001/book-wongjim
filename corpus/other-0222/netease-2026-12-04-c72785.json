@@ -1,0 +1,23 @@
+{
+  "song_id": "other-0222",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=724311",
+  "retrieved_at": "2026-12-04T15:06:34+00:00",
+  "sha256": "24fccdd9a8f2c754b74af5c18722f7006252697a79fb7927a19918618d910cd8",
+  "page_title": "blessing",
+  "candidate_title": "blessing",
+  "candidate_singer": "FictionJunction",
+  "query": "Blessing 黃霑",
+  "text": "作词 : 梶浦由記\n作曲 : 梶浦由記\nKiss me, my angel\nフレスコの空から\n愛の翼はためかせて欲しい\nbless me and my heart\n離れないでいたいの 夢を叶えて\nいちめんの秋だね\nキラキラ胸を刺す\n二人いることが\nそのまま祈りになる\n初めで恋してるみたいに\n綺麗な不安が溢れてく\n君の目の方へ\nkiss me， my angel\n灰色の野原に\n愛の調べ さざめき降り注ぐ\nbless me and my heart\n離れないでいたいの\n夢を叶えて\n雲を抜けてくる\n迷いのない光\n二人手を取って\n一枚の絵のように\n初めて触れ合った一瞬に\n私の全てが流れ込む\n君の目の中に\nsing me， my angel\nフレスコの空から\n愛の調べ ソプラノ響かせて\nbless me， my sorrow\n信じ続けたいの\n愛の遥かを\n頼りにしていた花が散る\n綺麗な不安が溢れ出す\n君の目の方へ\nkiss me， my angel\nbless me and my heart\nkiss me， my angel\nフレスコの空から\n愛の翼はためかせて欲しい\n願いは一つ\n離れないでいたいの\nとこしえに\n愛を叶えて\nいちめんのひかりに\nいのりをこめて",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (blessing ~ Blessing)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

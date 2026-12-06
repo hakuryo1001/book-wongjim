@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0110",
+  "source": "joox",
+  "kind": "locator",
+  "url": "https://www.joox.com/hk/single/edG7jG4nQBiGQLkRcv+TMg==",
+  "retrieved_at": "2026-12-04T15:05:52+00:00",
+  "sha256": "9e9ec89d5f29fd734ad76edc1d8c209cc9ee1877432160c29d932f7c60d8a43f",
+  "page_title": "不信愛有罪",
+  "candidate_title": "不信愛有罪",
+  "candidate_singer": "王嘉文",
+  "query": "不信愛有罪 黃霑",
+  "text": null,
+  "status_code": 200,
+  "note": "Single page fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (不信愛有罪 ~ 不信愛有罪)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

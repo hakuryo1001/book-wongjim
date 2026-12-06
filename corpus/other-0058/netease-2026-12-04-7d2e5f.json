@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0058",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=169353",
+  "retrieved_at": "2026-12-04T15:06:16+00:00",
+  "sha256": "34c4d69f87aac6b7f738f53d2de4f3fab27030c23460263e5dff3bd18d13aa77",
+  "page_title": "祝福你",
+  "candidate_title": "祝福你",
+  "candidate_singer": "许冠杰、郑中基、Cookies、杨千嬅、梁汉文、梁咏琪、古巨基",
+  "query": "祝福你 黃霑",
+  "text": "04祝福你 祈求祸劫远离\n还望神佑香江大地\n回忆莫再追 不必忧惑泪垂\n平复你心 找生存乐趣\n04祝福你 祈求病痛远离\n人生仍是充满惊喜\n留恋每一刻 珍惜见面别离\n幸福始终常伴你\n04祝福你 人人莫再皱眉\n齐心同步新噶日期\n明天复生机 一起创造传奇\n怀着信心 进军2004\n怀着勇敢 进军2004\n不怕命运 献出爱心\n温謦里道别愁绪",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (祝福你 ~ 祝福你)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

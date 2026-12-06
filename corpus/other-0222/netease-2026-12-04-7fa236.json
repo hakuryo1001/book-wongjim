@@ -1,0 +1,23 @@
+{
+  "song_id": "other-0222",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=2154758716",
+  "retrieved_at": "2026-12-04T15:06:35+00:00",
+  "sha256": "e7396c6e971ed06ec5043a9508050da99628ee43b25fef24933cf8ba587071f3",
+  "page_title": "BLESSING",
+  "candidate_title": "BLESSING",
+  "candidate_singer": "TWXN、LL Clawz、507KAZ",
+  "query": "Blessing 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (BLESSING ~ Blessing)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

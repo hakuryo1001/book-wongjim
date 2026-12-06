@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0193",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=2waifwBfsVc",
+  "retrieved_at": "2026-12-04T15:07:55+00:00",
+  "sha256": "323709443478acf137c10067cda3a0672db859db8108c75ed70638d0b90a84a0",
+  "page_title": "劉德華 - 真愛是苦味  / 卡通《神雕俠侶》主題曲",
+  "candidate_title": "劉德華 - 真愛是苦味  / 卡通《神雕俠侶》主題曲",
+  "candidate_singer": "",
+  "query": "真愛是苦味 黃霑",
+  "text": "劉德華\n真愛是苦味\n卡通《神雕俠侶》主題曲\n作詞：劉德華\n作曲：黃霑\n編曲：杜自持\n有時候　在掛念你　思憶　髮上那香味\n昔日可　擁抱著你　心　暗地半喜\n有時我　亦痛恨你　竟將愛情置死地\n不願懂這個道理　不接受分離\n誰願意誰願意不理　流浪在半生怎去預備\n情義我一生銘記　留在世上全沒趣味\n既然我愛著你　癡心也埋葬此地\n生命中　主角是你　真愛是苦味\n等到夢致死",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (劉德華 - 真愛是苦味 / 卡通《神雕俠侶》主題曲 ~ 真愛是苦味)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Memories Song"
+}

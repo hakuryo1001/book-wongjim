@@ -1,22 +1,22 @@
 {
   "song_id": "tv-0185",
   "source": "joox",
-  "kind": "locator",
+  "kind": "text",
   "url": "https://www.joox.com/hk/single/EZ6NjwukWZxdiOSvz_NDuw==",
-  "retrieved_at": "2026-12-04T09:36:01+00:00",
-  "sha256": "c69f4e0f2148f3a46a900896f27c4cfb99f82a5174e7f2013076d81e78c2a40f",
+  "retrieved_at": "2026-12-04T15:06:16+00:00",
+  "sha256": "7f806291f840076fe513f09bfc61e7f8b27a75820b5d43a2e4c59f5a3ad04570",
   "page_title": "霓裳羽衣",
   "candidate_title": "霓裳羽衣",
   "candidate_singer": "李蕙敏",
   "query": "霓裳羽衣 黃霑",
-  "text": null,
-  "status_code": null,
-  "note": "JOOX search hit. Lyric text was not stored.",
+  "text": "霓裳羽衣 歌詞\n霓裳羽衣 - 李蕙敏/丁菲飛\n詞：黃沾\n曲：黃霑\n花飛處\n天香入懷抱\n月影隨人步\n碧空星星燦\n恰似含情回望眼\n尚帶癡癡一笑向風舞\n未語彷彿早已傾心訴\n霓為裳\n羽做衣\n翠袖玉臂招展意\n似夢聚散不可等閒度\n良辰易過\n紅顏易老\n知否美麗時光匆匆\n知否美麗時光匆匆\n匆匆快樂時光追不到\n花飛處\n盡情與飛花舞",
+  "status_code": 200,
+  "note": "Lyric text stored.",
   "error": "",
   "score": 78.0,
   "reasons": [
     "title 100 (霓裳羽衣 ~ 霓裳羽衣)"
   ],
-  "description_looks_like_lyrics": null,
+  "description_looks_like_lyrics": true,
   "channel": ""
 }

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0092",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=HiOX4J85yDE",
+  "retrieved_at": "2026-12-04T15:11:40+00:00",
+  "sha256": "086c9634c3fc19edb0b0f7456d6ae812dadde35dd7f91901fea1a6321785f808",
+  "page_title": "緣 (香港電台第五台《空中結緣》主題曲)",
+  "candidate_title": "緣 (香港電台第五台《空中結緣》主題曲)",
+  "candidate_singer": "",
+  "query": "緣 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (緣 ~ 緣)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

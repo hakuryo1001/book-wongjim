@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0118",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=1845421312",
+  "retrieved_at": "2026-12-04T15:05:41+00:00",
+  "sha256": "4c3b10e39742d0f6ce6018d16d635e161925d7587a7d1bbc6f563c45ecfc7486",
+  "page_title": "雪山飛狐 (佳視電視劇《雪山飛狐》主題曲)",
+  "candidate_title": "雪山飛狐 (佳視電視劇《雪山飛狐》主題曲)",
+  "candidate_singer": "关正杰",
+  "query": "雪山飛狐 黃霑",
+  "text": "作曲 : 蕭笙/Wong Yuk Lun\n雪山飞狐\n侠义可封\n雪山飞狐\n武林敬重\n苗人凤宝剑 疾似游龙\n飞狐刀法 绝世武功\n连绵恩怨 恨爱难容\n冰河溅血 雪岭争雄\n伪君子 田归农\n阴谋逞凶\n痴情人 袁紫衣\n难圆爱梦\n群豪争斗 祸劫无穷冰河解冻 还待春风\n冰河解冻 还待春风\n冰河解冻 还待春风",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (雪山飛狐 ~ 雪山飛狐)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

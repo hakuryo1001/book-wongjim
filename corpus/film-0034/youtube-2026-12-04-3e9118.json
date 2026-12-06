@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0034",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=V7kgwVn0jmo",
+  "retrieved_at": "2026-12-04T15:08:28+00:00",
+  "sha256": "de09db4f217cbef5dc518ac0765eb6f096ffe1732861f4a230c7b2cc120c501e",
+  "page_title": "Game of Death《死亡遊戲》主唱:羅文, 作詞：黃霑,作曲：顧嘉煇 (李小龍最後電影遺作“死亡遊戲”主題曲)",
+  "candidate_title": "Game of Death《死亡遊戲》主唱:羅文, 作詞：黃霑,作曲：顧嘉煇 (李小龍最後電影遺作“死亡遊戲”主題曲)",
+  "candidate_singer": "",
+  "query": "死亡遊戲 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (Game of Death《死亡遊戲》主唱:羅文, 作詞：黃霑,作曲：顧嘉煇 (李小龍最後電影遺作“死亡遊戲”主題曲) ~ 死亡遊戲)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": " 陳家傑 Chan Ka Kit"
+}

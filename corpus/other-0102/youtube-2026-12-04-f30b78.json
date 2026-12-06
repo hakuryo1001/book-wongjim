@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0102",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=S5chPyKoQZ4",
+  "retrieved_at": "2026-12-04T15:11:48+00:00",
+  "sha256": "b1090a27f9435615870cd2bfe70dd073fef552d05ea7f21783703ebe5bab30ec",
+  "page_title": "盧業瑂 ~ 臨別依依",
+  "candidate_title": "盧業瑂 ~ 臨別依依",
+  "candidate_singer": "",
+  "query": "臨別依依 黃霑",
+  "text": "曲: 鮑比達 / 詞: 黃霑\n在今天依依作別 重見已要到將來\n人已是遠離山與海\n在今天將一句話 與君共存心內\n要緊記著友誼永在\n人生中少不免是 萬次奮鬥崎嶇在\n前途是有時深又哀\n在種種的黑暗愁困失望時刻內\n你緊記著友情長在\n在今天的一句話 願你永記身心內\n良朋是距離分不開\n若果它朝憂與患 我甘願來分擔\n你緊記著友誼永在",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (盧業瑂 ~ 臨別依依 ~ 臨別依依)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "637 TWS"
+}

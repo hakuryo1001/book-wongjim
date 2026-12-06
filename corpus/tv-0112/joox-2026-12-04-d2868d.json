@@ -1,22 +1,22 @@
 {
   "song_id": "tv-0112",
   "source": "joox",
-  "kind": "locator",
+  "kind": "text",
   "url": "https://www.joox.com/hk/single/xUiozFRGIf4mwTaC_2fg_Q==",
-  "retrieved_at": "2026-12-04T09:33:44+00:00",
-  "sha256": "d2868d4751350aa67e573a049caf5be40d0d07b751724db9962b598d1b238320",
+  "retrieved_at": "2026-12-04T15:05:52+00:00",
+  "sha256": "42d8063a5661181693e48dde3b00db72c9cffc7afe5cdd3e9a1da49d8ce915a9",
   "page_title": "同途萬里人 (Live)",
   "candidate_title": "同途萬里人 (Live)",
   "candidate_singer": "李國祥",
   "query": "同途萬里人 黃霑",
-  "text": null,
-  "status_code": null,
-  "note": "JOOX search hit. Lyric text was not stored.",
+  "text": "同途萬里人 (Live) 歌詞\n同途萬里人 (Live) - 李國祥\n詞：黃霑\n曲：喜多郎\n天蒼蒼 山隱隱\n茫茫途路\n沙灰灰 雪素素\n白白野草\n深深思 細細看\n共覓盛唐瀚浩\n戈壁灘 沙丘間\n聽聽漢風\n邊關中 野照裏\n認認宋土\n找心根 我與你\n共覓面前大道\n互伴上前路\n同攜尋正道\n願共你同去踏開新絲路\n叫同行萬里人\n邁步莫怕惡風高\n我相信\n同行萬里途\n合力自會行對路\n馮着龍傳下的勇\n開闢萬歲千秋中國路\n叫同行萬里人\n邁步莫怕旱海滔滔\n以無限堅忍\n用全力覓我長遠大道\n憑着龍遺下的愛\n開闢萬歲千秋中國路",
+  "status_code": 200,
+  "note": "Lyric text stored.",
   "error": "",
   "score": 78.0,
   "reasons": [
     "title 100 (同途萬里人 ~ 同途萬里人)"
   ],
-  "description_looks_like_lyrics": null,
+  "description_looks_like_lyrics": true,
   "channel": ""
 }

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0125",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=525597531",
+  "retrieved_at": "2026-12-04T15:05:41+00:00",
+  "sha256": "7269897c7a10499a5c4b0a255891283771e6aee51c127085501606903ecbf76f",
+  "page_title": "留下我美夢",
+  "candidate_title": "留下我美夢",
+  "candidate_singer": "谢采妘",
+  "query": "留下我美夢 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (留下我美夢 ~ 留下我美夢)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

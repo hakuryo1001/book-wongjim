@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0005",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=bCVPP7HFkok",
+  "retrieved_at": "2026-12-04T15:10:33+00:00",
+  "sha256": "45cdd7b5797eb39a5deea29e71868a17d069e29b8ffc0233520f7f60ea74b4fc",
+  "page_title": "許冠傑(一水隔天涯)(粵)／(愛你三百六十年)(國)",
+  "candidate_title": "許冠傑(一水隔天涯)(粵)／(愛你三百六十年)(國)",
+  "candidate_singer": "",
+  "query": "愛你三百六十年 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: Tiger Keung 制作樂園.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (許冠傑(一水隔天涯)(粵)／(愛你三百六十年)(國) ~ 愛你三百六十年)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Tiger Keung 制作樂園"
+}

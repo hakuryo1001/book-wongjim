@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0120",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=dCa7SRee_5Q",
+  "retrieved_at": "2026-12-04T14:58:44+00:00",
+  "sha256": "c7512aa278c78db6fba9f8e0ae2e7a8843d2a65ea3d73316d84392b6d6625355",
+  "page_title": "金曲重溫: 關正傑 大步上青雲 1985 4K Remastered",
+  "candidate_title": "金曲重溫: 關正傑 大步上青雲 1985 4K Remastered",
+  "candidate_singer": "",
+  "query": "大步上青雲 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (金曲重溫: 關正傑 大步上青雲 1985 4K Remastered ~ 大步上青雲)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "金曲重溫 Golden songs"
+}

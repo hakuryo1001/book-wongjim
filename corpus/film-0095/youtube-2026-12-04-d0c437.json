@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0095",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=pLzVdJKObpg",
+  "retrieved_at": "2026-12-04T15:09:40+00:00",
+  "sha256": "d0c437ea00455624eca9f7f585c0304f09a227ecf3278a37728d2bda37037c84",
+  "page_title": "叶倩文 焚心以火《古今大战秦俑情》",
+  "candidate_title": "叶倩文 焚心以火《古今大战秦俑情》",
+  "candidate_singer": "",
+  "query": "焚心以火 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: mike wolf.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (叶倩文 焚心以火《古今大战秦俑情》 ~ 焚心以火)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "mike wolf"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0077",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=TMa1byBY4FM",
+  "retrieved_at": "2026-12-04T15:09:11+00:00",
+  "sha256": "b44cef302daf84b450b76deaf3e6dda207490002df0bb21345ec517eab808f08",
+  "page_title": "[1080P]  張國榮 - 當年情@第9屆十大中文金曲 (171228金曲40重播版)",
+  "candidate_title": "[1080P]  張國榮 - 當年情@第9屆十大中文金曲 (171228金曲40重播版)",
+  "candidate_singer": "",
+  "query": "當年情 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: BFS LEE.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 ([1080P] 張國榮 - 當年情@第9屆十大中文金曲 (171228金曲40重播版) ~ 當年情)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "BFS LEE"
+}

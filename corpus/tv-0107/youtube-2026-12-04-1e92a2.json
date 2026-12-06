@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0107",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=JmzwDoic0Og",
+  "retrieved_at": "2026-12-04T14:54:38+00:00",
+  "sha256": "1e92a2250d1d640a427034ba8847e1425ec1f616356aae493e234632922d29ce",
+  "page_title": "甄妮 & 羅文 - 世間始終你好",
+  "candidate_title": "甄妮 & 羅文 - 世間始終你好",
+  "candidate_singer": "",
+  "query": "世間始終你好 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: izangke.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (甄妮 & 羅文 - 世間始終你好 ~ 世間始終你好)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "izangke"
+}

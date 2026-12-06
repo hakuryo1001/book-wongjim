@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0066",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=DuowsOrRvNw",
+  "retrieved_at": "2026-12-04T15:11:15+00:00",
+  "sha256": "ef7d3df7cf20df0c08a7f201180fff46bde658e15c50112c6dca91dea5cff29b",
+  "page_title": "山和海 我問你 主唱 汪明荃",
+  "candidate_title": "山和海 我問你 主唱 汪明荃",
+  "candidate_singer": "",
+  "query": "山和海我問你 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: 楊靖.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (山和海 我問你 主唱 汪明荃 ~ 山和海我問你)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "楊靖"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0113",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=Psbh8M8XOTo",
+  "retrieved_at": "2026-12-04T14:56:46+00:00",
+  "sha256": "098dccffdec14845b31d115c26fb7f244a54a8abf21f132a9ee2881fd916c39b",
+  "page_title": "夢裡幾番哀 鮑翠薇 決戰玄武門",
+  "candidate_title": "夢裡幾番哀 鮑翠薇 決戰玄武門",
+  "candidate_singer": "",
+  "query": "夢裡幾番哀 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: tomoyo262.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (夢裡幾番哀 鮑翠薇 決戰玄武門 ~ 夢裡幾番哀)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "tomoyo262"
+}

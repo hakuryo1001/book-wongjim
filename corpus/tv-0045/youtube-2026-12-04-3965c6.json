@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0045",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=cN9oynfZVvA",
+  "retrieved_at": "2026-12-04T15:05:41+00:00",
+  "sha256": "3965c6b6505643baa4bf45bd2ce333b3c4e5cd264e4bf8fcfc0a101e4b7f37aa",
+  "page_title": "Lyra·雲音 翻唱 超好聽|《愛你一世一生》(1980年) | 原唱:汪明荃 | 國語女聲版 | 石能爛，海會枯，愛堅不可破 | \"Loving You for a Lifetime\" #歌曲",
+  "candidate_title": "Lyra·雲音 翻唱 超好聽|《愛你一世一生》(1980年) | 原唱:汪明荃 | 國語女聲版 | 石能爛，海會枯，愛堅不可破 | \"Loving You for a Lifetime\" #歌曲",
+  "candidate_singer": "",
+  "query": "愛你一世一生 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: 好聽歌曲(Good songs) and 2 more.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (Lyra·雲音 翻唱 超好聽|《愛你一世一生》(1980年) | 原唱:汪明荃 | 國語女聲版 | 石能爛，海會枯，愛堅不可破 | \"Loving You for a Lifetime\" #歌曲 ~ 愛你一世一生)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "好聽歌曲(Good songs) and 2 more"
+}

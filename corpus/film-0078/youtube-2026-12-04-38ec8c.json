@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0078",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=Uh4Fs6aJ-AQ",
+  "retrieved_at": "2026-12-04T15:09:20+00:00",
+  "sha256": "88a780b7fc0f6d5d60ff25e7622b9e7c30829e1bef877dba72b8bbad4ad900f9",
+  "page_title": "奔向未來日子 (Live 88)",
+  "candidate_title": "奔向未來日子 (Live 88)",
+  "candidate_singer": "",
+  "query": "奔向未來日子 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (奔向未來日子 ~ 奔向未來日子)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "張國榮 Leslie Cheung"
+}

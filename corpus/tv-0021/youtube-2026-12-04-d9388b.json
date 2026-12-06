@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0021",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=EZVu9Y2KbKc",
+  "retrieved_at": "2026-12-04T14:52:38+00:00",
+  "sha256": "06dd53e7f005362ac43edc3a1d02d3331d2c636774dba6cb0fb0528060fd950b",
+  "page_title": "奚秀蘭 鑄情(麗的電視劇)",
+  "candidate_title": "奚秀蘭 鑄情(麗的電視劇)",
+  "candidate_singer": "",
+  "query": "鑄情 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (奚秀蘭 鑄情(麗的電視劇) ~ 鑄情)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "914311018"
+}

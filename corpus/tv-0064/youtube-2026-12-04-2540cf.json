@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0064",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=L7Qte0ArSx0",
+  "retrieved_at": "2026-12-04T14:53:55+00:00",
+  "sha256": "9fcb003a87cee75befdd339b93a3d2c8244a96f9276164d91a7e5180cb852413",
+  "page_title": "好男兒志在四方(電視劇 ᐸ重耳傳奇ᐳ片頭曲)",
+  "candidate_title": "好男兒志在四方(電視劇 ᐸ重耳傳奇ᐳ片頭曲)",
+  "candidate_singer": "",
+  "query": "男兒志在四方 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (好男兒志在四方(電視劇 ᐸ重耳傳奇ᐳ片頭曲) ~ 男兒志在四方)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "王龍華 - Topic"
+}

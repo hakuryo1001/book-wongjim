@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0029",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=vc4P5vYiWUI",
+  "retrieved_at": "2026-12-04T15:08:09+00:00",
+  "sha256": "90c6b1fcf5d0b7b94fcfbc5b995ac9a29a7237c3f2a70b4b84ab9f86227b1d6f",
+  "page_title": "昨夜今夜明夜-(鄧光榮、林青霞主演電影插曲)番茄姑娘蕭孋珠1976金色的影子",
+  "candidate_title": "昨夜今夜明夜-(鄧光榮、林青霞主演電影插曲)番茄姑娘蕭孋珠1976金色的影子",
+  "candidate_singer": "",
+  "query": "昨夜今夜明夜 黃霑",
+  "text": "昨夜今夜明夜 黃霑/詞 顧嘉輝/曲\n昨夜我知道了愛 你從黑暗中走來\n用你那純情的笑臉 把我的心扉打開\n今夜我充滿著愛 你把我希望帶來\n用你那熱情的擁抱 添我生命的姿采\n可是昨夜已成過去 今夜也快要離開\n到明夜來臨的時候 你還會不會愛 會不會愛\n明夜你還來不來 明夜你再愛不愛\n明夜是無限的幸福 還是無盡的悲哀\n要是明夜你不再愛 要是明夜你不來\n請讓今夜永遠存在 讓我永遠有愛 永遠有愛\n明夜你要是不愛  請別讓明夜到來\n別讓幸福的今夜 帶著你的愛離開",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (昨夜今夜明夜 ~ 昨夜今夜明夜)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "yexulin"
+}

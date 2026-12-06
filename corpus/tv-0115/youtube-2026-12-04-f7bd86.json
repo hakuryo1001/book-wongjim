@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0115",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=ZoQDM2MUQm4",
+  "retrieved_at": "2026-12-04T14:57:26+00:00",
+  "sha256": "c4b14e4465a615949307415d57cb6f0e233ab038e1abfc30ca96bfe8f773c5de",
+  "page_title": "金曲重溫: 鮑翠薇 今天開心笑 1984 4K Remastered",
+  "candidate_title": "金曲重溫: 鮑翠薇 今天開心笑 1984 4K Remastered",
+  "candidate_singer": "",
+  "query": "今天開心笑 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (金曲重溫: 鮑翠薇 今天開心笑 1984 4K Remastered ~ 今天開心笑)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "金曲重溫 Golden songs"
+}

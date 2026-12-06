@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0125",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=UkcQdqjatyU",
+  "retrieved_at": "2026-12-04T15:12:21+00:00",
+  "sha256": "7520fea1578c7736f3e550c4732c1c33df4df3247a84fedb2adbc32d2ec35872",
+  "page_title": "過路人",
+  "candidate_title": "過路人",
+  "candidate_singer": "",
+  "query": "過路人 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (過路人 ~ 過路人)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Lowell Lo 盧冠廷"
+}

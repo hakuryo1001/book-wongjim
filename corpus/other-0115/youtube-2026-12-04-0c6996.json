@@ -3,20 +3,20 @@
   "source": "youtube",
   "kind": "locator",
   "url": "https://www.youtube.com/watch?v=pLBPDijNbe0",
-  "retrieved_at": "2026-12-04T09:25:53+00:00",
-  "sha256": "fd53f3a568d697142f547b51879d808173f3adc4db81a27bf9840bd2b4f8e68c",
+  "retrieved_at": "2026-12-04T15:12:02+00:00",
+  "sha256": "0c69960728fe93a56c4a46f75167296461e8b35a8573a40e0e52e865c7e224b2",
   "page_title": "梅艷芳 Anita Mui - 珍珠指環的約誓 (Official Audio)",
   "candidate_title": "梅艷芳 Anita Mui - 珍珠指環的約誓 (Official Audio)",
   "candidate_singer": "",
   "query": "珍珠指環的約誓 黃霑",
   "text": null,
   "status_code": null,
-  "note": "description_looks_like_lyrics: yes. Channel: 華星唱片 Capital Artists Official Channel. Description text was not stored.",
+  "note": "Description fetched. Channel: 華星唱片 Capital Artists Official Channel.",
   "error": "",
   "score": 78.0,
   "reasons": [
     "title 99 (梅艷芳 Anita Mui - 珍珠指環的約誓 (Official Audio) ~ 珍珠指環的約誓)"
   ],
-  "description_looks_like_lyrics": true,
+  "description_looks_like_lyrics": false,
   "channel": "華星唱片 Capital Artists Official Channel"
 }

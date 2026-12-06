@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0018",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=-qYIVBidvuA",
+  "retrieved_at": "2026-12-04T15:10:40+00:00",
+  "sha256": "b37326cd0bb3ab35e6c0fd62655638616c1b55b8d2310ca83a23dd2de927f8d0",
+  "page_title": "黃霑/華娃【特別有型 1974】(歌詞MV)(1080p)(作曲：姚敏)(填詞：陸郎(黃霑))原曲：採紅菱",
+  "candidate_title": "黃霑/華娃【特別有型 1974】(歌詞MV)(1080p)(作曲：姚敏)(填詞：陸郎(黃霑))原曲：採紅菱",
+  "candidate_singer": "",
+  "query": "特別有型 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: 沿途有你 2.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (黃霑/華娃【特別有型 1974】(歌詞MV)(1080p)(作曲：姚敏)(填詞：陸郎(黃霑))原曲：採紅菱 ~ 特別有型)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "沿途有你 2"
+}

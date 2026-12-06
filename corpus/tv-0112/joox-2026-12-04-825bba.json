@@ -1,22 +1,22 @@
 {
   "song_id": "tv-0112",
   "source": "joox",
-  "kind": "locator",
+  "kind": "text",
   "url": "https://www.joox.com/hk/single/1+hQA+AX0nyZnikmmYva2g==",
-  "retrieved_at": "2026-12-04T09:33:44+00:00",
-  "sha256": "825bba9903cd0757ee84d8a9c14e88bdc3f3dd6b704a689ac2670c450fd203b3",
+  "retrieved_at": "2026-12-04T15:05:52+00:00",
+  "sha256": "896b0fda3e4b1a475b62598c5175a7ae4fb89a2735e10491f9ed4e02ab894bcd",
   "page_title": "同途萬里人",
   "candidate_title": "同途萬里人",
   "candidate_singer": "羅文",
   "query": "同途萬里人 黃霑",
-  "text": null,
-  "status_code": null,
-  "note": "JOOX search hit. Lyric text was not stored.",
+  "text": "同途萬里人 歌詞\n同途萬里人 - 羅文 (Roman Tam)\n詞：黃霑\n曲：喜多郎\n天蒼蒼山隱隱\n茫茫途路\n沙灰灰雪素素\n白白野草\n深深思細細看\n共覓盛唐瀚浩\n戈壁灘沙丘間\n聽聽漢風\n邊關中野照裡\n認認宋土\n找心根我與你\n共覓面前大道\n互伴上前路\n同攜尋正道\n願共你同去踏開新絲路\n叫同行萬里人\n邁步莫怕惡風高\n我相信\n同行萬里途\n合力自會行對路\n憑著龍傳下的勇\n顯實力\n覓我遙遠中國路\n天蒼蒼山隱隱\n茫茫途路\n沙灰灰雪素素\n白白野草\n深深思細細看\n共覓盛唐瀚浩\n戈壁灘沙丘間\n聽聽漢風\n邊關中野照裡\n認認宋土\n找心根我與你\n共覓面前大道\n叫同途萬里人\n邁步莫怕惡風高\n邁步莫怕旱海滔滔\n以無限堅忍\n用全力自創長遠大道\n憑著龍遺下的愛\n開闢萬歲千秋中國路\n叫同途萬里人\n邁步莫怕惡風高\n邁步莫怕旱海滔滔\n以無限堅忍\n用全力自創長遠大道\n憑著龍遺下的愛\n開闢萬歲千秋中國路\n叫同途萬里人\n邁步莫怕惡風高\n邁步莫怕旱海滔滔\n以無限堅忍\n用全力自創長遠大道",
+  "status_code": 200,
+  "note": "Lyric text stored.",
   "error": "",
   "score": 78.0,
   "reasons": [
     "title 100 (同途萬里人 ~ 同途萬里人)"
   ],
-  "description_looks_like_lyrics": null,
+  "description_looks_like_lyrics": true,
   "channel": ""
 }

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0031",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=2-r-AAcSXio",
+  "retrieved_at": "2026-12-04T15:08:14+00:00",
+  "sha256": "6156e4be1b649238d752d29d3f589c0ec7cf67f6b016e10c947d2d7938ef9fd3",
+  "page_title": "[TV•POP] 鬼叫你窮•大AL",
+  "candidate_title": "[TV•POP] 鬼叫你窮•大AL",
+  "candidate_singer": "",
+  "query": "鬼叫你窮 黃霑",
+  "text": "\"TV•POP\"系列為您送上昔日電視台播放過的各類音樂和流行曲。\n片段輯錄自TVB綜藝節目《搶錢新一代》第3集(1991.09.26)\n演出:胡大為/曾華倩/彭峻輝/林家棟\n各行各業都有搵錢機會，《搶錢新一代》訪問創業成功人士，分享白手興家的過程與經歷，另招募有志者提交創業計劃書，勝出及優異作品者會獲得真金白銀支持實踐。\n《鬼叫你窮》(1977)\n收錄於大AL《「唐人街小子」電影原聲帶》專輯\n曲:黃 霑\n詞:黃 霑\n唱:大AL（張武孝）",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 ([TV•POP] 鬼叫你窮•大AL ~ 鬼叫你窮)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "T Lai"
+}

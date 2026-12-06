@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0128",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=Pem1Hlpz7fw",
+  "retrieved_at": "2026-12-04T15:00:36+00:00",
+  "sha256": "1bc3d39df7c8f353e2b1bd1dfaf1a3f6446d0ff12f0026ec8f5f178e10b19921",
+  "page_title": "梅艷芳/梁朝偉 - 劍伴誰在(1986倚天屠龍記主題曲 )",
+  "candidate_title": "梅艷芳/梁朝偉 - 劍伴誰在(1986倚天屠龍記主題曲 )",
+  "candidate_singer": "",
+  "query": "劍伴誰在 黃霑",
+  "text": "劍伴誰在 (無線電視劇\"倚天屠龍記\"主題曲)曲：黎小田 詞：黃沾 編：黎小田\n(女)倚天劍何在\n(男)寶刀出鞘期待\n(女)期待劍開\n(男)問蒼茫大地上 劍伴誰在\n為你尋遍八方路 想你心開\n(女)心已隨風中笑影 偷偷投夢內\n迎入你全部豪放姿采\n* (合)不知你 不如我\n誰武未F害 劍是龍 劍是虹\n騰躍萬年萬代\n一招了 千招了 良將知良才\n以熱誠 以熱愛 衷心喝采\n(男)望江湖七洲幼 劍在",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (梅艷芳/梁朝偉 - 劍伴誰在(1986倚天屠龍記主題曲 ) ~ 劍伴誰在)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "The Music City"
+}

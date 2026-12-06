@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0079",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=d5qsoShXODY",
+  "retrieved_at": "2026-12-04T15:09:13+00:00",
+  "sha256": "abcff2fe64e2c883c8e673678315ac894d0348cc708984d92a436fba74557c41",
+  "page_title": "倩女幽魂, \"路隨人茫茫\"    張國榮, 4K Upscaling 高保真 高質量",
+  "candidate_title": "倩女幽魂, \"路隨人茫茫\"    張國榮, 4K Upscaling 高保真 高質量",
+  "candidate_singer": "",
+  "query": "倩女幽魂 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (倩女幽魂, \"路隨人茫茫\" 張國榮, 4K Upscaling 高保真 高質量 ~ 倩女幽魂)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "예나오디오"
+}

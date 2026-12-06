@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0070",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=km_nMA50r1Q",
+  "retrieved_at": "2026-12-04T15:11:37+00:00",
+  "sha256": "a170c9fc2b72b66bbd58dff0e415b807ba732d281ef7375bd8227aaeb748c3cb",
+  "page_title": "夜來香 (電影「我愛夜來香」主題曲)",
+  "candidate_title": "夜來香 (電影「我愛夜來香」主題曲)",
+  "candidate_singer": "",
+  "query": "夜來香 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (夜來香 ~ 夜來香)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Teddy Robin - Topic"
+}

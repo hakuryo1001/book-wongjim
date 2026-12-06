@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0057",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=2117814245",
+  "retrieved_at": "2026-12-04T15:05:54+00:00",
+  "sha256": "96ed5758aecc9255341c92af8992512892eef3ffdbf64b096c20e6dff2b880d7",
+  "page_title": "天堂",
+  "candidate_title": "天堂",
+  "candidate_singer": "腾格尔",
+  "query": "天堂 黃霑",
+  "text": "作词 : 腾格尔\n作曲 : 腾格尔\n蓝蓝的天空\n清清的湖水\n绿绿的草原\n这是我的家\n奔驰的骏马\n洁白的羊群\n还有你姑娘\n这是我的家\n我爱你 我的家\n我的家 我的天堂\n我爱你 我的家\n我的家 我的天堂\n蓝蓝的天空\n清清的湖水\n绿绿的草原\n这是我的家\n我爱你 我的家\n我的家 我的天堂\n我爱你 我的家\n我的家 我的天堂\nhoo… аяар нь даяар нь\nhoo……\nhoo… аяар нь даяар нь\nаяар нь даяар нь\nаяар нь байлгүй доо\nhoo… аяар нь даяар нь\nhoo……\nhoo… аяар нь даяар нь\nаяар нь даяар нь\nаяар нь байлгүй доо",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (天堂 ~ 天堂)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

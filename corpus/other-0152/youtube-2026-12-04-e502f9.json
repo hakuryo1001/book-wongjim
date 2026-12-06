@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0152",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=VKxncdQrh1w",
+  "retrieved_at": "2026-12-04T15:12:32+00:00",
+  "sha256": "e502f98adbdea92835c9cfa35e6ef949372ad1c9612a09fc831f5ea426cbb64f",
+  "page_title": "羅文，張國榮和張學友合唱《這是我家》這首歌曲 Hong Kong我愛❤️Hong Kong 哥哥我愛❤️哥哥",
+  "candidate_title": "羅文，張國榮和張學友合唱《這是我家》這首歌曲 Hong Kong我愛❤️Hong Kong 哥哥我愛❤️哥哥",
+  "candidate_singer": "",
+  "query": "這是我家 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: Liky Woo .",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (羅文，張國榮和張學友合唱《這是我家》這首歌曲 Hong Kong我愛❤️Hong Kong 哥哥我愛❤️哥哥 ~ 這是我家)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Liky Woo "
+}

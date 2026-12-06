@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0016",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=1382587463",
+  "retrieved_at": "2026-12-04T15:06:11+00:00",
+  "sha256": "59ff3bd7d46acec582c1f5dd64cb14c9a4e061df7a1a44f8bb5739c3be963f53",
+  "page_title": "SUNDAY",
+  "candidate_title": "SUNDAY",
+  "candidate_singer": "FANATICS",
+  "query": "好彩又到Sunday 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 62.0,
+  "reasons": [
+    "title 95 (SUNDAY ~ 好彩又到Sunday)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

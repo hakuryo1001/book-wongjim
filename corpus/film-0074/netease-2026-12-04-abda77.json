@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0074",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=1459490755",
+  "retrieved_at": "2026-12-04T15:05:55+00:00",
+  "sha256": "abda77d40022bb7d15c03e5221735a30fd8d1f79f653565ed236ef7cfaa19c84",
+  "page_title": "躲也躲不了",
+  "candidate_title": "躲也躲不了",
+  "candidate_singer": "范丽诗",
+  "query": "躲也躲不了 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (躲也躲不了 ~ 躲也躲不了)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

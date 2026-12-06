@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0137",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=2124094590",
+  "retrieved_at": "2026-12-04T15:06:26+00:00",
+  "sha256": "046732b86457ea5f8f14100a7ed380152696f80acd63a0d7697869705eb8a59e",
+  "page_title": "Goodbye",
+  "candidate_title": "Goodbye",
+  "candidate_singer": "Toru",
+  "query": "忍著淚說Goodbye 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 62.0,
+  "reasons": [
+    "title 95 (Goodbye ~ 忍著淚說Goodbye)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0123",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=s9Pq28w-NhM",
+  "retrieved_at": "2026-12-04T15:09:56+00:00",
+  "sha256": "4d180d7410dba5994402b67d9d14a69d29cb2fce297bc297bfcd396d0dd0c57a",
+  "page_title": "Trần Tùng Linh 陳松齡 我愛上了英雄 1993",
+  "candidate_title": "Trần Tùng Linh 陳松齡 我愛上了英雄 1993",
+  "candidate_singer": "",
+  "query": "我愛上了英雄 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: lan  anh.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (Trần Tùng Linh 陳松齡 我愛上了英雄 1993 ~ 我愛上了英雄)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "lan  anh"
+}

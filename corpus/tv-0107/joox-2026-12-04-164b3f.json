@@ -1,22 +1,22 @@
 {
   "song_id": "tv-0107",
   "source": "joox",
-  "kind": "locator",
+  "kind": "text",
   "url": "https://www.joox.com/hk/single/Alv6WCsvs790DF6LpVvsmw==",
-  "retrieved_at": "2026-12-04T09:33:36+00:00",
-  "sha256": "164b3fff49eab5a1e672bff9898b3a2a4c8f979da25f353e9776c10c26458f7c",
+  "retrieved_at": "2026-12-04T15:05:48+00:00",
+  "sha256": "4bb969d0202295f20ea2c1218c30cde711e5e1723192e5400abbb653a64520df",
   "page_title": "世間始終你好 (Live)",
   "candidate_title": "世間始終你好 (Live)",
   "candidate_singer": "林子祥",
   "query": "世間始終你好 黃霑",
-  "text": null,
-  "status_code": null,
-  "note": "JOOX search hit. Lyric text was not stored.",
+  "text": "世間始終你好 (Live) 歌詞\n世間始終你好 (Live) - 林子祥/葉蒨文/李克勤/林曉峰/楊千嬅/李健/CoCo李玟/周筆暢/劉惜君/馬賽克樂隊/Mike 曾比特/毛不易/安崎/魔動閃霸/單依純/炎明熹\n詞：黃霑\n曲：顧嘉輝\n改編編曲：周家騵@牛班NEWBAND\n原唱：甄妮/羅文\n音樂總監：谷粟@牛班NEWBAND\n音響總監：何飈\n舞臺總監：李柯\n高級音樂顧問：許願\n音樂設計：王皓@WONDERWALL\n製作人：湯佩弦@牛班NEWBAND\n混音：周天澈混音團隊\n樂隊隊長：洪信傑@牛班NEWBAND\n鍵盤：洪信傑@牛班NEWBAND/張人傑Andy@牛班NEWBAND\n吉他：黃仲賢@牛班NEWBAND/倪偉恩@牛班NEWBAND\n貝斯：宣一亨@牛班NEWBAND\n鼓：範文君@牛班NEWBAND\n打擊樂：高興@牛班NEWBAND\nPGM：郭錦陽@牛班NEWBAND\n絃樂：劉星絃樂團\n管樂：The Best Brass\n小號：羅小龍\n薩克斯：卜麒\n長號：郭虎\nSP：索尼音樂版權代理（北京）有限公司\n男隊：\n問世間 是否此山最高\n（觀衆：嚯哈）\n或者 另有高處比天高\n（觀衆：嚯哈）\n女隊：\n在世間 自有山比此山更高\n但愛心 找不到比你好\n女隊：\n一山還比一山高\n（男隊：無一可比你）\n合：\n愛更高\n周筆暢：\n千百樣好\n林子祥/葉蒨文：\n論武功 俗世中不知邊個高\n或者 絕招同途異路\n李克勤/楊千嬅：\n但我知 論愛心找不到更好\n待我心 世間始終你好\n合：\n一山還比一山高\n男隊：\n真愛有如天高\n（女隊：愛更高)\n林曉峰：\n千百樣好\n合：\n論武功 俗世中不知邊個高\n（魔動閃霸：嚯哈）\n或者 絕招同途異路\n（馬賽克樂隊：嚯哈）\n但我知 論愛心找不到更好\n待我心 世間始終你好\n李克勤/楊千嬅：\n待我心 世間始終你好",
+  "status_code": 200,
+  "note": "Lyric text stored.",
   "error": "",
   "score": 78.0,
   "reasons": [
     "title 100 (世間始終你好 ~ 世間始終你好)"
   ],
-  "description_looks_like_lyrics": null,
+  "description_looks_like_lyrics": true,
   "channel": ""
 }

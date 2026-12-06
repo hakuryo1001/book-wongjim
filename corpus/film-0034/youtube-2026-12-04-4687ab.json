@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0034",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=NR71Pf_LaZE",
+  "retrieved_at": "2026-12-04T15:08:28+00:00",
+  "sha256": "4687abec95c14e40587bf86469275c234c56df70f0e9dbaa80d09dc2a3f741e0",
+  "page_title": "(中)李小龍 Bruce Lee 死亡遊戲 NG片段",
+  "candidate_title": "(中)李小龍 Bruce Lee 死亡遊戲 NG片段",
+  "candidate_singer": "",
+  "query": "死亡遊戲 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: w1988921.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 ((中)李小龍 Bruce Lee 死亡遊戲 NG片段 ~ 死亡遊戲)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "w1988921"
+}

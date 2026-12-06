@@ -1,0 +1,23 @@
+{
+  "song_id": "film-0147",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=319522",
+  "retrieved_at": "2026-12-04T15:06:06+00:00",
+  "sha256": "d4c78a2abc5f28ec5513861890ae114cdfdc8382f70d287a625f917311048aab",
+  "page_title": "梁祝",
+  "candidate_title": "梁祝",
+  "candidate_singer": "杨采妮",
+  "query": "梁祝 黃霑",
+  "text": "作词 : 黄霑\n作曲 : 何占豪/陈钢\n编曲 : Alex San\n无言到面前 与君分杯水\n清中有浓意 流出心底醉\n不论冤或缘 莫说蝴蝶梦\n还你此生此世 今世前世\n双双飞过万世千生去\n无言到面前 与君分杯水\n清中有浓意 流出心底醉\n不论冤或缘 莫说蝴蝶梦\n还你此生此世 今世前世\n双双飞过万世千生去\n不论冤或缘 莫说蝴蝶梦\n还你此生此世 今世前世\n双双飞过万世千生去",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (梁祝 ~ 梁祝)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

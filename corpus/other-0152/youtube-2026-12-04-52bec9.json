@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0152",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=cEBbD_R1hsc",
+  "retrieved_at": "2026-12-04T15:12:32+00:00",
+  "sha256": "16875016f3454242377cc7af7f688d28f06a7001b41cf1aa08146329f48a4e55",
+  "page_title": "金曲妙韻歲月情 EP97a - 黃霑粵語流行曲詞登峰造極 2015 上海灘--葉麗儀 1975 L-O-V-E Love--Wynners 1990 這是我家--香港電台合唱團 - 20181213a",
+  "candidate_title": "金曲妙韻歲月情 EP97a - 黃霑粵語流行曲詞登峰造極 2015 上海灘--葉麗儀 1975 L-O-V-E Love--Wynners 1990 這是我家--香港電台合唱團 - 20181213a",
+  "candidate_singer": "",
+  "query": "這是我家 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (金曲妙韻歲月情 EP97a - 黃霑粵語流行曲詞登峰造極 2015 上海灘--葉麗儀 1975 L-O-V-E Love--Wynners 1990 這是我家--香港電台合唱團 - 20181213a ~ 這是我家)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "MIHK.tv_Youtube第二台"
+}

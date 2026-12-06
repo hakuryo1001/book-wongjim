@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0118",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=196830",
+  "retrieved_at": "2026-12-04T15:06:02+00:00",
+  "sha256": "f6d1afcf8679908606ef40d452dbc0c4404a159f62f9ebf2a16db49e4deb5e31",
+  "page_title": "男人的心",
+  "candidate_title": "男人的心",
+  "candidate_singer": "张振宇",
+  "query": "男人的心 黃霑",
+  "text": "作词 : 胡力\n作曲 : 胡力\n白：不要说只有女人才会流泪\n不要说你是否懂得我的伤悲\n就让那背景消失在我梦中\n我的世界\n一阵阵风儿吹\n一片雪花随它飞\n一滴眼泪一杯酒\n痛心的我谁能懂\n风花雪月已过去\n多少留恋在心底\n一句话 一个故事 一首歌\n谁会明白一个男人的心\n谁懂受伤后的另一种滋味\n只能站在窗前\n对天呼喊\n心里没有太多的渴求\n只是需要一点一句安慰\n只需要夜里我能入睡\n只希望天明以后再看见你\n我不再流泪",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (男人的心 ~ 男人的心)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0012",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=700irzEzCU4",
+  "retrieved_at": "2026-12-04T15:10:30+00:00",
+  "sha256": "7137e59432fbb0c75aaeaf4cd4cc07a38c2abdb74889cd4267ef83d102bdf0f0",
+  "page_title": "誰能阻擋我的愛 [ 白孃孃 ] ( 潘迪華 )",
+  "candidate_title": "誰能阻擋我的愛 [ 白孃孃 ] ( 潘迪華 )",
+  "candidate_singer": "",
+  "query": "誰能阻擋我的愛 黃霑",
+  "text": "作曲：顧嘉煇    /   作詞：黃霑\n誰能使春花不再開\n誰能使秋月不再來\n誰能夠使我忘記你\n誰能阻擋我對你的愛\n誰能使白雲不伴月\n誰能使青山不傍海\n誰能夠使我忘記你\n誰能阻擋我對你的愛\n就算青山崩碧海變\n就算大地裂雲天開\n就算太陽也失光彩\n我的愛永遠都不會改\n就算是春花不再開\n就算是秋月不再來\n我也是永遠愛着你\n誰也難阻我對你的愛",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (誰能阻擋我的愛 [ 白孃孃 ] ( 潘迪華 ) ~ 誰能阻擋我的愛)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "影夢聲尋"
+}

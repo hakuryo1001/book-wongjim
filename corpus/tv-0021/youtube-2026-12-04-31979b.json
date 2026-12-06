@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0021",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=EnvGud9VLMU",
+  "retrieved_at": "2026-12-04T14:52:42+00:00",
+  "sha256": "1a3946e2f577f04dfa9e568142463e0c8415b3b63dde3ea7b700f38dea8c6cf5",
+  "page_title": "鑄情 盧家煌 梁碧玉",
+  "candidate_title": "鑄情 盧家煌 梁碧玉",
+  "candidate_singer": "",
+  "query": "鑄情 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (鑄情 盧家煌 梁碧玉 ~ 鑄情)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "hungfuk"
+}

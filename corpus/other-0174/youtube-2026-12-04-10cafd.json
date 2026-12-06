@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0174",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=qsFTs590UQI",
+  "retrieved_at": "2026-12-04T15:12:38+00:00",
+  "sha256": "1d679ca13cdd2ad69ead2efbf16b6337e6fb14aa10911ff16d534aa855c4f2be",
+  "page_title": "(經典回憶) 即場作曲 才子風範 - 顧嘉輝 & 許冠傑 黃霑",
+  "candidate_title": "(經典回憶) 即場作曲 才子風範 - 顧嘉輝 & 許冠傑 黃霑",
+  "candidate_singer": "",
+  "query": "回憶 黃霑",
+  "text": "當年在顧嘉輝離開香港前 黃霑為他寫了一首詩餞別\n更在 TVB 節目上邀 \"顧嘉輝\" 和 \"許冠傑\" 上台\n為這首詩即場譜上歌曲.....\n兩位才子三兩下子就譜出動人的旋律..\n為你獻上心韻\n為你我獻上心韻，似清風吹遍，\n令世界再現優美，像春到大自然。\n為你我創作佳韻​，好歌家家响遍，\n旋律細訴百樣情懷，誠意始終不變。\n寫出那綿綿意，動人肺腑，\n胸襟中傾出光芒萬千。\n譜出那人情暖，在人世間，\n嘉輝名傳萬世，將心聲獻。",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 ((經典回憶) 即場作曲 才子風範 - 顧嘉輝 & 許冠傑 黃霑 ~ 回憶)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Health Channel"
+}

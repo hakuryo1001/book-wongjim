@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0125",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=JbABrxw9fgE",
+  "retrieved_at": "2026-12-04T14:59:33+00:00",
+  "sha256": "7ca8b8bdaa1d698cc30963f897c4bb5754e176d9183b4ac05be5902e5b47c99b",
+  "page_title": "甄妮 留下我美夢",
+  "candidate_title": "甄妮 留下我美夢",
+  "candidate_singer": "",
+  "query": "留下我美夢 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: tomoyo262.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (甄妮 留下我美夢 ~ 留下我美夢)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "tomoyo262"
+}

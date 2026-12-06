@@ -3,20 +3,20 @@
   "source": "youtube",
   "kind": "locator",
   "url": "https://www.youtube.com/watch?v=L9tZWwNn-xk",
-  "retrieved_at": "2026-12-04T09:08:50+00:00",
-  "sha256": "a72dd20a07712c99b5183470af45e46c5a9ad38729c35d3de329b26040e6a30d",
+  "retrieved_at": "2026-12-04T15:08:00+00:00",
+  "sha256": "c55e0989441155a56f45e9b13b53d6fa9bebf9d6c0d3abff0b37ab73929f40ba",
   "page_title": "齊心就事成",
   "candidate_title": "齊心就事成",
   "candidate_singer": "",
   "query": "齊心就事成 黃霑",
   "text": null,
   "status_code": null,
-  "note": "description_looks_like_lyrics: no. Channel: The Wynners - Topic. Description text was not stored.",
+  "note": "Page is not a lyric body.",
   "error": "",
   "score": 78.0,
   "reasons": [
     "title 100 (齊心就事成 ~ 齊心就事成)"
   ],
   "description_looks_like_lyrics": false,
-  "channel": "The Wynners - Topic"
+  "channel": ""
 }

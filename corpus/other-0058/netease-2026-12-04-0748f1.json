@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0058",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=1299550366",
+  "retrieved_at": "2026-12-04T15:06:15+00:00",
+  "sha256": "ba52fd1e8d6b27aabc8bf23fe98109c26ffbd3891571fd7d11b4f3f60b9de89d",
+  "page_title": "祝福你（粤语）",
+  "candidate_title": "祝福你（粤语）",
+  "candidate_singer": "小蓓蕾组合",
+  "query": "祝福你 黃霑",
+  "text": "小蓓蕾组合-祝福你\n作词：香港童谣\n作曲：香港童谣\n祝福你在每一天里\n永远多彩多姿\n心坎中聚满百般好\n长存百般美\n祝福你在你一生里\n永远充满欢喜\n好开心共你好知己\n时时笑开眉\n春风为你吹开满山花\n秋月伴你天空万里飞\n让夏夜灿烂渗进美梦\n冬天冰霜不至\n祝福你在每一天里\n永远多彩多姿\n心坎中聚满百般好\n长存百般美\n衷心祝福你永远祝福你\n达到真善美\n祝福你在每一天里\n永远多彩多姿\n心坎中聚满百般好\n长存百般美\n祝福你在你一生里\n永远充满欢喜\n好开心共你好知己\n时时笑开眉\n春风为你吹开满山花\n秋月伴你天空万里飞\n让夏夜灿烂渗进美梦\n冬天冰霜不至\n祝福你在每一天里\n永远多彩多姿\n心坎中聚满百般好\n长存百般美\n祝福你在你一生里\n永远充满欢喜\n好开心共你好知己\n时时笑开眉\n衷心祝福你永远祝福你\n达到真善美",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (祝福你 ~ 祝福你)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

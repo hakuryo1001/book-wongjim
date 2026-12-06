@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0134",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=AI0PNa-ApIU",
+  "retrieved_at": "2026-12-04T15:12:13+00:00",
+  "sha256": "4720668e704cc6a2ffc304614a51159634090d59c4a707b29d2c0fce13a7fa34",
+  "page_title": "葉麗儀-情盡於此(1984年)",
+  "candidate_title": "葉麗儀-情盡於此(1984年)",
+  "candidate_singer": "",
+  "query": "情盡於此 黃霑",
+  "text": "最被人遺忘的一個版本，歌曲收錄於葉麗儀與葉振棠在84年推出的《笑傲江湖》合輯之中。\n曲：伊藤薰/詞：黃霑；俞琤\n主唱:葉麗儀\n情盡於此\n情盡於此 恨愛??不再記住\n此刻只想休息 讓那恬靜再開始\n緣盡於絲 逝去已逝不再掛住\n今天起我一生中 沒有你亦會可以\n可惜偏偏心裡邊 天天都會記起千次\n一邊想起一邊哭泣 心中的淚似水湧至\n心知滄海一經過後 就難為水\n難盡於此 就算你願不再記住\n此刻心也不熄 細雨裡又再開始\n難盡於絲 逝去往事偏要掛住\n今天起我一生中 沒有你又哪可以\n(今天起沒有你 絕對不可以)",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (葉麗儀-情盡於此(1984年) ~ 情盡於此)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "8228me"
+}

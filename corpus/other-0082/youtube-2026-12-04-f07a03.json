@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0082",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=1qRMDFXvUJY",
+  "retrieved_at": "2026-12-04T15:11:31+00:00",
+  "sha256": "082fde03712bce46ebe413f6883bf245260e3927ec8a8bcaff2c777a2e61d601",
+  "page_title": "忘情不願愛",
+  "candidate_title": "忘情不願愛",
+  "candidate_singer": "",
+  "query": "忘情不願愛 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (忘情不願愛 ~ 忘情不願愛)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "薰妮 - Topic"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0126",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=1298402026",
+  "retrieved_at": "2026-12-04T15:06:22+00:00",
+  "sha256": "53f7f53b6cc39d6bea15d682e3972109b960f479a657baceb17f3c67da9bcdbd",
+  "page_title": "滚滚长江东逝水",
+  "candidate_title": "滚滚长江东逝水",
+  "candidate_singer": "杨洪基",
+  "query": "逝水 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (滚滚长江东逝水 ~ 逝水)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

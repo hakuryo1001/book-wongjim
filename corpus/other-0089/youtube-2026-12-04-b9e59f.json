@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0089",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=1U2KtSrvKdg",
+  "retrieved_at": "2026-12-04T15:11:49+00:00",
+  "sha256": "09d2a5abee120703886985c694dfeb73a51c35cb0e592626e8fce226fe784e2f",
+  "page_title": "仍然記得嗰一次 | 杜麗莎 | 粵語 | 高清 | 演唱版本",
+  "candidate_title": "仍然記得嗰一次 | 杜麗莎 | 粵語 | 高清 | 演唱版本",
+  "candidate_singer": "",
+  "query": "仍然記得嗰一次 黃霑",
+  "text": "仍然記得嗰一次\n主唱:杜麗莎\n作曲:林子祥\n作詞:黃霑\n..那句句嘅說話,那種種真心意,彷彿不失當初愛意..\nStock footage provided by Vedan Media, downloaded from https://www.youtube.com/watch?v=EBZeS1Mec-Y",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (仍然記得嗰一次 ~ 仍然記得嗰一次)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "啊比馬工作室  Ahbima Workshop"
+}

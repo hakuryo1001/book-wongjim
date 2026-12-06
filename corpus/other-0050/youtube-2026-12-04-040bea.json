@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0050",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=N0ty-tGlR6E",
+  "retrieved_at": "2026-12-04T15:11:18+00:00",
+  "sha256": "2467ca408a68e838f5fe32723a3cd6493efcc91d95343d31386b33a018fba1e4",
+  "page_title": "張德蘭金曲～ 舊侶難忘 1",
+  "candidate_title": "張德蘭金曲～ 舊侶難忘 1",
+  "candidate_singer": "",
+  "query": "舊侶難忘 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (張德蘭金曲～ 舊侶難忘 1 ~ 舊侶難忘)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "taklanfans"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0108",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=O1KqVcvingA",
+  "retrieved_at": "2026-12-04T14:55:08+00:00",
+  "sha256": "7f4be9719ce535fc2638ef07ed4d0142afac5544ab82f0435afc0ca0af1226e8",
+  "page_title": "千愁記舊情   羅文〈歌手演唱版〉",
+  "candidate_title": "千愁記舊情   羅文〈歌手演唱版〉",
+  "candidate_singer": "",
+  "query": "千愁記舊情 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: KaraOK4Ever.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (千愁記舊情 羅文〈歌手演唱版〉 ~ 千愁記舊情)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "KaraOK4Ever"
+}

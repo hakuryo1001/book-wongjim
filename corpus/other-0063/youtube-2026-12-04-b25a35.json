@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0063",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=IiqKpRapvVU",
+  "retrieved_at": "2026-12-04T15:11:26+00:00",
+  "sha256": "b25a3592cc18072ce45c38a60f82057eaaa8a9c9a96cf62525ae27c7e4573d9f",
+  "page_title": "鄧麗君-忘記他 (粵) MV",
+  "candidate_title": "鄧麗君-忘記他 (粵) MV",
+  "candidate_singer": "",
+  "query": "忘記他 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: music channel.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (鄧麗君-忘記他 (粵) MV ~ 忘記他)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "music channel"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0125",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=Rub0ozzOuzo",
+  "retrieved_at": "2026-12-04T15:07:07+00:00",
+  "sha256": "234e19d933bfb20c70cd3cef02328e74ad34ba2d7531d6b4ba60ffff29132de3",
+  "page_title": "《留下我美夢》甄妮 Jenny Tseng (1986)",
+  "candidate_title": "《留下我美夢》甄妮 Jenny Tseng (1986)",
+  "candidate_singer": "",
+  "query": "留下我美夢 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (《留下我美夢》甄妮 Jenny Tseng (1986) ~ 留下我美夢)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Gordon Chan  📷 🎧"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0118",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=xXlyFWceqks",
+  "retrieved_at": "2026-12-04T15:07:04+00:00",
+  "sha256": "94f97c15769fe5194b5c4e073173b143b4bc8e455e354c67b5dc13a104c48ad2",
+  "page_title": "關菊英 呂方 | 雪山飛狐",
+  "candidate_title": "關菊英 呂方 | 雪山飛狐",
+  "candidate_singer": "",
+  "query": "雪山飛狐 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: Nhẫn Nguyễn.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (關菊英 呂方 | 雪山飛狐 ~ 雪山飛狐)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Nhẫn Nguyễn"
+}

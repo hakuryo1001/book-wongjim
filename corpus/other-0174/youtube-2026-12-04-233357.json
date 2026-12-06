@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0174",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=NRyolRW4q4c",
+  "retrieved_at": "2026-12-04T15:12:38+00:00",
+  "sha256": "2333570fb3cdf2143bf33f01fef0156f609bceaa47c18e840539ddaa0bec3d15",
+  "page_title": "經典回憶～黃霑林燕妮台上打情！懶理他人",
+  "candidate_title": "經典回憶～黃霑林燕妮台上打情！懶理他人",
+  "candidate_singer": "",
+  "query": "回憶 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: nam ol.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (經典回憶～黃霑林燕妮台上打情！懶理他人 ~ 回憶)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "nam ol"
+}

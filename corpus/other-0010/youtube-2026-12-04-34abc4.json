@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0010",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=fc6_drPisG0",
+  "retrieved_at": "2026-12-04T15:10:48+00:00",
+  "sha256": "055edf72d085571159168dcdaab1426ae656c8e1fb07b14e2a48c601532c41f3",
+  "page_title": "太極樂隊 - 恭喜你 [粵][翻唱] (Karaoke)",
+  "candidate_title": "太極樂隊 - 恭喜你 [粵][翻唱] (Karaoke)",
+  "candidate_singer": "",
+  "query": "恭喜你 黃霑",
+  "text": "作曲: 黃霑 | 作詞: 龐秋華 | 編曲: 唐奕聰\n翻唱: 太極樂隊\n原唱: 文千歲,李寶瑩\n收錄於1993年【華納群星賀歲金曲-喜上加喜】雜錦精選\n首次收錄於1973年【大家恭喜】文千歲,李寶瑩專輯",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (太極樂隊 - 恭喜你 [粵][翻唱] (Karaoke) ~ 恭喜你)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Sing Along"
+}

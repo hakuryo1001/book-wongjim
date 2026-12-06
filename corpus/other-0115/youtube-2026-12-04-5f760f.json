@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0115",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=L93qqXLo9nc",
+  "retrieved_at": "2026-12-04T15:12:02+00:00",
+  "sha256": "5f760fdbf5caa45c4dbb0764838f2dfb64ac10628b784a3707ed8923e4c27d77",
+  "page_title": "珍珠指環的約誓 -- 京華春夢    李俊龍",
+  "candidate_title": "珍珠指環的約誓 -- 京華春夢    李俊龍",
+  "candidate_singer": "",
+  "query": "珍珠指環的約誓 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: Athena Kung.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (珍珠指環的約誓 ~ 珍珠指環的約誓)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Athena Kung"
+}

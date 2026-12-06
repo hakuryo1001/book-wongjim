@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0064",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=pEE2I47ndG4",
+  "retrieved_at": "2026-12-04T15:08:57+00:00",
+  "sha256": "ca45bc5c0c2902be7f693667373fb678b79bbf572a9bb1e333b42bdd6765dbfc",
+  "page_title": "東方的威風　プロジェクトＡのテーマ～”ごじゃっぺ”LIVE2009　エンディングテーマ～(sound only)",
+  "candidate_title": "東方的威風　プロジェクトＡのテーマ～”ごじゃっぺ”LIVE2009　エンディングテーマ～(sound only)",
+  "candidate_singer": "",
+  "query": "東方的威風 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (東方的威風 プロジェクトＡのテーマ～”ごじゃっぺ”LIVE2009 エンディングテーマ～(sound only) ~ 東方的威風)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "fugaku100kmovie"
+}

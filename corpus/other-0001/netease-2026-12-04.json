@@ -1,0 +1,23 @@
+{
+  "song_id": "other-0001",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=265569",
+  "retrieved_at": "2026-12-04T15:06:09+00:00",
+  "sha256": "3c710460b9aaef22a5fb99c7a174363c7efe6656b9b9dfcb4f81b9cee06d1805",
+  "page_title": "友誼萬歲",
+  "candidate_title": "友誼萬歲",
+  "candidate_singer": "李丽蕊",
+  "query": "友誼萬歲 黃霑",
+  "text": "作曲 : DP/郑国江\n朋友 再見\n聲聲往昔歡笑 來日記取\n憶記舊日情誼\n痛哭歡笑在校園裡\n一切別恨離愁\n埋藏心裡　日後再追\n一切歡呼嘆息\n印於心裡　默默懷記\n離去　倍覺依依\n這一生裡　仍念我師\n此際話別臨岐\n再隱隱記　舊日淘氣\n小鳥今天遠飛\n離巢他去　但願進取\n指引光輝遠景\n有足跡處\n盡是桃李\n誠意送上祝福\n盼好風會　常為你吹\n此際伸手笑握\n縱聲歌唱　在校園裡\n不理日後如何\n前途趕上　步步進取\n今天雙手放開\n再握之際　又在何處",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (友誼萬歲 ~ 友誼萬歲)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

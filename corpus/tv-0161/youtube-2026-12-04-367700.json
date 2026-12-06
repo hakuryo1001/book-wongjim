@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0161",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=d5mb90p-HB0",
+  "retrieved_at": "2026-12-04T15:07:42+00:00",
+  "sha256": "90688235e83676f1f626f75b81de2ecda905d6eaa433e83c51b894f5711acc3e",
+  "page_title": "無悔愛你一生 - 李樂詩 @ 唱好女神演唱會",
+  "candidate_title": "無悔愛你一生 - 李樂詩 @ 唱好女神演唱會",
+  "candidate_singer": "",
+  "query": "無悔愛你一生 黃霑",
+  "text": "曲：顧家煇 詞：黃霑\n編曲、監製：袁卓繁\n主唱：李樂詩\n唱片公司：飛圖",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (無悔愛你一生 ~ 無悔愛你一生)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Big Fog Mountain"
+}

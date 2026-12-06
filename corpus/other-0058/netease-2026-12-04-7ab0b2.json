@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0058",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=1418426585",
+  "retrieved_at": "2026-12-04T15:06:16+00:00",
+  "sha256": "7ab0b22606ebc7cd0580b4f39b8ef7ebe4d896bfacabe1ceec7391333b131296",
+  "page_title": "祝福你(粤语新年歌)",
+  "candidate_title": "祝福你(粤语新年歌)",
+  "candidate_singer": "一颗飘",
+  "query": "祝福你 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (祝福你 ~ 祝福你)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0065",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=0DgFPZKltFU",
+  "retrieved_at": "2026-12-04T15:11:17+00:00",
+  "sha256": "d45cc98d2a2d779e62b21de4c3ae7aa97a45a2a49208bd08b8ec84882c6efa5c",
+  "page_title": "雷安娜【痴心再會期 1981】(歌詞MV)(1080p)(作曲/填詞：黃霑)(Annabelle Lui)",
+  "candidate_title": "雷安娜【痴心再會期 1981】(歌詞MV)(1080p)(作曲/填詞：黃霑)(Annabelle Lui)",
+  "candidate_singer": "",
+  "query": "痴心再會期 黃霑",
+  "text": "演唱：雷安娜(Annabelle Lui)\n作曲：黃霑\n填詞：黃霑\n編曲：盧東尼\n南北西東 海闊天空\n秋雨春風中都掛住你\n來也匆匆 去亦匆匆\n不必等相逢先可以回味\n人海相知 一次相依\n一瞬痴痴有千萬記\n何必天天也在身邊\n相思債未還必得再會期\n心中早已屬於你\n雖則以後人兩地\n他朝相見 重分享心事\n相思債奉還歡喜\n人在去後 一切未變舊\n一切始終都千樣美\n能保真心 切莫灰心\n知否痴心人必得再會期",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (雷安娜【痴心再會期 1981】(歌詞MV)(1080p)(作曲/填詞：黃霑)(Annabelle Lui) ~ 痴心再會期)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "沿途有你 2"
+}

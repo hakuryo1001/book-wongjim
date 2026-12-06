@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0108",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=s6RTX-YMsdc",
+  "retrieved_at": "2026-12-04T15:11:54+00:00",
+  "sha256": "3434b9fa509985f57ea5fe6e293147e9adfa49212937fb4ac8c0490797dc911c",
+  "page_title": "情話",
+  "candidate_title": "情話",
+  "candidate_singer": "",
+  "query": "情話 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (情話 ~ 情話)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "鄧麗君 Teresa Teng テレサ・テン"
+}

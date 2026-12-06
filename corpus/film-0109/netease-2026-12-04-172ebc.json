@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0109",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=2031199879",
+  "retrieved_at": "2026-12-04T15:06:01+00:00",
+  "sha256": "977d11c0f0f0722b3e9e72c1255e64fcec9f90bdec9d1646731b053c6dc67d49",
+  "page_title": "醉了",
+  "candidate_title": "醉了",
+  "candidate_singer": "索南多杰",
+  "query": "醉了 黃霑",
+  "text": "作词 : 尖·扎才\n作曲 : 念桑多杰\n江河唱歌\n高山醉了\n格桑花开\n蜂蝶醉了\n洁白的羊群\n随云飘动在\n无边的草原\n美了那悠扬的牧歌\n美了那黑色账房的家园\n天堂草原我的爱\n骏马奔驰\n汉子醉了\n青稞敬酒\n龙碗醉了\n草原的情歌\n随风飞扬在\n天边的花海\n美了那日月的眼睛\n美了那游牧飞奔的思念\n天堂草原我的情\n美了那日月的眼睛\n美了那游牧飞奔的思念\n天堂草原我的情",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (醉了 ~ 醉了)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

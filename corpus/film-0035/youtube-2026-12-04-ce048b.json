@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0035",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=LPjbiyPZr54",
+  "retrieved_at": "2026-12-04T15:08:32+00:00",
+  "sha256": "ce048b69e2bff616fc3ffa0bad25980c065b3df489f30eecbf5d487acda724a4",
+  "page_title": "不可以逃避",
+  "candidate_title": "不可以逃避",
+  "candidate_singer": "",
+  "query": "不可以逃避 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: The Wynners - Topic.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (不可以逃避 ~ 不可以逃避)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "The Wynners - Topic"
+}

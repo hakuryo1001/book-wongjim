@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0107",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=Oy6SgQnCepA",
+  "retrieved_at": "2026-12-04T15:12:05+00:00",
+  "sha256": "8c0fc358a7dc5685440735e61f3a1e4737f0f91bc694fe48d3e99147df909363",
+  "page_title": "有誰知我此時情",
+  "candidate_title": "有誰知我此時情",
+  "candidate_singer": "",
+  "query": "有誰知我此時情 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (有誰知我此時情 ~ 有誰知我此時情)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "鄧麗君 Teresa Teng テレサ・テン"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0130",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=1330451948",
+  "retrieved_at": "2026-12-04T15:06:24+00:00",
+  "sha256": "0fe707c4303caf222f094a16e9c3c453202980301b7ae05fb4fa4bed17c10513",
+  "page_title": "男人女人",
+  "candidate_title": "男人女人",
+  "candidate_singer": "郑铭乔",
+  "query": "男人女人 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (男人女人 ~ 男人女人)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

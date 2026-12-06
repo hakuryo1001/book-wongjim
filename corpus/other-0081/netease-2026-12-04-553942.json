@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0081",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=3427783403",
+  "retrieved_at": "2026-12-04T15:06:16+00:00",
+  "sha256": "55394239bdf3dca0a6fc505584e06aa973e72893377118f52833c16e22a1f509",
+  "page_title": "明明是为你才改变",
+  "candidate_title": "明明是为你才改变",
+  "candidate_singer": "琪",
+  "query": "明明是 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (明明是为你才改变 ~ 明明是)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

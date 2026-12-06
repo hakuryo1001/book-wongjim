@@ -1,0 +1,23 @@
+{
+  "song_id": "film-0027",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=533774085",
+  "retrieved_at": "2026-12-04T15:05:50+00:00",
+  "sha256": "3fd054c42446cfff02528e24de1d50fd862341bdf38aea7b1f4e950c25595695",
+  "page_title": "大丈夫 (Play World Tour Live)",
+  "candidate_title": "大丈夫 (Play World Tour Live)",
+  "candidate_singer": "蔡依林",
+  "query": "大丈夫 黃霑",
+  "text": "作词 : 陈镇川\n作曲 : Jonas Jeberg/Mikkel Remee Sigvardt/Mich Hansen/Nina Woodford\n编曲 : 小安\n编曲：小安\n监制：阿弟仔\n听比说得多 不怕我啰嗦\n知道我难过 陪着我沉默\n手机桌布只有我 很多甜蜜小动作\n自己吃饭没胃口 刷卡之前先问我\n喜欢我朋友 也会爱我的狗\n懂环保爱地球 保护我像英雄\n总是大方介绍我 什么节日都记得\n陪我减肥吃苹果 帮我买口红\nI don't want a boyfriend boyfriend\nI need a real man\n诚实的嘴 可靠的肩 温柔的眼\nI don't want a boyfriend boyfriend\nI need a real man\nReal man real man real man real man\n何时出现 何时出现\n何时出现 何时出现\n会玩会工作 会疯会生活\n会下厨会运动 会爱会做梦\n又像男孩又成熟 对我大方自己抠\n教我绝招打电动 什么都有我\nI don't want a boyfriend boyfriend\nI need a real man\n诚实的嘴 可靠的肩 温柔的眼\nI don't want a boyfriend boyfriend\nI need a real man\nReal man real man real man real man\n何时出现 何时出现\n何时出现 何时出现\nReal man real man real man real man\nReal man real man real man real man\n何时出现\n何时出现 何时出现\nReal man real man\n大丈夫耍酷耍温柔\n肩膀什么都扛得动\n我嘴唇轻轻动一动\n就知道我在想什么\nJust show me one real man\n十项全男 real man\nI don't want a boyfriend boyfriend\nI need a real man\n诚实的嘴 可靠的肩 温柔的眼\nI don't want a boyfriend boyfriend\nI need a real man\nReal man real man real man\nI don't want a boyfriend boyfriend\nI need a real man\n诚实的嘴 可靠的肩 温柔的眼\nI don't want a boyfriend boyfriend\nI need a real man\nReal man real man real man real man",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (大丈夫 ~ 大丈夫)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

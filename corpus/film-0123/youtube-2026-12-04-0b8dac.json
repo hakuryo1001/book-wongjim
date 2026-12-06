@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0123",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=IXyzlQV_-7I",
+  "retrieved_at": "2026-12-04T15:09:56+00:00",
+  "sha256": "0b8dac5114dfdc987d468b36d421fc3c4b71c3c760eaafa0a5f560a5c24e9561",
+  "page_title": "陳松伶〈我愛上了英雄(國)〉封面MV｜娛樂唱片",
+  "candidate_title": "陳松伶〈我愛上了英雄(國)〉封面MV｜娛樂唱片",
+  "candidate_singer": "",
+  "query": "我愛上了英雄 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: CROWN 娛樂音樂.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (陳松伶〈我愛上了英雄(國)〉封面MV｜娛樂唱片 ~ 我愛上了英雄)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "CROWN 娛樂音樂"
+}

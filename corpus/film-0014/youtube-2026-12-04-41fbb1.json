@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0014",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=WUjiJeQ-fYY",
+  "retrieved_at": "2026-12-04T15:08:18+00:00",
+  "sha256": "c2aa5d62f50c35539d8c5fd522005b42ccf38a78910ef54ab1d73aee47e83aa5",
+  "page_title": "彭健新丨玩吓啦丨至尊金曲聲雅廊Encore演唱會",
+  "candidate_title": "彭健新丨玩吓啦丨至尊金曲聲雅廊Encore演唱會",
+  "candidate_singer": "",
+  "query": "玩吓啦 黃霑",
+  "text": "玩吓啦　唱：彭健新\n曲：鍾鎮濤/彭健新　詞：黃霑　編：區志雄\n天天搵個兩三餐　囉囉攣心掛掛\n家吓乜野都假最好係唱野玩結他\n高歌一曲最輕鬆好應該高興下\n今朝辛苦到依家週身冤真怕怕\n家吓乜野都假最好係笑吓玩吓啦\n一於高聲笑嘻哈好應該高興下\n無謂皺眉多牽掛且把憂傷先放下\n算我唱得嘰嘰呱呱無有怕理得佢笑甩下巴\n金剛圈咁緊既開支　馬騮精都會怕\n家吓乜野都假最好係跳跳紮玩吓啦\n天天奔波咁緊張　好應該鬆吓喇\n無謂翳住谷鬼氣　開心啲好講說話\n有理無理睇開啲啦　化化化老虎蟹都玩番下\n今天幾大要開心　世界冧都咪怕\n家吓乜野都假　鬧我就當佢吹喇叭\n一生幾何有開心好應該高興下\n一生幾何有開心好應該高興下",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (彭健新丨玩吓啦丨至尊金曲聲雅廊Encore演唱會 ~ 玩吓啦)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "環星音樂 / 環星娛樂 WSM Music HK"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0070",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=kMqwPe_zQcg",
+  "retrieved_at": "2026-12-04T15:11:37+00:00",
+  "sha256": "b77e47f0fa04a52543f809dd30cfd90940544689baa110f73d73a7424387fa07",
+  "page_title": "夜來香",
+  "candidate_title": "夜來香",
+  "candidate_singer": "",
+  "query": "夜來香 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (夜來香 ~ 夜來香)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "George Lam - Topic"
+}

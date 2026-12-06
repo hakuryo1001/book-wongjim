@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0119",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=efmO3VMdo_M",
+  "retrieved_at": "2026-12-04T15:12:12+00:00",
+  "sha256": "0f10e497227ba829d35d33df2ed3427730a4039de7700ecf4ad5eab44310a069",
+  "page_title": "寶玉成婚 - 羅文",
+  "candidate_title": "寶玉成婚 - 羅文",
+  "candidate_singer": "",
+  "query": "寶玉成婚 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: Patrick Tan.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (寶玉成婚 ~ 寶玉成婚)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Patrick Tan"
+}

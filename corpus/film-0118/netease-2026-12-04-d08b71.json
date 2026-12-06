@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0118",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=3343170405",
+  "retrieved_at": "2026-12-04T15:06:02+00:00",
+  "sha256": "f87734b95435ec6ff8596c8a87cca29a256714245dbe55db89631e08cdfd99f9",
+  "page_title": "男人的心",
+  "candidate_title": "男人的心",
+  "candidate_singer": "云",
+  "query": "男人的心 黃霑",
+  "text": "曲词 苏云行\n我没有 男人的心\n却听懂 他在 述说的爱情\n原来无人心\n你那么失望难过伤心\n我没听到清晰的声音\n想说话也那样般透明\n我的浮尘往事啊 随风都去吧\n莫名的爱 像那些\n无名的路啊 都给了你\n谁能想起那曾经的际遇\n他听到的心 是给你\n话说 风雨 停了 谁在 倾听 我的\n是那些孤单的往事啊 和男人的心\n我没有 男人的心\n却听懂 他在 述说的爱情\n原来无人心\n你那么失望难过伤心\n我没听到清晰的声音\n想说话也那样般透明\n我的浮尘往事啊 随风都去吧\n莫名的爱 像那些\n无名的路啊 都给了你\n谁能想起那曾经的际遇\n他听到的心 是给你\n话说 风雨 停了 谁在 倾听 我的\n是那些孤单的往事啊 和",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (男人的心 ~ 男人的心)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

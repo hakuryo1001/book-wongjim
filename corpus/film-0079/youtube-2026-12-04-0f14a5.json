@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0079",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=YzJg4NQ15Jo",
+  "retrieved_at": "2026-12-04T15:09:13+00:00",
+  "sha256": "9d24e655b1bf5d239c3edcf6e59975d833f3eaff279e0fea17c008f73aec5862",
+  "page_title": "电影原画《倩女幽魂》歌曲MV-张国荣",
+  "candidate_title": "电影原画《倩女幽魂》歌曲MV-张国荣",
+  "candidate_singer": "",
+  "query": "倩女幽魂 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (电影原画《倩女幽魂》歌曲MV-张国荣 ~ 倩女幽魂)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "李鸿洋"
+}

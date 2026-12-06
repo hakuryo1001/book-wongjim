@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0004",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=2756152665",
+  "retrieved_at": "2026-12-04T15:06:10+00:00",
+  "sha256": "28cb2c44cd92d07245471c10afe29b27ea533dbbdabc30476fb846bb2243823d",
+  "page_title": "Tears Of Love",
+  "candidate_title": "Tears Of Love",
+  "candidate_singer": "fredericknamsrai、moxiel",
+  "query": "Tears Of Love 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (Tears Of Love ~ Tears Of Love)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

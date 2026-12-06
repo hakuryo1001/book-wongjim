@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0125",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=D7dU_b6OVfY",
+  "retrieved_at": "2026-12-04T15:12:21+00:00",
+  "sha256": "c46f2f92567af422a4272a6fb285601c12ba79113450abbbbfcff0376b422abc",
+  "page_title": "過路人 (原唱：盧冠廷) | 曲：盧冠廷 詞：黃霑 | 當下Cover 004",
+  "candidate_title": "過路人 (原唱：盧冠廷) | 曲：盧冠廷 詞：黃霑 | 當下Cover 004",
+  "candidate_singer": "",
+  "query": "過路人 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (過路人 ~ 過路人)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "當下音樂 ccmusichk"
+}

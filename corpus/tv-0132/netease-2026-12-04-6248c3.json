@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0132",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=194567",
+  "retrieved_at": "2026-12-04T15:05:42+00:00",
+  "sha256": "882c27a521058a73b47a265e88b4d203eced94a11c0bc98452811b0a04b02768",
+  "page_title": "昂首向天唱",
+  "candidate_title": "昂首向天唱",
+  "candidate_singer": "郑少秋",
+  "query": "昂首向天唱 黃霑",
+  "text": "作词 : 黄霑\n作曲 : 顾嘉煇\n编辑：戈壁沙漠\n踏沙吸露饮风霜\n觅取心上芬芳\n心似冰雪自洁兮\n超脱浊浪\n独醒非因众皆醉兮\n我只欣赏孤芳\n昂首向天唱兮\n心声天际响\n狂歌千声当哭唱兮\n山河向北望\n心潮泛家国兮沧桑\n离骚倾尽哀九歌\n独取天问清腔\n风骨吐傲气兮\n心魄生香\n问天非因要天应兮\n要与日月分光\n投身向水唱兮\n心声水里响\n狂歌一曲当哭唱兮\n披怒发闯荡\n飘然过千里兮\n万重浪",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (昂首向天唱 ~ 昂首向天唱)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

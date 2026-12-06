@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0147",
+  "source": "jgospel",
+  "kind": "text",
+  "url": "https://www.jgospel.net/c/1/35148/292/3986/%E5%BC%B5%E5%9C%8B%E6%A6%AE-%E7%95%99%E4%BD%8F%E6%98%A8%E5%A4%A9.aspx",
+  "retrieved_at": "2026-12-04T18:35:50+00:00",
+  "sha256": "b48c108e133c3b9f173e3d28cc198c7e925d4a4ce2829fec2d47540de90babe8",
+  "page_title": "留住昨天",
+  "candidate_title": "留住昨天",
+  "candidate_singer": "張國榮",
+  "query": "留住昨天",
+  "text": "作詞：黃沾\n作曲：顧嘉輝\n留住昨天，於我心內，\n不肯丟?，留到未來；\n留待那天，當我寂寥，\n可以回味這份愛。\n情在昨天，湧進心內，\n舒適的感覺，和你同來；\n流入我心，將結解開，\n使我嘗盡瘋狂愛，\n如斯的優美。\n*我像人換骨，又脫胎，\n坐白雲浮到天外；\n我像人著火，又似是中魔，\n發誓留住昨天的愛，\n昨天的愛。\n留住你心，於我心內，\n當天的感覺，就會回來；\n留待雨天，解我憂傷，\n使我回味這份愛，\n重回味這份愛。",
+  "status_code": 200,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (留住昨天 ~ 留住昨天)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

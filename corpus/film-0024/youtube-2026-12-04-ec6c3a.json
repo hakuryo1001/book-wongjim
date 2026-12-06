@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0024",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=nsK_XfTcEVI",
+  "retrieved_at": "2026-12-04T15:08:33+00:00",
+  "sha256": "012cd08d6f5d2ed0b583d8b7420c4907a1f239faa1e6aa6eca5afe63206ee159",
+  "page_title": "流行經典50年｜關寶慧靚聲演繹《今天我非常寂寞》！｜鍾鎮濤｜廣東歌｜音樂",
+  "candidate_title": "流行經典50年｜關寶慧靚聲演繹《今天我非常寂寞》！｜鍾鎮濤｜廣東歌｜音樂",
+  "candidate_singer": "",
+  "query": "今天我滿懷寂寞 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (流行經典50年｜關寶慧靚聲演繹《今天我非常寂寞》！｜鍾鎮濤｜廣東歌｜音樂 ~ 今天我非常寂寞)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "TVB (official)"
+}

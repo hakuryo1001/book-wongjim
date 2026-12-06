@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0137",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=2022947702",
+  "retrieved_at": "2026-12-04T15:06:25+00:00",
+  "sha256": "3eedbb1649dad7f2ce6727a1521ddb3c5bcbf7b4f4700a3bb3e4d1f2b0e3d3ee",
+  "page_title": "Goodbye",
+  "candidate_title": "Goodbye",
+  "candidate_singer": "Brave Girls",
+  "query": "忍著淚說Goodbye 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 62.0,
+  "reasons": [
+    "title 95 (Goodbye ~ 忍著淚說Goodbye)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

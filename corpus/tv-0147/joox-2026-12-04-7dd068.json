@@ -1,22 +1,22 @@
 {
   "song_id": "tv-0147",
   "source": "joox",
-  "kind": "locator",
+  "kind": "text",
   "url": "https://www.joox.com/hk/single/m35HbxhhDf0iNoaiEZ1B5w==",
-  "retrieved_at": "2026-12-04T09:34:47+00:00",
-  "sha256": "7dd0682cbb78f19a31fb9380ee49e0a83b2f7e499431899e5fff1d913bffa3bf",
+  "retrieved_at": "2026-12-04T15:06:07+00:00",
+  "sha256": "01362210ba32bfecc4845e869e7b9b7493179dc3a451bada97a10e9ff6fd21df",
   "page_title": "投入生命 (cover: 溫兆倫) (Live)",
   "candidate_title": "投入生命 (cover: 溫兆倫) (Live)",
   "candidate_singer": "藍惠媚",
   "query": "投入生命 黃霑",
-  "text": null,
-  "status_code": null,
-  "note": "JOOX search hit. Lyric text was not stored.",
+  "text": "投入生命 (cover: 溫兆倫) (Live) 歌詞\n投入生命-溫兆倫\n讓青春投入生命\n讓活力投射滿身勁\n傾出一切熱心熱血熱誠\n努力從來都未停\n為盡塵緣一份情\n沖天一次獅吼\n讓江山聽我心聲\n讓青春投入心靈\n學金剛凝聚我堅定\n修身修性熱心熱血熱誠\n向著前途奔未停\n虎躍龍騰不為虛名\n拈花笑一聲\n讓世界聽我的經\n在深山高嶺上\n去練身手勁\n在紅日明月中\n啟發我滿心清\n投入一份真誠\n踏紅塵來做個精英\n讓青春投入心靈\n學金剛凝聚我堅定\n修身修性熱心熱血熱誠\n向著前途奔未停\n虎躍龍騰不為虛名\n拈花笑一聲\n讓世界聽我的經\n在深山高嶺上\n去練身手勁\n在紅日明月中\n啟發我滿心清\n投入一份真誠\n踏紅塵來做個精英\n在深山高嶺上\n去練身手勁\n在紅日明月中\n啟發我滿心清\n投入一份真誠\n踏紅塵來做個精英\n未經許可,不得翻唱或使用",
+  "status_code": 200,
+  "note": "Lyric text stored.",
   "error": "",
   "score": 78.0,
   "reasons": [
     "title 100 (投入生命 ~ 投入生命)"
   ],
-  "description_looks_like_lyrics": null,
+  "description_looks_like_lyrics": true,
   "channel": ""
 }

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0147",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=ezBt1RXeObA",
+  "retrieved_at": "2026-12-04T15:02:57+00:00",
+  "sha256": "93cf2afa169d32680bc3ae553399596505086daab5647f0b98f141f08e2b1155",
+  "page_title": "投入生命.flv",
+  "candidate_title": "投入生命.flv",
+  "candidate_singer": "",
+  "query": "投入生命 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (投入生命.flv ~ 投入生命)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "ami02612"
+}

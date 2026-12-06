@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0050",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=ww0ot4gaYxo",
+  "retrieved_at": "2026-12-04T15:11:18+00:00",
+  "sha256": "1f0aa43971b439d34191e74fcacf1b8d6cf298924c6d6036768efef0c9222b9d",
+  "page_title": "羅文〈舊侶難忘〉MV｜娛樂唱片",
+  "candidate_title": "羅文〈舊侶難忘〉MV｜娛樂唱片",
+  "candidate_singer": "",
+  "query": "舊侶難忘 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (羅文〈舊侶難忘〉MV｜娛樂唱片 ~ 舊侶難忘)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "CROWN 娛樂音樂"
+}

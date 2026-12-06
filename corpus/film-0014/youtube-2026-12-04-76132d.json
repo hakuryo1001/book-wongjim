@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0014",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=cGQT2T1O3p4",
+  "retrieved_at": "2026-12-04T15:08:18+00:00",
+  "sha256": "eebc169228c3ce9966d1b1599a27f92be6717aead3594b97f4f5c6b92224cb57",
+  "page_title": "经典歌曲-大家乐之玩吓啦 原曲 温拿主唱",
+  "candidate_title": "经典歌曲-大家乐之玩吓啦 原曲 温拿主唱",
+  "candidate_singer": "",
+  "query": "玩吓啦 黃霑",
+  "text": "电影大家乐插曲 玩吓啦 温拿主唱\n歌词：\n天天揾个两三餐 罗罗挛心挂挂\n家吓乜野都假 最好系唱野玩结他\n高歌一曲最轻松 好应该高兴下\n今朝辛苦到依家 周身冤真怕怕\n家吓乜野都假 最好系笑吓玩吓啦\n一于高声笑嘻哈 好应该高兴下\n无谓皱眉多牵挂 且把忧伤先放下\n算我唱到叽叽呱呱\n无有怕 理得佢 笑甩下巴\n金刚圈咁紧既开支 马骝精都会怕\n家吓乜野都假 最好系跳跳札玩吓啦\n天天奔波咁紧张 好应该松吓啦\n无谓翳住谷鬼气 开心的好讲说话\n有理无理都睇开的啦\n化化化 老虎蟹 都玩番下\n今天几大要开心 世界啉都咪怕\n家吓乜野都假 闹我就当佢吹喇叭\n一生几何有开心 好应该高兴下\n一生几何有开心 好应该高兴下",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (经典歌曲-大家乐之玩吓啦 原曲 温拿主唱 ~ 玩吓啦)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "omoera"
+}

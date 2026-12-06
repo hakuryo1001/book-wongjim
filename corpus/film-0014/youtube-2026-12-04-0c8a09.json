@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0014",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=HQpkDLA6zII",
+  "retrieved_at": "2026-12-04T15:08:18+00:00",
+  "sha256": "0c8a091c65d6cb39e6c813023632bbc48124db7544b466c5ad1ff3afca1035c3",
+  "page_title": "溫拿（譚詠麟、鍾鎮濤）玩吓啦 ! 連歌詞！",
+  "candidate_title": "溫拿（譚詠麟、鍾鎮濤）玩吓啦 ! 連歌詞！",
+  "candidate_singer": "",
+  "query": "玩吓啦 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: Calvin Mak.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (溫拿（譚詠麟、鍾鎮濤）玩吓啦 ! 連歌詞！ ~ 玩吓啦)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Calvin Mak"
+}

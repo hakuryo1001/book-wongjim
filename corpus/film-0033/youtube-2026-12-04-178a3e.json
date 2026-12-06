@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0033",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=oBFS_qdx9Sg",
+  "retrieved_at": "2026-12-04T15:08:33+00:00",
+  "sha256": "cc0838cf73f9fe5b24cffd61409e8c87311cfd0695dad42f4c03a704d4c38392",
+  "page_title": "倚天屠龍記_主題曲_王芷蕾 演唱_劉德凱 劉玉璞 1984年台視_MV剪輯 劉尚謙 黃香蓮 田麗 喻可欣 等主演",
+  "candidate_title": "倚天屠龍記_主題曲_王芷蕾 演唱_劉德凱 劉玉璞 1984年台視_MV剪輯 劉尚謙 黃香蓮 田麗 喻可欣 等主演",
+  "candidate_singer": "",
+  "query": "倚天屠龍記 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (倚天屠龍記_主題曲_王芷蕾 演唱_劉德凱 劉玉璞 1984年台視_MV剪輯 劉尚謙 黃香蓮 田麗 喻可欣 等主演 ~ 倚天屠龍記)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "CityHV"
+}

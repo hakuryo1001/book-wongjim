@@ -1,9 +1,182 @@
 [
   {
+    "title": "傲气傲笑万重浪",
+    "url": "https://music.163.com/song?id=92608",
+    "singer": "黄霑",
+    "fingerprint": "c2f47d5aa618091219544589c31cba619c4be6869bd9eff209b3ccf3e269c624"
+  },
+  {
+    "title": "流水浮灯",
+    "url": "https://music.163.com/song?id=92630",
+    "singer": "黄霑",
+    "fingerprint": "f4c4a71894b7174686af5468b007bdaef368d193e8d8c9621eb558e41f27694e"
+  },
+  {
     "title": "青春心",
     "url": "https://music.163.com/song?id=27946625",
     "singer": "张学友",
-    "description_looks_like_lyrics": true,
-    "fingerprint": "90dc4ac8395d1cbfc5c1c0b751e311d9bcd09103d98f1f1398f970faf682eb01"
+    "fingerprint": "1696f61cbc4930601f916d3e39f3103d0ab57a40e9c458f543bc764913688902"
+  },
+  {
+    "title": "思情",
+    "url": "https://music.163.com/song?id=92625",
+    "singer": "黄霑",
+    "fingerprint": "d85ca560bcd3b500013a3c7ae3000e05155c9d91c4e055499b6e7d36fc61f05a"
+  },
+  {
+    "title": "英姿飒爽犹酣战",
+    "url": "https://music.163.com/song?id=92606",
+    "singer": "黄霑",
+    "fingerprint": "755d894aa9f6ff88ea252a624251c47685952373eff5fb71a58bff9ecef531ce"
+  },
+  {
+    "title": "佛光初现",
+    "url": "https://music.163.com/song?id=31721578",
+    "singer": "黄霑",
+    "fingerprint": "b07b1f11c1b7c1160c69f81be12f7b95a20b3052886c9fd38f6839d406988ea0"
+  },
+  {
+    "title": "索命梵音",
+    "url": "https://music.163.com/song?id=31721558",
+    "singer": "黄霑",
+    "fingerprint": "839452767daec6228867d570c554be2f5bef1f406d10b87eebe644d7d23fab79"
+  },
+  {
+    "title": "道(粤语版)",
+    "url": "https://music.163.com/song?id=31721538",
+    "singer": "黄霑",
+    "fingerprint": "a7b315aa08917a68a64892b7a35946584d01057f9881395edf4e77d36a1a0db7"
+  },
+  {
+    "title": "十里平湖(电影版)",
+    "url": "https://music.163.com/song?id=31721568",
+    "singer": "黄霑",
+    "fingerprint": "3b432bf9e2e15ccbeee1de80b2df2149245efc406141e153e9765ad13d1f54c6"
+  },
+  {
+    "title": "道(国语版)",
+    "url": "https://music.163.com/song?id=31721535",
+    "singer": "黄霑",
+    "fingerprint": "14f5e0c3413e044b4ce79d2be29344232615c5dc0ee3f2de69d8d0dd9316c2a6"
+  },
+  {
+    "title": "此恨绵绵",
+    "url": "https://music.163.com/song?id=92638",
+    "singer": "黄霑",
+    "fingerprint": "e3ab8c6afef9a38b719f65191daa9868237af7b4ae2d53589b7055cae8d785eb"
+  },
+  {
+    "title": "倩",
+    "url": "https://music.163.com/song?id=31721531",
+    "singer": "黄霑",
+    "fingerprint": "22d39bb9282074a0103ea0040a4fecfeb5f886197a4c3c3c6ca84be3177e8263"
+  },
+  {
+    "title": "初遇",
+    "url": "https://music.163.com/song?id=92629",
+    "singer": "黄霑",
+    "fingerprint": "0b8cc1347953cd270abdbd6bec7e8252e1965f27141704e8fd1dac8ee1ca2c34"
+  },
+  {
+    "title": "十里平湖霜满天",
+    "url": "https://music.163.com/song?id=31721545",
+    "singer": "黄霑",
+    "fingerprint": "45af5bf2deec0a1041b3064ee09f0cbe19d9d516f596aa6b6eaae3701d1f1e4c"
+  },
+  {
+    "title": "雨夜.兰若寺",
+    "url": "https://music.163.com/song?id=31721584",
+    "singer": "黄霑",
+    "fingerprint": "b05352ec72113b98b70d47a76b4b44b6aa6f39f198017babab9553168e6f5a3e"
+  },
+  {
+    "title": "青春心(国)",
+    "url": "https://music.163.com/song?id=29758429",
+    "singer": "张学友",
+    "fingerprint": "b8a39a2deebe96568b53eaf68028f8d971c038efa615e95c64fc9911f0a9c787"
+  },
+  {
+    "title": "识情",
+    "url": "https://music.163.com/song?id=92633",
+    "singer": "黄霑",
+    "fingerprint": "d550ea3fb9f70a549319196b34b5498974808e30f93d9a848bab1d16191f0c1d"
+  },
+  {
+    "title": "十里平湖(插曲)",
+    "url": "https://music.163.com/song?id=31721557",
+    "singer": "黄霑",
+    "fingerprint": "ad203e5479ab7ff297b05d159ae17829c359ebff4a51f3b72bedea01a6cc50c5"
+  },
+  {
+    "title": "抓一个温馨晚上(插曲)",
+    "url": "https://music.163.com/song?id=31721563",
+    "singer": "黄霑",
+    "fingerprint": "ad0e5e74c79466e066f118882ce204899fe09fde032d5af1f7635c20da0582c8"
+  },
+  {
+    "title": "迷",
+    "url": "https://music.163.com/song?id=31721580",
+    "singer": "黄霑",
+    "fingerprint": "4845d6231b5f772bdcf949e9cdd833d267a06bbe7d9f7ded618d4ef6e0379b95"
+  },
+  {
+    "title": "劫后余生",
+    "url": "https://music.163.com/song?id=31721572",
+    "singer": "黄霑",
+    "fingerprint": "5ca2c8653c1791b60443033c97d5902831b8fa04ecb86e07640932af2c313d94"
+  },
+  {
+    "title": "卷轴",
+    "url": "https://music.163.com/song?id=31721552",
+    "singer": "黄霑",
+    "fingerprint": "694b6c529c2871661562135a7a40cdb786e0ff4414afa8b1a9727fc3a1f966ec"
+  },
+  {
+    "title": "黄霑-男儿当自强-青春心-沧海一声笑-龙门客栈（piano李东 remix）",
+    "url": "https://music.163.com/song?id=1432871514",
+    "singer": "李东",
+    "fingerprint": "50144b305c07ce667b6357d6c2aeb77304016c5030589b94b9757189351d108c"
+  },
+  {
+    "title": "青春心愿",
+    "url": "https://music.163.com/song?id=562750212",
+    "singer": "白云龙",
+    "fingerprint": "49ee278aeb9b0ca2b905fa5125c4e18bf9fdc288ae060e304db679a19bb9f235"
+  },
+  {
+    "title": "青春心向党",
+    "url": "https://music.163.com/song?id=1365540802",
+    "singer": "长海医院合唱团",
+    "fingerprint": "92217b0b53f401c604e510fd25b49bec097a3c1cf625a691b506fb6ac8d5f887"
+  },
+  {
+    "title": "青春心事",
+    "url": "https://music.163.com/song?id=1958418749",
+    "singer": "44·1KHz、霁秋澄、李亿锦Volne、九枝引、千歌、言越清、允茉",
+    "fingerprint": "1873046cfebf6d95f75e2980c4589859b036f8bf76471f981a3373c6017e7b49"
+  },
+  {
+    "title": "青春心向党(合唱版)",
+    "url": "https://music.163.com/song?id=2603425646",
+    "singer": "九里之声",
+    "fingerprint": "2550cd116d4e58b1c7ed0c3cb679b9af11609cfef97fdf49c77395a58044dbca"
+  },
+  {
+    "title": "青春心动",
+    "url": "https://music.163.com/song?id=3364504100",
+    "singer": "用户17201364335",
+    "fingerprint": "57ffaba6186f219c7be94d73131510184fe08db7d98ea21df0ce0483a2dac6c3"
+  },
+  {
+    "title": "青春心愿——北师大实验中学2025届初中19班班歌",
+    "url": "https://music.163.com/song?id=2159760100",
+    "singer": "苏药卿",
+    "fingerprint": "e53068968e64cfd825dcf230772a63e6d48f28b3a113a8df497900539c86a4ec"
+  },
+  {
+    "title": "善美青春心向党 伴奏",
+    "url": "https://music.163.com/song?id=2150672056",
+    "singer": "小祝",
+    "fingerprint": "c8324e62ecfb0476f24f4bc0830d01f677a0de0e553681be34a2fe8596dfa549"
   }
 ]

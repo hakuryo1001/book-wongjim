@@ -1,22 +1,22 @@
 {
   "song_id": "tv-0110",
   "source": "joox",
-  "kind": "locator",
+  "kind": "text",
   "url": "https://www.joox.com/hk/single/eN9y9JNmHMdYv0GLV6jZvw==",
-  "retrieved_at": "2026-12-04T09:33:41+00:00",
-  "sha256": "4970197b551216c84544d4734b74a8ee40e89a9d9aaa7e513d3c8a106179a217",
+  "retrieved_at": "2026-12-04T15:05:51+00:00",
+  "sha256": "b64493aacece72ec9172fb90259aec55a1feb3e8e152c1cd174e3811684cd6d8",
   "page_title": "不信愛有罪",
   "candidate_title": "不信愛有罪",
   "candidate_singer": "楊千嬅",
   "query": "不信愛有罪 黃霑",
-  "text": null,
-  "status_code": null,
-  "note": "JOOX search hit. Lyric text was not stored.",
+  "text": "不信愛有罪 歌詞\n不信愛有罪 - 楊千嬅 (Miriam Yeung)\n詞：黃霑\n曲：林哲司\n難道愛還分錯對\n不應該就不可追\n難道愛都 都會有罪\n寧願錯而不要對\n一心向幸福追\n無限愛心 怎麼會有罪\n明知春天 是匆匆會逝去\n似水逝去\n明知將會 人將會落淚\n為你流淚\n明知苦果 亦請你進夢裏\n我的夢裏\n懷着信念 未信愛是有罪\n寧願錯而不要對\n一心向幸福追\n無限愛心 怎麼會有罪\n明知春天 是匆匆會逝去\n似水逝去\n明知將會 人將會落淚\n為你流淚\n明知苦果 亦請你進夢裏\n我的夢裏\n懷着信念 未信愛是有罪\n不會肯去相信\n人為愛有罪\n不會肯去相信\n人為愛有罪\n明知春天 是匆匆會逝去\n似水逝去\n明知將會 人將會落淚\n為你流淚\n明知苦果 亦請你進夢裏\n我的夢裏\n懷着信念 未信愛是有罪",
+  "status_code": 200,
+  "note": "Lyric text stored.",
   "error": "",
   "score": 78.0,
   "reasons": [
     "title 100 (不信愛有罪 ~ 不信愛有罪)"
   ],
-  "description_looks_like_lyrics": null,
+  "description_looks_like_lyrics": true,
   "channel": ""
 }

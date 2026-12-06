@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0222",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=NOsdjxVkjcg",
+  "retrieved_at": "2026-12-04T15:13:10+00:00",
+  "sha256": "3723d4c6c4bf282346821596d2862cdce24545275b402c54539a0b49b258e861",
+  "page_title": "張敬軒 - 《Blessing》(Live)",
+  "candidate_title": "張敬軒 - 《Blessing》(Live)",
+  "candidate_singer": "",
+  "query": "Blessing 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (張敬軒 - 《Blessing》(Live) ~ Blessing)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "HinsCheungVEVO"
+}

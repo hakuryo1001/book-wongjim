@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0024",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=ylJfLw7P2cY",
+  "retrieved_at": "2026-12-04T15:08:33+00:00",
+  "sha256": "bbf9b9f0775794885fe2baa91be23c799bca7881e76ad5771a9b79b3d154d5b2",
+  "page_title": "鍾鎮濤　今天我非常寂寞（1987）",
+  "candidate_title": "鍾鎮濤　今天我非常寂寞（1987）",
+  "candidate_singer": "",
+  "query": "今天我滿懷寂寞 黃霑",
+  "text": "今天我滿懷寂寞　今天我滿懷空虛\n在我心裡萬千鬱結　孤寂苦苦相追\n驅不散心頭寂寞　趕不去心內空虛\n難理心緒　難解心中結　苦悶似影長隨\n昔日相聚歡笑　共對無掛無慮\n他朝一旦別去　那日再會再聚\n空有衷情萬丈　空有關懷千句\n無語相看　無聲相對　今日我心裡有淚\n大碟：寂寞 (1987)\n原唱：温拿樂隊（1977）\n作詞：黃霑\n作曲：黃霑\n編曲：陳浩然",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (鍾鎮濤 今天我非常寂寞（1987） ~ 今天我非常寂寞)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Victor Wong"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0109",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=fPoDtRjczuY",
+  "retrieved_at": "2026-12-04T15:11:59+00:00",
+  "sha256": "756e3e1d2868b9450b77edf99fcf0453f67f2a6b29c2282e35480cc669f197da",
+  "page_title": "鄧麗君 遇見舊情人",
+  "candidate_title": "鄧麗君 遇見舊情人",
+  "candidate_singer": "",
+  "query": "遇見舊情人 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: michael chang.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (鄧麗君 遇見舊情人 ~ 遇見舊情人)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "michael chang"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0001",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=E6XunFsb8HU",
+  "retrieved_at": "2026-12-04T15:10:27+00:00",
+  "sha256": "ddef60fffee1cf313b3a2a9ef9914f9d0e1e07d9ce622458de3b39e626b76a83",
+  "page_title": "友誼萬歲",
+  "candidate_title": "友誼萬歲",
+  "candidate_singer": "",
+  "query": "友誼萬歲 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (友誼萬歲 ~ 友誼萬歲)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Eddy Fok"
+}

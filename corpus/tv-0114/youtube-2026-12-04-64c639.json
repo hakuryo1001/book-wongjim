@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0114",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=k0lMdI-5N5w",
+  "retrieved_at": "2026-12-04T15:06:36+00:00",
+  "sha256": "64c639c7d9bb1aaf5deeae175013e2a68e398704da820416cf0476b8453792c4",
+  "page_title": "AI生成MV有多驚人?!逼真!電影感強!【翻唱】TVB八十年代經典電視劇《決戰玄武門》插曲《不見我淚流》翁美玲、苗僑偉",
+  "candidate_title": "AI生成MV有多驚人?!逼真!電影感強!【翻唱】TVB八十年代經典電視劇《決戰玄武門》插曲《不見我淚流》翁美玲、苗僑偉",
+  "candidate_singer": "",
+  "query": "不見我淚流 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: 珊長水遠San's channel.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (AI生成MV有多驚人?!逼真!電影感強!【翻唱】TVB八十年代經典電視劇《決戰玄武門》插曲《不見我淚流》翁美玲、苗僑偉 ~ 不見我淚流)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "珊長水遠San's channel"
+}

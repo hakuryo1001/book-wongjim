@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0148",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=AfQ3E5FVGGk",
+  "retrieved_at": "2026-12-04T15:12:20+00:00",
+  "sha256": "6a127099f26fc226de40f6f2936be91239525ee822d30df790baed0afcb64803",
+  "page_title": "《共享歡樂年》",
+  "candidate_title": "《共享歡樂年》",
+  "candidate_singer": "",
+  "query": "共享歡樂年 黃霑",
+  "text": "《共享歡樂年》\n作曲：黎小田\n填詞：黃霑\n主唱：譚伯先 （羅文）\n鳴謝：華星唱片有限公司",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (《共享歡樂年》 ~ 共享歡樂年)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "LI HT (ahchun2011)"
+}

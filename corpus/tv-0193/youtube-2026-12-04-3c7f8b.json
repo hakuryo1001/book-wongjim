@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0193",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=gjPB1fU75N8",
+  "retrieved_at": "2026-12-04T15:07:55+00:00",
+  "sha256": "3c7f8b9a5ff40846c949c74e748574787f53ae398d2ce384f61a0d37bd3f0bcb",
+  "page_title": "真愛是苦味 劉德華",
+  "candidate_title": "真愛是苦味 劉德華",
+  "candidate_singer": "",
+  "query": "真愛是苦味 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: QQJ yeung.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (真愛是苦味 劉德華 ~ 真愛是苦味)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "QQJ yeung"
+}

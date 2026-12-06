@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0118",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=XLokEfrcFHQ",
+  "retrieved_at": "2026-12-04T14:58:20+00:00",
+  "sha256": "3c47b91c3d4073cfb09a9e2bc3e980d6df758ec108a3eec6e6cb99c61032aea7",
+  "page_title": "雪山飛狐 (1985 黃霑 寫詞)",
+  "candidate_title": "雪山飛狐 (1985 黃霑 寫詞)",
+  "candidate_singer": "",
+  "query": "雪山飛狐 黃霑",
+  "text": "1985年 無線劇 雪山飛狐 主題曲\n關菊英 與 呂方 合唱\n顧嘉輝 作曲\n黃霑 寫詞\n雪山飛狐\n(方) 放眼望千山雪海 我有夢在雲外\n見世上冷漠人似冰封 笑問熱血何在\n(英) 人間一向多風霜 同心冰雪亦無礙\n(方) 豪氣生溫解凍 將冰雪為妳而改\n(英) 攜手心裏引春風 同心春就在\n(方) 蜜意深心舒暖 將歡笑為妳開\n(英) 雪山裏不知清冷\n(方) 只知兩情相愛\n(英) 傾我熱愛\n(方) 傾我熱血\n(合) 將冰凍俗世改\n(英) 攜手千里雪山飛 同心飛進白雲內\n(方) 和你相通心意 飛出萬裡雪海\n(合) 追縱美夢雲外",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (雪山飛狐 ~ 雪山飛狐)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "micki"
+}

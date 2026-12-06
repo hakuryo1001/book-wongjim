@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0130",
+  "source": "joox",
+  "kind": "text",
+  "url": "https://www.joox.com/hk/single/1EJd8FUbFGUo1e9CAtUnQg==",
+  "retrieved_at": "2026-12-04T15:05:59+00:00",
+  "sha256": "ec4a86c50fc11574f606186c266830ce9dca123bd4e4e2f4f29912fcef10d90d",
+  "page_title": "心隨流水遠 (Single Version)",
+  "candidate_title": "心隨流水遠 (Single Version)",
+  "candidate_singer": "梁朝偉",
+  "query": "心隨流水遠 黃霑",
+  "text": "心隨流水遠 (Single Version) 歌詞\n心隨流水遠 (Single Version) - 梁朝偉/梅豔芳\n風雲一轉\n心隨流水飄遠\n我隨緣碧波上\n讓心浪輕卷\n因緣思怨\n都隨湖海飄遠\n我隨漁舟一葉\n和自在結緣\n望海鳥高飛\n青風在耳邊轉\n泛舟去覓你我自由\n遂我心頭願\n江湖恩怨\n都隨流水飄遠\n我浮沉煙波內\n和甜夢結緣",
+  "status_code": 200,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (心隨流水遠 ~ 心隨流水遠)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0005",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=Zu0SH6ff9OU",
+  "retrieved_at": "2026-12-04T15:10:33+00:00",
+  "sha256": "44258ceb6959fdb048436aaa03c848502c534c6c11ba0e38c007d7986dd62075",
+  "page_title": "愛你三百六十五年",
+  "candidate_title": "愛你三百六十五年",
+  "candidate_singer": "",
+  "query": "愛你三百六十年 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 62.0,
+  "reasons": [
+    "title 93 (愛你三百六十五年 ~ 愛你三百六十年)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "姚蘇蓉 - Topic"
+}

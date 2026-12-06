@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0116",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=xbNlx5-DTTI",
+  "retrieved_at": "2026-12-04T14:58:03+00:00",
+  "sha256": "5d3882647d88cefe8a09d9684592e79319240629200f7c0458a3080718d4b603",
+  "page_title": "張國榮百爵夏日演唱會          始終會行運",
+  "candidate_title": "張國榮百爵夏日演唱會          始終會行運",
+  "candidate_singer": "",
+  "query": "始終會行運 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: Shan Ng.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (張國榮百爵夏日演唱會 始終會行運 ~ 始終會行運)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Shan Ng"
+}

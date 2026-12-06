@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0125",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=GLw0QYdMuFY",
+  "retrieved_at": "2026-12-04T15:12:21+00:00",
+  "sha256": "a4d11c04c1820370daf6b922eb571212c6e3feb5c32e4f84e335098b23e0f186",
+  "page_title": "盧冠廷演唱會 2025 - 過路人 | 按 \"CC\" 可顯示歌詞字幕",
+  "candidate_title": "盧冠廷演唱會 2025 - 過路人 | 按 \"CC\" 可顯示歌詞字幕",
+  "candidate_singer": "",
+  "query": "過路人 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (盧冠廷演唱會 2025 - 過路人 | 按 \"CC\" 可顯示歌詞字幕 ~ 過路人)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "麥子的攝影天地"
+}

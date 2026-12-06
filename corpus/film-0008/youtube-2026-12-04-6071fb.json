@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0008",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=UoBMuVYmSbw",
+  "retrieved_at": "2026-12-04T15:07:58+00:00",
+  "sha256": "9326b9526ff299be0de3a8742eb73d8dcd16927a4d79ad2ce73e3c354196e6de",
+  "page_title": "Love Scene - Bruce Lee Fist Of Fury (1972) Original Soundtrack (Joseph Koo)",
+  "candidate_title": "Love Scene - Bruce Lee Fist Of Fury (1972) Original Soundtrack (Joseph Koo)",
+  "candidate_singer": "",
+  "query": "Fist of Fury 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (Love Scene - Bruce Lee Fist Of Fury (1972) Original Soundtrack (Joseph Koo) ~ Fist of Fury)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Gonco33"
+}

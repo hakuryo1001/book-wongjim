@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0112",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=ELOdSBpmZe8",
+  "retrieved_at": "2026-12-04T14:56:38+00:00",
+  "sha256": "526e0087cc3f254d9f86f6c7d8e23d954c4dfda2b312efc29194ae8a860106ba",
+  "page_title": "同途萬里人",
+  "candidate_title": "同途萬里人",
+  "candidate_singer": "",
+  "query": "同途萬里人 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (同途萬里人 ~ 同途萬里人)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "pctongvideo"
+}

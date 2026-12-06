@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0116",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=RTdARxt1vzA",
+  "retrieved_at": "2026-12-04T14:57:40+00:00",
+  "sha256": "5a366b0b53fc91cfb0f800069d17334037f43a6931f1cbf7a11982480fbab70e",
+  "page_title": "金曲重溫: 張國榮 始終會行運 1984 4K Remastered",
+  "candidate_title": "金曲重溫: 張國榮 始終會行運 1984 4K Remastered",
+  "candidate_singer": "",
+  "query": "始終會行運 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (金曲重溫: 張國榮 始終會行運 1984 4K Remastered ~ 始終會行運)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "金曲重溫 Golden songs"
+}

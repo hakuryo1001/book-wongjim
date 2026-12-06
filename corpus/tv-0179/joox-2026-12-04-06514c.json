@@ -1,22 +1,22 @@
 {
   "song_id": "tv-0179",
   "source": "joox",
-  "kind": "locator",
+  "kind": "text",
   "url": "https://www.joox.com/hk/single/BmSsJLEFHkD6EgvbOBia+w==",
-  "retrieved_at": "2026-12-04T09:35:50+00:00",
-  "sha256": "06514cc7720221e8da291bc334756009cfd1896333e58c9e7afab842bae2180a",
+  "retrieved_at": "2026-12-04T15:06:14+00:00",
+  "sha256": "d38bfb423ed0dd8c932ae17a32c5b674d4c74a970d39cfadf7736d9269bee563",
   "page_title": "愛你不是渾閒事 (cover: 陳松伶) (完整版)",
   "candidate_title": "愛你不是渾閒事 (cover: 陳松伶) (完整版)",
   "candidate_singer": "紫靈霄",
   "query": "愛你不是渾閒事 黃霑",
-  "text": null,
-  "status_code": null,
-  "note": "JOOX search hit. Lyric text was not stored.",
+  "text": "愛你不是渾閒事 (cover: 陳松伶) (完整版) 歌詞\n演唱者：陳松伶\n發行日期：\n專輯編號：ROD5189\n發行公司：滾石國際音樂股份有限公司\n專輯名稱：“愛你不是渾閒事EP”\n曲：林敏怡\n詞：黃沾\n產品形式：CD/TAPE\n愛你不是渾閒事\n濃是我感覺\n聚滿心中角落\n化不開似蜜\n令人偷歡喜\n如醉非醉\n笑中在淚\n難怪不得不喜歡你\n原來愛你不是渾閒事\n人未試過滋味未曾知\n令我今天領悟\n令內心終於覺悟\n平凡事裏面有真意義\n全部在感覺\n是醉心的快樂\n箇中韻味\n是無限細膩\n甜是笑的你\n在愛的天地\n說不出那是多麼美\n原來愛你不是渾閒事\n在是我半生夢聚成詩\n今朝得意事\n是內心終於覺悟\n濃情是我人生意義\n生得意事\n是內心終於覺悟\n平凡才是美麗人生意義\n未經許可,不得翻唱或使用",
+  "status_code": 200,
+  "note": "Lyric text stored.",
   "error": "",
   "score": 78.0,
   "reasons": [
     "title 100 (愛你不是渾閒事 ~ 愛你不是渾閒事)"
   ],
-  "description_looks_like_lyrics": null,
+  "description_looks_like_lyrics": true,
   "channel": ""
 }

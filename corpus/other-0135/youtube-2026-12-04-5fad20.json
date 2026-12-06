@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0135",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=dWjS3PvN-3Q",
+  "retrieved_at": "2026-12-04T15:12:11+00:00",
+  "sha256": "961869f277db0a14831630ae54f705bc61632416de827f4ef6af96d83ff2cb6e",
+  "page_title": "洪波曲",
+  "candidate_title": "洪波曲",
+  "candidate_singer": "",
+  "query": "洪波曲 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (洪波曲 ~ 洪波曲)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "張明敏 - Topic"
+}

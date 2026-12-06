@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0170",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=oO0Eo-ljS7A",
+  "retrieved_at": "2026-12-04T15:12:45+00:00",
+  "sha256": "38538c066795b84509901aded565a42bdbc69ba6016fea49ad992692cc226b1f",
+  "page_title": "紅燭淚....薰妮主唱",
+  "candidate_title": "紅燭淚....薰妮主唱",
+  "candidate_singer": "",
+  "query": "紅燭淚 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (紅燭淚....薰妮主唱 ~ 紅燭淚)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "過海:第二視頻"
+}

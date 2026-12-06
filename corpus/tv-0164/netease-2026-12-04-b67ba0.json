@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0164",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=194345",
+  "retrieved_at": "2026-12-04T15:05:44+00:00",
+  "sha256": "0ca2bab9d5ccb021a4f628e243608ce77c98b4404231df14b6c74b3cdc7695fb",
+  "page_title": "留香曲",
+  "candidate_title": "留香曲",
+  "candidate_singer": "郑少秋",
+  "query": "留香曲 黃霑",
+  "text": "作曲 : 徐嘉良\n留 香 曲\n（楚留香之舍利子传奇插曲粤语版）\n演 唱 ：郑 少 秋\n披 一 肩 轻 风 淡 雪\n带 一 点 不 经 意 的 狂\n信 步 抱 星 抱 月 舞 一 场\n也 算 无 枉\n飞 千 山 追 花 逐 翠\n带 一 笑 飘 向 烟 雨 清 凉\n看 尽 红 绿 蓝 白 紫 青 黄\n与 美 丽 来 往\n留 下 数 个 脚 印\n沾 上 一 些 花 香\n做 人 痛 痛 快 快 走 一 场\n随 着 一 点 点 的 酒 意\n一 声 声 的 笑 浪\n亲 一 亲 你 唇 边 香\n留 下 每 个 吻 印\n沾 上 千 种 幽 香\n莫 忘 记 你 我 结 识 一 场\n随 着 一 点 点 的 酒 意\n一 声 声 的 笑 浪\n看 一 看 你 唱 一 唱",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (留香曲 ~ 留香曲)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

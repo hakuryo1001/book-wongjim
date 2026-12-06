@@ -1,22 +1,22 @@
 {
   "song_id": "tv-0177",
   "source": "joox",
-  "kind": "locator",
+  "kind": "text",
   "url": "https://www.joox.com/hk/single/VTCih3DuGOVP7GyFGR7yRg==",
-  "retrieved_at": "2026-12-04T09:35:46+00:00",
-  "sha256": "b6f8e84ce37168cee1e7080e921657965c477c1e3f86a333e2e4a994a71bdf30",
+  "retrieved_at": "2026-12-04T15:06:14+00:00",
+  "sha256": "7b4277348dfb83eae15553d648c75fd18b65473e51f3f799c41704f179de3cf2",
   "page_title": "清風不染 (完整版)",
   "candidate_title": "清風不染 (完整版)",
   "candidate_singer": "沈凱侖",
   "query": "清風不染 黃霑",
-  "text": null,
-  "status_code": null,
-  "note": "JOOX search hit. Lyric text was not stored.",
+  "text": "清風不染 (完整版) 歌詞\n清風不染\n作詞：鄒志傑\n作曲：鄒志傑\n編曲：鄒志傑\n混音：鄒志傑\n那年我獨自離開了那座深山\n回頭看一眼心裏好孤單\n承諾怎麼也講不完\n只有淚水在那風中流轉\n又走過了多少個孤獨夜晚\n沒人懂我這一路多難\n幸好有清風吹過不覺寒\n哪怕結局還沒圓滿\n清風不染往事的遺憾\n愛恨都隨雲吹散\n我還在原地癡癡的呼喚\n難道緣分真的這麼容易斷\n清風不染塵世裏的波瀾\n這顆心永遠不換\n哪怕等到海枯石爛\n也要把你緊緊留在臂彎\n又走過了多少個孤獨夜晚\n沒人懂我這一路多難\n幸好有清風吹過不覺寒\n哪怕結局還沒圓滿\n清風不染往事的遺憾\n愛恨都隨雲吹散\n我還在原地癡癡的呼喚\n難道緣分真的這麼容易斷\n清風不染塵世裏的波瀾\n這顆心永遠不換\n哪怕等到海枯石爛\n也要把你緊緊留在臂彎\n清風不染往事的遺憾\n愛恨都隨雲吹散\n我還在原地癡癡的呼喚\n難道緣分真的這麼容易斷\n清風不染塵世裏的波瀾\n這顆心永遠不換\n哪怕等到海枯石爛\n也要把你緊緊留在臂彎\n未經許可,不得翻唱或使用",
+  "status_code": 200,
+  "note": "Lyric text stored.",
   "error": "",
   "score": 78.0,
   "reasons": [
     "title 100 (清風不染 ~ 清風不染)"
   ],
-  "description_looks_like_lyrics": null,
+  "description_looks_like_lyrics": true,
   "channel": ""
 }

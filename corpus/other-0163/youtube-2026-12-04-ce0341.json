@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0163",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=1-2R83lScYA",
+  "retrieved_at": "2026-12-04T15:12:33+00:00",
+  "sha256": "fcf2bd4cc050b9ca5e9ecb15b65bea819e23c2b90d240a9083da9ca60687a1db",
+  "page_title": "又到聖誕",
+  "candidate_title": "又到聖誕",
+  "candidate_singer": "",
+  "query": "又到聖誕 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (又到聖誕 ~ 又到聖誕)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Owen Liverpool"
+}

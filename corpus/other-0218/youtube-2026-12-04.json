@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0218",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=JECOukrTneo",
+  "retrieved_at": "2026-12-04T15:12:53+00:00",
+  "sha256": "7cd58766363bd83c4a4de92ec95afdfb924dec65f50f843fba5db90d2757208a",
+  "page_title": "太極樂慢活-歌曲MV(LOHAS TaiJi)",
+  "candidate_title": "太極樂慢活-歌曲MV(LOHAS TaiJi)",
+  "candidate_singer": "",
+  "query": "太極樂 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (太極樂慢活-歌曲MV(LOHAS TaiJi) ~ 太極樂)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "leechangren"
+}

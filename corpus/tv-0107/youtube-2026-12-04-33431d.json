@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0107",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=aWT6xsSmILE",
+  "retrieved_at": "2026-12-04T14:54:49+00:00",
+  "sha256": "10c233ef35791113f27dbffcb510e0ff9fba991e2fcd36ad784d284897de1211",
+  "page_title": "世間始終你好 (無線電視劇[射鵰英雄傳]主題曲)",
+  "candidate_title": "世間始終你好 (無線電視劇[射鵰英雄傳]主題曲)",
+  "candidate_singer": "",
+  "query": "世間始終你好 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (世間始終你好 ~ 世間始終你好)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Zhen Ni - Topic"
+}

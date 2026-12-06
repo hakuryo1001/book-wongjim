@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0119",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=cAUw2pHpEog",
+  "retrieved_at": "2026-12-04T15:09:49+00:00",
+  "sha256": "82d2efd73007c690e3b5bdab45d6d08aa78533beeba257396bc4bac97b5a582d",
+  "page_title": "林子祥  男兒當自強 （黃霑",
+  "candidate_title": "林子祥  男兒當自強 （黃霑",
+  "candidate_singer": "",
+  "query": "男兒當自強 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: Felix.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (林子祥 男兒當自強 （黃霑 ~ 男兒當自強)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Felix"
+}

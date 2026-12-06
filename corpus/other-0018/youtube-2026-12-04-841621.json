@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0018",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=RjHZLLCpc4w",
+  "retrieved_at": "2026-12-04T15:10:40+00:00",
+  "sha256": "841621f3c0e5deefd05853d8356c7795e7dc7a3ee6898bbeb6553205864b68df",
+  "page_title": "黄霑+華娃《特別有型》1974 詞.陸郎(黄霑) 曲改編.姚敏 原曲.採紅菱 片.光怪陸離 演.黄韻詩+黃霑 1975",
+  "candidate_title": "黄霑+華娃《特別有型》1974 詞.陸郎(黄霑) 曲改編.姚敏 原曲.採紅菱 片.光怪陸離 演.黄韻詩+黃霑 1975",
+  "candidate_singer": "",
+  "query": "特別有型 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: 忘了!忘不了.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (黄霑+華娃《特別有型》1974 詞.陸郎(黄霑) 曲改編.姚敏 原曲.採紅菱 片.光怪陸離 演.黄韻詩+黃霑 1975 ~ 特別有型)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "忘了!忘不了"
+}

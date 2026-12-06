@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0060",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=1449451942",
+  "retrieved_at": "2026-12-04T15:05:53+00:00",
+  "sha256": "c6733488911125351dccc5d2402b3151bceaa217ddc06e04a8a50a7db0e46df1",
+  "page_title": "酒不醉人自醉 (伴奏)",
+  "candidate_title": "酒不醉人自醉 (伴奏)",
+  "candidate_singer": "韩超",
+  "query": "酒不醉人自醉 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (酒不醉人自醉 ~ 酒不醉人自醉)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

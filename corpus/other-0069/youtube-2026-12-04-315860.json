@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0069",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=9MqOsFS_EgY",
+  "retrieved_at": "2026-12-04T15:11:33+00:00",
+  "sha256": "15eb6f7e9684d72ff70c4c07f73afce23a1890a430a2bd1ee971af753c480526",
+  "page_title": "愛的音訊 關正傑",
+  "candidate_title": "愛的音訊 關正傑",
+  "candidate_singer": "",
+  "query": "愛的音訊 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (愛的音訊 關正傑 ~ 愛的音訊)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "t1092001"
+}

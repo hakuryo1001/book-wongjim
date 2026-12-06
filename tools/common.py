@@ -32,8 +32,7 @@ CATEGORY_TITLES = {
 }
 
 USER_AGENT = (
-    "WongJimCatalogueBot/0.1 "
-    "(private Cantonese heritage index; locates sources, does not republish lyric bodies)"
+    "WongJimCatalogueBot/0.1 (private Cantonese heritage index)"
 )
 
 

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0186",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=mluIkj0N7Sw",
+  "retrieved_at": "2026-12-04T15:07:53+00:00",
+  "sha256": "a3aede5ff4726ca7a6f4e1e61d3a301132329b9f74d72c7f4735cd5c4f5b66a2",
+  "page_title": "鄧麗君 & 王菲【清平調】(歌詞MV)(HD)(作曲：曹俊鴻)(作詞：李白)",
+  "candidate_title": "鄧麗君 & 王菲【清平調】(歌詞MV)(HD)(作曲：曹俊鴻)(作詞：李白)",
+  "candidate_singer": "",
+  "query": "清平調 黃霑",
+  "text": "演唱：鄧麗君 & 王菲\n作曲：曹俊鴻\n作詞：李白\n雲想衣裳花想容，春風拂檻露華濃。\n若非群玉山頭見，會向瑤台月下逢。\n一枝紅艷露凝香，雲雨巫山枉斷腸。\n借問漢宮誰得似，可憐飛燕倚新妝。\n名花傾國兩相歡，長得君王帶笑看。\n解釋春風無限恨，沉香亭北倚欄杆。",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (鄧麗君 & 王菲【清平調】(歌詞MV)(HD)(作曲：曹俊鴻)(作詞：李白) ~ 清平調)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "沿途有你 2"
+}

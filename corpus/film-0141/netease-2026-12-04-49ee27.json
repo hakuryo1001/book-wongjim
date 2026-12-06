@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0141",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=562750212",
+  "retrieved_at": "2026-12-04T15:06:04+00:00",
+  "sha256": "bc5e3b416c36dfbc9cddf969b48934c70d0809cf32e68fdce73e23d5a0a148fe",
+  "page_title": "青春心愿",
+  "candidate_title": "青春心愿",
+  "candidate_singer": "白云龙",
+  "query": "青春心 黃霑",
+  "text": "作词 : 王喂马\n作曲 : 白云龙\n风把我的小说翻过几页\n树叶把阳光切成一片片\n我们坐在操场边期待广播站\n播着我最喜欢的诗篇\n雨滴打湿我的白球鞋\n屋檐遮住没淋湿的昨天\n彩虹连接天的雨边\n就像讲桌前\n老师画出的一道道弧线\n盼望有一天\n我能走很远\n给那白云拍一张照片\n照片里有你 照片里有我\n还有那难忘的青春心愿\n有一天我们都会长大\n忘了作文里写过的理想篇\n望着天空眯着眼\n是否会想起\n那个忘了回家的星期天\n盼望有一天\n我能走很远\n给那白云拍一张照片\n照片里有你 照片里有我\n还有那难忘的青春心愿\n直到有一天\n我能走很远\n别忘了带一张照片\n照片里有梦\n照片里有笑脸\n还有那难忘的青春心愿",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (青春心愿 ~ 青春心)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

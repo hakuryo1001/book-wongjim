@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0054",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=3kUE5XWT1ow",
+  "retrieved_at": "2026-12-04T15:11:10+00:00",
+  "sha256": "3ffffe563d9fc05c693ee2f7aa2e52c23e25930cfd4848ed98d92522adb4e06e",
+  "page_title": "愛到你發狂",
+  "candidate_title": "愛到你發狂",
+  "candidate_singer": "",
+  "query": "愛到你發狂 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (愛到你發狂 ~ 愛到你發狂)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "The Wynners - Topic"
+}

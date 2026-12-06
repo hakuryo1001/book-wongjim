@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0089",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=mGafXQVemZE",
+  "retrieved_at": "2026-12-04T15:11:49+00:00",
+  "sha256": "ef203a6588feda3fa95e59c03f8b72c8427904f951877d302cd524355e05ae79",
+  "page_title": "仍然記得嗰一次",
+  "candidate_title": "仍然記得嗰一次",
+  "candidate_singer": "",
+  "query": "仍然記得嗰一次 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (仍然記得嗰一次 ~ 仍然記得嗰一次)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Albert Au 區瑞強"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0133",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=nid3FpkvCRc",
+  "retrieved_at": "2026-12-04T15:01:33+00:00",
+  "sha256": "67491ceb83146add5667743a91c327cb73e9541e0c2026a4a9640be38edfb303",
+  "page_title": "方曉虹、劉錫明．胡漢夢",
+  "candidate_title": "方曉虹、劉錫明．胡漢夢",
+  "candidate_singer": "",
+  "query": "胡漢夢 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: 波叔bodi  復黑📀播放站.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (方曉虹、劉錫明．胡漢夢 ~ 胡漢夢)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "波叔bodi  復黑📀播放站"
+}

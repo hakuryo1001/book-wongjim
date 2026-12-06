@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0106",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=IUJXsSF6jwc",
+  "retrieved_at": "2026-12-04T15:06:03+00:00",
+  "sha256": "38d68df1debcff667a55c8e0c56f0854adbc4371d642711b1c29f6bab97908b7",
+  "page_title": "甄妮【肯去承擔愛(劉詩詩篇)】(歌詞MV)(1080p)(作曲：顧嘉煇)(填詞：黃霑)(Jenny Tseng)",
+  "candidate_title": "甄妮【肯去承擔愛(劉詩詩篇)】(歌詞MV)(1080p)(作曲：顧嘉煇)(填詞：黃霑)(Jenny Tseng)",
+  "candidate_singer": "",
+  "query": "肯去承擔愛 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: 沿途有你 2.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (甄妮【肯去承擔愛(劉詩詩篇)】(歌詞MV)(1080p)(作曲：顧嘉煇)(填詞：黃霑)(Jenny Tseng) ~ 肯去承擔愛)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "沿途有你 2"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0096",
+  "source": "jgospel",
+  "kind": "text",
+  "url": "https://www.jgospel.net/c/2/24597/292/3986/%E6%9E%97%E5%AD%90%E7%A5%A5-%E6%B5%AA.aspx",
+  "retrieved_at": "2026-12-04T18:35:50+00:00",
+  "sha256": "dd9df525446560d203656482f83c5e4c9d43d665ac4f0a55f9f8948de2e8db0a",
+  "page_title": "浪",
+  "candidate_title": "浪",
+  "candidate_singer": "林子祥",
+  "query": "浪",
+  "text": "作詞：黃沾\n作曲：佚名\n編曲：Chris Babida\n浪遠去 讓浪濤遠去 讓浪淘去我熱淚\n夢已去 象浪濤遠去 象浪流去不可追\n那歡欣像夢過去 不知蹤跡哪裡\n那溫馨伴著你去 不肯多講半句\n遺留下舊記憶 此刻化成淚\n濃情剩下歎息 凝在心坎裡\n浪遠去 讓浪攜我去 讓浪淘去我空虛\n事已去 象浪潮過去 就萬難去再復追\n攜著創傷的心 攜著淚與唏噓\n一切付與浪潮 茫然自去",
+  "status_code": 200,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (浪 ~ 浪)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

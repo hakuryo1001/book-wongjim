@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0010",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=edrbA4RGB70",
+  "retrieved_at": "2026-12-04T15:10:48+00:00",
+  "sha256": "f43d9bddd7efa3408ac016a41acd05b1ec97d2f0ee76ca697fc328a4a0e46378",
+  "page_title": "恭喜你 填词 黄沾 粤语歌 新年歌曲 铿锵的夜 儒儒 翻唱版 新年吉祥 万事如意 身体健康",
+  "candidate_title": "恭喜你 填词 黄沾 粤语歌 新年歌曲 铿锵的夜 儒儒 翻唱版 新年吉祥 万事如意 身体健康",
+  "candidate_singer": "",
+  "query": "恭喜你 黃霑",
+  "text": "《恭喜你》是2005年12月24日充满的新年气氛的粤语歌曲，张曼莉的成名曲，收录于发行的专辑《一本曼莉》中。\n填词：黄沾\n谱曲：黄沾\n语言：粤语\n此为翻唱版，由 铿锵的夜和儒儒 两位大神翻唱\n今天是中国除夕，在这里我祝大家新年吉祥，好运如潮，意气风发，万事顺心，财源滚滚，福寿百年，吉祥平安，人旺运旺，阖家欢乐，万事如意！",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (恭喜你 填词 黄沾 粤语歌 新年歌曲 铿锵的夜 儒儒 翻唱版 新年吉祥 万事如意 身体健康 ~ 恭喜你)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "K歌音乐盒"
+}

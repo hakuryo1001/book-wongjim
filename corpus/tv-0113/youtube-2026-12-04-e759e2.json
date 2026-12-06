@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0113",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=Y2a5K2oyDXE",
+  "retrieved_at": "2026-12-04T14:57:00+00:00",
+  "sha256": "403346d34c14ba9b0b23730ca38a409584e3dce74d26e27947cf0dee3fdc39ee",
+  "page_title": "鮑翠薇: How Many Sorrows In A Dream? (夢裡幾番哀)  - OST - The Foundation 1984 (決戰玄武門) - English Translation",
+  "candidate_title": "鮑翠薇: How Many Sorrows In A Dream? (夢裡幾番哀)  - OST - The Foundation 1984 (決戰玄武門) - English Translation",
+  "candidate_singer": "",
+  "query": "夢裡幾番哀 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (鮑翠薇: How Many Sorrows In A Dream? (夢裡幾番哀) - OST - The Foundation 1984 (決戰玄武門) - English Translation ~ 夢裡幾番哀)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "TVB English Song Translations"
+}

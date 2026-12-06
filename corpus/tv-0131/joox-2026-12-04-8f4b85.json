@@ -1,22 +1,22 @@
 {
   "song_id": "tv-0131",
   "source": "joox",
-  "kind": "locator",
+  "kind": "text",
   "url": "https://www.joox.com/hk/single/_kLJYyjDILKGpFB3h40Z5g==",
-  "retrieved_at": "2026-12-04T09:34:18+00:00",
-  "sha256": "8f4b85ecafccd60f502ae1c4cc33c9536079006809cd411f219e5d85202b8c5d",
+  "retrieved_at": "2026-12-04T15:06:01+00:00",
+  "sha256": "daaeb8868f8a625bb7a437d82b78fed9f8c61d7bac73bb2b11507056f1b55807",
   "page_title": "大地情濃",
   "candidate_title": "大地情濃",
   "candidate_singer": "方伊琪",
   "query": "大地情 黃霑",
-  "text": null,
-  "status_code": null,
-  "note": "JOOX search hit. Lyric text was not stored.",
+  "text": "大地情濃 歌詞\n方伊琪- 大地情濃\n回頭望江邊景色好\n船兒在江上恍呀恍\n橋頭上走過陣陣迷人玉貴香\n清風樸實另煩悶也忙\n良田萬遍一世都豐收\n浮浮是不息水載舟\n農農地輾過路上農兒亦會歌\n田畔怕禍料永多\n哪管富或貧無限界愛的耕土\n歲歲末憂美的不可聲收\n送給你閒情和日誌哪需擔憂\n世世幸福每一天都富足樂透\n和諧共處一塊聚在檐下\n孩童為蟋蟀追呀趕\n桃園在此處世外蓬萊是這麼\n誰道快樂在遠方\n哪管富或貧無限界愛的耕土\n歲歲末憂美的不可聲收\n送給你閒情和日誌哪需擔憂\n世世幸福每一天都富足樂透\n哪管富或貧無限界愛的耕土\n歲歲末憂美的不可聲收\n送給你閒情和日誌哪需擔憂\n世世幸福每一天都富足樂透",
+  "status_code": 200,
+  "note": "Lyric text stored.",
   "error": "",
   "score": 78.0,
   "reasons": [
     "title 99 (大地情濃 ~ 大地情)"
   ],
-  "description_looks_like_lyrics": null,
+  "description_looks_like_lyrics": true,
   "channel": ""
 }

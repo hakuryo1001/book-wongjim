@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0113",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=14tcgbiezmA",
+  "retrieved_at": "2026-12-04T14:57:02+00:00",
+  "sha256": "780c68c04304e89a9ea9064bc7deade046322eadad072d8fbd6b039c1adca0ef",
+  "page_title": "鮑翠薇〈夢裡幾番哀〉MV｜娛樂唱片",
+  "candidate_title": "鮑翠薇〈夢裡幾番哀〉MV｜娛樂唱片",
+  "candidate_singer": "",
+  "query": "夢裡幾番哀 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (鮑翠薇〈夢裡幾番哀〉MV｜娛樂唱片 ~ 夢裡幾番哀)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "CROWN 娛樂音樂"
+}

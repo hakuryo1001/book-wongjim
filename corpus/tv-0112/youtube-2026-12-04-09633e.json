@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0112",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=BnHUOJN8oek",
+  "retrieved_at": "2026-12-04T15:06:08+00:00",
+  "sha256": "09633ed1a0848f4fbda9ba368dc324d4ac3b41a78b12ad017acd83ab6fdce6a0",
+  "page_title": "同途萬里人(絲綢之路) 主唱 羅文",
+  "candidate_title": "同途萬里人(絲綢之路) 主唱 羅文",
+  "candidate_singer": "",
+  "query": "同途萬里人 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: 楊靖.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (同途萬里人 ~ 同途萬里人)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "楊靖"
+}

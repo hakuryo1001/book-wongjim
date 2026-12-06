@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0099",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=2LXFSduLMbA",
+  "retrieved_at": "2026-12-04T15:11:48+00:00",
+  "sha256": "2b3388a6bb05e39cce71db3d8a57ac6cda10655a2075ba32fab2035041c9bd62",
+  "page_title": "陳百強 - 傾訴 (Karaoke)",
+  "candidate_title": "陳百強 - 傾訴 (Karaoke)",
+  "candidate_singer": "",
+  "query": "傾訴 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (陳百強 - 傾訴 (Karaoke) ~ 傾訴)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Sing Along"
+}

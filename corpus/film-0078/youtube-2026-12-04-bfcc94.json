@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0078",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=3AJKo3vfa6s",
+  "retrieved_at": "2026-12-04T15:09:20+00:00",
+  "sha256": "d97369c78e3d5441b27202f54843bed4f4fbf968599711eb95227e3523f6f3ac",
+  "page_title": "張國榮【奔向未來日子 1988】(歌詞MV)(1080p)(作曲：顧嘉煇)(填詞：黃霑)電影\"英雄本色續集\"主題曲(Leslie Cheung)",
+  "candidate_title": "張國榮【奔向未來日子 1988】(歌詞MV)(1080p)(作曲：顧嘉煇)(填詞：黃霑)電影\"英雄本色續集\"主題曲(Leslie Cheung)",
+  "candidate_singer": "",
+  "query": "奔向未來日子 黃霑",
+  "text": "演唱：張國榮(Leslie Cheung)\n作曲：顧嘉煇\n填詞：黃霑\n編曲：顧嘉煇\n電影\"英雄本色續集\"主題曲\n無謂問我 今天的事\n無謂去知 不要問意義\n有意義 無意義 怎麼定判\n不想 不記 不知\n無謂問我 一生的事\n誰願意講 失落往事\n有情 無情 不要問我\n不理會 不追悔 不解釋意思\n無淚無語 心中鮮血傾出 不願你知\n一心一意 奔向那未來日子\n我以後陪你尋覓好故事\n無謂問我 傷心事\n無謂去想 不再是往時\n有時 有陣時 不得已\n中間經過 不會知 不會知\n無謂問我 一生的事\n誰願意講 失落往事\n有情 無情 不要問我\n不理會 不追悔 不解釋意思\n無淚無語 心中鮮血傾出 不願你知\n一心一意 奔向那未來日子\n我以後陪你尋覓好故事\n無謂問我 傷心事\n無謂去想 不再是往時\n有時 有陣時 不得已\n中間經過 不會知 不會知",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (張國榮【奔向未來日子 1988】(歌詞MV)(1080p)(作曲：顧嘉煇)(填詞：黃霑)電影\"英雄本色續集\"主題曲(Leslie Cheung) ~ 奔向未來日子)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "沿途有你 2"
+}

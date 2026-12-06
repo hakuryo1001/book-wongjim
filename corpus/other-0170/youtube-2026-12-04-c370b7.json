@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0170",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=eOVGh-agvPs",
+  "retrieved_at": "2026-12-04T15:12:45+00:00",
+  "sha256": "340a146e82ca8713e23491f995eeea328dbc31b23b75e9d31d39b3de1d826392",
+  "page_title": "薰妮【紅燭淚 1978】(歌詞MV)(HD)(作曲：王粵生)(作詞：唐滌生)",
+  "candidate_title": "薰妮【紅燭淚 1978】(歌詞MV)(HD)(作曲：王粵生)(作詞：唐滌生)",
+  "candidate_singer": "",
+  "query": "紅燭淚 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (薰妮【紅燭淚 1978】(歌詞MV)(HD)(作曲：王粵生)(作詞：唐滌生) ~ 紅燭淚)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "沿途有你 2"
+}

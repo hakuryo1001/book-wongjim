@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0110",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=1862658435",
+  "retrieved_at": "2026-12-04T15:06:00+00:00",
+  "sha256": "c03654d72c045f4b3aa5bc7bb98c094d774f6997568b6e898a7588e1cb01ef26",
+  "page_title": "道道道",
+  "candidate_title": "道道道",
+  "candidate_singer": "小握",
+  "query": "道道道 黃霑",
+  "text": "作词 : 无\n作曲 : 无\n道道道\n曲词：黄沾\n演唱：小握\n红尘世界 一片雾茫茫\n觅道觅道自寻我 千里步\n问谁好 风里路 是我前途\n沙急啊似刀 风也疯狂发怒\n令人皱眉低首 冲入漫漫路\n全凭意志 开展我命运谱\n迈着大步望前去 走正路\n定寻到 找到道道道 与自豪\n不怕风似快刀 不怕沙尘障路\n少年汉莫低首 相伴同求道\n茫茫世界 开辟我红尘路\n日日大步踏前去 终有日\n获成功 得到道道道 与自豪",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (道道道 ~ 道道道)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

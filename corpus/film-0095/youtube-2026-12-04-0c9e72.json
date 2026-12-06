@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0095",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=9U8VBRYCU4A",
+  "retrieved_at": "2026-12-04T15:09:40+00:00",
+  "sha256": "0c9e72cd04f6483005ed62cb8b941e5802b31ac785150162f89622e1e6d71d5c",
+  "page_title": "叶倩文 - 焚心以火  国语版",
+  "candidate_title": "叶倩文 - 焚心以火  国语版",
+  "candidate_singer": "",
+  "query": "焚心以火 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: Haojie.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (叶倩文 - 焚心以火 国语版 ~ 焚心以火)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Haojie"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0121",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=mCptN8HALsg",
+  "retrieved_at": "2026-12-04T15:09:48+00:00",
+  "sha256": "1a72651147dddc3649e26a53f0a1146f1fff3a66c9f6156bed90e6107ececabf",
+  "page_title": "《我有我路向》，成龍 (Jackie Chan) 與楊紫瓊 (Michelle Yeoh) 攜手演繹何謂《超級警察》",
+  "candidate_title": "《我有我路向》，成龍 (Jackie Chan) 與楊紫瓊 (Michelle Yeoh) 攜手演繹何謂《超級警察》",
+  "candidate_singer": "",
+  "query": "我有我路向 黃霑",
+  "text": "《我有我路向》警察故事III超級警察主題曲\n演唱：成龍\n作詞：黃霑\n作曲：李宗盛\n大時代　放眼望　急風中我  要有我路向\n我有我　小崗位　我有我美麗夢幻  小小理想\n這世界　雲迷霧障　去試試我志向  我有我主張\n對準風暴　揮出每滴能量\n大時代　這路更長　天風中我有  正確路向\n我有我　好崗位　我有美麗夢幻  好好理想\n這世界　重重路障　更要試我志向  我有我主張\n不奢望　只想發熱發光\n自由自我　匹馬單槍\n那管東方西方北方  我奮身上\n全力去盡我心　爆一聲笑響\n毋負你滿心渴望　未懼萬難　不怕苦幹\n掏盡我　我滿身力量\n恁我匹馬單槍\n我東方西方北方  我奮身上\n全力去　盡我心\n一聲哨響　男兒漢愛你  滿心渴望\n莫負熱望重望　萬難千困我幹\n掏盡我　我滿身　力量\n流盡　我渾身血汗",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (《我有我路向》，成龍 (Jackie Chan) 與楊紫瓊 (Michelle Yeoh) 攜手演繹何謂《超級警察》 ~ 我有我路向)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "苍茫影音"
+}

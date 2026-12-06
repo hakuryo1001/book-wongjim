@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0056",
+  "source": "jgospel",
+  "kind": "text",
+  "url": "https://www.jgospel.net/ContentDetail.aspx?contentID=30075&contentTypeID=292&urlRewrite=true&languageID=1",
+  "retrieved_at": "2026-12-04T17:50:07+00:00",
+  "sha256": "4ed9d0a030adfb88e848a2eec817b28a2013e984d3923df55c6690f1aa5179e7",
+  "page_title": "寧願給你欺騙",
+  "candidate_title": "寧願給你欺騙",
+  "candidate_singer": "汪明荃",
+  "query": "寧願被你欺騙",
+  "text": "作詞：黃沾\n作曲：顧嘉輝\n實在不應該共你相見\n亦不該受你纏　在開始便明知你\n完全是欺騙　實在不應該共你相愛\n內心偏願你憐　未肯分亦難捨棄\n寧願忍受欺騙　癡心早已獻奉\n真愛無可改變　甘心去承受痛苦\n甘願天天掛牽　立心一生共你相愛\n立心一世受你憐　為君癡為情醉\n寧願忍受欺騙　癡心早已獻奉\n真愛無可改變　甘心去承受痛苦\n甘願天天掛牽　立心一生共你相愛\n立心一世受你憐　為君癡為情醉\n寧願忍受欺騙　為君癡為情醉\n寧願忍受欺騙",
+  "status_code": 200,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (寧願給你欺騙 ~ 寧願被你欺騙)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

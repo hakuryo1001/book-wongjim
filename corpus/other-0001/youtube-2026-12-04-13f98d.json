@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0001",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=gRJ7SiWL5rY",
+  "retrieved_at": "2026-12-04T15:10:27+00:00",
+  "sha256": "13f98de73dfb64e1f626cd62d22f7d5c29b66460086134cb07d69bbed7e5b4a5",
+  "page_title": "李麗蕊      友誼萬歲",
+  "candidate_title": "李麗蕊      友誼萬歲",
+  "candidate_singer": "",
+  "query": "友誼萬歲 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: kyuu6.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (李麗蕊 友誼萬歲 ~ 友誼萬歲)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "kyuu6"
+}

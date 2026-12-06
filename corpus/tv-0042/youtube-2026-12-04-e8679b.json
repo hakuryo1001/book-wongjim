@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0042",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=IUvThE8sqZM",
+  "retrieved_at": "2026-12-04T15:06:19+00:00",
+  "sha256": "9bea09cddb2ae37c4f6a2cc9ef0f2140f248e3c32ea23ee65ee033a157c7d10c",
+  "page_title": "汪明荃〈今生不負愛〉封面MV｜娛樂唱片",
+  "candidate_title": "汪明荃〈今生不負愛〉封面MV｜娛樂唱片",
+  "candidate_singer": "",
+  "query": "今生不負愛 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (汪明荃〈今生不負愛〉封面MV｜娛樂唱片 ~ 今生不負愛)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "CROWN 娛樂音樂"
+}

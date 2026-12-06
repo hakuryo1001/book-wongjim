@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0119",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=YWYe-23rQwA",
+  "retrieved_at": "2026-12-04T15:06:29+00:00",
+  "sha256": "8ca659c870100b3644c8b25987f051da69ba6ba180f4d7467c95ab6a1c37cce1",
+  "page_title": "關菊英,呂方 - 心語 (Sing-along)",
+  "candidate_title": "關菊英,呂方 - 心語 (Sing-along)",
+  "candidate_singer": "",
+  "query": "心語 黃霑",
+  "text": "1985 TVB電視劇【雪山飛狐】插曲\n作曲: 顧嘉煇 | 作詞: 黃霑 | 編曲: 顧嘉煇\n歌手: 關菊英,呂方 (合唱)\n收錄於1985年【新的一頁】關菊英專輯",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (關菊英,呂方 - 心語 (Sing-along) ~ 心語)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "Sing Along"
+}

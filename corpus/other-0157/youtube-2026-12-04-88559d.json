@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0157",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=U_s7mlsEWUQ",
+  "retrieved_at": "2026-12-04T15:12:27+00:00",
+  "sha256": "a24ab4bd6c1cbc27c277182bf505f892313e19f7f4c08ce5c31e41aca7bc61fd",
+  "page_title": "劉美君 - 忘情",
+  "candidate_title": "劉美君 - 忘情",
+  "candidate_singer": "",
+  "query": "忘情 黃霑",
+  "text": "劉美君 - 忘情\n作詞：黃沾\n作曲：黃沾\n忘情　不可以不可以不\n不可再受傷　創痛\n不可以不可再痛\n不可再這樣\n當初甜蜜　陣陣已像香水\n濃烈飄過　餘香消逝\n就不再香\n只好忘情\n當天你當天我都\n心中有幻想\n變了\n今天你今天我變\n心中已變樣　當初暖火\n陣陣已像戀愛　狂熱燒過\n餘溫消逝　就變模樣\n種種錯失　請你原諒\n請你盡忘　不再回望\n請寬恕並忘情　不想你不想我心\n心中再受傷　過了\n當天已當天已過\n今天已兩樣　當初笑聲\n陣陣已像歌曲　旋律飄過\n餘音消逝　就不再響",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (劉美君 - 忘情 ~ 忘情)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "源義經"
+}

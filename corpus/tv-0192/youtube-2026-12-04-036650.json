@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0192",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=0qK629ZB9Q0",
+  "retrieved_at": "2026-12-04T15:07:47+00:00",
+  "sha256": "03665049ba645e8e6fb68f27412b9c4b17dfbd963124a4b9e4e49075b8693056",
+  "page_title": "美麗緣份 Tvb電視劇'金牌冰人'主題曲 原唱 马浚伟 steven ma",
+  "candidate_title": "美麗緣份 Tvb電視劇'金牌冰人'主題曲 原唱 马浚伟 steven ma",
+  "candidate_singer": "",
+  "query": "美麗緣份 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (美麗緣份 Tvb電視劇'金牌冰人'主題曲 原唱 马浚伟 steven ma ~ 美麗緣份)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

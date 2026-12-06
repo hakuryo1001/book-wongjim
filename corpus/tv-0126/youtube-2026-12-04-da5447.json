@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0126",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=IbeqNjBh8r0",
+  "retrieved_at": "2026-12-04T15:06:59+00:00",
+  "sha256": "da5447be0f030cfc425598baa89a1a53a986e5aae3ef958c9728e1cd92ef44a4",
+  "page_title": "甄妮【風裡不回顧 1986】(歌詞MV)(HD)(作曲：顧嘉煇)(填詞：黃霑)電視劇《陸小鳳之鳳舞九天》片尾曲(Jenny Tseng)",
+  "candidate_title": "甄妮【風裡不回顧 1986】(歌詞MV)(HD)(作曲：顧嘉煇)(填詞：黃霑)電視劇《陸小鳳之鳳舞九天》片尾曲(Jenny Tseng)",
+  "candidate_singer": "",
+  "query": "風裡不回顧 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: 沿途有你 2.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (甄妮【風裡不回顧 1986】(歌詞MV)(HD)(作曲：顧嘉煇)(填詞：黃霑)電視劇《陸小鳳之鳳舞九天》片尾曲(Jenny Tseng) ~ 風裡不回顧)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "沿途有你 2"
+}

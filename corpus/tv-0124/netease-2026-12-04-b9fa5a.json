@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0124",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=152064",
+  "retrieved_at": "2026-12-04T15:05:41+00:00",
+  "sha256": "d29bae20002b7c5bfa98f11e8a4b6265609f2151c79597f4d947abd883af64e9",
+  "page_title": "香港 香港",
+  "candidate_title": "香港 香港",
+  "candidate_singer": "谭咏麟",
+  "query": "香港香港 黃霑",
+  "text": "作词 : 黄贯中\n作曲 : 黄贯中\n这是一位商家背境富有\n买最大钻石 进驻两万尺楼\n那是一位司机个子太瘦\n坐上十四座 要靠努力糊口\n超级富翁 蚀百万个 嗌肉痛\n街边老翁 为拾个铁罐 冷伤风\n彼此都有各种需要 世界如旧照耀\n得到得不到 哪里有 大不了\n买卖高手专高价沽证券\n却怕被劫掠 养了只大恶犬\n一家七口都依靠消费券\n每晚亦拜佛 信世界轮流转\n街边老翁 为十个铁罐 冷伤风\n彼此都有拼搏需要 世界如旧照耀\n彼此只要撑多一秒 世界如旧照耀\n得到 得不到 哪里有 大不了\n超级富翁 亦要人照 要卖笑\n街边老翁 倦极了 喝醉训通宵\n彼此都有对等心跳 世界如旧照耀\n不管得到哪款钞票 世界如旧照耀\n香港 香不香 香不香 最紧要",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (香港 香港 ~ 香港香港)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

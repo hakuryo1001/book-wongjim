@@ -1,0 +1,23 @@
+{
+  "song_id": "film-0106",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=86742",
+  "retrieved_at": "2026-12-04T15:06:00+00:00",
+  "sha256": "b520c202f5e72e226dd7f877e2431468bbdf741a30a911779b09d16d32861a2a",
+  "page_title": "英雄出少年",
+  "candidate_title": "英雄出少年",
+  "candidate_singer": "关正杰",
+  "query": "英雄出少年 黃霑",
+  "text": "作词 : 邓伟雄\n作曲 : 顾嘉煇\n无负今朝少年时　去管多少不平事\n是与非尽在我心　冒死生　存情义\n悲我愿放下　苦我愿去尝　悲苦我自知\n山我愿去移　火我愿闯过　心内志难移\n无论几多次成败　要创一番英雄事\n历百险大步去闯　掷死生　留名字\n悲我愿放下　苦我愿去尝　悲苦我自知\n山我愿去移　火我愿闯过　心内志难移\n无负今朝少年时　去管多少不平事\n是与非尽在我心　冒死生　存情义\n悲我愿放下　苦我愿去尝　悲苦我自知\n山我愿去移　火我愿闯过　心内志难移\n难移",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (英雄出少年 ~ 英雄出少年)",
+    "singer differs"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0070",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=Bbta9h2yFA4",
+  "retrieved_at": "2026-12-04T15:11:37+00:00",
+  "sha256": "b7b54f8c361ab4373628ae86a1a20e4be635f9e7194c1d1c3c22ef1e3425a15a",
+  "page_title": "夜來香",
+  "candidate_title": "夜來香",
+  "candidate_singer": "",
+  "query": "夜來香 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (夜來香 ~ 夜來香)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "李香蘭 - Topic"
+}

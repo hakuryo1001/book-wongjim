@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0100",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=1829144622",
+  "retrieved_at": "2026-12-04T15:06:20+00:00",
+  "sha256": "868188c28d864963ef2bda20e6f9cec895a45afb3a64a9253ee36bb41f8c63b8",
+  "page_title": "年少",
+  "candidate_title": "年少",
+  "candidate_singer": "阿鲲",
+  "query": "年少 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (年少 ~ 年少)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0082",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=253197",
+  "retrieved_at": "2026-12-04T15:05:56+00:00",
+  "sha256": "7b9de34b152ff0fa8bcab3ab3a7f09e654a25a1698d9a1959b8a389ed6b9f6a7",
+  "page_title": "朝花",
+  "candidate_title": "朝花",
+  "candidate_singer": "邝美云",
+  "query": "朝花 黃霑",
+  "text": "作词 : 黄沾\n作曲 : Man Yee Lam\n朝来梦里盛放的花\n为什么此际满天飞起\n那晚风一吹过花似泪\n带我旧梦流过旧地\n得你来梦里为我栽花\n为什么开过即失去\n那花的璀璨实在太短\n怎么可以就此别离\n我笑一笑将花絮拾起\n深呼吸希望亲亲香气\n吻过香经已未愧生命\n朝梦内那芬芳无尽期\n且来让我拾你的花\n纳人心坎里种出芳菲\n我要轻抚那些美丽\n永远梦内详细玩味\n冲回梦里拾你的花\n让内心的爱再追踪过去\n那种感觉实在太好\n怎么可以就此不理\n我笑一笑将花絮拾起\n深呼吸希望亲亲香气\n吻过香经已未愧生命\n朝梦内那芬芳无尽期\nMusic\n我笑一笑将花絮拾起\n深呼吸希望亲亲香气\n吻过香经已未愧生命\n朝梦内那芬芳无尽期\n我笑一笑将花絮拾起\n深呼吸希望亲亲香气\n吻过香经已未愧生命\n生命内朝梦是无尽期",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (朝花 ~ 朝花)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0106",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=kL1XgVb3Tcg",
+  "retrieved_at": "2026-12-04T14:54:24+00:00",
+  "sha256": "81b1fb467c71fab9b26c3a6b8c624d87f3171b375888085667818e69940a4d57",
+  "page_title": "甄妮一首射鵰英雄傳插曲《肯去承擔愛》 實在太好 聽了",
+  "candidate_title": "甄妮一首射鵰英雄傳插曲《肯去承擔愛》 實在太好 聽了",
+  "candidate_singer": "",
+  "query": "肯去承擔愛 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: 粵唱粵經典.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (甄妮一首射鵰英雄傳插曲《肯去承擔愛》 實在太好 聽了 ~ 肯去承擔愛)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "粵唱粵經典"
+}

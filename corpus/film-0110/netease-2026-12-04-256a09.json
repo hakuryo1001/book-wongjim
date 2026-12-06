@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0110",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=35831090",
+  "retrieved_at": "2026-12-04T15:05:59+00:00",
+  "sha256": "d36d956c472d42fc1466a7c38da3402d55e842f393fefaa0f317fb667c4ca1fd",
+  "page_title": "道道道(电影\"倩心幽魂III \"歌曲)",
+  "candidate_title": "道道道(电影\"倩心幽魂III \"歌曲)",
+  "candidate_singer": "张学友",
+  "query": "道道道 黃霑",
+  "text": "作词 : 黄霑\n作曲 : 黄霑\n编曲 : 戴乐民\n红尘世界 一片雾茫茫\n觅道觅道自寻我 千里步\n问谁好 风里路 是我前途\n沙急啊似刀 风也疯狂发怒\n令人皱眉低首 冲入漫漫路\n全凭意志 开展我凌云步\n迈著大步望前去 走正路\n定寻到 找到道道道 与自豪\n不怕风似快刀 不怕沙尘障路\n少年汉莫低首 相伴同求道\n茫茫世界 开辟我红尘路\n日日大步踏前去 终有日\n获成功 得到道道道 与自豪",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (道道道 ~ 道道道)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

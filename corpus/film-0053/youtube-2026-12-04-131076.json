@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0053",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=3hmHubta8vM",
+  "retrieved_at": "2026-12-04T15:08:46+00:00",
+  "sha256": "b97c2db0a2f4d8bc1e4c791aa0d4b3265b55481c99990490b5f649b09bf7489e",
+  "page_title": "陳潔靈 - 美麗古怪島",
+  "candidate_title": "陳潔靈 - 美麗古怪島",
+  "candidate_singer": "",
+  "query": "美麗古怪島 黃霑",
+  "text": "詞 : 黃霑\n香港香港呢個美麗古怪島，搵通世界再無一處咁嘅樣，\n夠晒矛盾，亦夠晒突破，一邊井井有條一邊一片混賬。\nRolls通街小巴照樣通處闖，搵銀有理卻亦未忘高理想，\n會有實際，亦會去亂博，一邊滿肚辛酸一邊充滿樂暢。\n闊少豪客真天堂，窮嘅亦有啲企望，\n人人日晚忙個個搶光，冇個話蛇王。\n你會今天衷心讚頌香港夠香，聽朝拚命預言香港會「香」，\n你會自疚，亦會去研究，點樣去算香港咁嘅一片亂賬。\n既有人如瘋似狂，亦有人良心雪亮，\n完全係冇人算得出香港的方向！",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (陳潔靈 - 美麗古怪島 ~ 美麗古怪島)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "timoyueo"
+}

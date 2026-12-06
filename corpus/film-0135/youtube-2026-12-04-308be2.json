@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0135",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=SZ8a6gC41EY",
+  "retrieved_at": "2026-12-04T15:10:17+00:00",
+  "sha256": "8a49839daab935cc5993be197f64b2f5d2283f8856954ec42d9f71c4f4d4d690",
+  "page_title": "辛晓琪 - 莫呼洛迦 【粤语最初版】 电影《青蛇》1993 (王祖贤、张曼玉主演)",
+  "candidate_title": "辛晓琪 - 莫呼洛迦 【粤语最初版】 电影《青蛇》1993 (王祖贤、张曼玉主演)",
+  "candidate_singer": "",
+  "query": "莫呼洛迦 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (辛晓琪 - 莫呼洛迦 【粤语最初版】 电影《青蛇》1993 (王祖贤、张曼玉主演) ~ 莫呼洛迦)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Travis Swift"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0086",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=RbDOXJXye3g",
+  "retrieved_at": "2026-12-04T15:11:44+00:00",
+  "sha256": "5eabac185aeb3e23a97539b313bc2ed5b8dd95f1e99703fe9bf6491ceabd5855",
+  "page_title": "牡丹亭驚夢「別妻」片段，節錄自鏗鏘集「戲迷」",
+  "candidate_title": "牡丹亭驚夢「別妻」片段，節錄自鏗鏘集「戲迷」",
+  "candidate_singer": "",
+  "query": "牡丹 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (牡丹亭驚夢「別妻」片段，節錄自鏗鏘集「戲迷」 ~ 牡丹)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "SYH"
+}

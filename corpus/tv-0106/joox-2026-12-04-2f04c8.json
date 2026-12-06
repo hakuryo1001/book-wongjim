@@ -1,22 +1,22 @@
 {
   "song_id": "tv-0106",
   "source": "joox",
-  "kind": "locator",
+  "kind": "text",
   "url": "https://www.joox.com/hk/single/LQ_0hqKu+CosBN1_xw5gFg==",
-  "retrieved_at": "2026-12-04T09:33:34+00:00",
-  "sha256": "2f04c82df9a97cd6caad59239149ed470b1dcd1a904c08476950a9ba965a1e84",
+  "retrieved_at": "2026-12-04T15:05:48+00:00",
+  "sha256": "0965b948b39d33883c838e9c20780a2d44418c20c46370333956944acbc81827",
   "page_title": "肯去承擔愛",
   "candidate_title": "肯去承擔愛",
   "candidate_singer": "李思思",
   "query": "肯去承擔愛 黃霑",
-  "text": null,
-  "status_code": null,
-  "note": "JOOX search hit. Lyric text was not stored.",
+  "text": "肯去承擔愛 歌詞\n早已明知對他的愛\n開始就不應該\n我卻願將一世交換他一次真心對待\n我是寧可拋棄生命\n癡心決不願改\n爲了他\n甘心去忍受人間一切悲哀\n在我心中這份濃情\n沒有東西能代\n肯去承擔愛的苦痛\n敢去面對未來\n我是寧願改我生命\n癡心也不改\n爲了他\n甘心去忍受人間一切悲哀\n在我心中這份濃情\n沒有東西能代\n肯去承擔愛的苦痛\n敢去面對未來\n我是寧願改我生命\n癡心也不改",
+  "status_code": 200,
+  "note": "Lyric text stored.",
   "error": "",
   "score": 78.0,
   "reasons": [
     "title 100 (肯去承擔愛 ~ 肯去承擔愛)"
   ],
-  "description_looks_like_lyrics": null,
+  "description_looks_like_lyrics": true,
   "channel": ""
 }

@@ -1,0 +1,22 @@
+{
+  "song_id": "other-0106",
+  "source": "netease",
+  "kind": "text",
+  "url": "https://music.163.com/song?id=450612833",
+  "retrieved_at": "2026-12-04T15:06:21+00:00",
+  "sha256": "26d27d62a82c0e44ff1543cd43ea33edd40c20ab48fe9c681d20dc66fbd19e4a",
+  "page_title": "远方的姑娘我想念你 你可知道",
+  "candidate_title": "远方的姑娘我想念你 你可知道",
+  "candidate_singer": "秋野",
+  "query": "可知道 黃霑",
+  "text": "作词 : 秋野\n作曲 : Herbert Hughes(爱尔兰)\n编曲 : 漕槽\n作曲 : Herbert Hughes(爱尔兰)\n作词 : 秋野\n闭上眼\n你就是我的远方\n是我魂牵梦绕的天堂\n我是那么向往也充满无尽的幻想\n而你就在这不远地方的遥远地方\n我多想躺在那河畔的草地上\n享受那晒在身上的阳光\n我会忘记方向\n忘记我活着的悲伤\n请别叫醒我\n我怕这一切飞散\n我多想躺在那河畔的草地上\n享受那晒在身上的阳光\n我会忘记方向\n忘记我活着的悲伤\n请别叫醒我\n我怕这一切飞散\n那是第一次遇见你\n仿佛隔着一帘幕幔\n像是另一个世界遥不可盼",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (远方的姑娘我想念你 你可知道 ~ 可知道)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": ""
+}

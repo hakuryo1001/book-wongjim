@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0027",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=H_W-nDhX0y8",
+  "retrieved_at": "2026-12-04T15:08:38+00:00",
+  "sha256": "569f2d21da61db3053a717afd79fdf017bb7fa8d58ab88b5b51ac2e077c83110",
+  "page_title": "關正傑 - 大丈夫  [獨唱版]",
+  "candidate_title": "關正傑 - 大丈夫  [獨唱版]",
+  "candidate_singer": "",
+  "query": "大丈夫 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (關正傑 - 大丈夫 [獨唱版] ~ 大丈夫)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Jason Wong"
+}

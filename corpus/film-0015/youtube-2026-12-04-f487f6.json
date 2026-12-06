@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0015",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=_-H2NJW6PCc",
+  "retrieved_at": "2026-12-04T15:08:00+00:00",
+  "sha256": "a72fe07303ee29f991bfcd508cc666c15edbd4a1505efddaed55d45db8e7ec87",
+  "page_title": "大家樂(黑膠碟)~ 齊心就事成",
+  "candidate_title": "大家樂(黑膠碟)~ 齊心就事成",
+  "candidate_singer": "",
+  "query": "齊心就事成 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Page is not a lyric body.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (大家樂(黑膠碟)~ 齊心就事成 ~ 齊心就事成)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

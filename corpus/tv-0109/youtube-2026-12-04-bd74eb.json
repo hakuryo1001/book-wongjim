@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0109",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=-OcIZv_E-Mw",
+  "retrieved_at": "2026-12-04T14:55:39+00:00",
+  "sha256": "bd74eb438ad950bd265f12775aed31b016f93ce45c3b756bf50e38a9347939c2",
+  "page_title": "梅艷芳 Anita Mui - 交出我的心 MV｜1983 年勁歌金曲第二季季選",
+  "candidate_title": "梅艷芳 Anita Mui - 交出我的心 MV｜1983 年勁歌金曲第二季季選",
+  "candidate_singer": "",
+  "query": "交出我的心 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: 香港金曲 Hong Kong Oldies | 80s 90s 00s Music.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (梅艷芳 Anita Mui - 交出我的心 MV｜1983 年勁歌金曲第二季季選 ~ 交出我的心)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "香港金曲 Hong Kong Oldies | 80s 90s 00s Music"
+}

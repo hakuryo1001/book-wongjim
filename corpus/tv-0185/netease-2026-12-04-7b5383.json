@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0185",
+  "source": "netease",
+  "kind": "locator",
+  "url": "https://music.163.com/song?id=2657792957",
+  "retrieved_at": "2026-12-04T15:05:47+00:00",
+  "sha256": "7b53830e1e0d001c3177e1aa73b2b9370bb427243af1ed9ac7a77231845c1ec0",
+  "page_title": "霓裳羽衣（霓裳曲）",
+  "candidate_title": "霓裳羽衣（霓裳曲）",
+  "candidate_singer": "上海老城隍庙乐队、张银泉、马恒意、徐中仪、周有德",
+  "query": "霓裳羽衣 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Lyric endpoint fetched.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 100 (霓裳羽衣 ~ 霓裳羽衣)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": ""
+}

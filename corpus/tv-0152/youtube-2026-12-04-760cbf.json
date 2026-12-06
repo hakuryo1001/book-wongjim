@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0152",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=nLAbIsL5xiY",
+  "retrieved_at": "2026-12-04T15:07:34+00:00",
+  "sha256": "760cbf79c6e7740f958d109b86492d93f441c0a77af084004f31279aff68d09f",
+  "page_title": "張智霖 絕世絕招（粵語）",
+  "candidate_title": "張智霖 絕世絕招（粵語）",
+  "candidate_singer": "",
+  "query": "絕世絕招 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: 黄文定.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (張智霖 絕世絕招（粵語） ~ 絕世絕招)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "黄文定"
+}

@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0110",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=lX5OG1Ke8EI",
+  "retrieved_at": "2026-12-04T14:56:06+00:00",
+  "sha256": "2322cfd33bb2e9a8325bb5a2e9ddaa1a0d4fbc1c88ca91c4ea424bea6e3e3849",
+  "page_title": "不信愛有罪    梅艷芳〈歌手演唱 F#m 調〉",
+  "candidate_title": "不信愛有罪    梅艷芳〈歌手演唱 F#m 調〉",
+  "candidate_singer": "",
+  "query": "不信愛有罪 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: KaraOK4Ever.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (不信愛有罪 梅艷芳〈歌手演唱 F#m 調〉 ~ 不信愛有罪)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "KaraOK4Ever"
+}

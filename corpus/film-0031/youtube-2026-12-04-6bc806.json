@@ -1,0 +1,22 @@
+{
+  "song_id": "film-0031",
+  "source": "youtube",
+  "kind": "text",
+  "url": "https://www.youtube.com/watch?v=x32XitX9LS0",
+  "retrieved_at": "2026-12-04T15:08:14+00:00",
+  "sha256": "19bcb04cd849d681dbb89f475e1cb84d4f2c1fb0e064d9020c2328decba304f2",
+  "page_title": "鬼叫你窮咩？我哋會頂硬上",
+  "candidate_title": "鬼叫你窮咩？我哋會頂硬上",
+  "candidate_singer": "",
+  "query": "鬼叫你窮 黃霑",
+  "text": "鬼叫你窮\n曲詞：黃霑\n唱(original)：張武孝（大AL）\n從前係窮人就個個識唱，嗰一句歌我聽見好心傷，\n歌中唱出那心裡味道，鬼叫你窮咩頂硬上！鬼叫你窮呀頂硬上！\n明明係褲穿窿當係要透涼，荷包裡燶丁，只好頂硬上！\n凡係窮人就你我識唱，嗰一句歌有苦痛慘傷，\n歌中有辛酸嘅心裡味道，鬼叫你窮咩頂硬上！鬼叫你窮呀頂硬上！\n實情熱到出漿當係要沖涼，捱不了肚餓，只好頂硬上！\n其實唐人係個個識唱，一於當口簧以歡笑掩悲傷，\n此中嘅辛酸不對外人道，鬼叫你窮咩頂硬上！鬼叫你窮呀頂硬上！\n被人鬧到抽筋當係佢捧場，唐人街小子，點到你話漲！\n人人在唐人埠個個識唱，呢一句歌嘅得意無謂想，\n多少嘅辛酸不對外人道，鬼叫你窮咩頂硬上！鬼叫你窮呀頂硬上！",
+  "status_code": null,
+  "note": "Lyric text stored.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (鬼叫你窮咩？我哋會頂硬上 ~ 鬼叫你窮)"
+  ],
+  "description_looks_like_lyrics": true,
+  "channel": "EliteOfTheRad"
+}

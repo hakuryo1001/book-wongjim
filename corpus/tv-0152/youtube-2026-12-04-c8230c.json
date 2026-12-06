@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0152",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=seCiRKdgAiY",
+  "retrieved_at": "2026-12-04T15:07:34+00:00",
+  "sha256": "c8230c24dc5706329d480eedbf4a0c538f1051beb4aa64dd8dae76760741365f",
+  "page_title": "張智霖, 吳倩蓮 : Peerless World, Brilliant Technique (絕世絕招) - Legend of the Condor Heroes 1994 (射鵰英雄傳)",
+  "candidate_title": "張智霖, 吳倩蓮 : Peerless World, Brilliant Technique (絕世絕招) - Legend of the Condor Heroes 1994 (射鵰英雄傳)",
+  "candidate_singer": "",
+  "query": "絕世絕招 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: TVB English Song Translations.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (張智霖, 吳倩蓮 : Peerless World, Brilliant Technique (絕世絕招) - Legend of the Condor Heroes 1994 (射鵰英雄傳) ~ 絕世絕招)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "TVB English Song Translations"
+}

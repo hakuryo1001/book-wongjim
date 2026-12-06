@@ -1,0 +1,22 @@
+{
+  "song_id": "tv-0143",
+  "source": "youtube",
+  "kind": "locator",
+  "url": "https://www.youtube.com/watch?v=QCA7sB3dxYw",
+  "retrieved_at": "2026-12-04T15:02:35+00:00",
+  "sha256": "8130700fc85b237260207e630c7191dc8d894a43722ec1cbd9486a7917d21a9d",
+  "page_title": "還有明天 鄺美雲",
+  "candidate_title": "還有明天 鄺美雲",
+  "candidate_singer": "",
+  "query": "還有明天 黃霑",
+  "text": null,
+  "status_code": null,
+  "note": "Description fetched. Channel: Daniel Duong.",
+  "error": "",
+  "score": 78.0,
+  "reasons": [
+    "title 99 (還有明天 鄺美雲 ~ 還有明天)"
+  ],
+  "description_looks_like_lyrics": false,
+  "channel": "Daniel Duong"
+}
