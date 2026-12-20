@@ -7,6 +7,21 @@
 
 % \setmainfont{Times New Roman}
 \setCJKmainfont{BabelStone Han}
+
+% Jyutcitzi Johab faces.
+\IfFileExists{../latex-jyutcitzi/load.tex}{%
+  \input{../latex-jyutcitzi/load.tex}%
+}{%
+  \IfFileExists{../../latex-jyutcitzi/load.tex}{%
+    \input{../../latex-jyutcitzi/load.tex}%
+  }{%
+    \IfFileExists{../../../latex-jyutcitzi/load.tex}{%
+      \input{../../../latex-jyutcitzi/load.tex}%
+    }{%
+      \input{../../../../latex-jyutcitzi/load.tex}%
+    }%
+  }%
+}
 % doesn't work
 % \setCJKmainfont{JyutcitziWithSourceHanSerifTCRegular}[
 % Renderer=Basic,
@@ -14,24 +29,15 @@
 % FallbackFonts={BabelStone Han}
 % ]
 
-
-
 % You can also use \newfontfamily for custom non-CJK fonts if needed
 % \setCJKmainfont{JyutcitziWithPMingLiURegular}[Path = ./, Extension = .ttf]
 % \setCJKmainfont{JyutcitziWithSourceHanSerifTCRegular}[Path = ./, Extension = .ttf]
 
-
-
-\newfontfamily{\jczPMingLiU}{JyutcitziWithPMingLiURegular}[Path = ../fonts/, Extension = .ttf]
 % This has the best rendition for latin characters 
 % Text font, as in the other books: the Jyutcitzi glyphs are private-use
 % characters in this file, and xeCJK does not send those to a CJK family.
-\newfontfamily{\jcz}{JyutcitziWithSourceHanSerifTCRegular}[Path = ../fonts/, Extension = .ttf]
 \newfontfamily{\batang}{batang}[Path = ../fonts/, Extension = .ttf]
 \newCJKfontfamily\koreanfont{Batang}[Path = ../fonts/, Extension = .ttf]
-
-
-
 
 % *-----------------------------------------------------------------------*
 % | Formatting     |
@@ -43,14 +49,11 @@
 % for quotes
 \usepackage{epigraph} 
 
-
 \makeatletter
 \renewcommand{\@makefntext}[1]{\jcz{\@thefnmark.} #1}
 \makeatother
 % to control itemise spacing
 \usepackage{enumitem}
-
-
 
 % *-----------------------------------------------------------------------*
 % | Math & Equations     |
@@ -59,11 +62,9 @@
 \usepackage{amssymb} % For mathematical symbols
 % \usepackage{tikz} % For drawing logic decision trees
 
-
 % *-----------------------------------------------------------------------*
 % | Table Management                                                      |
 % *-----------------------------------------------------------------------*
-
 
 \usepackage{graphicx}
 \usepackage{array}
@@ -72,7 +73,6 @@
 \usepackage{longtable}
 
 \usepackage{float}      % Add the float package
-
 
 \usepackage[table,xcdraw]{xcolor}
 % 
@@ -87,7 +87,6 @@
 \renewcommand{\ruby}[2]{\origRuby{#1}{{\rubyfont #2}}}
 \makeatother
 
-
 % *-----------------------------------------------------------------------*
 % | Chinese and Soochow Numerals               |
 % *-----------------------------------------------------------------------*
@@ -97,8 +96,6 @@
 % Include the numerals file
 \input{styles/numerals.tex}
 \input{styles/idc.tex}
-
-
 
 % *-----------------------------------------------------------------------*
 % | Table of contents & Chapter for chapter management |
@@ -136,12 +133,9 @@
 \renewcommand{\numberline}[1]{\soochowNumeral{#1}\hspace{1em}} % Use Soochow numerals for TOC chapter numbers
 \makeatother
 
-
 % create index - run \makeindex in the document
 \usepackage{makeidx}
 \makeindex
-
-
 
 % % Custom chapter title formatting with Chinese numeral chapter numbers
 \usepackage{titlesec}
@@ -161,9 +155,6 @@
   \@afterindentfalse
   \secdef\@chapter\@schapter}
 \makeatother
-
-
-
 
 \usepackage{listings}
 \usepackage{xcolor} % Optional, for colors in code
@@ -197,7 +188,6 @@
 
 % Define a new environment for vertical text
 \newcommand{\VertCell}[1]{\rotatebox{-90}{\CJKfamily{BabelStoneVert}\CJKmove #1}}
-
 
 \usepackage{stackengine}
 

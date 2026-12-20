@@ -9,6 +9,7 @@ from pathlib import Path
 from diff_match_patch import diff_match_patch
 
 from common import CORPUS, DATA, load_songs, utc_now
+from sources.lyrics_flag import credits_contradict, usable_reading
 
 _CONVERTER = None
 
@@ -154,7 +155,7 @@ def diff_windows(left: str, right: str, window: int = 8, limit: int = 8) -> list
     return hunks
 
 
-def choose_text(text_records: list[dict]) -> dict | None:
+def _longest_cluster(text_records: list[dict]) -> dict | None:
     if not text_records:
         return None
     primaries = [record for record in text_records if is_primary(record)]
@@ -173,6 +174,29 @@ def choose_text(text_records: list[dict]) -> dict | None:
     )
     best.sort(key=lambda record: (not is_primary(record), record.get("source") != "book-manual"))
     return best[0]
+
+
+def choose_text(text_records: list[dict], song: dict | None = None) -> dict | None:
+    """A text that still reads as a lyric outranks a longer description."""
+    if not text_records:
+        return None
+    title = (song or {}).get("title") or ""
+    ranked = []
+    for record in text_records:
+        raw = record.get("text") or ""
+        if song and credits_contradict(song, raw):
+            continue
+        cleaned = usable_reading(raw, title)
+        if not cleaned:
+            continue
+        lines = [line for line in cleaned.splitlines() if line.strip()]
+        source = str(record.get("source") or "")
+        manual = source == "book-manual" or source.startswith("primary")
+        ranked.append((int(manual), len(lines), record))
+    if ranked:
+        ranked.sort(key=lambda item: item[:2], reverse=True)
+        return ranked[0][2]
+    return _longest_cluster(text_records)
 
 
 def item_text(group: list[dict]) -> str:
@@ -211,7 +235,7 @@ def compare_song(song: dict) -> dict:
         for record in records
         if not record.get("text")
     ]
-    chosen = choose_text(text_records)
+    chosen = choose_text(text_records, song)
     status, conflicts_with_others = status_for(text_records, chosen)
     conflicts = []
     if chosen and conflicts_with_others:

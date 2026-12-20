@@ -21,6 +21,7 @@ from common import (
 )
 from compare import load_json_records
 from sources.book_manual import GENERATED_MARK, parse_items
+from sources.lyrics_flag import credits_contradict, prepare_reading, usable_reading
 
 CHAPTER_FILES = {
     "tv": CHAPTERS / "tv-songs.tex",
@@ -213,17 +214,21 @@ def _sentence(text: str) -> str:
     return text + "。"
 
 
+def _named(value) -> bool:
+    return str(value or "").strip() not in {"", "不詳", "未知", "佚名"}
+
+
 def kotobagaki(song: dict) -> str:
     """Date, credits, and occasion, as the prose note above the lyric."""
     sentences: list[str] = []
     if song.get("year"):
         sentences.append(f"{chinese_year(song['year'])}年。")
     credits: list[str] = []
-    if song.get("lyricist"):
+    if _named(song.get("lyricist")):
         credits.append(f"{song['lyricist']}填詞")
-    if song.get("composer"):
+    if _named(song.get("composer")):
         credits.append(f"{song['composer']}作曲")
-    if song.get("singer"):
+    if _named(song.get("singer")):
         credits.append(f"{song['singer']}唱")
     if song.get("original_tune"):
         tune = str(song["original_tune"]).strip()
@@ -235,10 +240,6 @@ def kotobagaki(song: dict) -> str:
         sentences.append("，".join(credits) + "。")
     if song.get("notes"):
         sentences.append(_sentence(song["notes"]))
-    if song.get("provisional"):
-        sentences.append("暫名。")
-    if song.get("from_note") and song.get("parent"):
-        sentences.append(f"題名原寫在上一首（{song['parent']}）的備註。")
     return "".join(sentences)
 
 
@@ -352,34 +353,47 @@ def song_block(title: str, note: str, text: str | None) -> str:
     )
 
 
-def song_item(song: dict, text: str | None) -> str:
+def _manual_record(record: dict) -> bool:
+    source = str(record.get("source") or "")
+    return source == "book-manual" or source.startswith("primary")
+
+
+def reading_text(song: dict) -> str | None:
+    """The stored text that still reads as this song's lyric, or nothing."""
+    title = song.get("title") or ""
+    ranked: list[tuple] = []
+    for record in load_json_records(song["id"]):
+        raw = record.get("text") or ""
+        if not raw.strip() or credits_contradict(song, raw):
+            continue
+        cleaned = usable_reading(raw, title)
+        if not cleaned:
+            continue
+        lines = [line for line in cleaned.splitlines() if line.strip()]
+        ranked.append((
+            int(_manual_record(record)),
+            len(lines),
+            -sum(len(line) for line in lines),
+            cleaned,
+        ))
+    if not ranked:
+        return None
+    ranked.sort(reverse=True)
+    return ranked[0][-1]
+
+
+def song_item(song: dict) -> str:
     title = song.get("title") or song["id"]
-    if text:
-        text = strip_scrape_header(text, title)
-    return song_block(title, kotobagaki(song), text)
-
-
-def chosen_text(row: dict) -> str | None:
-    path = row.get("chosen_file")
-    if not path:
-        return None
-    from common import ROOT
-
-    file_path = ROOT / path
-    if not file_path.exists():
-        return None
-    record = json.loads(file_path.read_text(encoding="utf-8"))
-    text = record.get("text")
-    return text if text else None
+    return song_block(title, kotobagaki(song), reading_text(song))
 
 
 def chapter(category: str, songs: list[dict], comparison: dict) -> str:
-    by_id = comparison.get("songs") or {}
+    del comparison  # selection reads the corpus; compare is a separate step
     items = []
     for song in songs:
         if song["category"] != category:
             continue
-        items.append(song_item(song, chosen_text(by_id.get(song["id"]) or {})))
+        items.append(song_item(song))
     title = CATEGORY_TITLES[category]
     body = "\n".join(items)
     return f"""% {GENERATED_MARK} Do not edit by hand.
@@ -403,7 +417,8 @@ def unmatched_section() -> str:
         if not text:
             continue
         reason = item.get("reason") or "未能唯一對上目錄"
-        blocks.append(song_block(item.get("heading") or "（無題）", reason, strip_scrape_header(text, item.get("heading") or "")))
+        heading = item.get("heading") or "（無題）"
+        blocks.append(song_block(heading, reason, prepare_reading(text, heading) or None))
     if not blocks:
         return ""
     return chapter_heading("尚未對上目錄") + "\n\n" + "\n".join(blocks)
